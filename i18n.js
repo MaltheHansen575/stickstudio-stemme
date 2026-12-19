@@ -173,6 +173,26 @@ ais_warm:['varm','warm','warm','cálida'],ais_energy:['energisk','energetic','en
 videoNote:['Videoen får scener, undertekster, baggrundslyd og den valgte AI-stemme. Første gang skal stemmen hentes, så det tager lidt længere tid.','The video gets scenes, subtitles, background sound and the chosen AI voice. The first time, the voice has to download, so it takes a bit longer.','Das Video bekommt Szenen, Untertitel, Hintergrundton und die gewählte KI-Stimme. Beim ersten Mal wird die Stimme geladen, das dauert etwas länger.','El vídeo lleva escenas, subtítulos, sonido de fondo y la voz IA elegida. La primera vez se descarga la voz y tarda un poco más.']
 });
 
+// egen side (ingen Claude)
+Object.assign(T,{
+toolSub:['Vælg videotype og scenarie. Alt kører gratis i din egen browser.','Pick a video type and a scenario. Everything runs free in your own browser.','Wähle Videotyp und Szenario. Alles läuft kostenlos in deinem Browser.','Elige tipo de vídeo y escenario. Todo funciona gratis en tu navegador.'],
+stAI:['AI\'en skriver dit manuskript. Det kan tage 1-2 minutter.','The AI is writing your script. It can take 1-2 minutes.','Die KI schreibt dein Skript. Das kann 1-2 Minuten dauern.','La IA escribe tu guion. Puede tardar 1-2 minutos.'],
+stFilm:['AI\'en skriver dit manuskript. Det kan tage 1-2 minutter.','The AI is writing your script. It can take 1-2 minutes.','Die KI schreibt dein Skript. Das kann 1-2 Minuten dauern.','La IA escribe tu guion. Puede tardar 1-2 minutos.'],
+errGrant:['AI\'en kunne ikke starte. Prøv "Hurtig skabelon".','The AI could not start. Try "Quick template".','Die KI konnte nicht starten. Versuch "Schnelle Vorlage".','La IA no pudo iniciarse. Prueba "Plantilla rápida".'],
+errGen:['Det gik ikke. Prøv igen, eller vælg "Hurtig skabelon" under trin 3. Værktøjerne kræver den lille AI.','That did not work. Try again, or pick "Quick template" in step 3. The tools need the small AI.','Das hat nicht geklappt. Versuch es erneut oder wähle "Schnelle Vorlage" in Schritt 3. Die Werkzeuge brauchen die kleine KI.','No funcionó. Inténtalo de nuevo o elige "Plantilla rápida" en el paso 3. Las herramientas necesitan la IA pequeña.'],
+dlNA:['Download virker ikke i denne browser.','Downloads do not work in this browser.','Downloads funktionieren in diesem Browser nicht.','Las descargas no funcionan en este navegador.'],
+libSync:['Gemmes i denne browser på denne enhed.','Saved in this browser on this device.','Wird in diesem Browser auf diesem Gerät gespeichert.','Se guarda en este navegador en este dispositivo.'],
+engLabel:['Hvem skriver manuskriptet?','Who writes the script?','Wer schreibt das Skript?','¿Quién escribe el guion?'],
+engAI:['Lille AI i browseren (bedst)','Small AI in the browser (best)','Kleine KI im Browser (am besten)','IA pequeña en el navegador (mejor)'],
+engTpl:['Hurtig skabelon (uden AI)','Quick template (no AI)','Schnelle Vorlage (ohne KI)','Plantilla rápida (sin IA)'],
+engAINote:['Gratis og privat: AI\'en kører på din egen computer. Første gang hentes den (ca. 2,3 GB), så brug wifi.','Free and private: the AI runs on your own computer. The first time it downloads (about 2.3 GB), so use wifi.','Kostenlos und privat: Die KI läuft auf deinem Computer. Beim ersten Mal wird sie geladen (ca. 2,3 GB), nutze WLAN.','Gratis y privado: la IA funciona en tu ordenador. La primera vez se descarga (unos 2,3 GB), usa wifi.'],
+engTplNote:['Laver et manuskript med det samme ud fra en gennemprøvet survival-skabelon.','Makes a script instantly from a proven survival template.','Erstellt sofort ein Skript aus einer bewährten Survival-Vorlage.','Crea un guion al instante con una plantilla de supervivencia probada.'],
+engNoGpu:['Din browser kan ikke køre AI\'en (den mangler WebGPU), så siden bruger skabeloner. Prøv Chrome eller en nyere Safari for AI.','Your browser cannot run the AI (no WebGPU), so the page uses templates. Try Chrome or a newer Safari for AI.','Dein Browser kann die KI nicht ausführen (kein WebGPU), daher Vorlagen. Versuch Chrome oder ein neueres Safari.','Tu navegador no puede ejecutar la IA (sin WebGPU), así que usa plantillas. Prueba Chrome o un Safari más nuevo.'],
+locLoad:['Henter AI\'en (kun første gang): {p}%','Downloading the AI (first time only): {p}%','KI wird geladen (nur beim ersten Mal): {p}%','Descargando la IA (solo la primera vez): {p}%'],
+locWrite:['AI\'en skriver… (1-2 minutter)','The AI is writing… (1-2 minutes)','Die KI schreibt… (1-2 Minuten)','La IA está escribiendo… (1-2 minutos)'],
+locFallback:['AI\'en kunne ikke starte, så du får et manuskript fra skabelonen.','The AI could not start, so you get a template script.','Die KI konnte nicht starten, daher ein Vorlagen-Skript.','La IA no pudo iniciarse; recibes un guion de plantilla.']
+});
+
 let UI='da';
 const t=(k,o)=>{const r=T[k];let s=r?(r[L.indexOf(UI)]??r[0]):k;if(o)for(const x in o)s=s.split('{'+x+'}').join(o[x]);return s};
 

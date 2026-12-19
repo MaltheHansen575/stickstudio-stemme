@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stickstudio Stemme</title>
+<meta name="description" content="Gør et Stickstudio-manuskript til en færdig stickman-video med AI-stemme, direkte i browseren.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stemme.css">
+</head>
+<body>
+<header class="top">
+<a class="logo" href="#"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="16" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M16 12v10M16 22l-6 8M16 22l6 8M8 16l8-2 8 2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><b>Stickstudio</b> <span>Stemme</span></a>
+<select id="uilang" aria-label="Sprog"><option value="da">Dansk</option><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option></select>
+</header>
+<main>
+<section class="stage">
+<div class="phone"><div class="screen"><canvas id="pv" width="360" height="640"></canvas></div></div>
+<div class="ctrl"><button type="button" class="small" id="pvPlay"></button></div>
+</section>
+<section class="side">
+<h1 id="title"></h1>
+<p class="lead" id="lead"></p>
+<p class="note warn" id="noData" hidden></p>
+<div class="box">
+<label for="aiVoice" id="lVoice"></label>
+<div class="row"><select id="aiVoice"></select><select id="aiSpeed" aria-label="Tempo"><option value="0.9">0.9×</option><option value="1">1×</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option></select></div>
+<div class="row"><button type="button" class="small" id="aiTry"></button></div>
+<p class="note" id="aiNote"></p>
+<label class="chk"><input type="checkbox" id="snd" checked><span id="lSnd"></span></label>
+<button type="button" class="go" id="make"></button>
+<div class="prog" id="bar" hidden><i></i></div>
+<p class="note" id="state" aria-live="polite"></p>
+<a class="go alt" id="save" hidden download></a>
+</div>
+<ol class="script" id="script"></ol>
+<p class="foot" id="foot"></p>
+</section>
+</main>
+<script src="i18n.js"></script>
+<script src="stick.js"></script>
+<script src="examples.js"></script>
+<script src="aivoice.js"></script>
+<script src="stemme.js"></script>
+</body>
+</html>

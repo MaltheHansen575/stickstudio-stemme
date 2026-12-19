@@ -1,47 +1,268 @@
 <!DOCTYPE html>
 <html lang="da">
 <head>
+<script>if(/^#p=/.test(location.hash))location.replace('stemme.html'+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Stickstudio Stemme</title>
-<meta name="description" content="Gør et Stickstudio-manuskript til en færdig stickman-video med AI-stemme, direkte i browseren.">
+<title>Stickstudio</title>
+<meta name="claude:search" content="Stickstudio er et gratis AI-studie til korte videoer på TikTok, YouTube Shorts og Reels, især stickman-survivalvideoer, på dansk, engelsk, tysk og spansk. Man går trin for trin fra idé til figur til detaljer og får hooks med score, et manuskript, et tegnet storyboard, en forhåndsvisning i en telefon og en videofil med undertekster. Der er også hook-laboratorium, serieplanlægger, 30-dages plan, trend-radar og et bibliotek.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stemme.css">
+<link rel="stylesheet" href="app.css">
 </head>
 <body>
-<header class="top">
-<a class="logo" href="#"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="16" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M16 12v10M16 22l-6 8M16 22l6 8M8 16l8-2 8 2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><b>Stickstudio</b> <span>Stemme</span></a>
-<select id="uilang" aria-label="Sprog"><option value="da">Dansk</option><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option></select>
-</header>
-<main>
-<section class="stage">
-<div class="phone"><div class="screen"><canvas id="pv" width="360" height="640"></canvas></div></div>
-<div class="ctrl"><button type="button" class="small" id="pvPlay"></button></div>
-</section>
-<section class="side">
-<h1 id="title"></h1>
-<p class="lead" id="lead"></p>
-<p class="note warn" id="noData" hidden></p>
-<div class="box">
-<label for="aiVoice" id="lVoice"></label>
-<div class="row"><select id="aiVoice"></select><select id="aiSpeed" aria-label="Tempo"><option value="0.9">0.9×</option><option value="1">1×</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option></select></div>
-<div class="row"><button type="button" class="small" id="aiTry"></button></div>
-<p class="note" id="aiNote"></p>
-<label class="chk"><input type="checkbox" id="snd" checked><span id="lSnd"></span></label>
-<button type="button" class="go" id="make"></button>
-<div class="prog" id="bar" hidden><i></i></div>
-<p class="note" id="state" aria-live="polite"></p>
-<a class="go alt" id="save" hidden download></a>
+<header class="hero"><div class="wrap">
+<nav>
+<a class="logo" href="#top" id="top" aria-label="Stickstudio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#ff4a1c"/><circle cx="20" cy="11" r="5.5" fill="#fff" stroke="#15221b" stroke-width="2.2"/><path d="M20 17v10M20 19.5l-6.5 5M20 19.5l6.5 5M20 27l-5 7.5M20 27l5 7.5" stroke="#15221b" stroke-width="2.6" stroke-linecap="round"/><path d="M15.5 17.2q4.5 2.6 9 0" stroke="#fff" stroke-width="2.4" fill="none"/></svg><span>Stickstudio</span></a>
+<ul>
+<li class="hide"><a href="#studio" data-i="navStudio"></a></li>
+<li class="hide"><a href="#tools" data-i="navTools"></a></li>
+<li class="hide"><a href="#library" data-i="navLib"></a></li>
+<li class="hide"><a href="#examples" data-i="navEx"></a></li>
+<li><label class="langsel"><span class="sr" data-i="siteLang"></span><select id="uilang"><option value="da">DA</option><option value="en">EN</option><option value="de">DE</option><option value="es">ES</option></select></label></li>
+<li><a class="btn" href="#studio" data-i="navTry"></a></li>
+</ul>
+</nav>
+<div class="hgrid">
+<div class="htext reveal">
+<h1><span data-i="h1a"></span> <em data-i="h1b"></em> <span data-i="h1c"></span></h1>
+<p class="lead" data-i="lead"></p>
+<div class="ctas"><a class="btn" href="#studio" data-i="cta1"></a><a class="btn ghost" href="#examples" data-i="exOpen"></a></div>
+<div class="proof">
+<div><b>26</b><span data-i="p1"></span></div>
+<div><b>0-100</b><span data-i="p2"></span></div>
+<div><b>1</b><span data-i="p3"></span></div>
 </div>
-<ol class="script" id="script"></ol>
-<p class="foot" id="foot"></p>
-</section>
-</main>
+</div>
+<div>
+<div class="phone tilt" data-ia="phoneAria"><div class="screen"><canvas id="heroCv" width="360" height="640"></canvas><div class="handle" data-i="handle"></div></div></div>
+<p class="sample" data-i="sample"></p>
+</div>
+</div>
+</div></header>
+
+<section class="sec" id="studio"><div class="wrap">
+<h2 data-i="toolH"></h2>
+<p class="sub" data-i="toolSub"></p>
+<ol class="stepnav" id="stepnav">
+<li><button type="button" data-step="1"><b>1</b><span data-i="stIdea"></span></button></li>
+<li><button type="button" data-step="2"><b>2</b><span data-i="stChar"></span></button></li>
+<li><button type="button" data-step="3"><b>3</b><span data-i="stDetails"></span></button></li>
+<li><button type="button" data-step="4"><b>4</b><span data-i="stResult"></span></button></li>
+</ol>
+<p class="note status" id="status" role="status"></p>
+
+<form id="f" autocomplete="off">
+<div class="panel" data-panel="1">
+<fieldset><legend data-i="kindL"></legend><div class="seg">
+<label><input type="radio" name="kind" id="kind-stick" value="stick" checked><span data-i="kStick"></span></label>
+<label><input type="radio" name="kind" id="kind-ai" value="ai"><span data-i="kAi"></span></label>
+<label><input type="radio" name="kind" id="kind-film" value="film"><span data-i="kFilm"></span></label>
+</div></fieldset>
+<label><span data-i="topicL"></span>
+<textarea id="topic" required data-ip="topicP"></textarea>
+</label>
+<div class="chips" id="chips"></div>
+<div><button type="button" class="small" id="ideas" data-i="ideasB"></button></div>
+<ol class="list" id="ideaList"></ol>
+<label><span data-i="audL"></span> <small data-i="audS"></small>
+<input id="aud" data-ip="audP">
+</label>
+<div class="pnav"><span></span><button type="button" class="go2" data-go="2" data-i="next"></button></div>
+</div>
+
+<div class="panel" data-panel="2" hidden>
+<label id="styleBox"><span data-i="styleL"></span>
+<select id="style"></select>
+</label>
+<div class="stylepv" id="stylePv" aria-hidden="true"></div>
+<div class="row">
+<label><span data-i="heroL"></span> <small data-i="heroS"></small>
+<input id="hero" data-ip="heroP">
+</label>
+<label><span data-i="sigL"></span> <small data-i="sigS"></small>
+<input id="sig" data-ip="sigP">
+</label>
+</div>
+<label><span data-i="castL"></span> <small data-i="opt"></small>
+<input id="cast" data-ip="castP">
+</label>
+<fieldset><legend data-i="povL"></legend><div class="seg">
+<label><input type="radio" name="pov" id="pov-du" value="du" checked><span data-i="pov2"></span></label>
+<label><input type="radio" name="pov" id="pov-3" value="3"><span data-i="pov3"></span></label>
+</div></fieldset>
+<label><span data-i="voiceL"></span> <small data-i="voiceS"></small>
+<textarea id="voice" data-ip="voiceP"></textarea>
+</label>
+<div class="pnav"><button type="button" class="ghostbtn" data-go="1" data-i="back"></button><button type="button" class="go2" data-go="3" data-i="next"></button></div>
+</div>
+
+<div class="panel" data-panel="3" hidden>
+<fieldset><legend data-i="outLang"></legend><div class="seg">
+<label><input type="radio" name="lang" id="lang-da" value="da" checked><span>Dansk</span></label>
+<label><input type="radio" name="lang" id="lang-en" value="en"><span>English</span></label>
+<label><input type="radio" name="lang" id="lang-de" value="de"><span>Deutsch</span></label>
+<label><input type="radio" name="lang" id="lang-es" value="es"><span>Español</span></label>
+</div></fieldset>
+<fieldset><legend data-i="platL"></legend><div class="seg">
+<label><input type="radio" name="plat" id="plat-tt" value="TikTok" checked><span>TikTok</span></label>
+<label><input type="radio" name="plat" id="plat-yt" value="YouTube Shorts"><span>YouTube Shorts</span></label>
+<label><input type="radio" name="plat" id="plat-ig" value="Instagram Reels"><span>Reels</span></label>
+</div></fieldset>
+<div class="row">
+<label><span data-i="lenL"></span>
+<select id="len"><option value="15">15</option><option value="30">30</option><option value="45" selected>45</option><option value="60">60</option><option value="90">90</option></select>
+</label>
+<label><span data-i="toneL"></span>
+<select id="tone"></select>
+</label>
+</div>
+<label><span data-i="formL"></span> <small data-i="formS"></small>
+<select id="formula"></select>
+</label>
+<label><span data-i="partL"></span>
+<select id="part"><option value="1" data-i="part1"></option><option value="s1" data-i="partS1"></option><option value="s2" data-i="partS2"></option></select>
+</label>
+<label><span data-i="extraL"></span> <small data-i="opt"></small>
+<input id="extra" data-ip="extraP">
+</label>
+<div class="gobar">
+<label class="engine"><span data-i="engLabel"></span><select id="engine"><option value="ai" data-i="engAI"></option><option value="tpl" data-i="engTpl"></option></select></label>
+<p class="note" id="engNote"></p>
+<button class="go" id="one" type="button" data-i="btnOne"></button>
+<button class="go alt" id="go" type="submit" data-i="btnWrite"></button>
+</div>
+<p class="note" data-i="oneNote"></p>
+<div class="pnav"><button type="button" class="ghostbtn" data-go="2" data-i="back"></button><span></span></div>
+</div>
+</form>
+
+<div class="panel" data-panel="4" hidden>
+<div class="result" id="result">
+<aside class="stage">
+<div class="phone"><div class="screen"><canvas id="pv" width="360" height="640"></canvas></div></div>
+<div class="ctrl">
+<button type="button" class="small" id="pvPlay" data-i="pause"></button>
+<button type="button" class="small" id="pvListen" data-i="listen"></button>
+</div>
+<div class="vidbox">
+<div class="voicebox">
+<b data-i="vTitle"></b>
+<div class="vrow"><select id="aiVoice" data-ia="aiVoice"></select><select id="aiSpeed" data-ia="aiSpeed"><option value="0.9">0.9×</option><option value="1">1×</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option></select></div>
+<div class="vrow"><button type="button" class="small" id="aiTry" data-i="aiTry"></button></div>
+<p class="note" id="aiState" aria-live="polite"></p>
+<p class="note" id="aiNote"></p>
+<details class="own"><summary data-i="vOwn"></summary>
+<div class="vrow">
+<button type="button" class="small" id="vRec" data-i="vRec"></button>
+<label class="filebtn"><input type="file" id="vFile" accept="audio/*,video/*,.m4a,.mp3,.wav,.aac"><span data-i="vUpload"></span></label>
+</div>
+<audio id="vAudio" controls hidden></audio>
+<div class="vrow" id="vSet" hidden><span class="note" id="vInfo"></span><button type="button" class="small" id="vDel" data-i="vDel"></button></div>
+<p class="note" id="vState" data-i="vHelp"></p>
+</details>
+</div>
+<button type="button" class="go" id="pvVideo" data-i="makeVideo"></button>
+<label class="chk"><input type="checkbox" id="snd" checked><span data-i="withSound"></span></label>
+<div class="prog" id="recBar" hidden><i></i></div>
+<p class="note" id="recState"></p>
+<button type="button" class="go alt" id="vidSave" hidden data-i="saveVideo"></button>
+<p class="note" data-i="videoNote"></p>
+</div>
+</aside>
+<div class="rmain">
+<div class="rtabs" id="rtabs" role="tablist">
+<button type="button" data-tab="hooks" data-i="tabHooks"></button>
+<button type="button" data-tab="script" data-i="tabScript"></button>
+<button type="button" data-tab="board" data-i="tabBoard"></button>
+<button type="button" data-tab="extra" data-i="tabExtra"></button>
+</div>
+<div id="rbody"><div class="empty" data-i="emptyRes"></div></div>
+<p><button type="button" class="ghostbtn" id="newBtn" data-i="newBtn"></button></p>
+</div>
+</div>
+</div>
+<div id="histbox" hidden></div>
+</div></section>
+
+<section class="sec tools" id="tools"><div class="wrap">
+<h2 data-i="toolsH"></h2>
+<p class="sub" data-i="toolsSub"></p>
+<div class="tgrid">
+<button type="button" class="tcard" data-tool="lab"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 6h12M20 6v12L9 38a4 4 0 0 0 3.5 6h23a4 4 0 0 0 3.5-6L28 18V6" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 32h22" stroke="#ff4a1c" stroke-width="5"/></svg><b data-i="labH"></b><span data-i="labSub"></span></button>
+<button type="button" class="tcard" data-tool="series"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="10" width="12" height="28" rx="3" fill="#ff4a1c"/><rect x="18" y="10" width="12" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="3.5"/><rect x="32" y="10" width="12" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="3.5"/></svg><b data-i="serH"></b><span data-i="serSub"></span></button>
+<button type="button" class="tcard" data-tool="plan"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="9" width="38" height="34" rx="5" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M5 19h38M15 4v10M33 4v10" stroke="currentColor" stroke-width="3.5"/><rect x="12" y="25" width="8" height="8" fill="#ff4a1c"/></svg><b data-i="planH"></b><span data-i="planSub"></span></button>
+<button type="button" class="tcard" data-tool="trends"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" stroke-width="3.5"/><circle cx="24" cy="24" r="9" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M24 24L38 12" stroke="#ff4a1c" stroke-width="4" stroke-linecap="round"/></svg><b data-i="trendH"></b><span data-i="trendSub"></span></button>
+</div>
+<div class="tpanel" data-tp="lab" hidden>
+<h3 data-i="labH"></h3>
+<div class="lab">
+<div>
+<textarea id="labIn" data-ip="labP"></textarea>
+<div class="labscore" id="labScore"></div>
+<button type="button" class="go" id="labBoost" data-i="labBoost"></button>
+</div>
+<ol class="list" id="labOut"></ol>
+</div>
+</div>
+<div class="tpanel" data-tp="series" hidden>
+<h3 data-i="serH"></h3>
+<p class="note" data-i="serSub"></p>
+<button type="button" class="go" id="serB" data-i="serB"></button>
+<div id="serOut"></div>
+</div>
+<div class="tpanel" data-tp="plan" hidden>
+<h3 data-i="planH"></h3>
+<div class="row" style="max-width:520px"><label><span data-i="planStart"></span><input type="date" id="planStart"></label><div style="align-self:end"><button type="button" class="go" id="planB" data-i="planB"></button></div></div>
+<div id="planOut"></div>
+</div>
+<div class="tpanel" data-tp="trends" hidden>
+<h3 data-i="trendH"></h3>
+<button type="button" class="go" id="trendB" data-i="trendB"></button>
+<p class="note" id="trendNote"></p>
+<div id="trendOut"></div>
+</div>
+</div></section>
+
+<section class="sec" id="library"><div class="wrap">
+<h2 data-i="libH"></h2>
+<p class="sub" id="libState"></p>
+<div class="lgrid" id="libList"></div>
+</div></section>
+
+<section class="sec exs" id="examples"><div class="wrap">
+<h2 data-i="exH"></h2>
+<p class="sub" data-i="exSub"></p>
+<div class="egrid" id="exList"></div>
+</div></section>
+
+<section class="sec" id="how" style="background:var(--card)"><div class="wrap">
+<h2 data-i="howH"></h2>
+<p class="sub" data-i="howSub"></p>
+<div class="steps">
+<div class="step"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="10" width="44" height="36" rx="6" fill="#ff4a1c"/><path d="M14 22h28M14 30h20M14 38h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><h3 data-i="s1h"></h3><p data-i="s1p"></p></div>
+<div class="step"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="22" fill="#15221b"/><path d="M20 28l6 6 11-13" stroke="#f3efe6" stroke-width="4" fill="none" stroke-linecap="round"/></svg><h3 data-i="s2h"></h3><p data-i="s2p"></p></div>
+<div class="step"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="8" y="8" width="18" height="18" rx="3" fill="#ff4a1c"/><rect x="30" y="8" width="18" height="18" rx="3" fill="#15221b"/><rect x="8" y="30" width="18" height="18" rx="3" fill="#15221b"/><rect x="30" y="30" width="18" height="18" rx="3" fill="#ff4a1c"/></svg><h3 data-i="s3h"></h3><p data-i="s3p"></p></div>
+<div class="step"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="16" y="4" width="24" height="48" rx="6" fill="#15221b"/><path d="M24 22l10 6-10 6z" fill="#ff4a1c"/></svg><h3 data-i="s4h"></h3><p data-i="s4p"></p></div>
+</div>
+</div></section>
+
+<section class="sec scen" id="ideas-sec"><div class="wrap">
+<h2 data-i="scH"></h2>
+<p class="sub" data-i="scSub"></p>
+<div class="sgrid" id="sgrid"></div>
+</div></section>
+
+<footer><div class="wrap"><span><b style="color:#f3efe6">Stickstudio</b> · <span data-i="beta"></span></span><span data-i="foot"></span><span class="credit" data-i="credit"></span></div></footer>
+
 <script src="i18n.js"></script>
 <script src="stick.js"></script>
+<script src="core.js"></script>
 <script src="examples.js"></script>
 <script src="aivoice.js"></script>
-<script src="stemme.js"></script>
+<script src="app.js"></script>
+<script src="local.js"></script>
+<script src="engine.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
