@@ -26,7 +26,7 @@ async function readHash() {
     const d = JSON.parse(new TextDecoder().decode(bytes));
     const beats = (d.b || []).slice(0, 40).map(x => ({ say: String(x[0] || ''), onscreen: String(x[1] || ''), day: x[2] || '', scene: x[3] && typeof x[3] === 'object' ? x[3] : {} }));
     if (!beats.length) return null;
-    return { input: { lang: ['da', 'en', 'de', 'es'].includes(d.l) ? d.l : 'en', style: String(d.st || 'classic'), sig: String(d.sg || '') }, res: { title: String(d.ti || ''), beats } };
+    return { voice: String(d.v || ''), input: { lang: ['da', 'en', 'de', 'es'].includes(d.l) ? d.l : 'en', style: String(d.st || 'classic'), sig: String(d.sg || '') }, res: { title: String(d.ti || ''), beats } };
   } catch (e) { return null }
 }
 
@@ -69,7 +69,8 @@ function fillVoices() {
   const lang = cur.input.lang, list = aiVoicesFor(lang), sel = $('aiVoice'), keep = sel.value;
   sel.innerHTML = list.map(x => `<option value="${x.id}">${esc(x.n)} · ${esc(t('aig_' + x.g))}, ${esc(t('ais_' + x.s))}</option>`).join('');
   let pref = ''; try { pref = localStorage.getItem('stemme.voice.' + lang) || '' } catch (e) {}
-  sel.value = list.some(x => x.id === keep) ? keep : list.some(x => x.id === pref) ? pref : list[0].id;
+  const want = cur.voice || keep;
+  sel.value = list.some(x => x.id === want) ? want : list.some(x => x.id === pref) ? pref : list[0].id;
   $('aiNote').textContent = list[0].lang !== lang ? t('aiOther') : (lang === 'da' ? t('aiDa') : '');
 }
 $('aiVoice').addEventListener('change', () => { try { localStorage.setItem('stemme.voice.' + cur.input.lang, $('aiVoice').value) } catch (e) {} });
@@ -136,6 +137,7 @@ async function makeVideo() {
   lastVideo = URL.createObjectURL(blob);
   const a = $('save'); a.href = lastVideo; a.download = fileBase() + '.' + ext; a.textContent = t('saveVideo') + ' (' + (blob.size / 1048576).toFixed(1) + ' MB, ' + ext + ')'; a.hidden = false;
   $('state').textContent = t('videoReady'); btn.disabled = false;
+  a.click();
 }
 $('make').addEventListener('click', makeVideo);
 
