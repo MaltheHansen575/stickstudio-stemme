@@ -31,7 +31,7 @@ jobs:
         run: |
           echo "::add-mask::$CODE"
           CODE=$(python3 -c 'import sys,urllib.parse;print(urllib.parse.unquote(sys.argv[1].strip()))' "$CODE")
-          R=$(curl -s https://oauth2.googleapis.com/token --data-urlencode "code=$CODE" --data-urlencode "client_id=$YT_CLIENT_ID" --data-urlencode "client_secret=$YT_CLIENT_SECRET" --data-urlencode "redirect_uri=http://localhost:8080" --data-urlencode "grant_type=authorization_code")
+          R=$(curl -s https://oauth2.googleapis.com/token --data-urlencode "code=$CODE" --data-urlencode "client_id=$YT_CLIENT_ID" --data-urlencode "client_secret=$YT_CLIENT_SECRET" --data-urlencode "redirect_uri=https://developers.google.com/oauthplayground" --data-urlencode "grant_type=authorization_code")
           RT=$(echo "$R" | python3 -c 'import sys,json;print(json.load(sys.stdin).get("refresh_token",""))')
           if [ -z "$RT" ]; then echo "Google sagde nej:"; echo "$R" | python3 -c 'import sys,json;d=json.load(sys.stdin);print(d.get("error"),d.get("error_description"))'; exit 1; fi
           echo "::add-mask::$RT"
