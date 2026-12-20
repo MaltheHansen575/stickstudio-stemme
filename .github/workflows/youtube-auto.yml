@@ -12,6 +12,10 @@ on:
         description: 'Lav og upload den næste video nu, uanset tidspunkt'
         type: boolean
         default: false
+      dryrun:
+        description: 'Kun prøve: lav videoen, men upload den ikke'
+        type: boolean
+        default: false
 
 concurrency:
   group: youtube-auto
@@ -33,7 +37,7 @@ jobs:
       - name: Find næste manus
         id: next
         env:
-          FORCE: ${{ inputs.force }}
+          FORCE: ${{ inputs.force || inputs.dryrun }}
         run: node site/auto/next.cjs site/kanal
 
       - name: Installer Chromium
@@ -41,6 +45,7 @@ jobs:
         run: |
           cd site && npm i --no-save --no-package-lock playwright@1 >/dev/null
           npx playwright install --with-deps chromium
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
 
       - name: Lav videoen
         id: make
@@ -55,7 +60,7 @@ jobs:
 
       - name: Upload til YouTube
         id: up
-        if: steps.next.outputs.file
+        if: steps.next.outputs.file && !inputs.dryrun
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
