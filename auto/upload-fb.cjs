@@ -1,12 +1,13 @@
 // Lægger en video op på en Facebook-side (Graph API, offentlig).
 // Brug: node auto/upload-fb.cjs video.mp4 manus.json
-// Kræver hemmelighederne FB_PAGE_ID og FB_PAGE_TOKEN (sættes i GitHub, aldrig i koden).
+// Kræver hemmeligheden FB_PAGE_TOKEN (sættes i GitHub, aldrig i koden). Side-id står i kanal-fb/config.json (pageId).
 // Prøver først stykvis upload (start/transfer/finish), som klarer store filer; ellers én samlet upload.
 const fs = require('fs');
 const [,, video, file] = process.argv;
 const d = JSON.parse(fs.readFileSync(file, 'utf8')), f = d.fb || d.yt || {};
 const env = k => { const v = process.env[k]; if (!v) { console.error('Mangler hemmeligheden ' + k); process.exit(1) } return v };
-const PAGE = env('FB_PAGE_ID'), TOKEN = env('FB_PAGE_TOKEN'), V = 'v25.0';
+let cfgPage = ''; try { cfgPage = JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'kanal-fb', 'config.json'), 'utf8')).pageId || '' } catch {}
+const PAGE = process.env.FB_PAGE_ID || cfgPage || env('FB_PAGE_ID'), TOKEN = env('FB_PAGE_TOKEN'), V = 'v25.0';
 const title = String(f.title || d.ti || 'Stickmind').slice(0, 250);
 const description = String(f.description || '') + (f.tags && f.tags.length ? '\n\n' + f.tags.map(t => '#' + String(t).replace(/[^\p{L}\p{N}]+/gu, '')).join(' ') : '');
 const buf = fs.readFileSync(video), size = buf.length;

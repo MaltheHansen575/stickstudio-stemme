@@ -36,7 +36,10 @@ jobs:
         id: next
         env:
           FORCE: ${{ inputs.force }}
-        run: node site/auto/next-fb.cjs site/kanal-fb
+          HAS_TOKEN: ${{ secrets.FB_PAGE_TOKEN != '' }}
+        run: |
+          if [ "$HAS_TOKEN" != "true" ]; then echo "Mangler hemmeligheden FB_PAGE_TOKEN - venter med at starte"; exit 0; fi
+          node site/auto/next-fb.cjs site/kanal-fb
 
       - name: Installer Chromium
         if: steps.next.outputs.file
