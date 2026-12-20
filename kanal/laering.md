@@ -7,7 +7,7 @@ Den natlige opgave læser `stats.json`, sammenligner videoerne og skriver her, h
 - 2. person nutid, ét sted, et ur der tikker.
 - Ét RIGTIGT overlevelsestrick eller én rigtig fakta pr. afsnit (fx "snow melted in your mouth costs body heat"). Det giver værdi og gør hvert afsnit unikt, så det ikke ligner masseproduceret "AI-slop".
 - Titler: regel/twist-form ("Zombies Can't Smell You If...", "Never Eat Snow When...", "The One Rule That Kept Me Alive...") eller "X Days ..." med et konkret twist. Ingen generiske titler.
-- Samme hovedperson i hver serie (kendetegn i sg), så folk genkender ham.
+- Fast maskot: Rook, stickman i orange jakke. ALTID "sg":"orange jacket" i alle manus, og nævn Rook i beskrivelsen. Han går igen i alle serier, så folk genkender ham.
 - Længde 45-60 s. Hvert beat er en ny hændelse; ingen fyld.
 - Loop: sidste sætning skal kunne glide over i den første (ingen sort udtoning), plus cliffhanger og "Follow for part X".
 - Variation: skift sted, vejr, tid på døgnet og type fare mellem serier. Aldrig to næsten ens videoer i træk.
