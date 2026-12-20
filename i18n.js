@@ -193,6 +193,16 @@ locWrite:['AI\'en skriver… (1-2 minutter)','The AI is writing… (1-2 minutes)
 locFallback:['AI\'en kunne ikke starte, så du får et manuskript fra skabelonen.','The AI could not start, so you get a template script.','Die KI konnte nicht starten, daher ein Vorlagen-Skript.','La IA no pudo iniciarse; recibes un guion de plantilla.']
 });
 
+// færdige valg at trykke på
+const PICK={
+hero:{all:['Jack','Mia','Leo','Nora','Max','Emma','Oscar','Luna','Sam','Zoe','Alex','Ivy','Theo','Maja','Viggo','Ella']},
+sig:{da:['rødt bandana','gul hjelm','blå rygsæk','runde briller','sort kasket','grøn jakke','gasmaske','pandelampe'],en:['red bandana','yellow helmet','blue backpack','round glasses','black cap','green jacket','gas mask','head torch'],de:['rotes Bandana','gelber Helm','blauer Rucksack','runde Brille','schwarze Kappe','grüne Jacke','Gasmaske','Stirnlampe'],es:['pañuelo rojo','casco amarillo','mochila azul','gafas redondas','gorra negra','chaqueta verde','máscara de gas','linterna frontal']},
+aud:{da:['teenagere','survival-fans','gamere','unge voksne','børn 10-14 år','folk der elsker \"hvad nu hvis\"'],en:['teenagers','survival fans','gamers','young adults','kids 10-14','people who love \"what if\"'],de:['Teenager','Survival-Fans','Gamer','junge Erwachsene','Kinder 10-14','Fans von \"Was wäre wenn\"'],es:['adolescentes','fans de supervivencia','gamers','jóvenes adultos','niños de 10-14','fans de \"qué pasaría si\"']},
+cast:{da:['en hund','en mystisk nabo','en zombie','en robot','en bedste ven','en lillesøster','en radio der knitrer','en fremmed ved døren'],en:['a dog','a mysterious neighbour','a zombie','a robot','a best friend','a little sister','a crackling radio','a stranger at the door'],de:['ein Hund','ein mysteriöser Nachbar','ein Zombie','ein Roboter','ein bester Freund','eine kleine Schwester','ein knisterndes Radio','ein Fremder an der Tür'],es:['un perro','un vecino misterioso','un zombi','un robot','un mejor amigo','una hermana pequeña','una radio que cruje','un desconocido en la puerta']},
+extra:{da:['gør det sjovt','mere spænding','slut med et twist','brug mange tal','lær seeren et trick','intet blod'],en:['make it funny','more suspense','end with a twist','use lots of numbers','teach the viewer a trick','no blood'],de:['mach es lustig','mehr Spannung','Ende mit Twist','viele Zahlen','zeig einen Trick','kein Blut'],es:['hazlo divertido','más suspense','final con giro','muchos números','enseña un truco','sin sangre']}
+};
+const pickList=k=>{const p=PICK[k];return p?(p.all||p[UI]||p.en):[]};
+
 let UI='da';
 const t=(k,o)=>{const r=T[k];let s=r?(r[L.indexOf(UI)]??r[0]):k;if(o)for(const x in o)s=s.split('{'+x+'}').join(o[x]);return s};
 

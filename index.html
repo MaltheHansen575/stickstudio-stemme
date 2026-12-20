@@ -67,6 +67,7 @@
 <ol class="list" id="ideaList"></ol>
 <label><span data-i="audL"></span> <small data-i="audS"></small>
 <input id="aud" data-ip="audP">
+<div class="chips pick" data-pick="aud"></div>
 </label>
 <div class="pnav"><span></span><button type="button" class="go2" data-go="2" data-i="next"></button></div>
 </div>
@@ -79,13 +80,16 @@
 <div class="row">
 <label><span data-i="heroL"></span> <small data-i="heroS"></small>
 <input id="hero" data-ip="heroP">
+<div class="chips pick" data-pick="hero"></div>
 </label>
 <label><span data-i="sigL"></span> <small data-i="sigS"></small>
 <input id="sig" data-ip="sigP">
+<div class="chips pick" data-pick="sig"></div>
 </label>
 </div>
 <label><span data-i="castL"></span> <small data-i="opt"></small>
 <input id="cast" data-ip="castP">
+<div class="chips pick" data-pick="cast"></div>
 </label>
 <fieldset><legend data-i="povL"></legend><div class="seg">
 <label><input type="radio" name="pov" id="pov-du" value="du" checked><span data-i="pov2"></span></label>
@@ -103,15 +107,21 @@
 <label><input type="radio" name="lang" id="lang-en" value="en"><span>English</span></label>
 <label><input type="radio" name="lang" id="lang-de" value="de"><span>Deutsch</span></label>
 <label><input type="radio" name="lang" id="lang-es" value="es"><span>Español</span></label>
+<label><input type="radio" name="lang" id="lang-sv" value="sv"><span>Svenska</span></label>
+<label><input type="radio" name="lang" id="lang-no" value="no"><span>Norsk</span></label>
+<label><input type="radio" name="lang" id="lang-fr" value="fr"><span>Français</span></label>
+<label><input type="radio" name="lang" id="lang-it" value="it"><span>Italiano</span></label>
+<label><input type="radio" name="lang" id="lang-pt" value="pt"><span>Português</span></label>
+<label><input type="radio" name="lang" id="lang-nl" value="nl"><span>Nederlands</span></label>
 </div></fieldset>
 <fieldset><legend data-i="platL"></legend><div class="seg">
 <label><input type="radio" name="plat" id="plat-tt" value="TikTok" checked><span>TikTok</span></label>
 <label><input type="radio" name="plat" id="plat-yt" value="YouTube Shorts"><span>YouTube Shorts</span></label>
-<label><input type="radio" name="plat" id="plat-ig" value="Instagram Reels"><span>Reels</span></label>
+<label><input type="radio" name="plat" id="plat-ig" value="Instagram Reels"><span>Instagram</span></label>
 </div></fieldset>
 <div class="row">
 <label><span data-i="lenL"></span>
-<select id="len"><option value="15">15</option><option value="30">30</option><option value="45" selected>45</option><option value="60">60</option><option value="90">90</option></select>
+<select id="len"><option value="15">15 s</option><option value="30">30 s</option><option value="45" selected>45 s</option><option value="60">60 s</option><option value="90">90 s</option><option value="120">2 min</option><option value="180">3 min</option><option value="300">5 min</option><option value="420">7 min</option><option value="600">10 min</option></select>
 </label>
 <label><span data-i="toneL"></span>
 <select id="tone"></select>
@@ -125,6 +135,7 @@
 </label>
 <label><span data-i="extraL"></span> <small data-i="opt"></small>
 <input id="extra" data-ip="extraP">
+<div class="chips pick" data-pick="extra"></div>
 </label>
 <div class="gobar">
 <label class="engine"><span data-i="engLabel"></span><select id="engine"><option value="ai" data-i="engAI"></option><option value="tpl" data-i="engTpl"></option></select></label>

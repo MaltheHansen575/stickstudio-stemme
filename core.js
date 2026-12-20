@@ -7,8 +7,9 @@ const STYLES={
  cartoon:{n:'Farverig tegnefilm (ikke stickman)',p:'colorful 2D cartoon animation style, simple rounded characters, thick outlines, bright flat colors, expressive faces'},
  anime:{n:'Anime-inspireret',p:'2D anime-inspired illustration, clean line art, cel shading, dramatic lighting, detailed backgrounds'},
  real:{n:'Filmisk realistisk',p:'cinematic photorealistic scene, natural lighting, shallow depth of field, film grain'}
-};const LANG=v=>({da:'Danish (natural, spoken, everyday Danish as young Danes talk, not translated English)',en:'English (natural, spoken, casual)',de:'German (natural, spoken, casual German as young Germans talk, use "du", not translated English)',es:'Spanish (natural, spoken, casual Spanish as young people talk, use "tú", neutral so it works in Spain and Latin America)'})[v.lang]||'English';
-const PH={da:'{{dit tal}}',en:'{{your number}}',de:'{{deine Zahl}}',es:'{{tu número}}'};
+};const beatsFor=len=>{len=+len||30;return len<=90?Math.max(4,Math.round(len/3.5)):Math.min(60,Math.round(len/10))};
+const LANG=v=>({da:'Danish (natural, spoken, everyday Danish as young Danes talk, not translated English)',en:'English (natural, spoken, casual)',de:'German (natural, spoken, casual German as young Germans talk, use "du", not translated English)',es:'Spanish (natural, spoken, casual Spanish as young people talk, use "tú", neutral so it works in Spain and Latin America)',sv:'Swedish (natural, spoken, everyday Swedish as young Swedes talk, not translated English)',no:'Norwegian Bokmål (natural, spoken, everyday Norwegian as young Norwegians talk, not translated English)',fr:'French (natural, spoken, casual French, use "tu", not translated English)',it:'Italian (natural, spoken, casual Italian, use "tu", not translated English)',pt:'Brazilian Portuguese (natural, spoken, casual, use "você", not translated English)',nl:'Dutch (natural, spoken, casual Dutch, use "je", not translated English)'})[v.lang]||'English';
+const PH={da:'{{dit tal}}',en:'{{your number}}',de:'{{deine Zahl}}',es:'{{tu número}}',sv:'{{ditt tal}}',no:'{{ditt tall}}',fr:'{{ton chiffre}}',it:'{{il tuo numero}}',pt:'{{seu número}}',nl:'{{jouw getal}}'};
 
 // 26 hook-formler, tilpasset fra Jake Schincariols MIT-licenserede instagram-agent-skill
 const FORMULAS=[
@@ -71,7 +72,7 @@ ${hookText?`- The script MUST open with this exact hook: "${hookText}"`:''}`;
 const SHAPE=(v)=>`SCRIPT SHAPE
 - HOOK (0-2s, max 3s): the claim.
 - STAKE (next ~5s): one line on why this matters to the viewer.
-- BODY: one idea per beat, the frame changes every beat, no beat longer than 4 seconds of speech (about 11 words). Never three beats in a row without a number, a name, a duration or an amount.
+- BODY: one idea per beat, the frame changes every beat, ${v.len>90?'each beat about '+Math.round(v.len/beatsFor(v.len))+' seconds of speech (about '+Math.round(v.len/beatsFor(v.len)*2.75)+' words, 1-3 short sentences). This is a LONG video: build it in chapters (days or stages), with a small cliffhanger or new problem every 30-45 seconds so people keep watching.':'no beat longer than 4 seconds of speech (about 11 words).'} Never three beats in a row without a number, a name, a duration or an amount.
 - PAYOFF (last ~3s): deliver what the hook promised, then ONE single ask (follow, comment a word, or save). Only one.
 - LOOP: the very last spoken line echoes one key word from the hook, so the replay lands clean.
 - Pace: about 2.75 spoken words per second, so about ${Math.round(v.len*2.75)} words in total for ${v.len} seconds.
@@ -110,7 +111,7 @@ Make exactly 5 hooks and exactly 3 thumbnails.`;
 
 function promptAI(v,hookText){
   const st=STYLES[v.style]||STYLES.classic, stick=v.kind==='stick';
-  const scenes=Math.max(4,Math.round(v.len/3.5));
+  const scenes=beatsFor(v.len);
   const part={'1':'A single standalone video. End with the payoff and one comment question, and loop back to the hook word.','s1':'Part 1 of a series: it must work on its own for new viewers, and end on a concrete cliffhanger threat that makes people follow for Part 2. The cliffhanger line still echoes a word from the hook.','s2':'Part 2 of a series: open with its OWN fresh hook (new viewers come here too), recap Part 1 in one sentence max, pay off a mistake or threat from Part 1, and end on a new cliffhanger.'}[v.part];
   return `You write viral faceless ${stick?'AI stickman':'AI-animated'} survival/what-if videos for ${v.plat}.
 Voiceover, hooks, titles, on-screen text and caption in ${LANG(v)}. Image and animation prompts ALWAYS in English (AI image tools work best in English). Keep JSON keys in English.
@@ -118,7 +119,7 @@ Voiceover, hooks, titles, on-screen text and caption in ${LANG(v)}. Image and an
 Video:
 - Scenario: ${v.topic}
 - Target audience: ${v.aud||'teens and young adults who love survival and what-if stories'}
-- Length: about ${v.len} seconds, about ${scenes} scenes (a new shot every 2-4 seconds)
+- Length: about ${v.len} seconds, about ${scenes} scenes (${v.len>90?'a new shot every '+Math.round(v.len/scenes)+' seconds':'a new shot every 2-4 seconds'})
 - Tone of voiceover: ${v.tone}
 - Narration: ${v.pov==='du'?'second person, present tense ("You wake up. The door is locked.") so the viewer IS the hero':'third person about the main character, present tense'}
 - Main character: ${v.hero||'invent a short memorable name'}${v.sig?', always wearing/carrying: '+v.sig:', give them ONE signature detail (e.g. a red bandana) that appears in every scene'}

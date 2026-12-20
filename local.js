@@ -15,7 +15,7 @@ const Local = {
       const webllm = await import(WEBLLM_URL);
       const eng = await webllm.CreateMLCEngine(LOCAL_MODEL, {
         initProgressCallback: r => onProg && onProg(r)
-      }, { context_window_size: 8192 });
+      }, { context_window_size: 16384 });
       this.engine = eng; return eng;
     })().catch(e => { this.loading = null; throw e });
     return this.loading;
@@ -25,7 +25,7 @@ const Local = {
     setStatus('', t('locWrite'));
     const r = await eng.chat.completions.create({
       messages: [{ role: 'user', content: prompt }],
-      temperature: 0.8, max_tokens: 2200,
+      temperature: 0.8, max_tokens: Math.min(9000, 1600 + (+(window.__len || 45)) * 10),
       response_format: json ? { type: 'json_object' } : undefined,
       extra_body: { enable_thinking: false }
     });
@@ -46,9 +46,10 @@ sample = async (p) => {
 };
 
 // ---------- kort prompt til den lille AI ----------
-const LN_FULL = { da: 'Danish', en: 'English', de: 'German', es: 'Spanish' };
+const LN_FULL = { da: 'Danish', en: 'English', de: 'German', es: 'Spanish', sv: 'Swedish', no: 'Norwegian (Bokmål)', fr: 'French', it: 'Italian', pt: 'Brazilian Portuguese', nl: 'Dutch' };
 function localPrompt(v, hookText) {
-  const n = Math.max(5, Math.round((+v.len || 30) / 3.3)), words = Math.round((+v.len || 30) * 2.75);
+  const len = +v.len || 30, n = len <= 90 ? Math.max(5, Math.round(len / 3.3)) : beatsFor(len), words = Math.round(len * 2.75), per = Math.round(words / n);
+  window.__len = len;
   const L = LN_FULL[v.lang] || 'English';
   const meta = JSON.stringify({ topic: v.topic, lang: v.lang, hero: v.hero, sig: v.sig, len: v.len, pov: v.pov, part: v.part });
   return `##LOCALSCRIPT##${meta}##
@@ -61,7 +62,7 @@ Tone: ${v.tone || 'tense'}. No gore.${v.extra ? '\nExtra wishes: ' + v.extra : '
 
 Rules:
 - 3 hooks. Each 5-12 words, with a number or a duration and a stake word (die, trapped, mistake) in the first 4 words. Talk to the viewer.
-- Exactly ${n} beats, about ${words} words in total. Each "say" max 11 words, one idea per beat.
+- Exactly ${n} beats, about ${words} words in total. Each "say" ${len <= 90 ? 'max 11 words' : 'about ' + per + ' words (1-3 short sentences)'}, one idea per beat.${len > 90 ? ' This is a LONG video: tell it in chapters, with a new problem or small cliffhanger every 30-45 seconds.' : ''}
 - Beat 1 is the hook. Use day counters (1, 3, 7, ...) to show time passing.
 - ${v.part && v.part !== 's1' ? 'End on a cliffhanger for the next part.' : 'End with a cliffhanger and one ask (follow for part 2).'} The last line repeats a key word from the hook.
 - "onscreen": max 6 words.
@@ -101,22 +102,74 @@ const TPL = {
     cards: ['{n} DÍAS. UN ERROR.', 'SOBREVIVE {n} DÍAS', 'EL DÍA {d} MATA'],
     beats: ['{n} días. {T}. Un error y se acabó.', 'Nadie viene a salvarte. Estás solo.', 'Día 1. Cuentas todo lo que tienes.', 'Agua para tres días. Comida para cinco.', 'Día 3. Oyes algo afuera.', 'Apagas la luz y aguantas la respiración.', 'Día 7. La comida se acaba antes de lo previsto.', 'Partes cada ración en dos.', 'Día {d}. Algo golpea la puerta.', 'Sígueme para la parte 2. Aún te quedan {n} días.'],
     titles: ['¿Sobrevivirías {n} días?', '{T}: día a día'], caption: '{T}. ¿Cuánto aguantarías? #stickman #survival #fyp', tip: 'Pon la primera frase como texto en el primer segundo.'
+  },
+  sv: {
+    hooks: ['{n} dagar. {T}. Ett misstag och det är över.', 'Du har {n} dagar att överleva: {T}.', 'De flesta dör dag {d}. Här är varför.'],
+    cards: ['{n} DAGAR. ETT MISSTAG.', 'ÖVERLEV {n} DAGAR', 'DAG {d} DÖDAR'],
+    beats: ['{n} dagar. {T}. Ett misstag och det är över.', 'Ingen kommer att rädda dig. Du är helt ensam.', 'Dag 1. Du räknar allt du har.', 'Vatten för tre dagar. Mat för fem.', 'Dag 3. Du hör något utanför.', 'Du släcker lampan och håller andan.', 'Dag 7. Maten tar slut snabbare än planerat.', 'Du delar varje ranson på två.', 'Dag {d}. Något knackar på dörren.', 'Följ för del 2. Du har fortfarande {n} dagar.'],
+    titles: ['Skulle du överleva {n} dagar?', '{T}: dag för dag'], caption: '{T}. Hur länge skulle du klara dig? #stickman #survival #fyp', tip: 'Lägg första meningen som text på skärmen i första sekunden.'
+  },
+  no: {
+    hooks: ['{n} dager. {T}. Én feil, og du er ferdig.', 'Du har {n} dager på å overleve: {T}.', 'De fleste dør på dag {d}. Her er hvorfor.'],
+    cards: ['{n} DAGER. ÉN FEIL.', 'OVERLEV {n} DAGER', 'DAG {d} DREPER'],
+    beats: ['{n} dager. {T}. Én feil, og du er ferdig.', 'Ingen kommer for å redde deg. Du er helt alene.', 'Dag 1. Du teller alt du har.', 'Vann til tre dager. Mat til fem.', 'Dag 3. Du hører noe utenfor.', 'Du slukker lyset og holder pusten.', 'Dag 7. Maten tar slutt raskere enn planlagt.', 'Du deler hver rasjon i to.', 'Dag {d}. Noe banker på døren.', 'Følg med for del 2. Du har fortsatt {n} dager.'],
+    titles: ['Kunne du overlevd {n} dager?', '{T}: dag for dag'], caption: '{T}. Hvor lenge ville du klart deg? #stickman #survival #fyp', tip: 'Legg den første setningen som tekst på skjermen i første sekund.'
+  },
+  fr: {
+    hooks: ['{n} jours. {T}. Une erreur et c\'est fini.', 'Tu as {n} jours pour survivre : {T}.', 'La plupart meurent le jour {d}. Voici pourquoi.'],
+    cards: ['{n} JOURS. UNE ERREUR.', 'SURVIS {n} JOURS', 'LE JOUR {d} TUE'],
+    beats: ['{n} jours. {T}. Une erreur et c\'est fini.', 'Personne ne viendra te sauver. Tu es seul.', 'Jour 1. Tu comptes tout ce que tu as.', 'De l\'eau pour trois jours. De la nourriture pour cinq.', 'Jour 3. Tu entends quelque chose dehors.', 'Tu éteins la lumière et tu retiens ton souffle.', 'Jour 7. La nourriture part plus vite que prévu.', 'Tu coupes chaque ration en deux.', 'Jour {d}. Quelque chose frappe à la porte.', 'Abonne-toi pour la partie 2. Il te reste {n} jours.'],
+    titles: ['Tu survivrais {n} jours ?', '{T} : jour après jour'], caption: '{T}. Tu tiendrais combien de temps ? #stickman #survie #fyp', tip: 'Mets la première phrase en texte à l\'écran dès la première seconde.'
+  },
+  it: {
+    hooks: ['{n} giorni. {T}. Un errore ed è finita.', 'Hai {n} giorni per sopravvivere: {T}.', 'Quasi tutti muoiono il giorno {d}. Ecco perché.'],
+    cards: ['{n} GIORNI. UN ERRORE.', 'SOPRAVVIVI {n} GIORNI', 'IL GIORNO {d} UCCIDE'],
+    beats: ['{n} giorni. {T}. Un errore ed è finita.', 'Nessuno verrà a salvarti. Sei da solo.', 'Giorno 1. Conti tutto quello che hai.', 'Acqua per tre giorni. Cibo per cinque.', 'Giorno 3. Senti qualcosa fuori.', 'Spegni la luce e trattieni il respiro.', 'Giorno 7. Il cibo finisce prima del previsto.', 'Dividi ogni razione a metà.', 'Giorno {d}. Qualcosa bussa alla porta.', 'Seguimi per la parte 2. Ti restano ancora {n} giorni.'],
+    titles: ['Sopravviveresti {n} giorni?', '{T}: giorno per giorno'], caption: '{T}. Quanto resisteresti? #stickman #sopravvivenza #fyp', tip: 'Metti la prima frase come testo sullo schermo nel primo secondo.'
+  },
+  pt: {
+    hooks: ['{n} dias. {T}. Um erro e acabou.', 'Você tem {n} dias para sobreviver: {T}.', 'A maioria morre no dia {d}. Veja por quê.'],
+    cards: ['{n} DIAS. UM ERRO.', 'SOBREVIVA {n} DIAS', 'O DIA {d} MATA'],
+    beats: ['{n} dias. {T}. Um erro e acabou.', 'Ninguém vem te salvar. Você está sozinho.', 'Dia 1. Você conta tudo o que tem.', 'Água para três dias. Comida para cinco.', 'Dia 3. Você ouve algo lá fora.', 'Você apaga a luz e prende a respiração.', 'Dia 7. A comida acaba mais rápido do que o planejado.', 'Você divide cada ração em duas.', 'Dia {d}. Algo bate na porta.', 'Me segue para a parte 2. Você ainda tem {n} dias.'],
+    titles: ['Você sobreviveria {n} dias?', '{T}: dia a dia'], caption: '{T}. Quanto tempo você aguentaria? #stickman #sobrevivencia #fyp', tip: 'Coloque a primeira frase como texto na tela no primeiro segundo.'
+  },
+  nl: {
+    hooks: ['{n} dagen. {T}. Eén fout en het is voorbij.', 'Je hebt {n} dagen om te overleven: {T}.', 'De meeste mensen sterven op dag {d}. Dit is waarom.'],
+    cards: ['{n} DAGEN. EÉN FOUT.', 'OVERLEEF {n} DAGEN', 'DAG {d} DOODT'],
+    beats: ['{n} dagen. {T}. Eén fout en het is voorbij.', 'Niemand komt je redden. Je bent helemaal alleen.', 'Dag 1. Je telt alles wat je hebt.', 'Water voor drie dagen. Eten voor vijf.', 'Dag 3. Je hoort iets buiten.', 'Je doet het licht uit en houdt je adem in.', 'Dag 7. Het eten raakt sneller op dan gepland.', 'Je deelt elk rantsoen in tweeën.', 'Dag {d}. Er klopt iets op de deur.', 'Volg voor deel 2. Je hebt nog {n} dagen.'],
+    titles: ['Zou jij {n} dagen overleven?', '{T}: dag voor dag'], caption: '{T}. Hoe lang zou jij het volhouden? #stickman #survival #fyp', tip: 'Zet de eerste zin als tekst in beeld in de eerste seconde.'
   }
 };
+const DAYW = { da: 'DAG', en: 'DAY', de: 'TAG', es: 'DÍA', sv: 'DAG', no: 'DAG', fr: 'JOUR', it: 'GIORNO', pt: 'DIA', nl: 'DAG' };
+const DAYS = { da: 'Dag', en: 'Day', de: 'Tag', es: 'Día', sv: 'Dag', no: 'Dag', fr: 'Jour', it: 'Giorno', pt: 'Dia', nl: 'Dag' };
 function templateScript(v) {
   const L = TPL[v.lang] || TPL.en;
   const n = +(String(v.topic).match(/\d+/) || [30])[0], d = Math.max(9, Math.round(n * 0.4));
   const T = String(v.topic || '').replace(/[.!?]+$/, '').trim(), h = v.sig || v.hero || '';
   const f = s => s.replace(/\{n\}/g, n).replace(/\{d\}/g, d).replace(/\{T\}/g, T).replace(/\{h\}/g, h || '—');
-  const want = Math.max(5, Math.min(L.beats.length, Math.round((+v.len || 30) / 3.3)));
-  let lines = L.beats.slice(0, want - 1).concat(L.beats.slice(-1));
+  const want = Math.max(5, (+v.len || 30) <= 90 ? Math.min(L.beats.length, Math.round((+v.len || 30) / 3.3)) : beatsFor(+v.len));
   const days = [0, 0, 1, 1, 3, 3, 7, 7, d, d];
   const moods = ['tense', 'tense', 'calm', 'calm', 'tense', 'tense', 'tense', 'calm', 'danger', 'danger'];
   const acts = ['look', 'think', 'sit', 'point', 'look', 'panic', 'think', 'sit', 'panic', 'look'];
-  const beats = lines.map((s, i) => {
-    const k = i === lines.length - 1 ? L.beats.length - 1 : i;
-    return { say: f(s), onscreen: i === 0 ? f(L.cards[0]) : (days[k] ? (v.lang === 'da' ? 'DAG ' : v.lang === 'de' ? 'TAG ' : v.lang === 'es' ? 'DÍA ' : 'DAY ') + days[k] : ''), day: days[k] || 0, scene: { act: acts[k], mood: moods[k], night: k >= 5 } };
-  });
+  const DW = DAYW[v.lang] || 'DAY', DS = DAYS[v.lang] || 'Day';
+  const mk = (k, dayN, text) => ({ say: text, onscreen: dayN ? DW + ' ' + dayN : '', day: dayN || 0, scene: { act: acts[k], mood: moods[k], night: k >= 5 } });
+  let beats;
+  if (want <= L.beats.length) {
+    const idx = [...Array(want - 1).keys()].concat([L.beats.length - 1]);
+    beats = idx.map((k, i) => { const b = mk(k, days[k], f(L.beats[k])); if (i === 0) b.onscreen = f(L.cards[0]); return b });
+  } else {
+    // lang video: gentag midter-scenerne og lad dagene tælle op
+    beats = [mk(0, 0, f(L.beats[0])), mk(1, 0, f(L.beats[1]))];
+    beats[0].onscreen = f(L.cards[0]);
+    const body = want - 3, rx = new RegExp('^' + DS + '\\s*(\\d+|\\{d\\})\\.\\s*');
+    for (let i = 0; i < body; i++) {
+      const k = 2 + (i % 7), dayN = Math.max(1, Math.round(1 + (n - 1) * i / Math.max(1, body - 1)));
+      let s = f(L.beats[k]).replace(rx, '');
+      if (i % 2 === 0) s = DS + ' ' + dayN + '. ' + s;
+      beats.push(mk(k, dayN, s));
+    }
+    beats.push(mk(9, n, f(L.beats[L.beats.length - 1])));
+  }
   return {
     title: f(L.titles[0]), hooks: L.hooks.map((x, i) => ({ text: f(x), onscreen: f(L.cards[i]) })), beats,
     titles: L.titles.map(f), caption: f(L.caption), tip: L.tip

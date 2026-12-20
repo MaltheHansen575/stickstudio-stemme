@@ -7,7 +7,7 @@ const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const kind=()=>document.querySelector('[name=kind]:checked').value;
 const radio=n=>document.querySelector(`[name=${n}]:checked`).value;
 const newId=()=>'s'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
-const LN={da:'Dansk',en:'English',de:'Deutsch',es:'Español'};
+const LN={da:'Dansk',en:'English',de:'Deutsch',es:'Español',sv:'Svenska',no:'Norsk',fr:'Français',it:'Italiano',pt:'Português',nl:'Nederlands'};
 const GC=['var(--ok)','var(--warn)','var(--acc)'];
 const grade=g=>t('grade').split('|')[g];
 const fname=h=>{const i=FORMULAS.findIndex(x=>x[0].toLowerCase()===String(h.formula||'').toLowerCase());return i<0?(h.formula||h.style||''):UI==='en'?FORMULAS[i][0]:FN[UI][i]};
@@ -80,7 +80,11 @@ function setInput(v){
   $({'TikTok':'plat-tt','YouTube Shorts':'plat-yt','Instagram Reels':'plat-ig'}[v.plat]||'plat-tt').checked=true;
   if(v.pov)$(v.pov==='du'?'pov-du':'pov-3').checked=true;
 }
-function drawChips(){$('chips').innerHTML=SC[UI].map(s=>`<button type="button" data-t="${esc(s[0])}">${esc(s[0])}</button>`).join('')}
+function drawPicks(){document.querySelectorAll('.chips.pick').forEach(el=>{el.innerHTML=pickList(el.dataset.pick).map(x=>`<button type="button" data-v="${esc(x)}">${esc(x)}</button>`).join('')})}
+document.addEventListener('click',e=>{const b=e.target.closest('.chips.pick [data-v]');if(!b)return;const f=b.parentElement.dataset.pick,inp=$(f);if(!inp)return;const v=b.dataset.v;
+  if(f==='cast'||f==='extra'){const cur=inp.value.trim();if(!cur.split(/,\s*/).includes(v))inp.value=cur?cur+', '+v:v}else inp.value=v;
+  inp.dispatchEvent(new Event('input',{bubbles:true}));inp.dispatchEvent(new Event('change',{bubbles:true}))});
+function drawChips(){drawPicks();$('chips').innerHTML=SC[UI].map(s=>`<button type="button" data-t="${esc(s[0])}">${esc(s[0])}</button>`).join('')}
 $('chips').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){$('topic').value=b.dataset.t;$('topic').dispatchEvent(new Event('input',{bubbles:true}))}});
 function drawScen(){$('sgrid').innerHTML=SC[UI].map(s=>`<button type="button" data-t="${esc(s[0])}">${esc(s[0])}<small>${esc(s[1])}</small></button>`).join('')}
 $('sgrid').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('kind-stick').checked=true;fillStyles();$('topic').value=b.dataset.t;go(1);setTimeout(()=>$('topic').focus({preventScroll:true}),400)});
@@ -172,7 +176,7 @@ function renderResult(){try{fillAIVoices()}catch(e){}
     </li>`).join('')}</ol><p class="note">${esc(t('scoreNote'))}</p></div>`;
   }
   if(tab==='script'){
-    const meta=`${esc(v.plat)} · ${esc(v.len)} s · ${esc(LN[v.lang]||v.lang)} · ${esc(toneLabel(v.tone).toLowerCase())}${STYLE_N[v.style]?' · '+esc(STYLE_N[v.style][L.indexOf(UI)].toLowerCase()):''}`;
+    const meta=`${esc(v.plat)} · ${esc(+v.len>90?Math.round(v.len/60)+" min":v.len+" s")} · ${esc(LN[v.lang]||v.lang)} · ${esc(toneLabel(v.tone).toLowerCase())}${STYLE_N[v.style]?' · '+esc(STYLE_N[v.style][L.indexOf(UI)].toLowerCase()):''}`;
     h=`<div><div class="bar"><h2>${esc(res.title||t('scriptH'))}</h2>
       <div class="seg"><button type="button" class="small" data-cp="vo">${esc(t('cpV'))}</button>${ai?`<button type="button" class="small" data-cp="pr">${esc(t('cpP'))}</button>`:''}<button type="button" class="small" data-cp="sc">${esc(t('cpS'))}</button></div></div>
       <p class="note" style="margin-top:0">${meta}</p>

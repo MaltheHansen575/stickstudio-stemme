@@ -264,3 +264,6 @@ footer .credit{flex-basis:100%;font-size:12px;opacity:.75}
 .own[open]{display:grid;gap:8px}
 
 .engine{display:grid;gap:6px;font-weight:700}.engine select{min-height:44px;font-size:16px}
+
+.chips.pick{margin-top:6px}.chips.pick button{font-weight:600}
+#len{min-width:120px}

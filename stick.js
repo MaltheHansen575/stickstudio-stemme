@@ -309,7 +309,7 @@ function overlay(c,o){
 
 // ---------- tidslinje ----------
 const WPS=2.75;
-function timeline(beats){let s=0;return beats.map(b=>{const n=String(b.say||'').trim().split(/\s+/).filter(Boolean).length,d=Math.min(7,Math.max(1.6,n/WPS));const r={start:s,dur:d};s+=d;return r})}
+function timeline(beats){let s=0;return beats.map(b=>{const n=String(b.say||'').trim().split(/\s+/).filter(Boolean).length,d=Math.min(16,Math.max(1.6,n/WPS));const r={start:s,dur:d};s+=d;return r})}
 function frameAt(beats,tl,time){
   const total=tl.length?tl[tl.length-1].start+tl[tl.length-1].dur:0;time=Math.max(0,Math.min(time,total-.001));
   let i=tl.findIndex(x=>time<x.start+x.dur);if(i<0)i=tl.length-1;
