@@ -198,7 +198,7 @@ function cineGlowText(c,txt,x,y,col,blur){c.save();c.shadowColor='rgba(0,0,0,.75
 function cineDayOf(beats,i){for(let k=i;k>=0;k--)if(beats[k]&&beats[k].day)return beats[k].day;return null}
 function cineOverlay(c,beats,tl,time,o,f,head){
   const b=f.b||{},T=tl[f.i],lt=f.lt,dw=(o.dayWord||'DAY').toUpperCase();
-  const day=b.day||null,prevDay=f.i>0?cineDayOf(beats,f.i-1):null,newDay=day&&String(day)!==String(prevDay);
+  const day=b.day||null,prevDay=f.i>0?cineDayOf(beats,f.i-1):null,newDay=f.i>0&&day&&String(day)!==String(prevDay);
   c.save();c.textAlign='center';c.textBaseline='alphabetic';
   // gyldent titelkort når en ny dag begynder
   let titleUntil=0;
@@ -211,9 +211,9 @@ function cineOverlay(c,beats,tl,time,o,f,head){
   // lysende nøgleord ved figuren
   let kw=b.onscreen?String(b.onscreen).toUpperCase().trim():'';
   if(kw&&day&&kw.replace(/\s+/g,' ')===(dw+' '+day))kw='';
-  if(kw&&o.cards!==false){const st=Math.max(.35,titleUntil),en=T.dur-.35,a=Math.min(1,Math.max(0,(lt-st)/.35))*(1-Math.min(1,Math.max(0,(lt-en)/.3)));
+  if(kw&&o.cards!==false){const st=f.i===0?.05:Math.max(.35,titleUntil),en=T.dur-.35,a=Math.min(1,Math.max(0,(lt-st)/.35))*(1-Math.min(1,Math.max(0,(lt-en)/.3)));
     if(a>0){const red=(b.scene&&b.scene.mood==='danger')||/!$/.test(kw),col=red?CINE_RED:CINE_GOLD;
-      c.save();c.globalAlpha=a;c.font='800 '+(kw.length>14?46:58)+'px '+CFONT;cineSpaced(c,5);
+      c.save();c.globalAlpha=a;c.font='800 '+(f.i===0?(kw.length>14?58:74):(kw.length>14?46:58))+'px '+CFONT;cineSpaced(c,5);
       const ls=wrap(c,kw,520),lh=kw.length>14?52:64;let y=Math.max((CINE_LAND?150:230)+ls.length*lh,Math.min(CINE_LAND?470:880,head.y-90*Math.min(1.6,head.z)))-(lt-st)*6;
       let x=Math.max(190,Math.min(VW()-190,head.x));if(CINE_LAND){x=head.x<VW()/2?VW()*.72:VW()*.28;y=250+(ls.length-1)*lh*.5-(lt-st)*6}
       ls.forEach((l,k)=>cineGlowText(c,l,x,y-(ls.length-1-k)*lh,col,30));c.restore()}}
@@ -273,11 +273,10 @@ function cinePaint(c,beats,tl,time,o){
   const into=t-w.t0;
   if(into<CINE_XF){const p=cinePrevShot(tl,w);if(p){c.save();c.globalAlpha=1-ease(into/CINE_XF);cineShot(c,beats,tl,p.i,p.sub,t,o);c.restore()}}
   cineFinish(c,t);
-  // første billede toner frem af tåge
-  if(t<1.6){c.save();c.globalAlpha=1-ease(t/1.6);c.fillStyle=lg(c,0,VH(),'#c9d2db','#8e99a6');c.fillRect(0,0,VW(),VH());c.restore()}
+  // første billede toner kun kort frem (Shorts: første sekund skal fange)
+  if(t<.45){c.save();c.globalAlpha=.55*(1-ease(t/.45));c.fillStyle=lg(c,0,VH(),'#c9d2db','#8e99a6');c.fillRect(0,0,VW(),VH());c.restore()}
   cineOverlay(c,beats,tl,t,o,f,head);
-  // sidste sekund toner ud til sort
-  if(f.total-t<.6){c.save();c.globalAlpha=ease(1-(f.total-t)/.6);c.fillStyle='#000';c.fillRect(0,0,VW(),VH());c.restore()}
+  // ingen sort udtoning til sidst: Shorts looper, så slutningen glider direkte over i starten
   c.restore();
   return f;
 }
