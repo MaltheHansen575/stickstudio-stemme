@@ -248,12 +248,12 @@ Topic: ${v.topic||'(same as the hook)'}
 Write 3 stronger versions. Rules: 5 to 12 words. A number, duration or name in the first 4 words. At least one stake word (lose, die, trapped, mistake, save, risk, cost). Talk to "you" or open with an imperative. No greeting, no "in this video", no hashtag, no emoji. Each uses a different formula from: ${FORMULAS.map(f=>f[0]).join(', ')}.
 Answer with ONLY JSON: {"hooks":[{"formula":"English formula name","text":"...","onscreen":"max 6 words","why":"one short sentence in the output language"}]}`;
 
-const SERIES=v=>`Plan a 10-episode series of faceless ${v.kind==='film'?'':'stickman '}short videos for ${v.plat}. Language: ${LANG(v)}.
+const SERIES=v=>`Plan a ${v.serN||10}-episode series of faceless ${v.kind==='film'?'':'stickman '}short videos for ${v.plat}. Language: ${LANG(v)}.
 Premise: ${v.topic}
 Audience: ${v.aud||'teens and young adults who love survival and what-if stories'}
 Main character: ${v.hero||'invent one'}${v.sig?', always with '+v.sig:''}.
 Each episode must work alone for new viewers (own hook), escalate the stakes, and end on a concrete cliffhanger that the next episode pays off. Use a ticking clock (days) through the series. No gore. Original story.
-Answer with ONLY JSON: {"title":"series title","episodes":[{"n":1,"title":"episode title","hook":"first spoken line, max 12 words","summary":"2 sentences of what happens","cliffhanger":"the last line"}]}`;
+Answer with ONLY JSON: {"title":"series title","episodes":[{"n":1,"title":"episode title","hook":"first spoken line, max 12 words","summary":"2 sentences of what happens","cliffhanger":"the last line"}]} with exactly ${v.serN||10} episodes.`;
 
 const PLAN=(v,start)=>`Make a 30-day content plan for a small creator posting one ${v.plat} short per day. Language: ${LANG(v)}.
 Niche: ${v.topic||'stickman survival and what-if videos'}. Audience: ${v.aud||'teens and young adults'}.

@@ -7,7 +7,7 @@
 <title>Stickstudio</title>
 <meta name="claude:search" content="Stickstudio er et gratis AI-studie til korte videoer på TikTok, YouTube Shorts og Reels, især stickman-survivalvideoer, på dansk, engelsk, tysk og spansk. Man går trin for trin fra idé til figur til detaljer og får hooks med score, et manuskript, et tegnet storyboard, en forhåndsvisning i en telefon og en videofil med undertekster. Der er også hook-laboratorium, serieplanlægger, 30-dages plan, trend-radar og et bibliotek.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="app.css">
 <link rel="stylesheet" href="theme.css">
 </head>
@@ -220,6 +220,7 @@
 <div class="tpanel" data-tp="series" hidden>
 <h3 data-i="serH"></h3>
 <p class="note" data-i="serSub"></p>
+<label class="sern"><span data-i="serN"></span><select id="serN"><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5" selected>5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></label>
 <button type="button" class="go" id="serB" data-i="serB"></button>
 <div id="serOut"></div>
 </div>
@@ -269,6 +270,8 @@
 
 <script src="i18n.js"></script>
 <script src="stick.js"></script>
+<script src="mp4mux.js"></script>
+<script src="vidmake.js"></script>
 <script src="core.js"></script>
 <script src="examples.js"></script>
 <script src="aivoice.js"></script>

@@ -95,43 +95,19 @@ $('aiTry').addEventListener('click', async () => {
 
 // ---------- video ----------
 async function makeVideo() {
-  if (!window.MediaRecorder || !HTMLCanvasElement.prototype.captureStream) { $('state').textContent = t('noRec'); return }
   const ac = getAC(); if (ac && ac.state !== 'running') ac.resume().catch(() => {});
   const btn = $('make'); btn.disabled = true; $('save').hidden = true; $('bar').hidden = false; $('bar').firstElementChild.style.width = '0%';
   const beats = cur.res.beats, o = drawOpts();
-  let tl = timeline(beats), total = tl.at(-1).start + tl.at(-1).dur, vbuf = null;
+  let tl, total, voice;
   try {
     const res = await AI.say($('aiVoice').value, beats.map(b => b.say), +$('aiSpeed').value || 1, prog);
-    const sr = res[0].sr, lead = .3, gap = .18; let s = lead;
-    tl = res.map((r, i) => { const d = Math.max(1.2, r.a.length / r.sr + gap); const x = { start: i ? s : 0, dur: i ? d : d + lead }; s += d; return x });
-    tl.at(-1).dur += .4; total = tl.at(-1).start + tl.at(-1).dur;
-    if (ac) {
-      vbuf = ac.createBuffer(1, Math.ceil(total * sr), sr); const ch = vbuf.getChannelData(0);
-      res.forEach((r, i) => { const off = Math.round((i ? tl[i].start : lead) * sr); ch.set(r.a.subarray(0, Math.max(0, Math.min(r.a.length, ch.length - off))), off) });
-      let pk = 0; for (let j = 0; j < ch.length; j++) { const v = Math.abs(ch[j]); if (v > pk) pk = v }
-      if (pk > 0) { const k = Math.min(4, .9 / pk); for (let j = 0; j < ch.length; j++) ch[j] *= k }
-    }
+    const v = VM.voiceTrack(res, beats); tl = v.tl; total = v.total; voice = { pcm: v.pcm, sr: v.sr, at: 0 };
   } catch (e) { $('state').textContent = t('aiFail'); btn.disabled = false; $('bar').hidden = true; return }
-  const cv = document.createElement('canvas'); cv.width = 720; cv.height = 1280; cv.setAttribute('aria-hidden', 'true'); cv.style.cssText = 'position:fixed;left:-10000px;top:0;width:72px;height:128px;pointer-events:none'; document.body.appendChild(cv);
-  const c = cv.getContext('2d'); paint(c, beats, tl, 0, o);
-  const tracks = [...cv.captureStream(30).getVideoTracks()], nodes = [];
-  if (ac) {
-    try {
-      if (ac.state !== 'running') await Promise.race([ac.resume(), new Promise(r => setTimeout(r, 800))]);
-      const dest = ac.createMediaStreamDestination(), t0 = ac.currentTime + .05;
-      if ($('snd').checked) nodes.push(ambience(ac, dest, beats, tl, t0, vbuf ? .3 : 1));
-      if (vbuf) { const s = ac.createBufferSource(); s.buffer = vbuf; const g = ac.createGain(); s.connect(g).connect(dest); nodes.push(g); s.start(t0) }
-      tracks.push(...dest.stream.getAudioTracks());
-    } catch (e) {}
-  }
-  const types = ['video/mp4;codecs=avc1.42E01E,mp4a.40.2', 'video/mp4;codecs=avc1,mp4a', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
-  const type = types.find(x => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(x)) || '';
-  let rec; try { rec = new MediaRecorder(new MediaStream(tracks), type ? { mimeType: type, videoBitsPerSecond: 6e6 } : {}) } catch (e) { $('state').textContent = t('noRec'); cv.remove(); btn.disabled = false; return }
-  const chunks = []; rec.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data) }; const stopped = new Promise(r => rec.onstop = r);
-  rec.start(250); const t0 = performance.now();
-  await new Promise(res => { const f = () => { const el = (performance.now() - t0) / 1000; paint(c, beats, tl, Math.min(el, total - .01), o); const p = Math.min(100, Math.round(el / total * 100)); $('bar').firstElementChild.style.width = p + '%'; $('state').textContent = t('recording', { p }); if (el < total + .25) requestAnimationFrame(f); else res() }; requestAnimationFrame(f) });
-  rec.stop(); await stopped; nodes.forEach(n => { try { n.disconnect() } catch (e) {} }); cv.remove();
-  const blob = new Blob(chunks, { type: (rec.mimeType || type || 'video/webm').split(';')[0] });
+  let blob;
+  try {
+    blob = await VM.make({ beats, tl, total, voice, amb: $('snd').checked, o, ctx: ac,
+      onProg: p => { const q = Math.round(p * 100); $('bar').firstElementChild.style.width = q + '%'; $('state').textContent = t('recording', { p: q }) } });
+  } catch (e) { $('state').textContent = t('noRec'); btn.disabled = false; return }
   const ext = /mp4/.test(blob.type) ? 'mp4' : 'webm';
   if (lastVideo) URL.revokeObjectURL(lastVideo);
   lastVideo = URL.createObjectURL(blob);

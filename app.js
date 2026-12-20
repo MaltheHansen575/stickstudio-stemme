@@ -84,7 +84,8 @@ function drawPicks(){document.querySelectorAll('.chips.pick').forEach(el=>{el.in
 document.addEventListener('click',e=>{const b=e.target.closest('.chips.pick [data-v]');if(!b)return;const f=b.parentElement.dataset.pick,inp=$(f);if(!inp)return;const v=b.dataset.v;
   if(f==='cast'||f==='extra'){const cur=inp.value.trim();if(!cur.split(/,\s*/).includes(v))inp.value=cur?cur+', '+v:v}else inp.value=v;
   inp.dispatchEvent(new Event('input',{bubbles:true}));inp.dispatchEvent(new Event('change',{bubbles:true}))});
-function drawChips(){drawPicks();$('chips').innerHTML=SC[UI].map(s=>`<button type="button" data-t="${esc(s[0])}">${esc(s[0])}</button>`).join('')}
+function drawChips(){drawPicks();const all=SC[UI],sh=window.__moreSC?all:all.slice(0,10);$('chips').innerHTML=sh.map(s=>`<button type="button" data-t="${esc(s[0])}">${esc(s[0])}</button>`).join('')+(all.length>sh.length?`<button type="button" class="more" data-more="1">+${all.length-sh.length}</button>`:'')}
+document.addEventListener('click',e=>{if(e.target.closest('#chips [data-more]')){window.__moreSC=true;drawChips()}},true);
 $('chips').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){$('topic').value=b.dataset.t;$('topic').dispatchEvent(new Event('input',{bubbles:true}))}});
 function drawScen(){$('sgrid').innerHTML=SC[UI].map(s=>`<button type="button" data-t="${esc(s[0])}">${esc(s[0])}<small>${esc(s[1])}</small></button>`).join('')}
 $('sgrid').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('kind-stick').checked=true;fillStyles();$('topic').value=b.dataset.t;go(1);setTimeout(()=>$('topic').focus({preventScroll:true}),400)});
@@ -352,41 +353,21 @@ $('aiTry').addEventListener('click',async()=>{
 
 async function makeVideo(auto){
   if(!cur){setStatus('emptyRes');return}
-  const cvp=HTMLCanvasElement.prototype;
-  if(!window.MediaRecorder||!cvp.captureStream){$('recState').textContent=t('noRec');return}
   const ac=getAC();if(ac&&ac.state!=='running')ac.resume().catch(()=>{});
   const btn=$('pvVideo');btn.disabled=true;$('vidSave').hidden=true;$('recBar').hidden=false;$('recBar').firstElementChild.style.width='0%';
-  const beats=cur.res.beats,o=drawOpts();let tl=timeline(beats),total=tl[tl.length-1].start+tl[tl.length-1].dur;
-  const wantAmb=$('snd').checked;let vbuf=null,voiceAt=.15;
-  if(ac&&voiceBlob){try{const ab=await voiceBlob.arrayBuffer();vbuf=await new Promise((ok,no)=>{const p=ac.decodeAudioData(ab,ok,no);if(p&&p.then)p.then(ok,no)})}catch(e){vbuf=null;$('vState').textContent=t('vBad')}
-    if(vbuf){const k=(vbuf.duration+.5)/total;tl=tl.map(x=>({start:x.start*k,dur:x.dur*k}));total=tl[tl.length-1].start+tl[tl.length-1].dur}}
-  else if(ac&&$('aiVoice').value){
+  const beats=cur.res.beats,o=drawOpts();let tl=timeline(beats),total=tl[tl.length-1].start+tl[tl.length-1].dur,voice=null;
+  if(ac&&typeof voiceBlob!=='undefined'&&voiceBlob){try{const ab=await voiceBlob.arrayBuffer();const vbuf=await new Promise((ok,no)=>{const p=ac.decodeAudioData(ab,ok,no);if(p&&p.then)p.then(ok,no)});
+      const k=(vbuf.duration+.5)/total;tl=tl.map(x=>({start:x.start*k,dur:x.dur*k}));total=tl[tl.length-1].start+tl[tl.length-1].dur;voice={buffer:vbuf,at:.15}}
+    catch(e){$('vState').textContent=t('vBad')}}
+  else if(typeof AI!=='undefined'&&$('aiVoice')&&$('aiVoice').value){
     $('recState').textContent=t('aiMaking');
-    try{const res=await aiVoiceFor(beats);
-      if(res){const sr=res[0].sr,lead=.3,gap=.18;let s=lead;tl=res.map((r,i)=>{const d=Math.max(1.2,r.a.length/r.sr+gap);const x={start:i?s:0,dur:i?d:d+lead};s+=d;return x});
-        total=tl[tl.length-1].start+tl[tl.length-1].dur+.4;tl[tl.length-1].dur+=.4;
-        vbuf=ac.createBuffer(1,Math.ceil(total*sr),sr);const ch=vbuf.getChannelData(0);
-        res.forEach((r,i)=>{const off=Math.round(((i?tl[i].start:lead))*sr);ch.set(r.a.subarray(0,Math.max(0,Math.min(r.a.length,ch.length-off))),off)});voiceAt=0;
-        let pk=0;for(let j=0;j<ch.length;j++){const v=Math.abs(ch[j]);if(v>pk)pk=v}if(pk>0){const k=Math.min(4,.9/pk);for(let j=0;j<ch.length;j++)ch[j]*=k}}}
+    try{const res=await aiVoiceFor(beats);if(res){const v=VM.voiceTrack(res,beats);tl=v.tl;total=v.total;voice={pcm:v.pcm,sr:v.sr,at:0}}}
     catch(e){$('aiState').textContent=t('aiFail')}}
-  const cv=document.createElement('canvas');cv.width=720;cv.height=1280;cv.setAttribute('aria-hidden','true');cv.style.cssText='position:fixed;left:-10000px;top:0;width:72px;height:128px;pointer-events:none';document.body.appendChild(cv);
-  const c=cv.getContext('2d');paint(c,beats,tl,0,o);
-  const vs=cv.captureStream(30),tracks=[...vs.getVideoTracks()];let dest=null,nodes=[];
-  if(ac&&(wantAmb||vbuf)){try{if(ac.state!=='running')await Promise.race([ac.resume(),new Promise(r=>setTimeout(r,800))]);
-    dest=ac.createMediaStreamDestination();const t0a=ac.currentTime+.05;
-    if(wantAmb){const m=ac.createGain();m.connect(dest);nodes.push(m);ambience(ac,m,beats,tl,t0a,vbuf?.3:1)}
-    if(vbuf){const s=ac.createBufferSource();s.buffer=vbuf;const g=ac.createGain();g.gain.value=1;s.connect(g).connect(dest);nodes.push(g);s.start(t0a+voiceAt)}
-    tracks.push(...dest.stream.getAudioTracks())}catch(e){}}
-  const types=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4;codecs=avc1,mp4a','video/mp4','video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'];
-  const type=types.find(x=>MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(x))||'';
-  let rec;try{rec=new MediaRecorder(new MediaStream(tracks),type?{mimeType:type,videoBitsPerSecond:6e6}:{})}catch(e){$('recState').textContent=t('noRec');cv.remove();btn.disabled=false;return}
-  const chunks=[];rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};const stopped=new Promise(r=>rec.onstop=r);
-  rec.start(250);const t0=performance.now();
-  await new Promise(res=>{const f=()=>{const el=(performance.now()-t0)/1000;paint(c,beats,tl,Math.min(el,total-.01),o);
-    const p=Math.min(100,Math.round(el/total*100));$('recBar').firstElementChild.style.width=p+'%';$('recState').textContent=t('recording',{p});
-    if(el<total+.25)requestAnimationFrame(f);else res()};requestAnimationFrame(f)});
-  rec.stop();await stopped;nodes.forEach(n=>{try{n.disconnect()}catch(e){}});cv.remove();
-  const blob=new Blob(chunks,{type:(rec.mimeType||type||'video/webm').split(';')[0]});
+  let blob=null;
+  try{blob=await VM.make({beats,tl,total,voice,amb:$('snd').checked,o,ctx:ac,
+    onProg:p=>{const q=Math.round(p*100);$('recBar').firstElementChild.style.width=q+'%';$('recState').textContent=t('recording',{p:q})}})}
+  catch(e){$('recState').textContent=t('noRec');btn.disabled=false;return}
+  $('recBar').firstElementChild.style.width='100%';
   lastVideo={blob,ext:/mp4/.test(blob.type)?'mp4':'webm'};
   $('recState').textContent=t('videoReady')+' ('+(blob.size/1048576).toFixed(1)+' MB, '+lastVideo.ext+')';
   $('vidSave').hidden=false;btn.disabled=false;
@@ -460,7 +441,7 @@ $('labOut').addEventListener('click',e=>{const c=e.target.closest('[data-copy]')
 $('serB').addEventListener('click',async e=>{
   const v=getInput();if(!v.topic){setStatus('needTopic');go(1);return}if(busy)return;if(!sample){setStatus('stNotReady');return}
   const b=e.currentTarget;busy=true;b.disabled=true;b.innerHTML='<span class="spin"></span>'+esc(t('serBusy'));
-  try{const j=await ask(SERIES(v),['episodes']);delete j._sources;Tools.series=j;Store.put('series',{type:'series',plan:j});renderSeries()}
+  try{v.serN=+(($('serN')||{}).value||5);const j=await ask(SERIES(v),['episodes']);delete j._sources;Tools.series=j;Store.put('series',{type:'series',plan:j});renderSeries()}
   catch(err){setStatus(errKey(err))}finally{busy=false;b.disabled=false;b.textContent=t('serB')}
 });
 function renderSeries(){const s=Tools.series;if(!s)return;

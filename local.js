@@ -37,10 +37,13 @@ const Local = {
 sample = async (p) => {
   const m = p.match(/^##LOCALSCRIPT##(.*?)##\n/s);
   if (m && Local.mode() === 'tpl') return { text: JSON.stringify(templateScript(JSON.parse(m[1]))), sources: [] };
+  const sm = !m && p.match(/^Plan a (\d+)-episode series/);
+  if (sm && Local.mode() === 'tpl') return { text: JSON.stringify(templateSeries(+sm[1], p)), sources: [] };
   if (Local.mode() === 'tpl') throw { code: 'needs_ai' };
   try { return { text: await Local.chat(m ? p.slice(m[0].length) : p, /JSON/.test(p)), sources: [] } }
   catch (e) {
     if (m) { setStatus('', t('locFallback')); return { text: JSON.stringify(templateScript(JSON.parse(m[1]))), sources: [] } }
+    if (sm) { setStatus('', t('locFallback')); return { text: JSON.stringify(templateSeries(+sm[1], p)), sources: [] } }
     throw e;
   }
 };
@@ -147,7 +150,7 @@ function templateScript(v) {
   const n = +(String(v.topic).match(/\d+/) || [30])[0], d = Math.max(9, Math.round(n * 0.4));
   const T = String(v.topic || '').replace(/[.!?]+$/, '').trim(), h = v.sig || v.hero || '';
   const f = s => s.replace(/\{n\}/g, n).replace(/\{d\}/g, d).replace(/\{T\}/g, T).replace(/\{h\}/g, h || '—');
-  const want = Math.max(5, (+v.len || 30) <= 90 ? Math.min(L.beats.length, Math.round((+v.len || 30) / 3.3)) : beatsFor(+v.len));
+  const want = Math.max(5, (+v.len || 30) <= 90 ? Math.round((+v.len || 30) / 3.3) : beatsFor(+v.len));
   const days = [0, 0, 1, 1, 3, 3, 7, 7, d, d];
   const moods = ['tense', 'tense', 'calm', 'calm', 'tense', 'tense', 'tense', 'calm', 'danger', 'danger'];
   const acts = ['look', 'think', 'sit', 'point', 'look', 'panic', 'think', 'sit', 'panic', 'look'];
@@ -164,8 +167,10 @@ function templateScript(v) {
     const body = want - 3, rx = new RegExp('^' + DS + '\\s*(\\d+|\\{d\\})\\.\\s*');
     for (let i = 0; i < body; i++) {
       const k = 2 + (i % 7), dayN = Math.max(1, Math.round(1 + (n - 1) * i / Math.max(1, body - 1)));
-      let s = f(L.beats[k]).replace(rx, '');
-      if (i % 2 === 0) s = DS + ' ' + dayN + '. ' + s;
+      // hvert afsnit fylder så meget tid, som videolængden kræver (ca. 2,6 sek pr. linje)
+      const per = Math.max(1, Math.round((+v.len / want) / 2.6));
+      let s = [...Array(per).keys()].map(j => f(L.beats[2 + ((i * per + j) % 7)]).replace(rx, '')).join(' ');
+      s = DS + ' ' + dayN + '. ' + s;
       beats.push(mk(k, dayN, s));
     }
     beats.push(mk(9, n, f(L.beats[L.beats.length - 1])));
@@ -175,6 +180,23 @@ function templateScript(v) {
     titles: L.titles.map(f), caption: f(L.caption), tip: L.tip
   };
 }
+
+// serie uden AI: dagene tæller op, hvert afsnit slutter med en cliffhanger
+function templateSeries(N, p) {
+  const v = typeof getInput === 'function' ? getInput() : { lang: 'da', topic: '' };
+  const L = TPL[v.lang] || TPL.en, DS = DAYS[v.lang] || 'Day';
+  const T = String((p.match(/Premise: (.*)/) || [])[1] || v.topic || '').replace(/[.!?]+$/, '').trim();
+  const n = +(T.match(/\d+/) || [30])[0];
+  const eps = [];
+  for (let k = 0; k < N; k++) {
+    const d = Math.max(1, Math.round(1 + (n - 1) * k / Math.max(1, N - 1))), d2 = Math.max(d + 1, Math.round(1 + (n - 1) * (k + 1) / Math.max(1, N - 1)));
+    const f = s => s.replace(/\{n\}/g, n).replace(/\{d\}/g, k === N - 1 ? n : d2).replace(/\{T\}/g, T).replace(/\{h\}/g, '');
+    const b1 = f(L.beats[2 + (k * 2) % 6]).replace(new RegExp('^' + DS + '\\s*\\d+\\.\\s*'), ''), b2 = f(L.beats[3 + (k * 2) % 6]).replace(new RegExp('^' + DS + '\\s*\\d+\\.\\s*'), '');
+    eps.push({ n: k + 1, title: T + ' – ' + DS + ' ' + d, hook: k ? DS + ' ' + d + '. ' + f(L.hooks[k % L.hooks.length]) : f(L.hooks[0]), summary: DS + ' ' + d + '. ' + b1 + ' ' + b2, cliffhanger: k === N - 1 ? f(L.beats[L.beats.length - 1]) : f(L.beats[8]) });
+  }
+  return { title: f0(L.titles[1], T, n), episodes: eps };
+}
+const f0 = (s, T, n) => s.replace(/\{T\}/g, T).replace(/\{n\}/g, n);
 
 // ---------- download uden claude.ai ----------
 dl = {
