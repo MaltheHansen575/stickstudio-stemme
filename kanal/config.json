@@ -1,1 +1,1 @@
-{"everyHours":1,"paused":false,"startAt":"2026-12-20T14:00:00Z"}
+{"everyHours": 1, "paused": false, "startAt": "2026-12-20T14:00:00Z", "timeZone": "Europe/Copenhagen", "longHours": [9, 13, 17, 21], "skipHours": [4, 6]}

@@ -25,6 +25,6 @@ const env = k => { const v = process.env[k]; if (!v) { console.error('Mangler he
   const res = await fetch(start.headers.get('location'), { method: 'PUT', headers: { 'Content-Type': 'video/mp4', 'Content-Length': String(size) }, body: fs.readFileSync(video) });
   const j = await res.json();
   if (!res.ok || !j.id) throw new Error('Upload fejlede (' + res.status + '): ' + JSON.stringify(j));
-  console.log('Lagt op: https://youtube.com/shorts/' + j.id);
+  console.log('Lagt op: https://youtube.com/watch?v=' + j.id);
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'id=' + j.id + '\n');
 })().catch(e => { console.error(e.message || e); process.exit(1) });
