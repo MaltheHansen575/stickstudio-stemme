@@ -1,0 +1,48 @@
+# Henter baggrundsmusik af Kevin MacLeod (incompetech.com, CC BY 4.0) til music/. Køres manuelt.
+name: Hent musik
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hent numre
+        run: |
+          mkdir -p music
+          while IFS= read -r t; do
+            [ -z "$t" ] && continue
+            f="music/$(echo "$t" | tr ' ' '_' | tr -cd 'A-Za-z0-9_-').mp3"
+            [ -f "$f" ] && continue
+            u="https://incompetech.com/music/royalty-free/mp3-royaltyfree/$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1]))' "$t").mp3"
+            curl -fsSL --retry 3 -A "Mozilla/5.0" "$u" -o "$f" && echo "ok $t" || { echo "MANGLER $t"; rm -f "$f"; }
+          done <<'L'
+          Sneaky Snitch
+          Investigations
+          Monkeys Spinning Monkeys
+          Fluffing a Duck
+          Scheming Weasel faster
+          Pixel Peeker Polka - faster
+          Run Amok
+          Carefree
+          The Other Side of the Door
+          Darkest Child
+          Ghost Story
+          Dark Fog
+          Hitman
+          Volatile Reaction
+          Impact Moderato
+          Crypto
+          Cipher
+          Long Note Four
+          Sneaky Adventure
+          Local Forecast - Elevator
+          L
+          ls -la music
+      - name: Gem
+        run: |
+          git add music
+          git -c user.name="music-bot" -c user.email="music-bot@users.noreply.github.com" commit -m "Musik fra incompetech.com (Kevin MacLeod, CC BY 4.0)" || exit 0
+          git pull --rebase -q || true
+          git push
