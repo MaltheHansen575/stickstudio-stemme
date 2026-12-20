@@ -24,7 +24,8 @@ async function readHash() {
     let bytes = b64u(m[2]);
     if (m[1] === 'p') bytes = new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
     const d = JSON.parse(new TextDecoder().decode(bytes));
-    const beats = (d.b || []).slice(0, 40).map(x => ({ say: String(x[0] || ''), onscreen: String(x[1] || ''), day: x[2] || '', scene: x[3] && typeof x[3] === 'object' ? x[3] : {} }));
+    const land = d.a === '16:9'; if (typeof cineSetLand === 'function') cineSetLand(land); if (land) { VM.W = 1280; VM.H = 720 }
+    const beats = (d.b || []).slice(0, land ? 600 : 40).map(x => ({ say: String(x[0] || ''), onscreen: String(x[1] || ''), day: x[2] || '', scene: x[3] && typeof x[3] === 'object' ? x[3] : {} }));
     if (!beats.length) return null;
     return { voice: String(d.v || ''), input: { lang: ['da', 'en', 'de', 'es'].includes(d.l) ? d.l : 'en', style: String(d.st || 'classic'), sig: String(d.sg || '') }, res: { title: String(d.ti || ''), beats } };
   } catch (e) { return null }
@@ -33,7 +34,7 @@ async function readHash() {
 // ---------- forhåndsvisning ----------
 const P = { cv: $('pv'), time: 0, playing: false, last: 0, beats: null, tl: null, total: 1,
   load() { this.beats = cur.res.beats; this.tl = timeline(this.beats); this.total = this.tl.at(-1).start + this.tl.at(-1).dur; this.time = 0; this.resize(); this.play() },
-  resize() { const r = devicePixelRatio > 1 ? 2 : 1, w = Math.round((this.cv.clientWidth || 300) * r); if (w && this.cv.width !== w) { this.cv.width = w; this.cv.height = Math.round(w * 16 / 9) } this.draw() },
+  resize() { const r = devicePixelRatio > 1 ? 2 : 1, w = Math.round((this.cv.clientWidth || 300) * r); if (w && this.cv.width !== w) { this.cv.width = w; this.cv.height = Math.round(w * (VM.W > VM.H ? 9 / 16 : 16 / 9)) } this.draw() },
   draw() { if (!this.beats) return; const f = paint(this.cv.getContext('2d'), this.beats, this.tl, this.time, Object.assign(drawOpts(), { bars: true })); markLine(f.i) },
   play() { if (this.playing) return; this.playing = true; this.last = performance.now(); $('pvPlay').textContent = t('pause'); requestAnimationFrame(tick) },
   pause() { this.playing = false; $('pvPlay').textContent = t('play') }

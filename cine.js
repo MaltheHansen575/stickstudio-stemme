@@ -5,12 +5,18 @@ const CINE_TH={mode:'cine',ink:'#1a1b20',head:'#16171b',wall:['#cdbfa6','#a8977c
 const CINE_XF=.5;            // overtoning mellem indstillinger (sek.)
 const CINE_GOLD='#f4c96a', CINE_RED='#ff5a44';
 
+// ---------- bredformat (16:9) ----------
+// CINE_LAND=true: billedet er 1280x720 i stedet for 720x1280. Verden er stadig 720 bred,
+// men baggrunden spejles til begge sider, så der er plads til et bredt billede.
+let CINE_LAND=false;
+const VW=()=>CINE_LAND?1280:SW, VH=()=>CINE_LAND?720:SH;
+function cineSetLand(on){CINE_LAND=!!on}
 // ---------- små hjælpere ----------
 function cineClampCam(cam){
-  const z=Math.max(1,cam.z),hx=SW/2/z,hy=SH/2/z;
-  return{z,cx:Math.max(hx,Math.min(SW-hx,cam.cx)),cy:Math.max(hy,Math.min(SH-hy,cam.cy))};
+  const z=Math.max(1,cam.z),hx=VW()/2/z,hy=VH()/2/z,x0=CINE_LAND?-700:0,x1=CINE_LAND?SW+700:SW;
+  return{z,cx:Math.max(x0+hx,Math.min(x1-hx,cam.cx)),cy:Math.max(hy,Math.min(SH-hy,cam.cy))};
 }
-function cineApply(c,cam){c.translate(SW/2,SH/2);c.scale(cam.z,cam.z);c.translate(-cam.cx,-cam.cy)}
+function cineApply(c,cam){c.translate(VW()/2,VH()/2);c.scale(cam.z,cam.z);c.translate(-cam.cx,-cam.cy)}
 function cineShade(hex,k){const n=parseInt(hex.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;r=Math.round(r*k);g=Math.round(g*k);b=Math.round(b*k);return`rgb(${Math.min(255,r)},${Math.min(255,g)},${Math.min(255,b)})`}
 function cineMute(hex){ // dæmp en signalfarve en smule, så den passer ind i paletten
   if(!/^#[0-9a-f]{6}$/i.test(hex))return'#9a3b2c';
@@ -31,10 +37,11 @@ function cineGrain(){
 function cineGrade(c,sc){
   const out=OUTDOOR.has(sc.set),night=!!sc.night,danger=sc.mood==='danger';
   c.save();
-  c.globalCompositeOperation='saturation';c.fillStyle='rgba(128,128,128,.5)';c.fillRect(0,0,SW,SH);
+  const gx=CINE_LAND?-720:0,gw=CINE_LAND?SW*3:SW;
+  c.globalCompositeOperation='saturation';c.fillStyle='rgba(128,128,128,.5)';c.fillRect(gx,0,gw,SH);
   c.globalCompositeOperation='multiply';
-  c.fillStyle=danger?'#c4aaa2':out?(night?'#8592b0':'#a9b7c6'):(night?'#a08872':'#e2bd93');c.fillRect(0,0,SW,SH);
-  c.globalCompositeOperation='soft-light';c.fillStyle=lg(c,0,SH,'rgba(255,255,255,.35)','rgba(0,0,0,.55)');c.fillRect(0,0,SW,SH);
+  c.fillStyle=danger?'#c4aaa2':out?(night?'#8592b0':'#a9b7c6'):(night?'#a08872':'#e2bd93');c.fillRect(gx,0,gw,SH);
+  c.globalCompositeOperation='soft-light';c.fillStyle=lg(c,0,SH,'rgba(255,255,255,.35)','rgba(0,0,0,.55)');c.fillRect(gx,0,gw,SH);
   c.globalCompositeOperation='source-over';
   if(!out||sc.set==='car'){glow(c,360,230,520,night?'rgba(255,170,90,1)':'rgba(255,205,140,1)',.32)}
   else if(night){glow(c,560,150,300,'rgba(190,210,255,1)',.18)}
@@ -45,15 +52,15 @@ function cineAtmos(c,sc,t,cam){
   const out=OUTDOOR.has(sc.set),P=new Set(sc.props||[]);
   // regn foran (bevæger sig hurtigere end kameraet = dybde)
   if(P.has('rain')||(sc.night&&(sc.set==='city'||sc.set==='street'))){
-    c.save();c.strokeStyle='rgba(205,220,240,.32)';c.lineWidth=2;const R=seed(19),ox=(cam.cx-SW/2)*.6;
-    for(let i=0;i<90;i++){const x=((R()*SW*1.4-ox)%(SW*1.2)+SW*1.2)%(SW*1.2)-SW*.1,y=(R()*SH+t*1300)%(SH+60)-60,l=22+R()*30;c.beginPath();c.moveTo(x,y);c.lineTo(x-5,y+l);c.stroke()}
+    c.save();c.strokeStyle='rgba(205,220,240,.32)';c.lineWidth=2;const R=seed(19),ox=(cam.cx-VW()/2)*.6;
+    for(let i=0;i<90;i++){const x=((R()*VW()*1.4-ox)%(VW()*1.2)+VW()*1.2)%(VW()*1.2)-VW()*.1,y=(R()*VH()+t*1300)%(VH()+60)-60,l=22+R()*30;c.beginPath();c.moveTo(x,y);c.lineTo(x-5,y+l);c.stroke()}
     c.restore();
   }
   // svævende støv i lyset indenfor
-  if(!out){c.save();const R=seed(23);for(let i=0;i<26;i++){const x=(R()*SW+Math.sin(t*.4+i)*30+(cam.cx-SW/2)*-.3)%SW,y=(R()*SH*.8+t*(8+R()*10))%(SH*.8);
+  if(!out){c.save();const R=seed(23);for(let i=0;i<26;i++){const x=(R()*VW()+Math.sin(t*.4+i)*30+(cam.cx-VW()/2)*-.3)%VW(),y=(R()*VH()*.8+t*(8+R()*10))%(VH()*.8);
     c.globalAlpha=.15+.25*Math.max(0,Math.sin(t*.9+i*1.7));c.fillStyle='#ffe9c4';c.beginPath();c.arc(x,y,1.6+R()*2.2,0,7);c.fill()}c.restore()}
   // lav dis ved horisonten udenfor
-  if(out){c.save();c.fillStyle=lg(c,FLOOR-260,FLOOR+40,'rgba(200,210,222,0)','rgba(200,210,222,.22)');c.fillRect(0,FLOOR-260,SW,300);c.restore()}
+  if(out){c.save();const hy=CINE_LAND?(FLOOR-260-cam.cy)*cam.z+VH()/2:FLOOR-260,hk=CINE_LAND?cam.z:1;c.fillStyle=lg(c,hy,hy+300*hk,'rgba(200,210,222,0)','rgba(200,210,222,.22)');c.fillRect(0,hy,VW(),300*hk);c.restore()}
 }
 
 // ---------- figur: stort mørkt hoved, hvide prikøjne, farvet tøj ----------
@@ -115,7 +122,10 @@ function cineScene(c,sc,t,o){
   const cam=cineClampCam(o.cam||{z:1.08,cx:SW/2,cy:SH/2-30}),sig=o.sig||sigOf(''),P=new Set(sc.props||[]);
   let m=o.man||manX(sc,t);
   c.save();cineApply(c,cam);
-  drawBG(c,sc,CINE_TH,t);
+  if(CINE_LAND){ // spejlede kopier af baggrunden til venstre og højre
+    for(const k of[-1,1]){c.save();c.beginPath();c.rect(k<0?-SW:SW,0,SW,SH);c.clip();c.translate(k<0?0:SW*2,0);c.scale(-1,1);drawBG(c,sc,CINE_TH,t);c.restore()}
+    c.save();c.beginPath();c.rect(0,0,SW,SH);c.clip();drawBG(c,sc,CINE_TH,t);c.restore();
+  } else drawBG(c,sc,CINE_TH,t);
   drawProps(c,sc,CINE_TH,t,m);
   cineGrade(c,sc);
   const others=(sc.others||[]).concat([...P].filter(x=>x==='zombie'||x==='person'||x==='dog')),seen=new Set();
@@ -130,9 +140,9 @@ function cineScene(c,sc,t,o){
   const head=cineMan(c,m.x,FLOOR,ACTS.includes(sc.act)?sc.act:'stand',t,{blend:pb?{act:ACTS.includes(pb.act)?pb.act:'stand',k:pb.k}:null,dir:m.dir,shirt:cineMute(sig.type==='bandana'?'#7d8794':shirtHex),shirtHex:sig.type==='bandana'?'#7d8794':shirtHex,pants:'#2b313b',sig,mask:P.has('mask'),hold:P.has('phone')?'phone':P.has('flashlight')?'flashlight':null});
   c.restore();
   cineAtmos(c,sc,t,cam);
-  if(sc.mood==='danger'){const k=.15+.1*Math.max(0,Math.sin(t*5));const g=c.createRadialGradient(SW/2,SH/2,SH*.25,SW/2,SH/2,SH*.75);g.addColorStop(0,'rgba(150,0,0,0)');g.addColorStop(1,`rgba(150,10,0,${k+.2})`);c.fillStyle=g;c.fillRect(0,0,SW,SH)}
+  if(sc.mood==='danger'){const k=.15+.1*Math.max(0,Math.sin(t*5));const g=c.createRadialGradient(VW()/2,VH()/2,VH()*.25,VW()/2,VH()/2,Math.max(VW(),VH())*.75);g.addColorStop(0,'rgba(150,0,0,0)');g.addColorStop(1,`rgba(150,10,0,${k+.2})`);c.fillStyle=g;c.fillRect(0,0,VW(),VH())}
   // hovedets skærmposition
-  return{x:(head.hx-cam.cx)*cam.z+SW/2,y:(head.hy-cam.cy)*cam.z+SH/2,z:cam.z};
+  return{x:(head.hx-cam.cx)*cam.z+VW()/2,y:(head.hy-cam.cy)*cam.z+VH()/2,z:cam.z};
 }
 
 // ---------- indstillinger: bred / halvnær / nær, med langsom glidende bevægelse ----------
@@ -147,6 +157,12 @@ function cineShotType(b,i,sub){
 }
 function cineCam(type,m,e,dir){
   const drift=dir>0?e:1-e;let cam;
+  if(CINE_LAND){
+    if(type==='wide')cam={z:1+.06*drift,cx:SW/2+dir*(e-.5)*60,cy:FLOOR-215};
+    else if(type==='medium')cam={z:1.3+.08*drift,cx:m.x+dir*(e-.5)*40,cy:FLOOR-200};
+    else cam={z:1.75+.12*drift,cx:m.x+m.dir*24+dir*(e-.5)*20,cy:FLOOR-300};
+    return cineClampCam(cam);
+  }
   if(type==='wide')cam={z:1.08+.08*drift,cx:SW/2+dir*(e-.5)*40,cy:SH/2-40};
   else if(type==='medium')cam={z:1.5+.1*drift,cx:m.x+dir*(e-.5)*30,cy:FLOOR-190};
   else cam={z:2.15+.14*drift,cx:m.x+m.dir*18+dir*(e-.5)*16,cy:FLOOR-330};
@@ -187,10 +203,10 @@ function cineOverlay(c,beats,tl,time,o,f,head){
   // gyldent titelkort når en ny dag begynder
   let titleUntil=0;
   if(newDay){const a=Math.min(1,Math.max(0,(lt-.15)/.35))*(1-Math.min(1,Math.max(0,(lt-2.1)/.45)));titleUntil=2.6;
-    if(a>0){c.save();c.globalAlpha=a;const y=330-(1-easeOut((lt-.15)/.8))*18;
-      {const g=c.createLinearGradient(0,y-170,0,y+90);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.5,'rgba(0,0,0,.35)');g.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=g;c.fillRect(0,y-170,SW,260)}
-      c.font='800 128px '+CFONT;cineSpaced(c,10);cineGlowText(c,`${dw} ${day}`,SW/2+5,y,CINE_GOLD,38);
-      const w=Math.min(1,Math.max(0,(lt-.35)/.6)),uw=360*easeOut(w);c.shadowColor=CINE_GOLD;c.shadowBlur=18;c.fillStyle=CINE_GOLD;c.fillRect(SW/2-uw/2,y+26,uw,5);
+    if(a>0){c.save();c.globalAlpha=a;const y=(CINE_LAND?250:330)-(1-easeOut((lt-.15)/.8))*18;
+      {const g=c.createLinearGradient(0,y-170,0,y+90);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.5,'rgba(0,0,0,.35)');g.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=g;c.fillRect(0,y-170,VW(),260)}
+      c.font='800 '+(CINE_LAND?110:128)+'px '+CFONT;cineSpaced(c,10);cineGlowText(c,`${dw} ${day}`,VW()/2+5,y,CINE_GOLD,38);
+      const w=Math.min(1,Math.max(0,(lt-.35)/.6)),uw=360*easeOut(w);c.shadowColor=CINE_GOLD;c.shadowBlur=18;c.fillStyle=CINE_GOLD;c.fillRect(VW()/2-uw/2,y+26,uw,5);
       c.restore()}}
   // lysende nøgleord ved figuren
   let kw=b.onscreen?String(b.onscreen).toUpperCase().trim():'';
@@ -198,8 +214,8 @@ function cineOverlay(c,beats,tl,time,o,f,head){
   if(kw&&o.cards!==false){const st=Math.max(.35,titleUntil),en=T.dur-.35,a=Math.min(1,Math.max(0,(lt-st)/.35))*(1-Math.min(1,Math.max(0,(lt-en)/.3)));
     if(a>0){const red=(b.scene&&b.scene.mood==='danger')||/!$/.test(kw),col=red?CINE_RED:CINE_GOLD;
       c.save();c.globalAlpha=a;c.font='800 '+(kw.length>14?46:58)+'px '+CFONT;cineSpaced(c,5);
-      const ls=wrap(c,kw,520),lh=kw.length>14?52:64;let y=Math.max(230+ls.length*lh,Math.min(880,head.y-90*Math.min(1.6,head.z)))-(lt-st)*6;
-      const x=Math.max(190,Math.min(SW-190,head.x));
+      const ls=wrap(c,kw,520),lh=kw.length>14?52:64;let y=Math.max((CINE_LAND?150:230)+ls.length*lh,Math.min(CINE_LAND?470:880,head.y-90*Math.min(1.6,head.z)))-(lt-st)*6;
+      let x=Math.max(190,Math.min(VW()-190,head.x));if(CINE_LAND){x=head.x<VW()/2?VW()*.72:VW()*.28;y=250+(ls.length-1)*lh*.5-(lt-st)*6}
       ls.forEach((l,k)=>cineGlowText(c,l,x,y-(ls.length-1-k)*lh,col,30));c.restore()}}
   // undertekst: små versaler i mørk pille, 3-6 ord ad gangen
   if(o.subs!==false&&f.words&&f.words.length){
@@ -210,9 +226,9 @@ function cineOverlay(c,beats,tl,time,o,f,head){
     const g=ch.find(x=>x.includes(wi))||ch[0],a=Math.min(1,Math.max(0,(lt-W[g[0]].s+.1)/.12));
     const txt=g.map(k=>W[k].w).join(' ').toUpperCase();
     c.save();c.globalAlpha=a;c.font='700 33px '+CFONT;cineSpaced(c,2.5);
-    const ls=wrap(c,txt,560),w=Math.max(...ls.map(l=>c.measureText(l).width))+44,h=ls.length*40+22,y=1145;
-    c.fillStyle='rgba(12,14,18,.62)';rr(c,SW/2-w/2,y-h/2,w,h,14);c.fill();
-    c.fillStyle='#f3efe6';ls.forEach((l,k)=>c.fillText(l,SW/2,y-h/2+38+k*40));c.restore();
+    const ls=wrap(c,txt,CINE_LAND?900:560),w=Math.max(...ls.map(l=>c.measureText(l).width))+44,h=ls.length*40+22,y=CINE_LAND?VH()-62:1145;
+    c.fillStyle='rgba(12,14,18,.62)';rr(c,VW()/2-w/2,y-h/2,w,h,14);c.fill();
+    c.fillStyle='#f3efe6';ls.forEach((l,k)=>c.fillText(l,VW()/2,y-h/2+38+k*40));c.restore();
   }
   // dagtæller øverst til venstre og kalender øverst til højre
   const curDay=cineDayOf(beats,f.i);
@@ -223,34 +239,34 @@ function cineOverlay(c,beats,tl,time,o,f,head){
       c.font='600 18px '+CFONT;cineSpaced(c,3);c.fillStyle='rgba(240,236,226,.7)';c.fillText(`/ ${maxD}`,40,124)}
     c.restore();
     // kalender der vender blad
-    const fl=newDay?Math.min(1,lt/.45):1,x=SW-122,y=46;
+    const fl=newDay?Math.min(1,lt/.45):1,x=VW()-122,y=46;
     c.save();c.fillStyle='rgba(0,0,0,.35)';rr(c,x+4,y+6,84,92,8);c.fill();
     c.fillStyle='#ece5d6';rr(c,x,y,84,92,8);c.fill();c.fillStyle='#b8402e';c.fillRect(x,y,84,22);
     c.fillStyle='#2a2a2a';c.font='800 48px '+CFONT;c.textAlign='center';cineSpaced(c,0);c.fillText(String(curDay),x+42,y+76);
     if(fl<1&&prevDay){c.save();c.translate(x,y+22);c.scale(1,1-easeOut(fl));c.fillStyle='#ddd5c3';c.fillRect(0,0,84,70);c.fillStyle='#2a2a2a';c.fillText(String(prevDay),42,54);c.restore()}
     c.restore()}
-  if(o.bars){const n=beats.length,gp=n>30?3:6,w=(SW-60-(n-1)*gp)/n;for(let k=0;k<n;k++){c.fillStyle='rgba(255,255,255,.25)';c.fillRect(30+k*(w+gp),20,w,4);c.fillStyle='#fff';c.fillRect(30+k*(w+gp),20,w*(k<f.i?1:k>f.i?0:f.pr),4)}}
+  if(o.bars){const n=beats.length,gp=n>30?3:6,w=(VW()-60-(n-1)*gp)/n;for(let k=0;k<n;k++){c.fillStyle='rgba(255,255,255,.25)';c.fillRect(30+k*(w+gp),20,w,4);c.fillStyle='#fff';c.fillRect(30+k*(w+gp),20,w*(k<f.i?1:k>f.i?0:f.pr),4)}}
   c.restore();
 }
 function cineFinish(c,time){
-  const v=c.createRadialGradient(SW/2,SH*.46,SH*.28,SW/2,SH*.46,SH*.78);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.62)');c.fillStyle=v;c.fillRect(0,0,SW,SH);
-  const g=cineGrain();if(g){c.save();c.globalCompositeOperation='overlay';c.globalAlpha=.16;const k=Math.floor(time*24),R=seed(k%97+1);c.translate(-R()*256,-R()*256);c.fillStyle=c.createPattern(g,'repeat');c.fillRect(0,0,SW+256,SH+256);c.restore()}
+  const v=c.createRadialGradient(VW()/2,VH()*.46,VH()*.28,VW()/2,VH()*.46,VH()*.78);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.62)');c.fillStyle=v;c.fillRect(0,0,VW(),VH());
+  const g=cineGrain();if(g){c.save();c.globalCompositeOperation='overlay';c.globalAlpha=.16;const k=Math.floor(time*24),R=seed(k%97+1);c.translate(-R()*256,-R()*256);c.fillStyle=c.createPattern(g,'repeat');c.fillRect(0,0,VW()+256,VH()+256);c.restore()}
 }
 
 // ---------- hele billedet til video ----------
 function cinePaint(c,beats,tl,time,o){
   const f=frameAt(beats,tl,time);
-  c.save();c.scale(c.canvas.width/SW,c.canvas.height/SH);
+  c.save();c.scale(c.canvas.width/VW(),c.canvas.height/VH());
   const t=Math.max(0,Math.min(time,f.total-.001)),w=cineWhere(tl,t);
   let head=cineShot(c,beats,tl,w.i,w.sub,t,o);
   const into=t-w.t0;
   if(into<CINE_XF){const p=cinePrevShot(tl,w);if(p){c.save();c.globalAlpha=1-ease(into/CINE_XF);cineShot(c,beats,tl,p.i,p.sub,t,o);c.restore()}}
   cineFinish(c,t);
   // første billede toner frem af tåge
-  if(t<1.6){c.save();c.globalAlpha=1-ease(t/1.6);c.fillStyle=lg(c,0,SH,'#c9d2db','#8e99a6');c.fillRect(0,0,SW,SH);c.restore()}
+  if(t<1.6){c.save();c.globalAlpha=1-ease(t/1.6);c.fillStyle=lg(c,0,VH(),'#c9d2db','#8e99a6');c.fillRect(0,0,VW(),VH());c.restore()}
   cineOverlay(c,beats,tl,t,o,f,head);
   // sidste sekund toner ud til sort
-  if(f.total-t<.6){c.save();c.globalAlpha=ease(1-(f.total-t)/.6);c.fillStyle='#000';c.fillRect(0,0,SW,SH);c.restore()}
+  if(f.total-t<.6){c.save();c.globalAlpha=ease(1-(f.total-t)/.6);c.fillStyle='#000';c.fillRect(0,0,VW(),VH());c.restore()}
   c.restore();
   return f;
 }
