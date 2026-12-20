@@ -22,11 +22,12 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 140
     steps:
       - name: Hent siden
         uses: actions/checkout@v4
@@ -93,3 +94,13 @@ jobs:
           name: town-video
           path: video.mp4
           retention-days: 7
+
+      # GitHub kører de planlagte tjek sjældnere end hvert 20. minut, så efter en upload venter vi
+      # ca. 50 min og starter selv næste runde (ca. 18 videoer i døgnet). Planlagte tjek er stadig reserve.
+      - name: Start næste runde om ca. 50 min
+        if: steps.up.outputs.id
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 3000
+          gh workflow run town-auto.yml -R "${{ github.repository }}" --ref main
