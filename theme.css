@@ -104,3 +104,5 @@ a{color:var(--acc2)}
 button.go.yt{background:linear-gradient(100deg,#ff2d55,#ff0033 60%,#c3003a)!important;display:inline-flex;gap:8px;align-items:center;justify-content:center;box-shadow:0 0 0 1px #ff335566,0 10px 34px -10px #ff0033}
 .sern{display:flex;align-items:center;gap:10px;font-weight:700}.sern select{width:auto;min-width:90px}
 #chips .more{border-style:dashed;color:var(--acc2)}
+.ep .days{display:inline-block;margin:4px 0;padding:2px 10px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;font-size:13px}
+.ep .evs{margin:6px 0;padding-left:18px;color:var(--mute);font-size:14px}

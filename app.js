@@ -69,7 +69,7 @@ document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=
 function getInput(){
   return{kind:kind(),topic:$('topic').value.trim(),aud:$('aud').value.trim(),lang:radio('lang'),plat:radio('plat'),
     len:$('len').value,tone:$('tone').value,formula:$('formula').value,extra:$('extra').value.trim(),
-    style:$('style').value,hero:$('hero').value.trim(),sig:$('sig').value.trim(),cast:$('cast').value.trim(),pov:radio('pov'),part:$('part').value,voice:$('voice').value.trim()};
+    style:$('style').value,hero:$('hero').value.trim(),sig:$('sig').value.trim(),cast:$('cast').value.trim(),pov:radio('pov'),part:$('part').value,serN:+(($('serN')||{}).value||5),voice:$('voice').value.trim()};
 }
 function setInput(v){
   const k=v.kind||'stick';$('kind-'+k).checked=true;fillStyles();
@@ -441,14 +441,19 @@ $('labOut').addEventListener('click',e=>{const c=e.target.closest('[data-copy]')
 $('serB').addEventListener('click',async e=>{
   const v=getInput();if(!v.topic){setStatus('needTopic');go(1);return}if(busy)return;if(!sample){setStatus('stNotReady');return}
   const b=e.currentTarget;busy=true;b.disabled=true;b.innerHTML='<span class="spin"></span>'+esc(t('serBusy'));
-  try{v.serN=+(($('serN')||{}).value||5);const j=await ask(SERIES(v),['episodes']);delete j._sources;Tools.series=j;Store.put('series',{type:'series',plan:j});renderSeries()}
+  try{v.serN=+(($('serN')||{}).value||5);const j=await ask(SERIES(v),['episodes']);delete j._sources;j.premise=v.topic;j.len=v.len;Tools.series=j;Store.put('series',{type:'series',plan:j});renderSeries()}
   catch(err){setStatus(errKey(err))}finally{busy=false;b.disabled=false;b.textContent=t('serB')}
 });
 function renderSeries(){const s=Tools.series;if(!s)return;
-  $('serOut').innerHTML=`<h3 style="margin-top:14px">${esc(s.title)}</h3><div class="eps">${s.episodes.map((x,i)=>`<div class="ep"><span class="n">${esc(x.n||i+1)}</span><div><b>${esc(x.title)}</b><p>${esc(x.hook)}</p><p>${esc(x.summary)}</p><p><i>${esc(x.cliffhanger)}</i></p></div><button type="button" class="small" data-ep="${i}">${esc(t('serWrite'))}</button></div>`).join('')}</div>`}
+  $('serOut').innerHTML=`<h3 style="margin-top:14px">${esc(s.title)}</h3>${s.bible?`<p class="note">${esc(s.bible)}</p>`:''}<div class="eps">${s.episodes.map((x,i)=>`<div class="ep"><span class="n">${esc(x.n||i+1)}</span><div><b>${esc(x.title)}</b>${Array.isArray(x.days)?`<p class="days">${esc(t('day'))} ${esc(x.days[0])}–${esc(x.days[1])}</p>`:''}<p>${esc(x.hook)}</p>${Array.isArray(x.events)?`<ul class="evs">${x.events.map(e=>`<li>${esc(e)}</li>`).join('')}</ul>`:''}<p>${esc(x.summary)}</p><p><i>${esc(x.cliffhanger)}</i></p></div><button type="button" class="small" data-ep="${i}">${esc(t('serWrite'))}</button></div>`).join('')}</div>`}
 $('serOut').addEventListener('click',e=>{const b=e.target.closest('[data-ep]');if(!b)return;const s=Tools.series,i=+b.dataset.ep,x=s.episodes[i];
-  const v=getInput();v.topic=x.title;v.part=i?'s2':'s1';v.series={n:x.n||i+1,title:s.title,summary:x.summary+' Ends with: '+x.cliffhanger,prev:s.episodes.slice(0,i).map(y=>y.summary).join(' ')};
-  $('topic').value=x.title;$('part').value=v.part;run(null,false,v)});
+  const v=getInput();const N=totalDays(s.premise||v.topic),K=s.episodes.length,rg=N?partRanges(N,K):null;
+  if(s.premise)v.topic=s.premise;v.part='s'+(i+1);v.serN=K;
+  const ev=x.events;
+  v.series={n:x.n||i+1,of:K,title:s.title,total:N,days:Array.isArray(x.days)&&x.days.length===2?x.days.map(Number):(rg?rg[i]:null),bible:s.bible||'',
+    events:Array.isArray(ev)?ev.join('; '):(ev||''),payoff:i?s.episodes[i-1].cliffhanger:'',next:x.cliffhanger||'',
+    summary:x.summary+' Ends with: '+x.cliffhanger,prev:s.episodes.slice(0,i).map(y=>y.summary).join(' ')};
+  $('topic').value=v.topic;$('part').value=v.part;run(null,false,v)});
 // 30-dages plan
 const today=()=>{const d=new Date();return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 $('planB').addEventListener('click',async e=>{

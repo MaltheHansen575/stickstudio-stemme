@@ -54,7 +54,8 @@ function localPrompt(v, hookText) {
   const len = +v.len || 30, n = len <= 90 ? Math.max(5, Math.round(len / 3.3)) : beatsFor(len), words = Math.round(len * 2.75), per = Math.round(words / n);
   window.__len = len;
   const L = LN_FULL[v.lang] || 'English';
-  const meta = JSON.stringify({ topic: v.topic, lang: v.lang, hero: v.hero, sig: v.sig, len: v.len, pov: v.pov, part: v.part });
+  const meta = JSON.stringify({ topic: v.topic, lang: v.lang, hero: v.hero, sig: v.sig, len: v.len, pov: v.pov, part: v.part, serN: v.serN, series: v.series ? { n: v.series.n, of: v.series.of, days: v.series.days, total: v.series.total, events: v.series.events } : null });
+  const P = storyPlan(v);
   return `##LOCALSCRIPT##${meta}##
 Write a viral short-video script for ${v.plat || 'TikTok'}: a stickman survival story.
 Topic: ${v.topic}
@@ -66,7 +67,10 @@ Tone: ${v.tone || 'tense'}. No gore.${v.extra ? '\nExtra wishes: ' + v.extra : '
 Rules:
 - 3 hooks. Each 5-12 words, with a number or a duration and a stake word (die, trapped, mistake) in the first 4 words. Talk to the viewer.
 - Exactly ${n} beats, about ${words} words in total. Each "say" ${len <= 90 ? 'max 11 words' : 'about ' + per + ' words (1-3 short sentences)'}, one idea per beat.${len > 90 ? ' This is a LONG video: tell it in chapters, with a new problem or small cliffhanger every 30-45 seconds.' : ''}
-- Beat 1 is the hook. Use day counters (1, 3, 7, ...) to show time passing.
+- Beat 1 is the hook. Then 1-2 beats of set-up: where you are, why, and what you have (exact numbers).
+- Every beat is a concrete event or decision with a consequence. No filler. At least ${len > 90 ? Math.max(5, Math.round(len / 40)) : 3} problems that get worse, each with an attempted fix.
+- Show supplies as numbers in "onscreen" when they change (e.g. "WATER: 8 L").
+${P.N && P.k && P.from ? `- TIME: the full story is ${P.N} days in ${P.K} parts. This is part ${P.k}: ONLY day ${P.from} to day ${P.to}. Never mention a later day. Every "day" value is between ${P.from} and ${P.to}.` : P.N ? `- TIME: pick 5-8 key days out of ${P.N} and jump between them with day counters.` : '- Use day counters to show time passing.'}${v.series && v.series.bible ? '\n- Series bible: ' + v.series.bible : ''}${v.series && v.series.payoff ? '\n- Open by paying off: "' + v.series.payoff + '"' : ''}${v.series && v.series.events ? '\n- These events must happen, in order: ' + v.series.events : ''}${v.series && v.series.next ? '\n- End on this cliffhanger: ' + v.series.next : ''}
 - ${v.part && v.part !== 's1' ? 'End on a cliffhanger for the next part.' : 'End with a cliffhanger and one ask (follow for part 2).'} The last line repeats a key word from the hook.
 - "onscreen": max 6 words.
 - "scene.set": one of ${SETS.join(', ')}.
@@ -147,11 +151,11 @@ const DAYW = { da: 'DAG', en: 'DAY', de: 'TAG', es: 'DÍA', sv: 'DAG', no: 'DAG'
 const DAYS = { da: 'Dag', en: 'Day', de: 'Tag', es: 'Día', sv: 'Dag', no: 'Dag', fr: 'Jour', it: 'Giorno', pt: 'Dia', nl: 'Dag' };
 function templateScript(v) {
   const L = TPL[v.lang] || TPL.en;
-  const n = +(String(v.topic).match(/\d+/) || [30])[0], d = Math.max(9, Math.round(n * 0.4));
+  const n = +(String(v.topic).match(/\d+/) || [30])[0], P = storyPlan(v), lo = P.from || 1, hi = P.to || n, d = Math.max(lo, Math.min(hi, Math.round(lo + (hi - lo) * .8)));
   const T = String(v.topic || '').replace(/[.!?]+$/, '').trim(), h = v.sig || v.hero || '';
   const f = s => s.replace(/\{n\}/g, n).replace(/\{d\}/g, d).replace(/\{T\}/g, T).replace(/\{h\}/g, h || '—');
   const want = Math.max(5, (+v.len || 30) <= 90 ? Math.round((+v.len || 30) / 3.3) : beatsFor(+v.len));
-  const days = [0, 0, 1, 1, 3, 3, 7, 7, d, d];
+  const q = x => Math.max(lo, Math.round(lo + (hi - lo) * x)), days = [0, 0, lo, lo, q(.25), q(.25), q(.5), q(.5), d, d];
   const moods = ['tense', 'tense', 'calm', 'calm', 'tense', 'tense', 'tense', 'calm', 'danger', 'danger'];
   const acts = ['look', 'think', 'sit', 'point', 'look', 'panic', 'think', 'sit', 'panic', 'look'];
   const DW = DAYW[v.lang] || 'DAY', DS = DAYS[v.lang] || 'Day';
@@ -159,21 +163,22 @@ function templateScript(v) {
   let beats;
   if (want <= L.beats.length) {
     const idx = [...Array(want - 1).keys()].concat([L.beats.length - 1]);
-    beats = idx.map((k, i) => { const b = mk(k, days[k], f(L.beats[k])); if (i === 0) b.onscreen = f(L.cards[0]); return b });
+    const rx0 = new RegExp('^' + DS + '\\s*(\\d+|\\{d\\})\\.\\s*');
+    beats = idx.map((k, i) => { let tx = f(L.beats[k]); if (rx0.test(tx) && days[k]) tx = DS + ' ' + days[k] + '. ' + tx.replace(rx0, ''); const b = mk(k, days[k], tx); if (i === 0) b.onscreen = f(L.cards[0]); return b });
   } else {
     // lang video: gentag midter-scenerne og lad dagene tælle op
     beats = [mk(0, 0, f(L.beats[0])), mk(1, 0, f(L.beats[1]))];
     beats[0].onscreen = f(L.cards[0]);
     const body = want - 3, rx = new RegExp('^' + DS + '\\s*(\\d+|\\{d\\})\\.\\s*');
     for (let i = 0; i < body; i++) {
-      const k = 2 + (i % 7), dayN = Math.max(1, Math.round(1 + (n - 1) * i / Math.max(1, body - 1)));
+      const k = 2 + (i % 7), dayN = Math.max(lo, Math.round(lo + (hi - lo) * i / Math.max(1, body - 1)));
       // hvert afsnit fylder så meget tid, som videolængden kræver (ca. 2,6 sek pr. linje)
       const per = Math.max(1, Math.round((+v.len / want) / 2.6));
       let s = [...Array(per).keys()].map(j => f(L.beats[2 + ((i * per + j) % 7)]).replace(rx, '')).join(' ');
       s = DS + ' ' + dayN + '. ' + s;
       beats.push(mk(k, dayN, s));
     }
-    beats.push(mk(9, n, f(L.beats[L.beats.length - 1])));
+    beats.push(mk(9, hi, f(L.beats[L.beats.length - 1])));
   }
   return {
     title: f(L.titles[0]), hooks: L.hooks.map((x, i) => ({ text: f(x), onscreen: f(L.cards[i]) })), beats,
@@ -187,12 +192,12 @@ function templateSeries(N, p) {
   const L = TPL[v.lang] || TPL.en, DS = DAYS[v.lang] || 'Day';
   const T = String((p.match(/Premise: (.*)/) || [])[1] || v.topic || '').replace(/[.!?]+$/, '').trim();
   const n = +(T.match(/\d+/) || [30])[0];
-  const eps = [];
+  const eps = [], rg = partRanges(n, N);
   for (let k = 0; k < N; k++) {
-    const d = Math.max(1, Math.round(1 + (n - 1) * k / Math.max(1, N - 1))), d2 = Math.max(d + 1, Math.round(1 + (n - 1) * (k + 1) / Math.max(1, N - 1)));
+    const d = rg[k][0], d2 = rg[k][1];
     const f = s => s.replace(/\{n\}/g, n).replace(/\{d\}/g, k === N - 1 ? n : d2).replace(/\{T\}/g, T).replace(/\{h\}/g, '');
     const b1 = f(L.beats[2 + (k * 2) % 6]).replace(new RegExp('^' + DS + '\\s*\\d+\\.\\s*'), ''), b2 = f(L.beats[3 + (k * 2) % 6]).replace(new RegExp('^' + DS + '\\s*\\d+\\.\\s*'), '');
-    eps.push({ n: k + 1, title: T + ' – ' + DS + ' ' + d, hook: k ? DS + ' ' + d + '. ' + f(L.hooks[k % L.hooks.length]) : f(L.hooks[0]), summary: DS + ' ' + d + '. ' + b1 + ' ' + b2, cliffhanger: k === N - 1 ? f(L.beats[L.beats.length - 1]) : f(L.beats[8]) });
+    eps.push({ n: k + 1, days: [d, d2], events: [b1, b2], title: T + ' – ' + DS + ' ' + d + (d2 > d ? '-' + d2 : ''), hook: k ? DS + ' ' + d + '. ' + f(L.hooks[k % L.hooks.length]) : f(L.hooks[0]), summary: DS + ' ' + d + '. ' + b1 + ' ' + b2, cliffhanger: k === N - 1 ? f(L.beats[L.beats.length - 1]) : f(L.beats[8]) });
   }
   return { title: f0(L.titles[1], T, n), episodes: eps };
 }

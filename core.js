@@ -54,6 +54,33 @@ const CTX=v=>{let s='';
   if(v.series)s+=`\n- This is episode ${v.series.n} of the series "${v.series.title}". Plan for this episode: ${v.series.summary}. ${v.series.prev?'Story so far: '+v.series.prev:''} Keep characters and setting consistent with the series.`;
   return s};
 
+
+// ---------- historie-motor: overblik, tidsbudget pr. afsnit, hændelser ----------
+function totalDays(t){const m=String(t||'').match(/(\d+)\s*(dage|dagar|dager|dagen|days?|tagen|tage|tag|días|dias|día|dia|jours|jour|giorni|giorno|dag)\b/i);return m?Math.min(1000,+m[1]):0}
+function partRanges(N,K){const w=i=>1+i*.35;let sum=0;for(let i=0;i<K;i++)sum+=w(i);const out=[];let a=0;
+  for(let i=0;i<K;i++){const from=i?out[i-1][1]+1:1;a+=w(i);let to=i===K-1?N:Math.max(from,Math.round(a/sum*N));if(N-to<K-1-i)to=Math.max(from,N-(K-1-i));out.push([from,Math.min(N,to)])}return out}
+function storyPlan(v){
+  const N=totalDays(v.topic),s=v.series;
+  if(s&&s.days)return{N:s.total||N,k:s.n,K:s.of,from:s.days[0],to:s.days[1]};
+  const k=!v.part||v.part==='1'?0:(+String(v.part).slice(1)||1),K=Math.max(k,+v.serN||5);
+  if(!k||!N)return{N,k,K};const r=partRanges(N,K)[k-1];return{N,k,K,from:r[0],to:r[1]};
+}
+const STORY=v=>{const p=storyPlan(v),s=v.series;
+  let x=`STORY ENGINE (most important: the viewer must always know where we are, what the hero has, and what is at stake):
+- Before writing, silently decide the situation: the exact place and its layout, why the hero is stuck there, the rules of the threat, the resources with exact numbers (food, water, battery, ammo…), the goal and the main danger. Stay consistent with it.
+- Every beat is a concrete EVENT or DECISION with cause and effect: something happens, the hero reacts, there is a consequence. No filler, no vague mood lines, no summaries like "the days pass". Something new happens at least every ${v.len>90?'8':'4'} seconds.
+- Structure: hook (the most dramatic moment or the stakes) → set-up in 1-2 beats (where, why, what you have) → at least ${v.len>90?Math.max(5,Math.round(v.len/40)):3} escalating problems, each worse than the last and each with an attempted fix → a turning point → ${p.k?'a cliffhanger that stops in the middle of danger':'climax and payoff'}.
+- Show numbers as they change in "onscreen" (e.g. "WATER: 12 L" then "WATER: 8 L"), so the viewer feels time and loss.
+- When time jumps, start the beat with the day ("Day 4.") and say what changed since.`;
+  if(p.N&&p.k&&p.from)x+=`\n- TIME BUDGET: the whole story is ${p.N} days told over ${p.K} parts. THIS video is part ${p.k} of ${p.K} and covers ONLY day ${p.from} to day ${p.to}. Never show or mention any day after day ${p.to}. Do NOT finish the ${p.N} days${p.k<p.K?' – the big story stays open':' – this is the finale, resolve it'}. Use the time on few days with much detail. The "day" field of every beat must be between ${p.from} and ${p.to}.`;
+  else if(p.N&&!p.k)x+=`\n- TIME BUDGET: this single video covers all ${p.N} days, so pick 5-8 key days and jump between them; every jump brings a new problem.`;
+  else if(p.k)x+=`\n- This is part ${p.k}${p.K?' of '+p.K:''}: tell only the part of the story that belongs here and leave the rest for later parts.`;
+  if(s&&s.bible)x+=`\n- Series bible (stay consistent): ${s.bible}`;
+  if(s&&s.payoff)x+=`\n- Open by paying off the previous part's cliffhanger: "${s.payoff}"`;
+  if(s&&s.events)x+=`\n- These events MUST happen in this part, in this order: ${s.events}`;
+  if(s&&s.next)x+=`\n- End on this cliffhanger (it leads into the next part): ${s.next}`;
+  return x};
+
 function hookRules(v,hookText){
   const f=FORMULAS[+v.formula];
   const pick=f?`All 5 hooks use the formula "${f[0]}": ${f[2]} Write 5 clearly different variants of it.`:
@@ -91,6 +118,8 @@ Video (the creator films it themselves):
 - Tone: ${v.tone}
 ${v.extra?'- Extra wishes: '+v.extra:''}${CTX(v)}
 
+${STORY(v)}
+
 ${hookRules(v,hookText)}
 
 ${SHAPE(v)}
@@ -112,7 +141,7 @@ Make exactly 5 hooks and exactly 3 thumbnails.`;
 function promptAI(v,hookText){
   const st=STYLES[v.style]||STYLES.classic, stick=v.kind==='stick';
   const scenes=beatsFor(v.len);
-  const part={'1':'A single standalone video. End with the payoff and one comment question, and loop back to the hook word.','s1':'Part 1 of a series: it must work on its own for new viewers, and end on a concrete cliffhanger threat that makes people follow for Part 2. The cliffhanger line still echoes a word from the hook.','s2':'Part 2 of a series: open with its OWN fresh hook (new viewers come here too), recap Part 1 in one sentence max, pay off a mistake or threat from Part 1, and end on a new cliffhanger.'}[v.part];
+  const part={'1':'A single standalone video. End with the payoff and one comment question, and loop back to the hook word.','s1':'Part 1 of a series: it must work on its own for new viewers, and end on a concrete cliffhanger threat that makes people follow for Part 2. The cliffhanger line still echoes a word from the hook.','s2':'Part 2 of a series: open with its OWN fresh hook (new viewers come here too), recap Part 1 in one sentence max, pay off a mistake or threat from Part 1, and end on a new cliffhanger.'}[v.part]||(()=>{const k=+String(v.part).slice(1);return `Part ${k} of a series: open with its OWN fresh hook (new viewers come here too), recap the story so far in one sentence max, pay off the previous cliffhanger, raise the stakes higher than before, and end on a new cliffhanger.`})();
   return `You write viral faceless ${stick?'AI stickman':'AI-animated'} survival/what-if videos for ${v.plat}.
 Voiceover, hooks, titles, on-screen text and caption in ${LANG(v)}. Image and animation prompts ALWAYS in English (AI image tools work best in English). Keep JSON keys in English.
 
@@ -127,6 +156,8 @@ ${v.cast?'- Other characters: '+v.cast:'- Keep the cast minimal (main character,
 - Art style for every image: ${st.p}
 - ${part}
 ${v.extra?'- Extra wishes: '+v.extra:''}${CTX(v)}
+
+${STORY(v)}
 
 ${hookRules(v,hookText)}
 
@@ -248,12 +279,17 @@ Topic: ${v.topic||'(same as the hook)'}
 Write 3 stronger versions. Rules: 5 to 12 words. A number, duration or name in the first 4 words. At least one stake word (lose, die, trapped, mistake, save, risk, cost). Talk to "you" or open with an imperative. No greeting, no "in this video", no hashtag, no emoji. Each uses a different formula from: ${FORMULAS.map(f=>f[0]).join(', ')}.
 Answer with ONLY JSON: {"hooks":[{"formula":"English formula name","text":"...","onscreen":"max 6 words","why":"one short sentence in the output language"}]}`;
 
-const SERIES=v=>`Plan a ${v.serN||10}-episode series of faceless ${v.kind==='film'?'':'stickman '}short videos for ${v.plat}. Language: ${LANG(v)}.
+const SERIES=v=>{const K=v.serN||10,N=totalDays(v.topic),rg=N?partRanges(N,K):null;return `Plan a ${K}-episode series of faceless ${v.kind==='film'?'':'stickman '}short videos for ${v.plat}. Language: ${LANG(v)}.
 Premise: ${v.topic}
 Audience: ${v.aud||'teens and young adults who love survival and what-if stories'}
 Main character: ${v.hero||'invent one'}${v.sig?', always with '+v.sig:''}.
-Each episode must work alone for new viewers (own hook), escalate the stakes, and end on a concrete cliffhanger that the next episode pays off. Use a ticking clock (days) through the series. No gore. Original story.
-Answer with ONLY JSON: {"title":"series title","episodes":[{"n":1,"title":"episode title","hook":"first spoken line, max 12 words","summary":"2 sentences of what happens","cliffhanger":"the last line"}]} with exactly ${v.serN||10} episodes.`;
+Each video is about ${v.len} seconds.
+
+First write a series bible (3-4 sentences): the exact place and layout, why the hero is trapped, the rules of the threat, starting supplies with exact numbers, and any other characters.
+${N?`TIME: the premise spans ${N} days. Split the days over the episodes in order, with no gaps and no overlap: episode 1 starts at day 1 and the last episode ends at day ${N}. Early episodes cover few days in detail, later ones jump faster. Use this split: ${rg.map((r,i)=>'ep '+(i+1)+' = day '+r[0]+'-'+r[1]).join(', ')}.`:'TIME: give every episode a clear time span that continues from the previous one.'}
+ARC across the whole series: episode 1 = set-up and the first real threat. The middle episodes escalate (supplies run low, a newcomer arrives, someone lies, an injury, the threat gets inside). Put one midpoint twist that changes the plan. The last episode is the climax and resolution (escape, rescue or final stand) and pays off something from episode 1.
+EVERY episode: its own hook for new viewers, 4-6 concrete events (short phrases, each a real thing that happens), and a concrete cliffhanger that the next episode opens by paying off. Nothing repeats. No gore. Original story.
+Answer with ONLY JSON: {"title":"series title","bible":"3-4 sentences","episodes":[{"n":1,"days":[1,3],"title":"episode title","hook":"first spoken line, max 12 words","events":["event 1","event 2","event 3","event 4"],"summary":"2 sentences of what happens","cliffhanger":"the last line"}]} with exactly ${K} episodes.`};
 
 const PLAN=(v,start)=>`Make a 30-day content plan for a small creator posting one ${v.plat} short per day. Language: ${LANG(v)}.
 Niche: ${v.topic||'stickman survival and what-if videos'}. Audience: ${v.aud||'teens and young adults'}.
