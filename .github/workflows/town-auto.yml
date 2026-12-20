@@ -11,6 +11,10 @@ on:
         description: 'Lav og upload den næste video nu, uanset tidspunkt'
         type: boolean
         default: false
+      dryrun:
+        description: 'Kun prøve: lav videoen, men upload den ikke'
+        type: boolean
+        default: false
 
 concurrency:
   group: town-auto
@@ -32,8 +36,8 @@ jobs:
       - name: Find næste manus
         id: next
         env:
-          FORCE: ${{ inputs.force }}
-          HAS_LOGIN: ${{ secrets.YT2_REFRESH_TOKEN != '' }}
+          FORCE: ${{ inputs.force || inputs.dryrun }}
+          HAS_LOGIN: ${{ secrets.YT2_REFRESH_TOKEN != '' || inputs.dryrun }}
         run: |
           if [ "$HAS_LOGIN" != "true" ]; then echo "Login til kanal 2 (YT2_REFRESH_TOKEN) mangler endnu - springer over"; exit 0; fi
           node site/auto/next.cjs site/town
@@ -57,7 +61,7 @@ jobs:
 
       - name: Upload til YouTube
         id: up
-        if: steps.next.outputs.file
+        if: steps.next.outputs.file && !inputs.dryrun
         env:
           YT_CLIENT_ID: ${{ secrets.YT2_CLIENT_ID || secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT2_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
