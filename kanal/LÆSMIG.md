@@ -2,7 +2,7 @@
 
 - `queue/` er køen: hvert manus (JSON) bliver til én video. De tages i alfabetisk rækkefølge.
 - `done/` er dem der er lagt op. `state.json` husker hvornår og hvilket video-id.
-- `config.json`: `everyHours` = timer mellem videoer (1 = hver time), `paused: true` = pause.
+- `config.json`: `everyHours` = timer mellem videoer (1 = hver time), `paused: true` = pause, `startAt` = tidligste start (UTC, dansk tid minus 1 time).
 - Selve arbejdet laves af GitHub Actions (`.github/workflows/youtube-auto.yml`) hver time.
 - Login til YouTube ligger som hemmeligheder i GitHub (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN), aldrig i filerne.
 
