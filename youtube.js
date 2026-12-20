@@ -1,6 +1,6 @@
 // Upload direkte til YouTube (YouTube Data API v3, Google Identity Services i browseren).
 // Kræver et OAuth-klient-id fra Google Cloud (se README). Uden id viser knappen en forklaring.
-const YT_CLIENT_ID = ''; // fx '1234567890-abc.apps.googleusercontent.com'
+const YT_CLIENT_ID = '563346779903-he4inkheu0qkpag5dmks3ua345uoio69.apps.googleusercontent.com';
 const YT_TX = {
   da: { btn: 'Upload til YouTube', priv: 'Synlighed', private: 'Privat', unlisted: 'Skjult (kun med link)', public: 'Offentlig', notSet: 'YouTube-upload er ikke slået til endnu. Ejeren af siden skal først oprette et Google-klient-id.', sign: 'Log ind med Google i vinduet, der åbner …', up: 'Uploader til YouTube: {p} %', done: 'Uploadet! Se videoen her:', err: 'Upload fejlede: ', ttl: 'Titel' },
   en: { btn: 'Upload to YouTube', priv: 'Visibility', private: 'Private', unlisted: 'Unlisted', public: 'Public', notSet: 'YouTube upload is not switched on yet. The site owner must first create a Google client ID.', sign: 'Sign in with Google in the window that opens …', up: 'Uploading to YouTube: {p} %', done: 'Uploaded! Watch it here:', err: 'Upload failed: ', ttl: 'Title' },
