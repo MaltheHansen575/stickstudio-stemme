@@ -20,3 +20,6 @@ Ekstra felter i scene-objektet (alle valgfri):
 ## Musik og lyd
 `auto/mix.cjs` lægger baggrundsmusik fra `music/` (Kevin MacLeod, CC BY 4.0, krediteres automatisk i beskrivelsen) under stemmen og whoosh ved klip.
 Musikken vælges ud fra stemningen (mange danger-scener → mystery, ellers funny). Sæt `"music": "Sneaky Snitch"` eller `"musicMood": "mystery"` i manus for at vælge selv. Numrene står i `music/index.json`.
+
+## Lange samlevideoer (4 om dagen)
+`.github/workflows/long-kanal2.yml` kører kl. ca. 08.41, 12.41, 16.41 og 20.41 dansk tid. `auto/long.cjs town` samler 8 historier (helst nogle der allerede er lagt op som Shorts) til én "In This Town Stories Compilation #N" i 16:9 (1280×720, ca. 9-10 min), som laves i 3D og lægges op som almindelig video. Brugte historier huskes i `town/long.json`.

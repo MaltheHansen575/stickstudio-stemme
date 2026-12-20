@@ -345,8 +345,8 @@ function wordAt(t) {
 function caption(t) {
   const c = wordAt(t); if (!c) return;
   const word = c.w.replace(/^["“]|["”]$/g, '').toUpperCase(), pop = c.since < .09 ? 1.25 - c.since / .09 * .25 : 1;
-  let size = 185; ctx.font = `800 ${size}px Cap`; while (ctx.measureText(word).width > W * .86 && size > 60) { size -= 6; ctx.font = `800 ${size}px Cap` }
-  ctx.save(); ctx.translate(W / 2, H * .66); ctx.scale(pop, pop); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  const S0 = Math.min(W, H) / 1080; let size = Math.round(185 * S0); ctx.font = `800 ${size}px Cap`; while (ctx.measureText(word).width > W * .86 && size > 60 * S0) { size -= 6; ctx.font = `800 ${size}px Cap` }
+  ctx.save(); ctx.translate(W / 2, H * (W > H ? .8 : .66)); ctx.scale(pop, pop); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.lineJoin = 'round'; ctx.lineWidth = size * .24; ctx.strokeStyle = '#111'; ctx.strokeText(word, 0, 0);
   ctx.fillStyle = /[!?]/.test(word) ? '#ff5a4a' : '#ffe14d'; ctx.fillText(word, 0, 0); ctx.restore();
 }

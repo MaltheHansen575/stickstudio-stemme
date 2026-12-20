@@ -1,0 +1,76 @@
+# Lægger 4 lange samlevideoer (16:9) op om dagen på kanal 2. Manus samles af auto/long.cjs ud fra de korte manus.
+name: Lange videoer kanal 2
+on:
+  schedule:
+    - cron: '41 7,11,15,19 * * *'
+  workflow_dispatch:
+    inputs:
+      dryrun:
+        description: 'Kun prøve: lav videoen, men upload den ikke'
+        type: boolean
+        default: false
+concurrency:
+  group: long-town
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Hent siden
+        uses: actions/checkout@v4
+        with:
+          path: site
+      - name: Saml manus
+        id: next
+        run: |
+          [ -f site/town/config.json ] && grep -q '"paused": *true' site/town/config.json && { echo "Sat på pause"; exit 0; }
+          node site/auto/long.cjs town long.json && [ -f long.json ] && echo "file=long.json" >> $GITHUB_OUTPUT || true
+      - name: Installer Chromium
+        if: steps.next.outputs.file
+        run: |
+          cd site && npm i --no-save --no-package-lock playwright@1 >/dev/null
+          npx playwright install --with-deps chromium
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+      - name: Lav videoen
+        id: make
+        if: steps.next.outputs.file
+        run: |
+          cd site
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 2
+          node auto/tts.cjs ../long.json ../tmp
+          W=1280 H=720 node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../tmp/raw.mp4
+          node auto/mix.cjs ../tmp/raw.mp4 ../long.json ../video.mp4 town
+      - name: Upload til YouTube
+        id: up
+        if: steps.next.outputs.file && !inputs.dryrun
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT2_CLIENT_ID || secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT2_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
+          MUSIC_CREDIT: ${{ steps.make.outputs.music }}
+        run: |
+          [ -z "$YT_REFRESH_TOKEN" ] && [ -f site/town/login.enc ] && export YT_REFRESH_TOKEN=$(openssl enc -d -aes-256-cbc -pbkdf2 -pass env:YT_CLIENT_SECRET -in site/town/login.enc) && echo "::add-mask::$YT_REFRESH_TOKEN"
+          node site/auto/upload.cjs video.mp4 long.json
+      - name: Husk hvad der er brugt
+        if: steps.up.outputs.id
+        env:
+          NAMES: ${{ steps.next.outputs.name }}
+          VID: ${{ steps.up.outputs.id }}
+        run: |
+          cd site
+          git pull --rebase -q || true
+          node -e "const fs=require('fs');const f='town/long.json';const s=fs.existsSync(f)?JSON.parse(fs.readFileSync(f)):{used:[],uploads:[]};const n=process.env.NAMES.split(',');s.used=s.used.concat(n).slice(-2000);s.uploads=(s.uploads||[]).concat({id:process.env.VID,at:new Date().toISOString(),from:n}).slice(-500);fs.writeFileSync(f,JSON.stringify(s,null,1))"
+          git add town/long.json
+          git -c user.name="long-bot" -c user.email="long-bot@users.noreply.github.com" commit -m "Lang video lagt op: $VID"
+          git push
+      - name: Gem videoen i 7 dage (til kontrol)
+        if: steps.next.outputs.file
+        uses: actions/upload-artifact@v4
+        with:
+          name: long-video
+          path: video.mp4
+          retention-days: 7

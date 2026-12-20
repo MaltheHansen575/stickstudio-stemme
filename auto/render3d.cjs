@@ -4,7 +4,7 @@ const [,, tlf, wav, out, opt] = process.argv; const d = JSON.parse(fs.readFileSy
 (async () => {
   const b = await chromium.launch({ executablePath: process.env.CHROME || undefined, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   const p = await b.newPage(); p.on('pageerror', e => console.log('sidefejl:', e.message)); p.on('console', m => m.type() === 'error' && console.log('konsol:', m.text()));
-  await p.goto((process.env.BASE || 'http://localhost:8765') + '/town3d/town3d.html'); await p.waitForFunction(() => window.SETUP && window.READY); await p.evaluate(() => window.READY);
+  await p.goto((process.env.BASE || 'http://localhost:8765') + '/town3d/town3d.html' + (process.env.W ? `?w=${process.env.W}&h=${process.env.H}` : '')); await p.waitForFunction(() => window.SETUP && window.READY); await p.evaluate(() => window.READY);
   const { frames } = await p.evaluate(d => SETUP(d), d);
   if (opt && opt.startsWith('--stills=')) { for (const s of opt.slice(9).split(',')) { const u = await p.evaluate(f => FRAME(f), Math.round(+s * 30)); fs.writeFileSync(out.replace('.mp4', '') + '_' + s + '.jpg', Buffer.from(u.split(',')[1], 'base64')) } await b.close(); return }
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
