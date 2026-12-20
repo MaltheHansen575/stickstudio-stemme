@@ -22,7 +22,7 @@ permissions:
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 100
     steps:
       - name: Hent siden
         uses: actions/checkout@v4
@@ -44,15 +44,14 @@ jobs:
           cd site && npm i --no-save --no-package-lock playwright@1 >/dev/null
           npx playwright install --with-deps chromium
 
-      - name: Lav videoen
+      - name: Lav videoen (3D)
         if: steps.next.outputs.file
         run: |
           cd site
           python3 -m http.server 8765 >/dev/null 2>&1 &
           sleep 2
-          node auto/render.cjs "../${{ steps.next.outputs.file }}" raw.mp4
-          # lyden laves om til AAC, som YouTube altid kan lide
-          ffmpeg -v error -y -i raw.mp4 -c:v copy -c:a aac -b:a 192k -movflags +faststart ../video.mp4
+          node auto/tts.cjs "../${{ steps.next.outputs.file }}" ../tmp
+          node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../video.mp4
 
       - name: Upload til YouTube
         id: up

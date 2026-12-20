@@ -5,3 +5,11 @@ Fungerer præcis som `kanal/`, men uploader til den anden YouTube-kanal.
 - Workflow: `.github/workflows/town-auto.yml` (hver time, uploader hver `everyHours` time) og `town-stats.yml` (tal hver nat).
 - Login til kanal 2 ligger som GitHub-hemmeligheder: YT2_CLIENT_ID, YT2_CLIENT_SECRET, YT2_REFRESH_TOKEN.
   Mangler YT2_REFRESH_TOKEN, springer workflowet bare over (ingen fejl).
+
+## 3D-stil (blokkede figurer)
+Kanal 2 laves i 3D med `town3d/` (Three.js) i stedet for stickman: `auto/tts.cjs` laver stemme og ord-tider, `auto/render3d.cjs` filmer siden `town3d/town3d.html` billede for billede.
+Ekstra felter i scene-objektet (alle valgfri):
+- `cast`: liste af figurer, fx `["hero:laugh","clown:walk","doctor:sad"]`. Typer: hero (rød kasket), kid, adult, mom, dad, old, clown, doctor, mayor, zombie, dog. Handlinger: stand, walk, run, talk, point, laugh, cheer, panic, sit, sad, think, look, hide, fall, sleep, reach, carry. Uden cast: hero + (person → adult og kid, zombie, dog).
+- `shot`: aerial, wide, medium, close, low, over (første beat er aerial som standard).
+- `weather`: snow eller rain, `snowAmt` 0-1, `snowRamp` 0-1 (sneen tager til fra det sted i beatet), `snowy`: true (sne på jorden), `sky`: day/grey/party, `face`: smile/laugh/sad/shock/neutral for hovedfiguren.
+- Inde-sæt: room, house (seng), school (tavle og borde); alt andet er byen.
