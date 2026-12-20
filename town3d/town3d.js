@@ -2,7 +2,7 @@
 import * as THREE from './vendor/three.module.js';
 import { RoundedBoxGeometry } from './vendor/RoundedBoxGeometry.js';
 
-const W = 1080, H = 1920, FPS = 30;
+const QS = new URLSearchParams(location.search), W = +(QS.get('w') || 1080), H = +(QS.get('h') || 1920), FPS = 30;
 const rnd = s => () => (s = (s * 16807) % 2147483647) / 2147483647;
 const ease = x => x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x);
 const lerp = (a, b, k) => a + (b - a) * k;
@@ -286,6 +286,7 @@ function spawnExtras(i, P, inside, night) {
 function setupBeat(i) {
   cast.forEach(c => { c.ch.root.parent && c.ch.root.parent.remove(c.ch.root); c.emo && c.emo.parent && c.emo.parent.remove(c.emo) }); cast = [];
   const b = beats[i], sc = b.scene, inside = ['room', 'house', 'school', 'hospital', 'lab', 'bunker', 'cellar', 'elevator'].includes(sc.set) && !sc.outside;
+  camera.fov = sc.fov || 52; camera.updateProjectionMatrix();
   setEnv(sc); bedG.visible = sc.set === 'room' || sc.set === 'house'; schoolG.visible = sc.set === 'school';
   const st = inside ? [300, 0] : (sc.stage || STAGES[i % STAGES.length]);
   const P = new THREE.Vector3(st[0], 0, inside ? 0 : st[1]);
@@ -325,6 +326,7 @@ function camFor(b, k, t) {
     case 'over': cp = [gx + lerp(-2.5, -1.5, e), lerp(7, 5.5, e), gz + Math.min(zMax, lerp(7, 6, e))]; look = [gx, 1.1, gz]; break;
     default: { const d = Math.max(5, spread * 1.9 + 3.4); cp = [gx + lerp(2.2, 1.4, e), H * .72 + .35, gz + Math.min(zMax, lerp(d * 1.12, d, e))]; look = [gx, H * .62, gz] }
   }
+  const cs = b.scene.camShift; if (cs) { cp[0] += cs[0]; look[0] += cs[0]; cp[1] += cs[1] || 0; look[1] += cs[1] || 0 }
   const sh = b.scene.mood === 'danger' ? .05 : .015;
   camera.position.set(cp[0] + Math.sin(t * 1.7) * sh, cp[1] + Math.sin(t * 2.3 + 1) * sh, cp[2]);
   camera.lookAt(look[0] + Math.sin(t * 1.1) * sh, look[1], look[2]);
