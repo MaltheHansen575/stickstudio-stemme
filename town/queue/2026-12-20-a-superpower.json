@@ -1,0 +1,254 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "In This Town, Everyone Gets a Superpower at 10",
+ "b": [
+  [
+   "In this town, everyone gets a superpower on their tenth birthday.",
+   "SUPERPOWER AT 10",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "My neighbor Tom woke up and could fly. He still delivers newspapers. From the sky.",
+   "TOM FLIES",
+   "",
+   {
+    "set": "street",
+    "act": "point",
+    "props": [
+     "person",
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The baker can freeze time, so the bread is always fresh.",
+   "FROZEN TIME",
+   "",
+   {
+    "set": "supermarket",
+    "act": "stand",
+    "props": [
+     "person",
+     "shelf",
+     "clock"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "And my teacher can hear every thought in the classroom. Nobody cheats. Ever.",
+   "MIND READER",
+   "",
+   {
+    "set": "school",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Then it was my birthday. I woke up, jumped out of bed, and… nothing.",
+   "NOTHING",
+   "",
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "bed",
+     "clock"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "I couldn't fly. I couldn't freeze anything. I couldn't even read my dog's mind.",
+   "NO POWER",
+   "",
+   {
+    "set": "house",
+    "act": "sit",
+    "props": [
+     "dog"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "At school they called me the Blank. The only kid in town without a power.",
+   "\"THE BLANK\"",
+   "",
+   {
+    "set": "school",
+    "act": "hide",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "But one day, the dam above the town cracked. Water everywhere.",
+   "THE DAM CRACKED",
+   "",
+   {
+    "set": "city",
+    "act": "run",
+    "props": [
+     "rain",
+     "alarm"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Tom tried to fly people out, but there were too many. The baker froze time, but only for five seconds.",
+   "TOO MANY PEOPLE",
+   "",
+   {
+    "set": "street",
+    "act": "panic",
+    "props": [
+     "person",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "I ran toward them, and grabbed Tom's hand to help him up.",
+   "GRAB HIS HAND",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "props": [
+     "person",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "And suddenly… I was flying too.",
+   "I WAS FLYING",
+   "",
+   {
+    "set": "roof",
+    "act": "cheer",
+    "props": [
+     "rain"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "I touched the baker. Time stopped. For both of us. For as long as I wanted.",
+   "TIME STOPPED",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "person",
+     "clock"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "My power was never missing. My power is copying everyone else's.",
+   "COPY POWER",
+   "",
+   {
+    "set": "city",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "I saved the whole town that night. And the whole town watched.",
+   "WHOLE TOWN WATCHED",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "props": [
+     "person",
+     "fire"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "But then the new kid shook my hand… and my power disappeared.",
+   "POWER GONE?!",
+   "",
+   {
+    "set": "school",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Comment who you think the new kid is. Part two is coming.",
+   "PART 2?",
+   "",
+   {
+    "set": "school",
+    "act": "think",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everyone Gets a Superpower on Their 10th Birthday… Except Me",
+  "description": "In this town, you wake up with a superpower on your 10th birthday. I woke up with nothing. Or did I?\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "superpower",
+   "stickman",
+   "shorts"
+  ]
+ }
+}

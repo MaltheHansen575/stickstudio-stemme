@@ -1,0 +1,235 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "In This Town, Laughing Makes It Snow",
+ "b": [
+  [
+   "In this town, it only snows when someone laughs.",
+   "LAUGH = SNOW",
+   "",
+   {
+    "set": "snow",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "A small giggle gives you a few flakes. A real belly laugh gives you a snow day.",
+   "BELLY LAUGH = SNOW DAY",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "props": [
+     "person",
+     "rain"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Comedians here are paid more than doctors. Clowns plow the roads.",
+   "CLOWNS PLOW ROADS",
+   "",
+   {
+    "set": "city",
+    "act": "walk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "But me? I have never laughed. Not once. Not ever.",
+   "NEVER LAUGHED",
+   "",
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "This year, the whole town got sad. Nobody laughed for a month.",
+   "NOBODY LAUGHED",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Two days before Christmas, there was still no snow. Just grey, wet streets.",
+   "NO SNOW",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "rain"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The mayor announced a contest. Whoever makes the town laugh saves Christmas.",
+   "SAVE CHRISTMAS",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "props": [
+     "person",
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Everyone tried jokes. Pranks. Tickling. Nothing worked.",
+   "NOTHING WORKED",
+   "",
+   {
+    "set": "school",
+    "act": "panic",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "So I did the only thing I'd never tried. I tried to laugh myself.",
+   "MY TURN",
+   "",
+   {
+    "set": "street",
+    "act": "think",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "I stood in the town square. Everybody watched. And I made the weirdest noise you've ever heard.",
+   "THE WEIRDEST NOISE",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "It wasn't a laugh. It sounded like a goose falling down the stairs.",
+   "A GOOSE?!",
+   "",
+   {
+    "set": "city",
+    "act": "fall",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "And the whole town burst out laughing. At me.",
+   "WHOLE TOWN LAUGHED",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The snow came so hard we couldn't open our doors for three days.",
+   "3 DAYS OF SNOW",
+   "",
+   {
+    "set": "snow",
+    "act": "cheer",
+    "props": [
+     "door",
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Best Christmas ever. But now everyone wants me to do the goose noise. Every. Single. Day.",
+   "DO THE GOOSE!",
+   "",
+   {
+    "set": "snow",
+    "act": "hide",
+    "props": [
+     "person",
+     "tree"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "And last night, I laughed for real for the first time. And it didn't snow. It rained frogs.",
+   "IT RAINED FROGS?!",
+   "",
+   {
+    "set": "snow",
+    "act": "panic",
+    "props": [
+     "rain"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, It Only Snows When Someone Laughs ❄️",
+  "description": "In this town, every laugh makes snow fall. It's Christmas, and there's no snow. Because of me.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "christmas",
+   "snow",
+   "animation",
+   "story",
+   "shorts"
+  ]
+ }
+}

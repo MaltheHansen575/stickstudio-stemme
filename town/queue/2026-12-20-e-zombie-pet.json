@@ -1,0 +1,242 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "In This Town, You Get a Pet on Your Birthday",
+ "b": [
+  [
+   "In this town, a pet shows up at your door on your birthday. You don't pick it. It picks you.",
+   "THE PET PICKS YOU",
+   "",
+   {
+    "set": "house",
+    "act": "knock",
+    "props": [
+     "door",
+     "dog"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "My sister got a golden puppy. My best friend got a cat that can open fridges.",
+   "A PUPPY",
+   "",
+   {
+    "set": "house",
+    "act": "cheer",
+    "props": [
+     "dog",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "On my birthday I opened the door… and there was a zombie.",
+   "A ZOMBIE",
+   "",
+   {
+    "set": "house",
+    "act": "panic",
+    "props": [
+     "door",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Green skin. One shoe. And it was holding a birthday card.",
+   "IT HAD A CARD",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Everyone in town said: get rid of it. So I named him Kevin.",
+   "HIS NAME IS KEVIN",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "zombie",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Kevin is the worst pet ever. He eats the couch. He sleeps in the bathtub.",
+   "WORST PET EVER",
+   "",
+   {
+    "set": "room",
+    "act": "eat",
+    "props": [
+     "zombie",
+     "bed"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "He can't fetch, because he keeps throwing his own arm.",
+   "HE THROWS HIS ARM",
+   "",
+   {
+    "set": "street",
+    "act": "point",
+    "props": [
+     "zombie",
+     "dog"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "But one night, the power went out across the whole town.",
+   "BLACKOUT",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "props": [
+     "lamp",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Every dog howled. Every cat hid. And then we heard footsteps. Lots of them.",
+   "FOOTSTEPS",
+   "",
+   {
+    "set": "street",
+    "act": "hide",
+    "props": [
+     "dog",
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Real zombies. Hundreds of them, walking straight into town.",
+   "HUNDREDS OF ZOMBIES",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "props": [
+     "zombie",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Kevin walked out in front of them. Alone. And he made a sound.",
+   "KEVIN WALKED OUT",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "They stopped. They turned around. And they left.",
+   "THEY LEFT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The whole town came outside and stared at Kevin. Then they started clapping.",
+   "THE TOWN CLAPPED",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "props": [
+     "person",
+     "zombie"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Now Kevin is the town hero. He got a medal. He ate the medal.",
+   "HE ATE THE MEDAL",
+   "",
+   {
+    "set": "city",
+    "act": "eat",
+    "props": [
+     "zombie",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "But this morning there was a second card on my door. It said: \"Kevin's family is coming to get him.\"",
+   "HIS FAMILY?!",
+   "",
+   {
+    "set": "house",
+    "act": "panic",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, You Get a Pet on Your Birthday… I Got a Zombie 🧟",
+  "description": "In this town, a pet shows up at your door on your birthday. Everyone got dogs. I got a zombie. Best birthday ever?\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "zombie",
+   "pet",
+   "animation",
+   "funny",
+   "shorts"
+  ]
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "In This Town, Every Sorry Is a Coin",
+ "b": [
+  [
+   "In this town, every time you say sorry, a gold coin falls from the sky.",
+   "SORRY = GOLD",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "So people here apologize for everything. To doors. To trees. To the rain.",
+   "SORRY, DOOR",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "props": [
+     "door",
+     "tree",
+     "rain"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "My mom says sorry to the toaster every morning. We paid off the house in a year.",
+   "SORRY, TOASTER",
+   "",
+   {
+    "set": "house",
+    "act": "stand",
+    "props": [
+     "person",
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Except one man. Mister Grimm. He has never said sorry in his life.",
+   "MISTER GRIMM",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "And somehow, he's the richest man in town.",
+   "RICHEST MAN?",
+   "",
+   {
+    "set": "city",
+    "act": "look",
+    "props": [
+     "person",
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "That made no sense. So one night, my friend and I followed him.",
+   "WE FOLLOWED HIM",
+   "",
+   {
+    "set": "street",
+    "act": "hide",
+    "props": [
+     "person",
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "He walked into the forest. Into an old cellar. And locked the door.",
+   "THE CELLAR",
+   "",
+   {
+    "set": "forest",
+    "act": "walk",
+    "props": [
+     "door",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Through the window we saw hundreds of people sitting in a circle.",
+   "HUNDREDS OF PEOPLE",
+   "",
+   {
+    "set": "cellar",
+    "act": "look",
+    "props": [
+     "window",
+     "person",
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "And all of them were saying sorry. To him. Over and over.",
+   "SORRY. SORRY. SORRY.",
+   "",
+   {
+    "set": "cellar",
+    "act": "sit",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "He was paying them to apologize, and keeping every coin for himself.",
+   "HE KEPT THE COINS",
+   "",
+   {
+    "set": "cellar",
+    "act": "count",
+    "props": [
+     "box",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "I knew how to beat him. The next day I gathered the whole town in the square.",
+   "THE WHOLE TOWN",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Everyone looked at Mister Grimm and said, at the same time: We're NOT sorry.",
+   "WE'RE NOT SORRY",
+   "",
+   {
+    "set": "city",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Every coin he owned flew back into the sky. All of it. Gone.",
+   "ALL GONE",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "props": [
+     "person",
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "And for the first time in his life, Mister Grimm looked at me and said… sorry.",
+   "\"SORRY.\"",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "One coin fell. Right into my hand. And it had my name on it.",
+   "MY NAME?!",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Saying \"Sorry\" Makes You Rich 💰",
+  "description": "In this town, every time you say sorry, a coin falls from the sky. So why is the richest man the meanest?\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "money",
+   "animation",
+   "story",
+   "twist",
+   "shorts"
+  ]
+ }
+}

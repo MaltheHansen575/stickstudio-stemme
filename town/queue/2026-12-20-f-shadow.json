@@ -1,0 +1,235 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "In This Town, Shadows Do the Opposite",
+ "b": [
+  [
+   "In this town, your shadow always does the opposite of what you do.",
+   "OPPOSITE SHADOWS",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You walk left, it walks right. You sit, it stands. You cry, it laughs.",
+   "YOU SIT, IT STANDS",
+   "",
+   {
+    "set": "street",
+    "act": "sit",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Nobody can sneak up on anyone here, because their shadow waves at you first.",
+   "SHADOWS WAVE",
+   "",
+   {
+    "set": "street",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Except mine. My shadow copies me. Exactly. Like shadows everywhere else in the world.",
+   "MINE COPIES ME",
+   "",
+   {
+    "set": "room",
+    "act": "stand",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The doctor said I was normal. In this town, normal is the weirdest thing you can be.",
+   "TOO NORMAL",
+   "",
+   {
+    "set": "hospital",
+    "act": "sit",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Kids at school would walk next to me just to stare at my shadow.",
+   "THEY STARE",
+   "",
+   {
+    "set": "school",
+    "act": "walk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Then, last night, I was brushing my teeth. And my shadow stopped.",
+   "IT STOPPED",
+   "",
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "lamp",
+     "window"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "I kept brushing. It just stood there. Looking at me.",
+   "IT WAS WATCHING",
+   "",
+   {
+    "set": "room",
+    "act": "stand",
+    "props": [
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Then it walked out of the room. Without me.",
+   "IT LEFT",
+   "",
+   {
+    "set": "house",
+    "act": "panic",
+    "props": [
+     "door",
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "I ran after it, through the dark streets, all the way to the lake.",
+   "TO THE LAKE",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "props": [
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "At the lake were all the shadows in town. Thousands of them. Without their people.",
+   "THOUSANDS OF SHADOWS",
+   "",
+   {
+    "set": "beach",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "They weren't doing the opposite of anything. They were waiting. For mine.",
+   "WAITING FOR MINE",
+   "",
+   {
+    "set": "beach",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "My shadow stood in front of them and raised its arm. And they all bowed.",
+   "THEY BOWED",
+   "",
+   {
+    "set": "beach",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "My shadow never copied me. It was hiding. Because it's their king.",
+   "THE SHADOW KING",
+   "",
+   {
+    "set": "beach",
+    "act": "stand",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "And this morning, I woke up without one. Comment if you want part two.",
+   "NO SHADOW",
+   "",
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "bed",
+     "window"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Your Shadow Does the Opposite of You… Mine Didn't",
+  "description": "In this town, every shadow does the opposite of its owner. Mine always copied me. Until last night.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "shadow",
+   "animation",
+   "mystery",
+   "story",
+   "shorts"
+  ]
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "In This Town, Everyone Plays Games Except Me",
+ "b": [
+  [
+   "In this town, everyone plays video games. All day. Every day.",
+   "GAMES ALL DAY",
+   "",
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The mailman plays while he walks. The doctor plays during surgery. Nobody looks up.",
+   "NOBODY LOOKS UP",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "person",
+     "phone"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The parks are empty. The swings haven't moved in years.",
+   "EMPTY PARKS",
+   "",
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "tree"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Except me. I'm the only one who goes outside.",
+   "EXCEPT ME",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "backpack"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Every day I practice soccer alone, against the wall of the school.",
+   "ALONE",
+   "",
+   {
+    "set": "school",
+    "act": "run",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Then one morning, the internet went down. For the whole town.",
+   "NO INTERNET",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "props": [
+     "person",
+     "phone"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "People walked outside like zombies. Squinting at the sun. Some had never seen a tree.",
+   "WHAT IS THAT?",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "person",
+     "tree"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "They had no idea what to do. So they all looked at me.",
+   "THEY LOOKED AT ME",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "I threw the ball to one kid. He tried to press A.",
+   "HE PRESSED A",
+   "",
+   {
+    "set": "street",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "So I taught them. Running. Passing. Shooting. The whole town on one field.",
+   "THE WHOLE TOWN",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "By sunset, we played the biggest match this town has ever seen. Four hundred players.",
+   "400 PLAYERS",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Nobody wanted to go back inside. Not even when the internet came back.",
+   "NOBODY WENT INSIDE",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Now everyone plays outside. And I'm the only one in town who plays video games.",
+   "THE TWIST",
+   "",
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "lamp",
+     "window"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Comment the rule of YOUR town, and I'll make it next.",
+   "YOUR TOWN'S RULE?",
+   "",
+   {
+    "set": "room",
+    "act": "point",
+    "props": [
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everyone Plays Video Games All Day… Except Me 🎮",
+  "description": "In this town, everyone plays video games all day. I'm the only one who goes outside. Then the game came outside too.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "gaming",
+   "animation",
+   "story",
+   "funny",
+   "shorts"
+  ]
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "In This Town, Every Lie Makes You Sink",
+ "b": [
+  [
+   "In this town, every time you lie, you sink one inch into the ground.",
+   "1 LIE = 1 INCH",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "That's why nobody here says \"I love your haircut.\"",
+   "NO FAKE COMPLIMENTS",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Politicians here campaign from inside holes. You can only see their hats.",
+   "ONLY THEIR HATS",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "props": [
+     "person",
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "I'm the most honest kid in town. My feet have never even touched dirt.",
+   "MOST HONEST KID",
+   "",
+   {
+    "set": "school",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "But my best friend Leo woke up one day up to his ankles.",
+   "UP TO HIS ANKLES",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The next day, his knees. And he swore he hadn't lied once.",
+   "\"I DIDN'T LIE!\"",
+   "",
+   {
+    "set": "school",
+    "act": "panic",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Everyone called him a liar. But every time he said \"I didn't lie,\" he didn't sink.",
+   "HE DIDN'T SINK",
+   "",
+   {
+    "set": "school",
+    "act": "think",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "So he was telling the truth. Then who was lying?",
+   "WHO IS LYING?",
+   "",
+   {
+    "set": "street",
+    "act": "think",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "I made a list of everything he'd been told this week. And one thing didn't fit.",
+   "THE LIST",
+   "",
+   {
+    "set": "room",
+    "act": "count",
+    "props": [
+     "map",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "His dad told him: \"Don't worry. Everything's going to be fine.\"",
+   "\"EVERYTHING'S FINE\"",
+   "",
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "In this town, if you believe someone's lie, you sink too.",
+   "BELIEVING SINKS YOU",
+   "",
+   {
+    "set": "house",
+    "act": "fall",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "I ran to his house. His dad was in the kitchen. Only his head was above the floor.",
+   "ONLY HIS HEAD",
+   "",
+   {
+    "set": "house",
+    "act": "panic",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "I yelled at Leo: \"Stop believing him! It's NOT fine!\"",
+   "IT'S NOT FINE!",
+   "",
+   {
+    "set": "house",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Leo popped out of the ground like a cork. But his dad kept sinking.",
+   "LIKE A CORK",
+   "",
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "And his last words before he disappeared were: \"I'll tell you the truth… tomorrow.\"",
+   "TOMORROW?!",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Every Lie Makes You Sink Into the Ground",
+  "description": "In this town, every lie makes you sink an inch into the ground. My best friend is up to his knees. And he swears he's never lied.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "lie",
+   "animation",
+   "story",
+   "twist",
+   "shorts"
+  ]
+ }
+}

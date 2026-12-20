@@ -1,0 +1,31 @@
+# Henter tal for In This Town-kanalen (kanal 2) hver nat og gemmer dem i town/stats.json.
+name: In This Town tal
+
+on:
+  schedule:
+    - cron: '41 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hent tal
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT2_CLIENT_ID || secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT2_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ]; then echo "Login til kanal 2 mangler endnu"; exit 0; fi
+          node auto/stats.cjs town
+      - name: Gem
+        run: |
+          git pull --rebase -q || true
+          git add town/stats.json || exit 0
+          git -c user.name="town-bot" -c user.email="town-bot@users.noreply.github.com" commit -m "Tal fra In This Town $(date -u +%F)" || exit 0
+          git push

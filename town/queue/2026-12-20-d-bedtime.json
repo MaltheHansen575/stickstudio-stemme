@@ -1,0 +1,225 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "In This Town, Everyone Sleeps at 8",
+ "b": [
+  [
+   "In this town, everyone falls asleep at exactly eight PM. No matter what.",
+   "ASLEEP AT 8 PM",
+   "",
+   {
+    "set": "house",
+    "act": "sleep",
+    "props": [
+     "bed",
+     "clock"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "The bus driver parks at seven fifty-nine. The cook turns off the stove at seven fifty-eight.",
+   "7:59",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "person",
+     "clock"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "If you're outside at eight, you fall asleep right on the sidewalk. It happens every week.",
+   "SIDEWALK SLEEPERS",
+   "",
+   {
+    "set": "street",
+    "act": "sleep",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Everyone except me. Every night at eight, I'm wide awake.",
+   "EXCEPT ME",
+   "",
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "bed",
+     "window",
+     "clock"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "I never told anyone. I just watched the empty town from my window.",
+   "THE EMPTY TOWN",
+   "",
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "But one night, I heard music. Outside. At midnight.",
+   "MUSIC AT MIDNIGHT",
+   "",
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "window",
+     "radio"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Everyone was supposed to be asleep. So who was playing it?",
+   "WHO?",
+   "",
+   {
+    "set": "street",
+    "act": "hide",
+    "props": [
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "I followed the sound to the school gym. The lights were on.",
+   "THE GYM",
+   "",
+   {
+    "set": "school",
+    "act": "walk",
+    "props": [
+     "door",
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Inside were all the grown-ups. My parents. My teacher. The mayor. Dancing.",
+   "THE GROWN-UPS?!",
+   "",
+   {
+    "set": "school",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The eight o'clock rule was never real. They made it up. For the kids.",
+   "THE RULE WAS FAKE",
+   "",
+   {
+    "set": "school",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Then my dad saw me. The music stopped. Everyone turned around.",
+   "DAD SAW ME",
+   "",
+   {
+    "set": "school",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "And my dad said, very slowly: \"You weren't supposed to be awake. Nobody is ever awake.\"",
+   "NOBODY IS AWAKE",
+   "",
+   {
+    "set": "school",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "So the rule was real. For everyone else. But not for me. Why?",
+   "WHY ME?",
+   "",
+   {
+    "set": "school",
+    "act": "think",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Now the grown-ups want to know what I am. Part two tomorrow.",
+   "WHAT AM I?",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everyone Must Be Asleep by 8 PM… Except Me",
+  "description": "In this town, everyone falls asleep at exactly 8 PM. Everyone except me. So I finally found out what the grown-ups do at night.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "night",
+   "animation",
+   "story",
+   "mystery",
+   "shorts"
+  ]
+ }
+}
