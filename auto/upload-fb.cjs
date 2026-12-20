@@ -1,13 +1,14 @@
 // Lægger en video op på en Facebook-side (Graph API, offentlig).
 // Brug: node auto/upload-fb.cjs video.mp4 manus.json
-// Kræver hemmeligheden FB_PAGE_TOKEN (sættes i GitHub, aldrig i koden). Side-id står i kanal-fb/config.json (pageId).
+// Kræver hemmeligheden FB_PAGE_TOKEN (sættes i GitHub, aldrig i koden): en side-nøgle eller en lang bruger-nøgle (udløber efter ca. 60 dage). Side-id står i kanal-fb/config.json (pageId).
 // Prøver først stykvis upload (start/transfer/finish), som klarer store filer; ellers én samlet upload.
 const fs = require('fs');
 const [,, video, file] = process.argv;
 const d = JSON.parse(fs.readFileSync(file, 'utf8')), f = d.fb || d.yt || {};
 const env = k => { const v = process.env[k]; if (!v) { console.error('Mangler hemmeligheden ' + k); process.exit(1) } return v };
 let cfgPage = ''; try { cfgPage = JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'kanal-fb', 'config.json'), 'utf8')).pageId || '' } catch {}
-const PAGE = process.env.FB_PAGE_ID || cfgPage || env('FB_PAGE_ID'), TOKEN = env('FB_PAGE_TOKEN'), V = 'v25.0';
+const PAGE = process.env.FB_PAGE_ID || cfgPage || env('FB_PAGE_ID'), V = 'v25.0';
+let TOKEN = env('FB_PAGE_TOKEN');
 const title = String(f.title || d.ti || 'Stickmind').slice(0, 250);
 const description = String(f.description || '') + (f.tags && f.tags.length ? '\n\n' + f.tags.map(t => '#' + String(t).replace(/[^\p{L}\p{N}]+/gu, '')).join(' ') : '');
 const buf = fs.readFileSync(video), size = buf.length;
@@ -41,7 +42,19 @@ async function single(host) {
   return (await post(host, x)).id;
 }
 
+// Virker både med en side-nøgle og en (lang) bruger-nøgle: med en bruger-nøgle hentes sidens egen nøgle først.
+async function pageToken() {
+  try {
+    const u = new URL(`https://graph.facebook.com/${V}/${PAGE}`); u.searchParams.set('fields', 'access_token');
+    const r = await fetch(u, { headers: { Authorization: 'Bearer ' + TOKEN } }), j = await r.json().catch(() => ({}));
+    if (j.access_token) { console.log('Bruger-nøgle fundet: henter sidens nøgle'); return j.access_token }
+    if (j.error) console.log('Kunne ikke hente sidens nøgle (bruger måske allerede en side-nøgle): ' + (j.error.message || ''));
+  } catch (e) { console.log('Tjek af nøgle fejlede: ' + e.message) }
+  return TOKEN;
+}
+
 (async () => {
+  TOKEN = await pageToken();
   console.log('Video: ' + (size / 1048576).toFixed(0) + ' MB, titel: ' + title);
   let id = null, last;
   for (const [how, host] of [['stykvis', 'graph-video.facebook.com'], ['stykvis', 'graph.facebook.com'], ['samlet', 'graph-video.facebook.com'], ['samlet', 'graph.facebook.com']]) {
