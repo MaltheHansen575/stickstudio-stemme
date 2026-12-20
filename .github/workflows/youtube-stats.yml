@@ -1,0 +1,30 @@
+# Henter tal for kanalens videoer hver nat (kl. ca. 02.30 dansk tid) og gemmer dem i kanal/stats.json,
+# så næste runde manus kan bygge på det, der virker.
+name: YouTube tal
+
+on:
+  schedule:
+    - cron: '31 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hent tal
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: node auto/stats.cjs kanal
+      - name: Gem
+        run: |
+          git pull --rebase -q || true
+          git add kanal/stats.json
+          git -c user.name="youtube-bot" -c user.email="youtube-bot@users.noreply.github.com" commit -m "Tal fra YouTube $(date -u +%F)" || exit 0
+          git push
