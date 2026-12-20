@@ -1,0 +1,218 @@
+[
+ {
+  "title": "Sneaky Snitch",
+  "file": "Sneaky_Snitch.mp3",
+  "mood": [
+   "funny",
+   "sneaky"
+  ],
+  "use": [
+   "town"
+  ],
+  "gain": 0.2
+ },
+ {
+  "title": "Investigations",
+  "file": "Investigations.mp3",
+  "mood": [
+   "funny",
+   "mystery"
+  ],
+  "use": [
+   "town"
+  ],
+  "gain": 0.2
+ },
+ {
+  "title": "Monkeys Spinning Monkeys",
+  "file": "Monkeys_Spinning_Monkeys.mp3",
+  "mood": [
+   "funny"
+  ],
+  "use": [
+   "town"
+  ],
+  "gain": 0.18
+ },
+ {
+  "title": "Fluffing a Duck",
+  "file": "Fluffing_a_Duck.mp3",
+  "mood": [
+   "funny"
+  ],
+  "use": [
+   "town"
+  ],
+  "gain": 0.18
+ },
+ {
+  "title": "Pixel Peeker Polka - faster",
+  "file": "Pixel_Peeker_Polka_-_faster.mp3",
+  "mood": [
+   "funny"
+  ],
+  "use": [
+   "town"
+  ],
+  "gain": 0.17
+ },
+ {
+  "title": "Run Amok",
+  "file": "Run_Amok.mp3",
+  "mood": [
+   "funny",
+   "action"
+  ],
+  "use": [
+   "town"
+  ],
+  "gain": 0.18
+ },
+ {
+  "title": "Carefree",
+  "file": "Carefree.mp3",
+  "mood": [
+   "funny",
+   "calm"
+  ],
+  "use": [
+   "town"
+  ],
+  "gain": 0.18
+ },
+ {
+  "title": "Sneaky Adventure",
+  "file": "Sneaky_Adventure.mp3",
+  "mood": [
+   "sneaky",
+   "adventure",
+   "mystery"
+  ],
+  "use": [
+   "town",
+   "stick"
+  ],
+  "gain": 0.2
+ },
+ {
+  "title": "The Other Side of the Door",
+  "file": "The_Other_Side_of_the_Door.mp3",
+  "mood": [
+   "mystery",
+   "tense"
+  ],
+  "use": [
+   "town",
+   "stick"
+  ],
+  "gain": 0.22
+ },
+ {
+  "title": "Darkest Child",
+  "file": "Darkest_Child.mp3",
+  "mood": [
+   "mystery",
+   "tense"
+  ],
+  "use": [
+   "town",
+   "stick"
+  ],
+  "gain": 0.24
+ },
+ {
+  "title": "Ghost Story",
+  "file": "Ghost_Story.mp3",
+  "mood": [
+   "mystery",
+   "tense"
+  ],
+  "use": [
+   "town",
+   "stick"
+  ],
+  "gain": 0.24
+ },
+ {
+  "title": "Dark Fog",
+  "file": "Dark_Fog.mp3",
+  "mood": [
+   "tense"
+  ],
+  "use": [
+   "stick"
+  ],
+  "gain": 0.26
+ },
+ {
+  "title": "Long Note Four",
+  "file": "Long_Note_Four.mp3",
+  "mood": [
+   "tense",
+   "adventure"
+  ],
+  "use": [
+   "stick"
+  ],
+  "gain": 0.24
+ },
+ {
+  "title": "Hitman",
+  "file": "Hitman.mp3",
+  "mood": [
+   "action",
+   "tense"
+  ],
+  "use": [
+   "stick"
+  ],
+  "gain": 0.2
+ },
+ {
+  "title": "Volatile Reaction",
+  "file": "Volatile_Reaction.mp3",
+  "mood": [
+   "action"
+  ],
+  "use": [
+   "stick"
+  ],
+  "gain": 0.18
+ },
+ {
+  "title": "Impact Moderato",
+  "file": "Impact_Moderato.mp3",
+  "mood": [
+   "action",
+   "adventure"
+  ],
+  "use": [
+   "stick"
+  ],
+  "gain": 0.18
+ },
+ {
+  "title": "Crypto",
+  "file": "Crypto.mp3",
+  "mood": [
+   "tense",
+   "adventure"
+  ],
+  "use": [
+   "stick"
+  ],
+  "gain": 0.22
+ },
+ {
+  "title": "Local Forecast - Elevator",
+  "file": "Local_Forecast_-_Elevator.mp3",
+  "mood": [
+   "funny",
+   "calm"
+  ],
+  "use": [
+   "town"
+  ],
+  "gain": 0.17
+ }
+]

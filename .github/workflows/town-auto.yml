@@ -45,13 +45,15 @@ jobs:
           npx playwright install --with-deps chromium
 
       - name: Lav videoen (3D)
+        id: make
         if: steps.next.outputs.file
         run: |
           cd site
           python3 -m http.server 8765 >/dev/null 2>&1 &
           sleep 2
           node auto/tts.cjs "../${{ steps.next.outputs.file }}" ../tmp
-          node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../video.mp4
+          node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../tmp/raw.mp4
+          node auto/mix.cjs ../tmp/raw.mp4 "../${{ steps.next.outputs.file }}" ../video.mp4 town
 
       - name: Upload til YouTube
         id: up
@@ -60,6 +62,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT2_CLIENT_ID || secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT2_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
+          MUSIC_CREDIT: ${{ steps.make.outputs.music }}
         run: node site/auto/upload.cjs video.mp4 "${{ steps.next.outputs.file }}"
 
       - name: Flyt manus til done

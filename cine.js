@@ -223,12 +223,23 @@ function cineOverlay(c,beats,tl,time,o,f,head){
     for(let k=0;k<W.length;k++){if(cur.length&&(cur.length>=6||(cur.length>=3&&/[.!?,;:…]$/.test(W[k-1].w))||(/[.!?…]$/.test(W[k-1].w))))(ch.push(cur),cur=[]);cur.push(k)}
     if(cur.length)ch.push(cur);
     let wi=W.findIndex(x=>lt+.05<x.s);wi=wi<0?W.length-1:Math.max(0,wi-1);
+    if(!CINE_LAND){ // store ord-for-ord-undertekster (2-3 ord), det aktive ord i guld
+      const gs=[];let cu=[];for(let k=0;k<W.length;k++){cu.push(k);if(cu.length>=3||/[.!?,;:…]$/.test(W[k].w)||(cu.length>=2&&W[k].w.length>7)){gs.push(cu);cu=[]}}if(cu.length)gs.push(cu);
+      const g=gs.find(x=>x.includes(wi))||gs[0],since=lt-W[g[0]].s,pop=since<.1?1.18-since/.1*.18:1;
+      c.save();c.translate(VW()/2,1010);c.scale(pop,pop);c.textAlign='center';c.textBaseline='middle';let fs=86;c.font='900 '+fs+'px '+CFONT;cineSpaced(c,1);
+      const full=g.map(k=>W[k].w.toUpperCase()).join(' ');while(c.measureText(full).width>540&&fs>44){fs-=4;c.font='900 '+fs+'px '+CFONT}
+      let x=-c.measureText(full).width/2;c.textAlign='left';c.lineJoin='round';
+      g.forEach((k,j)=>{const w=W[k].w.toUpperCase()+(j<g.length-1?' ':''),ww=c.measureText(w).width,on=k===wi;
+        c.lineWidth=fs*.22;c.strokeStyle='rgba(8,8,10,.95)';c.strokeText(w,x,0);c.fillStyle=on?CINE_GOLD:'#ffffff';c.fillText(w,x,0);x+=ww});
+      c.restore();
+    } else {
     const g=ch.find(x=>x.includes(wi))||ch[0],a=Math.min(1,Math.max(0,(lt-W[g[0]].s+.1)/.12));
     const txt=g.map(k=>W[k].w).join(' ').toUpperCase();
     c.save();c.globalAlpha=a;c.font='700 33px '+CFONT;cineSpaced(c,2.5);
     const ls=wrap(c,txt,CINE_LAND?900:560),w=Math.max(...ls.map(l=>c.measureText(l).width))+44,h=ls.length*40+22,y=CINE_LAND?VH()-62:1145;
     c.fillStyle='rgba(12,14,18,.62)';rr(c,VW()/2-w/2,y-h/2,w,h,14);c.fill();
     c.fillStyle='#f3efe6';ls.forEach((l,k)=>c.fillText(l,VW()/2,y-h/2+38+k*40));c.restore();
+    }
   }
   // dagtæller øverst til venstre og kalender øverst til højre
   const curDay=cineDayOf(beats,f.i);

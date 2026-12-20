@@ -52,6 +52,9 @@ function faceTex(kind, skin) {
   } else if (kind === 'sad') {
     eye(90, 118, 11, 18); eye(166, 118, 11, 18); g.lineWidth = 9; g.beginPath(); g.moveTo(66, 92); g.lineTo(108, 80); g.moveTo(190, 92); g.lineTo(148, 80); g.stroke();
     g.lineWidth = 11; g.beginPath(); g.arc(128, 215, 38, Math.PI * 1.2, Math.PI * 1.8); g.stroke();
+  } else if (kind === 'blink') {
+    g.lineWidth = 9; g.beginPath(); g.moveTo(74, 112); g.lineTo(106, 112); g.moveTo(150, 112); g.lineTo(182, 112); g.stroke();
+    g.lineWidth = 11; g.beginPath(); g.arc(128, 150, 48, Math.PI * .2, Math.PI * .8); g.stroke();
   } else if (kind === 'neutral') {
     eye(90, 112); eye(166, 112); g.lineWidth = 10; g.beginPath(); g.moveTo(100, 185); g.lineTo(156, 185); g.stroke();
   } else { // smile
@@ -151,7 +154,7 @@ function pose(ch, act, t, ph = 0) {
 
 // ---------- town ----------
 const world = new THREE.Group(); scene.add(world);
-const snowCover = [];
+const snowCover = [], clouds = [];
 let groundMat, roadMat;
 function buildTown() {
   const R = rnd(7);
@@ -187,6 +190,17 @@ function buildTown() {
     lamp(x + 2, 4.6); lamp(x - 2, -4.6);
   }
   for (let i = 0; i < 90; i++) { const x = (R() - .5) * 200, z = (R() < .5 ? 1 : -1) * (40 + R() * 60); tree(x, z, .8 + R() * .6) }
+  // parkerede biler
+  const carC = ['#e74c3c', '#3a7bd5', '#f1c40f', '#27ae60', '#ecf0f1', '#8e44ad', '#ff8a1c', '#2c3e50'];
+  const car = (x, z, rot) => { const c = new THREE.Group(), col = carC[Math.floor(R() * carC.length)];
+    c.add(at(box(3.4, .75, 1.6, col, .12), 0, .65, 0)); c.add(at(box(1.9, .65, 1.45, col, .12), -.2, 1.3, 0));
+    const gm = mat('#9fd3ff'); c.add(at(box(1.7, .45, 1.5, gm, .05), -.2, 1.32, 0)); c.add(at(box(.08, .45, 1.3, gm, .02), .76, 1.3, 0));
+    [[-1.1, .8], [1.1, .8], [-1.1, -.8], [1.1, -.8]].forEach(([wx, wz]) => { const w = new THREE.Mesh(new THREE.CylinderGeometry(.33, .33, .25, 14), mat('#1b1b1b')); w.rotation.x = Math.PI / 2; w.position.set(wx, .33, wz); w.castShadow = true; c.add(w) });
+    [-1, 1].forEach(sz => c.add(at(box(.06, .18, .3, mat('#fff7c2', { emissive: 0x332200 }), .02), 1.72, .75, sz * .5)));
+    c.position.set(x, 0, z); c.rotation.y = rot; world.add(c); snowCover.push({ m: c.children[1], c: col }) };
+  for (let x = -74; x < 76; x += 6 + R() * 9) { if (Math.abs(Math.abs(x) - 30) < 4 || Math.abs(x) < 3) continue; if (R() < .55) car(x, 1.55, 0); if (R() < .45) car(x + 3, -1.55, Math.PI) }
+  // skyer
+  for (let i = 0; i < 26; i++) { const cl = new THREE.Group(); for (let j = 0; j < 4; j++) { const m = new THREE.Mesh(new THREE.IcosahedronGeometry(2 + R() * 2.5, 0), mat('#ffffff', { flatShading: true, roughness: 1 })); m.position.set(j * 2.6 - 4, R() * 1.2, R() * 2); m.scale.y = .6; cl.add(m) } cl.position.set((R() - .5) * 220, 32 + R() * 14, (R() - .5) * 220); clouds.push(cl); world.add(cl) }
   // fontæne på pladsen ved x=30
   const fo = new THREE.Group(); fo.add(at(box(3.2, .5, 3.2, '#bfc5cc', .1), 0, .25, 0)); fo.add(at(box(2.6, .1, 2.6, '#5fb8f0', .02), 0, .5, 0)); fo.add(at(box(.5, 1.4, .5, '#bfc5cc', .1), 0, 1, 0)); fo.position.set(15, 0, -14); world.add(fo);
 }
@@ -210,12 +224,17 @@ buildRoom();
 
 // ---------- sne / regn ----------
 const NS = 2600, snowGeo = new THREE.BoxGeometry(.07, .07, .07), snow = new THREE.InstancedMesh(snowGeo, new THREE.MeshBasicMaterial({ color: 0xffffff }), NS);
+const PALC = ['#ff4d6d', '#ffd23f', '#3ec1d3', '#7bd389', '#b388ff', '#ff8a1c'].map(c => new THREE.Color(c)), WHITE = new THREE.Color('#ffffff'), GOLD = new THREE.Color('#ffc928'), RAINC = new THREE.Color('#9fc3e8');
 snow.frustumCulled = false; scene.add(snow); const sR = rnd(3), sd = []; for (let i = 0; i < NS; i++) sd.push([sR() * 24 - 12, sR() * 14, sR() * 24 - 12, .6 + sR() * .8, sR() * 6]);
 const dummy = new THREE.Object3D();
-function updSnow(t, amount, center, rain) {
-  const n = Math.floor(NS * amount); snow.count = n; snow.material.color.set(rain ? 0x9fc3e8 : 0xffffff);
+function updSnow(t, amount, center, rain, kind = rain ? 'rain' : 'snow') {
+  const n = Math.floor(NS * amount); snow.count = n; snow.material.color.set(0xffffff);
+  const conf = kind === 'confetti', coin = kind === 'coins';
   for (let i = 0; i < n; i++) { const [x, y, z, sp, ph] = sd[i]; const yy = ((y - t * sp * (rain ? 9 : 1.4)) % 14 + 14) % 14;
-    dummy.position.set(center.x + x + Math.sin(t * .8 + ph) * (rain ? 0 : .4), yy, center.z + z); dummy.scale.set(rain ? .3 : 1, rain ? 6 : 1, rain ? .3 : 1); dummy.updateMatrix(); snow.setMatrixAt(i, dummy.matrix) }
+    dummy.position.set(center.x + x + Math.sin(t * .8 + ph) * (rain ? 0 : .4), yy, center.z + z);
+    if (conf) { dummy.scale.set(2.2, .4, 1.4); dummy.rotation.set(t * 3 + ph, t * 2 + ph, 0) } else if (coin) { dummy.scale.set(2.6, 2.6, .6); dummy.rotation.set(0, t * 6 + ph, 0) } else { dummy.scale.set(rain ? .3 : 1, rain ? 6 : 1, rain ? .3 : 1); dummy.rotation.set(0, 0, 0) }
+    dummy.updateMatrix(); snow.setMatrixAt(i, dummy.matrix); snow.setColorAt(i, conf ? PALC[i % PALC.length] : coin ? GOLD : rain ? RAINC : WHITE) }
+  if (snow.instanceColor) snow.instanceColor.needsUpdate = true;
   snow.instanceMatrix.needsUpdate = true;
 }
 
@@ -241,8 +260,31 @@ function parseCast(sc, i) {
   if (!list) { list = ['hero:' + (sc.act || 'stand')]; const p = sc.props || []; if (p.includes('person')) list.push('adult', 'kid'); if (p.includes('zombie')) list.push('zombie'); if (p.includes('dog')) list.push('dog') }
   return list.map((s, k) => { const [kind, act] = String(s).split(':'); return { kind, act: act || (k === 0 ? sc.act : null) } });
 }
+const emoCache = {};
+function emoTex(k) { if (emoCache[k]) return emoCache[k]; const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d');
+  g.font = '900 104px Cap'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.lineWidth = 14; g.strokeStyle = '#111';
+  if (k === 'drop') { g.fillStyle = '#4fb3ff'; g.beginPath(); g.moveTo(64, 14); g.quadraticCurveTo(108, 80, 64, 112); g.quadraticCurveTo(20, 80, 64, 14); g.fill(); g.lineWidth = 7; g.stroke() }
+  else if (k === 'heart') { g.fillStyle = '#ff4d6d'; g.beginPath(); g.moveTo(64, 108); g.bezierCurveTo(-10, 60, 30, 0, 64, 36); g.bezierCurveTo(98, 0, 138, 60, 64, 108); g.fill(); g.lineWidth = 7; g.stroke() }
+  else { const txt = { bang: '!', q: '?', z: 'Z' }[k]; g.strokeText(txt, 64, 70); g.fillStyle = k === 'bang' ? '#ff3b3b' : k === 'q' ? '#ffd23f' : '#ffffff'; g.fillText(txt, 64, 70) }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return emoCache[k] = t }
+const EMO = { panic: 'bang', fall: 'bang', hide: 'bang', think: 'q', look: 'q', sleep: 'z', sad: 'drop' };
+let extras = [], propObjs = [];
+function addProps(sc, P, inside) {
+  propObjs.forEach(o => o.parent && o.parent.remove(o)); propObjs = [];
+  const p = sc.props || [], add = (o, x, z) => { o.position.set(P.x + x, inside ? 0 : 0, P.z + z); scene.add(o); propObjs.push(o); return o };
+  if (p.includes('fire')) { const f = new THREE.Group(); [0, 1, 2].forEach(k => { const l = box(.9, .16, .16, '#6b4226', .03); l.rotation.y = k * 1.05; l.position.y = .1; f.add(l) });
+    const fl = new THREE.Mesh(new THREE.ConeGeometry(.35, 1, 7), new THREE.MeshBasicMaterial({ color: 0xff8a1c })); fl.position.y = .6; f.add(fl); const fl2 = new THREE.Mesh(new THREE.ConeGeometry(.2, .7, 7), new THREE.MeshBasicMaterial({ color: 0xffe14d })); fl2.position.y = .5; f.add(fl2); f.userData.flame = [fl, fl2]; add(f, 1.6, .8) }
+  if (p.includes('box') || p.includes('cans')) add(box(.8, .8, .8, '#c49a6c', .04), -1.8, .6).position.y = .4;
+  if (p.includes('tree') && inside) add(new THREE.Mesh(new THREE.ConeGeometry(.9, 2.4, 7), mat('#2f8a46', { flatShading: true })), -2.5, -2.5).position.y = 1.2;
+}
+function spawnExtras(i, P, inside, night) {
+  extras.forEach(e => e.ch.root.parent && e.ch.root.parent.remove(e.ch.root)); extras = [];
+  if (inside) return; const R = rnd(i * 13 + 7), n = night ? 2 : 6;
+  for (let k = 0; k < n; k++) { const ch = makeChar(R() < .3 ? 'kid' : 'adult', 500 + i * 17 + k), side = R() < .5 ? 1 : -1, dir = R() < .5 ? 1 : -1;
+    const z = side > 0 ? -4.3 : -3.9; ch.root.position.set(P.x + (R() < .5 ? -1 : 1) * (7 + R() * 22), 0, z); ch.root.rotation.y = dir > 0 ? Math.PI / 2 : -Math.PI / 2; scene.add(ch.root); extras.push({ ch, dir, sp: .9 + R() * .7, x0: ch.root.position.x, ph: R() * 6 }) }
+}
 function setupBeat(i) {
-  cast.forEach(c => c.ch.root.parent && c.ch.root.parent.remove(c.ch.root)); cast = [];
+  cast.forEach(c => { c.ch.root.parent && c.ch.root.parent.remove(c.ch.root); c.emo && c.emo.parent && c.emo.parent.remove(c.emo) }); cast = [];
   const b = beats[i], sc = b.scene, inside = ['room', 'house', 'school', 'hospital', 'lab', 'bunker', 'cellar', 'elevator'].includes(sc.set) && !sc.outside;
   setEnv(sc); bedG.visible = sc.set === 'room' || sc.set === 'house'; schoolG.visible = sc.set === 'school';
   const st = inside ? [300, 0] : (sc.stage || STAGES[i % STAGES.length]);
@@ -254,24 +296,43 @@ function setupBeat(i) {
     ch.root.position.set(P.x + off, 0, P.z + (k === 0 ? .3 : -.3 - Math.abs(off) * .15)); ch.root.rotation.y = n > 1 ? -off * .12 : 0;
     if (inside && c.act === 'sit') { ch.root.position.set(P.x + 1.2, .45, P.z - 2.4); ch.root.rotation.y = .3 }
     if (inside && c.act === 'sleep') { ch.root.position.set(P.x - 2.6, .9, P.z - 1.2) }
-    scene.add(ch.root); cast.push({ ch, act: c.act || (['cheer', 'panic', 'run', 'walk', 'laugh'].includes(sc.act) ? sc.act : (k % 2 ? 'talk' : 'stand')), base: ch.root.position.clone(), ph: k * 1.3 });
+    scene.add(ch.root); const act = c.act || (['cheer', 'panic', 'run', 'walk', 'laugh'].includes(sc.act) ? sc.act : (k % 2 ? 'talk' : 'stand'));
+    let emo = null; const ek = c.emo || EMO[act]; if (ek && !ch.dog) { emo = new THREE.Sprite(new THREE.SpriteMaterial({ map: emoTex(ek), depthTest: false })); emo.scale.setScalar(.55); scene.add(emo) }
+    cast.push({ ch, act, base: ch.root.position.clone(), ph: k * 1.3, emo });
   });
+  addProps(sc, P, inside); spawnExtras(i, P, inside, sc.night);
   b.P = P; b.inside = inside; b.shot = sc.shot || (i === 0 && !inside ? 'aerial' : inside ? (i % 2 ? 'close' : 'medium') : SHOTS[i % SHOTS.length]);
+  const solo = cast.length === 1, alt = { aerial: 'medium', wide: solo ? 'close' : 'medium', medium: solo ? 'close' : 'wide', close: 'medium', low: solo ? 'close' : 'medium', over: 'medium' };
+  b.shots = b.dur > 2.8 && !sc.oneShot ? [b.shot, sc.shot2 || alt[b.shot] || 'medium'] : [b.shot];
   const lead = cast[0];
   b.focus = lead ? lead.ch.root.position : P;
   spot.position.set(P.x + 2, 3.5, P.z + 3); spot.intensity = sc.night || inside ? 18 : 0;
   sun.position.set(P.x + 10, 18, P.z + 9); sun.target.position.copy(P);
 }
-function camFor(b, k) {
-  const F = b.focus, P = new THREE.Vector3(F.x, 0, F.z), e = ease(k);
-  const S = {
-    aerial: [[0, 34, 22], [0, 10, 9], [0, 1, 0]], wide: [[-7.5, 3.6, 7], [-5.5, 3.2, 6.6], [0, 1.3, 0]], medium: [[2.6, 2.3, 6.4], [1.6, 2.1, 5.2], [0, 1.4, 0]],
-    close: [[.7, 2, 2.6], [.35, 1.95, 2.05], [0, 1.85, 0]], low: [[1.2, .5, 5], [-1, .7, 4.4], [0, 1.9, 0]], over: [[-2.5, 7, 7], [-1.5, 5.5, 6], [0, 1.2, 0]]
-  }[b.shot] || [[0, 3, 9], [0, 3, 8], [0, 1.4, 0]];
-  const sit = cast[0] && cast[0].act === 'sit' && b.inside;
-  const tgtY = sit ? -.4 : 0;
-  camera.position.set(P.x + lerp(S[0][0], S[1][0], e), lerp(S[0][1], S[1][1], e) + tgtY, P.z + lerp(S[0][2], S[1][2], e));
-  camera.lookAt(P.x + S[2][0], S[2][1] + tgtY, P.z + S[2][2]);
+function camFor(b, k, t) {
+  const n = b.shots.length, si = Math.min(n - 1, Math.floor(k * n)); b.shot = b.shots[si]; k = k * n - si;
+  const e = ease(k), lead = cast[0], hp = new THREE.Vector3();
+  if (lead && !lead.ch.dog) lead.ch.neck.getWorldPosition(hp); else hp.set(b.focus.x, 1.3, b.focus.z);
+  const H = hp.y + .3, people = cast.filter(c => !c.ch.dog);
+  const xs = people.map(c => c.ch.root.position.x), gx = xs.length ? (Math.min(...xs) + Math.max(...xs)) / 2 : b.focus.x, spread = xs.length ? Math.max(...xs) - Math.min(...xs) : 0;
+  const gz = b.focus.z, zMax = b.inside ? 6 : 7.4; let cp, look;
+  if (b.shot === 'close' && lead && ['fall', 'sleep', 'sit', 'hide', 'walk', 'run', 'carry'].includes(lead.act)) b.shot = 'medium';
+  switch (b.shot) {
+    case 'aerial': cp = [gx, lerp(34, 10, e), gz + lerp(22, 9, e)]; look = [gx, 1, gz]; break;
+    case 'close': cp = [hp.x + lerp(.55, .3, e), H - .12, hp.z + lerp(2.6, 2.15, e)]; look = [hp.x, H - .12, hp.z]; break;
+    case 'wide': { const d = Math.max(8, spread * 2.2 + 5); cp = [gx - d * lerp(.72, .62, e), 3 + lerp(.4, 0, e), gz + Math.min(zMax, d * .55)]; look = [gx, 1.2, gz]; break }
+    case 'low': { const d = Math.max(4.4, spread * 1.6 + 3.6); cp = [gx + lerp(1.2, -1, e), .55, gz + Math.min(zMax, d)]; look = [gx, H * .9, gz]; break }
+    case 'over': cp = [gx + lerp(-2.5, -1.5, e), lerp(7, 5.5, e), gz + Math.min(zMax, lerp(7, 6, e))]; look = [gx, 1.1, gz]; break;
+    default: { const d = Math.max(5, spread * 1.9 + 3.4); cp = [gx + lerp(2.2, 1.4, e), H * .72 + .35, gz + Math.min(zMax, lerp(d * 1.12, d, e))]; look = [gx, H * .62, gz] }
+  }
+  const sh = b.scene.mood === 'danger' ? .05 : .015;
+  camera.position.set(cp[0] + Math.sin(t * 1.7) * sh, cp[1] + Math.sin(t * 2.3 + 1) * sh, cp[2]);
+  camera.lookAt(look[0] + Math.sin(t * 1.1) * sh, look[1], look[2]);
+  // figurer foran fokus skjules
+  const v = hp.clone().sub(camera.position), L = v.length(); v.normalize();
+  cast.forEach((c, i) => { if (i === 0) { c.ch.root.visible = true; return } const w = c.ch.root.position.clone().setY(H * .6).sub(camera.position), pr = w.dot(v), perp = w.sub(v.clone().multiplyScalar(pr)).length();
+    c.ch.root.visible = !(pr > 0 && pr < L - .6 && perp < .9); if (c.emo) c.emo.visible = c.ch.root.visible });
+  b.head = hp;
 }
 
 // ---------- tekst ----------
@@ -298,23 +359,34 @@ window.FRAME = (f, q = .9) => {
   cast.forEach(c => {
     const moving = c.act === 'walk' || c.act === 'run'; const sp = c.act === 'run' ? 3.2 : 1.3;
     if (moving && !b.inside) { c.ch.root.position.x = c.base.x + 2.5 - (t - b.start) * sp; c.ch.root.rotation.y = -0.85 }
-    const face = pose(c.ch, c.act, t, c.ph); c.ch.setFace(sc.face && c === cast[0] ? sc.face : face);
+    let face = pose(c.ch, c.act, t, c.ph); face = sc.face && c === cast[0] ? sc.face : face;
+    if (face !== 'laugh' && face !== 'shock' && ((t + c.ph * 1.7) % 3.3) < .13) face = 'blink';
+    c.ch.setFace(face);
+    if (c.emo) { const hp = new THREE.Vector3(); c.ch.neck.getWorldPosition(hp); c.emo.position.set(hp.x + .25, hp.y + 1 + Math.sin(t * 5) * .06, hp.z); const pk = Math.min(1, (t - b.start) / .2); c.emo.scale.setScalar(.55 * (pk < 1 ? pk * 1.3 : 1)) }
   });
-  camFor(b, k);
+  extras.forEach(e => { e.ch.root.position.x = e.x0 + e.dir * e.sp * (t - b.start); e.ch.root.visible = Math.abs(e.ch.root.position.x - b.focus.x) > 2.5; pose(e.ch, 'walk', t * .8, e.ph); if (((t + e.ph) % 3.7) < .12) e.ch.setFace('blink'); else e.ch.setFace('smile') });
+  propObjs.forEach(o => o.userData.flame && o.userData.flame.forEach((f, j) => { f.scale.set(1 + Math.sin(t * 20 + j) * .12, 1 + Math.sin(t * 13 + j * 2) * .2, 1) }));
+  clouds.forEach((c, j) => c.position.x += .01);
+  if ((sc.props || []).includes('fire')) { spot.intensity = 25 + Math.sin(t * 17) * 6; spot.color.set(0xff9a3a) } else spot.color.set(0xffd59a);
+  camFor(b, k, t); camera.updateMatrixWorld();
   hidden.forEach(o => o.visible = true); hidden = [];
-  if (!b.inside) { const from = new THREE.Vector3(b.focus.x, 1.3, b.focus.z), dir = camera.position.clone().sub(from), len = dir.length();
-    ray.set(from, dir.normalize()); ray.far = len;
+  if (!b.inside) {
     if (!boxes) boxes = world.children.slice(1).map(o => [o, new THREE.Box3().setFromObject(o).expandByScalar(.3)]);
-    const hit = new THREE.Vector3();
-    for (const [o, bb] of boxes) if (bb.containsPoint(camera.position) || (ray.ray.intersectBox(bb, hit) && hit.distanceTo(from) < len && hit.distanceTo(from) > .8)) { o.visible = false; hidden.push(o) } }
+    const hit = new THREE.Vector3(), right = new THREE.Vector3().setFromMatrixColumn(camera.matrixWorld, 0), hd = b.head || new THREE.Vector3(b.focus.x, 1.6, b.focus.z);
+    const pts = [hd, new THREE.Vector3(b.focus.x, .3, b.focus.z), hd.clone().setY(hd.y * .55).addScaledVector(right, .8), hd.clone().setY(hd.y * .55).addScaledVector(right, -.8)];
+    for (const [o, bb] of boxes) { if (!o.visible) continue; let block = bb.containsPoint(camera.position) || bb.distanceToPoint(camera.position) < 1.2;
+      for (const q of pts) { if (block) break; const dir = q.clone().sub(camera.position), len = dir.length(); ray.set(camera.position, dir.normalize()); if (ray.ray.intersectBox(bb, hit) && hit.distanceTo(camera.position) < len - .5) block = true }
+      if (block) { o.visible = false; hidden.push(o) } } }
   const wx = sc.weather || (sc.set === 'snow' && (sc.props || []).length ? 'snow' : (sc.props || []).includes('rain') ? ((sc.set === 'snow' || sc.snowy) ? 'snow' : 'rain') : null);
   let amt = wx ? (sc.snowAmt ?? .45) : 0; if (sc.snowRamp) amt = k < sc.snowRamp ? .08 : Math.min(1, .08 + (k - sc.snowRamp) * 3);
-  updSnow(t, b.inside ? 0 : amt, camera.position.clone().add(camera.getWorldDirection(new THREE.Vector3()).multiplyScalar(6)), wx === 'rain');
+  if (wx === 'confetti' || wx === 'coins') amt = sc.snowAmt ?? (wx === 'coins' ? .12 : .35);
+  updSnow(t, b.inside && wx !== 'confetti' ? 0 : amt, camera.position.clone().add(camera.getWorldDirection(new THREE.Vector3()).multiplyScalar(6)), wx === 'rain', wx || 'snow');
   renderer.render(scene, camera);
-  ctx.drawImage(gl, 0, 0);
+  ctx.filter = 'saturate(1.18) contrast(1.06)'; ctx.drawImage(gl, 0, 0); ctx.filter = 'none';
   if (sc.mood === 'danger') { ctx.fillStyle = 'rgba(120,0,0,.12)'; ctx.fillRect(0, 0, W, H) }
   const vg = ctx.createRadialGradient(W / 2, H / 2, H * .35, W / 2, H / 2, H * .75); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.28)'); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
   caption(t);
   return out.toDataURL('image/jpeg', q);
 };
+window.CUTS = () => { const c = []; beats.forEach(b => { c.push(b.start); if (b.dur > 2.8 && !b.scene.oneShot) c.push(b.start + b.dur / 2) }); return c.slice(1) };
 window.READY = document.fonts.load('800 100px Cap').then(() => true);

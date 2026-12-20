@@ -17,7 +17,11 @@
      "dog"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:knock",
+     "dog:stand"
+    ]
    }
   ],
   [
@@ -32,7 +36,11 @@
      "person"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "kid:cheer",
+     "dog:stand"
+    ]
    }
   ],
   [
@@ -47,7 +55,11 @@
      "zombie"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:panic",
+     "zombie:stand"
+    ]
    }
   ],
   [
@@ -61,7 +73,11 @@
      "zombie"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "cast": [
+     "zombie:stand"
+    ],
+    "shot": "close"
    }
   ],
   [
@@ -76,7 +92,11 @@
      "person"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:walk",
+     "zombie:walk"
+    ]
    }
   ],
   [
@@ -91,7 +111,10 @@
      "bed"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "zombie:stand"
+    ]
    }
   ],
   [
@@ -106,7 +129,12 @@
      "dog"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:point",
+     "zombie:stand",
+     "dog:stand"
+    ]
    }
   ],
   [
@@ -121,7 +149,11 @@
      "person"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "cast": [
+     "adult:panic",
+     "kid:panic"
+    ]
    }
   ],
   [
@@ -136,7 +168,11 @@
      "flashlight"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "cast": [
+     "hero:hide",
+     "dog:stand"
+    ]
    }
   ],
   [
@@ -151,7 +187,12 @@
      "person"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "cast": [
+     "zombie:walk",
+     "zombie:walk",
+     "zombie:walk"
+    ]
    }
   ],
   [
@@ -165,7 +206,11 @@
      "zombie"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "cast": [
+     "zombie:stand"
+    ],
+    "shot": "low"
    }
   ],
   [
@@ -179,7 +224,11 @@
      "zombie"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "cast": [
+     "zombie:walk",
+     "zombie:walk"
+    ]
    }
   ],
   [
@@ -194,7 +243,13 @@
      "zombie"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "cast": [
+     "adult:cheer",
+     "kid:cheer",
+     "zombie:stand",
+     "hero:cheer"
+    ]
    }
   ],
   [
@@ -209,7 +264,13 @@
      "person"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "zombie:cheer",
+     "mayor:talk"
+    ],
+    "weather": "confetti",
+    "sky": "party"
    }
   ],
   [
@@ -223,7 +284,10 @@
      "door"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:panic"
+    ]
    }
   ]
  ],

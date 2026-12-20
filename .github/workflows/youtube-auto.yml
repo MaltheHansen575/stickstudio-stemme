@@ -43,14 +43,15 @@ jobs:
           npx playwright install --with-deps chromium
 
       - name: Lav videoen
+        id: make
         if: steps.next.outputs.file
         run: |
           cd site
           python3 -m http.server 8765 >/dev/null 2>&1 &
           sleep 2
           node auto/render.cjs "../${{ steps.next.outputs.file }}" raw.mp4
-          # lyden laves om til AAC, som YouTube altid kan lide
-          ffmpeg -v error -y -i raw.mp4 -c:v copy -c:a aac -b:a 192k -movflags +faststart ../video.mp4
+          # baggrundsmusik (duckes under stemmen) + lyd i starten; falder tilbage til den rå lyd hvis noget går galt
+          node auto/mix.cjs raw.mp4 "../${{ steps.next.outputs.file }}" ../video.mp4 stick || ffmpeg -v error -y -i raw.mp4 -c:v copy -c:a aac -b:a 192k -movflags +faststart ../video.mp4
 
       - name: Upload til YouTube
         id: up
@@ -59,6 +60,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          MUSIC_CREDIT: ${{ steps.make.outputs.music }}
         run: node site/auto/upload.cjs video.mp4 "${{ steps.next.outputs.file }}"
 
       - name: Flyt manus til done

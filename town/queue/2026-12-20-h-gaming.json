@@ -17,7 +17,11 @@
      "lamp"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "kid:sit",
+     "adult:sit"
+    ]
    }
   ],
   [
@@ -32,7 +36,11 @@
      "phone"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "adult:walk",
+     "doctor:stand"
+    ]
    }
   ],
   [
@@ -46,7 +54,10 @@
      "tree"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:look"
+    ]
    }
   ],
   [
@@ -60,7 +71,10 @@
      "backpack"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:walk"
+    ]
    }
   ],
   [
@@ -72,7 +86,11 @@
     "act": "run",
     "props": [],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:run"
+    ],
+    "outside": true
    }
   ],
   [
@@ -87,7 +105,11 @@
      "phone"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "cast": [
+     "adult:panic",
+     "kid:panic"
+    ]
    }
   ],
   [
@@ -102,7 +124,12 @@
      "tree"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "cast": [
+     "adult:walk",
+     "kid:look",
+     "old:look"
+    ]
    }
   ],
   [
@@ -116,7 +143,12 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:stand",
+     "adult:look",
+     "kid:look"
+    ]
    }
   ],
   [
@@ -130,7 +162,11 @@
      "person"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:point",
+     "kid:stand"
+    ]
    }
   ],
   [
@@ -144,7 +180,12 @@
      "person"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:run",
+     "kid:run",
+     "adult:run"
+    ]
    }
   ],
   [
@@ -158,7 +199,15 @@
      "person"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:cheer",
+     "adult:cheer",
+     "kid:cheer",
+     "old:cheer"
+    ],
+    "weather": "confetti",
+    "sky": "party"
    }
   ],
   [
@@ -173,7 +222,11 @@
      "lamp"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "cast": [
+     "adult:cheer",
+     "kid:cheer"
+    ]
    }
   ],
   [
@@ -188,7 +241,10 @@
      "window"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "cast": [
+     "hero:sit"
+    ]
    }
   ],
   [
@@ -202,7 +258,10 @@
      "lamp"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "cast": [
+     "hero:point"
+    ]
    }
   ]
  ],

@@ -10,5 +10,5 @@ const [,, tlf, wav, out, opt] = process.argv; const d = JSON.parse(fs.readFileSy
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
   const t0 = Date.now();
   for (let f = 0; f < frames; f++) { const u = await p.evaluate(f => FRAME(f), f); if (!ff.stdin.write(Buffer.from(u.split(',')[1], 'base64'))) await new Promise(r => ff.stdin.once('drain', r)); if (f % 60 === 0) console.log(f + '/' + frames, ((Date.now() - t0) / 1000 | 0) + 's') }
-  ff.stdin.end(); await new Promise(r => ff.on('close', r)); console.log('færdig', ((Date.now() - t0) / 1000 | 0), 's'); await b.close();
+  ff.stdin.end(); await new Promise(r => ff.on('close', r)); fs.writeFileSync(out.replace(/\.[a-z0-9]+$/i, '') + '.cuts.json', JSON.stringify(await p.evaluate(() => CUTS()))); console.log('færdig', ((Date.now() - t0) / 1000 | 0), 's'); await b.close();
 })().catch(e => { console.error(e); process.exit(1) });

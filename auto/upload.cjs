@@ -13,7 +13,7 @@ const env = k => { const v = process.env[k]; if (!v) { console.error('Mangler he
   if (!tok.access_token) throw new Error('Kunne ikke logge ind hos Google: ' + JSON.stringify(tok));
   const size = fs.statSync(video).size;
   const meta = {
-    snippet: { title: String(y.title || d.ti || 'Stickmind').slice(0, 100), description: String(y.description || ''), tags: y.tags || ['stickman', 'animation', 'survival', 'shorts'], categoryId: String(y.categoryId || 24), defaultLanguage: d.l || 'en', defaultAudioLanguage: d.l || 'en' },
+    snippet: { title: String(y.title || d.ti || 'Stickmind').slice(0, 100), description: (String(y.description || '') + (process.env.MUSIC_CREDIT ? '\n\n' + process.env.MUSIC_CREDIT : '')).slice(0, 4900), tags: y.tags || ['stickman', 'animation', 'survival', 'shorts'], categoryId: String(y.categoryId || 24), defaultLanguage: d.l || 'en', defaultAudioLanguage: d.l || 'en' },
     status: { privacyStatus: y.privacy || 'public', selfDeclaredMadeForKids: false, embeddable: true }
   };
   const start = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', {

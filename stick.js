@@ -101,11 +101,25 @@ function drawBG(c,sc,th,t){
     c.lineWidth=16;c.beginPath();c.moveTo(560,FLOOR);c.lineTo(560,140);c.stroke();break}
   case'snow':{
     sky(c,th,night||true);c.fillStyle=lg(c,0,FLOOR,'#9aa6b4','#d6dde4');if(!night)c.fillRect(0,0,SW,FLOOR);
+    // fjerne bjerge i to lag med snetoppe
+    for(let L=0;L<2;L++){const by=FLOOR-(L?150:230),pk=[];c.fillStyle=night?(L?'#2a3348':'#222a3d'):(L?'#a9b6c6':'#bfcad7');c.beginPath();c.moveTo(-20,by+200);
+      for(let x=-20;x<=SW+40;x+=90+R()*80){const h=(L?120:200)+R()*(L?140:220);pk.push([x,by-h]);c.lineTo(x,by-h);c.lineTo(x+50+R()*40,by-h*.45)}
+      c.lineTo(SW+40,by+200);c.fill();c.fillStyle=night?'rgba(220,230,245,.35)':'#f4f7fa';pk.forEach(([x,y])=>{c.beginPath();c.moveTo(x,y);c.lineTo(x+30,y+48);c.lineTo(x+8,y+40);c.lineTo(x-12,y+54);c.lineTo(x-28,y+44);c.fill()})}
     c.fillStyle='#f2f5f8';c.beginPath();c.moveTo(0,FLOOR-80);c.quadraticCurveTo(240,FLOOR-200,480,FLOOR-90);c.quadraticCurveTo(620,FLOOR-40,SW,FLOOR-120);c.lineTo(SW,FLOOR);c.lineTo(0,FLOOR);c.fill();
+    // snedækkede graner
+    for(let i=0;i<7;i++){const x=R()*SW,h=110+R()*150,y=FLOOR-60-R()*60;c.fillStyle=night?'#1a2a2a':'#4b6b62';c.beginPath();c.moveTo(x,y-h);c.lineTo(x+h*.32,y);c.lineTo(x-h*.32,y);c.fill();
+      c.fillStyle=night?'rgba(230,240,255,.5)':'#f4f8fb';for(let k=0;k<3;k++){const yy=y-h+h*(.18+k*.3);c.beginPath();c.moveTo(x,yy-14);c.lineTo(x+h*.1*(k+1),yy+8);c.lineTo(x-h*.1*(k+1),yy+8);c.fill()}}
+    // lav tåge der driver
+    {const g=c.createLinearGradient(0,FLOOR-160,0,FLOOR);g.addColorStop(0,'rgba(240,244,248,0)');g.addColorStop(1,'rgba(240,244,248,.55)');c.fillStyle=g;c.fillRect(0,FLOOR-160,SW,160)}
     floor(c,'#eef2f6');break}
   case'desert':{
     sky(c,th,night);if(!night)glow(c,520,260,200,'rgba(255,230,150,1)',.8);
+    // klippeplateauer i det fjerne
+    c.fillStyle=night?'#3a2a2a':'#c98d5a';for(let i=0;i<4;i++){const x=R()*SW,w=120+R()*160,h=90+R()*140,y=FLOOR-120;c.beginPath();c.moveTo(x-w/2-30,y);c.lineTo(x-w/2,y-h);c.lineTo(x+w/2,y-h);c.lineTo(x+w/2+30,y);c.fill();c.fillStyle='rgba(0,0,0,.08)';c.fillRect(x-w/2,y-h,w,14);c.fillStyle=night?'#3a2a2a':'#c98d5a'}
     c.fillStyle='#d9a75f';c.beginPath();c.moveTo(0,FLOOR-120);c.quadraticCurveTo(220,FLOOR-280,460,FLOOR-110);c.quadraticCurveTo(600,FLOOR-60,SW,FLOOR-160);c.lineTo(SW,FLOOR);c.lineTo(0,FLOOR);c.fill();
+    // kaktusser
+    for(let i=0;i<3;i++){const x=80+R()*(SW-160),h=90+R()*90,y=FLOOR-30-R()*40;c.strokeStyle=night?'#1d3324':'#3f7a4a';c.lineCap='round';c.lineWidth=22;c.beginPath();c.moveTo(x,y);c.lineTo(x,y-h);c.stroke();
+      c.lineWidth=14;c.beginPath();c.moveTo(x,y-h*.5);c.lineTo(x+28,y-h*.5);c.lineTo(x+28,y-h*.8);c.moveTo(x,y-h*.35);c.lineTo(x-26,y-h*.35);c.lineTo(x-26,y-h*.6);c.stroke();c.lineCap='butt'}
     floor(c,'#e2b872');break}
   case'car':{
     sky(c,th,night);floor(c,'#4d5054');c.fillStyle='#e8e4d0';for(let x=-((t*240)%160);x<SW;x+=160)c.fillRect(x,FLOOR+150,80,12);

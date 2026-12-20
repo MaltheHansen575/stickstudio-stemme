@@ -16,7 +16,12 @@
      "person"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "adult:reach",
+     "kid:cheer"
+    ],
+    "weather": "coins"
    }
   ],
   [
@@ -32,7 +37,13 @@
      "rain"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "adult:talk",
+     "mom:talk"
+    ],
+    "weather": "coins",
+    "snowAmt": 0.06
    }
   ],
   [
@@ -47,7 +58,12 @@
      "box"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "mom:talk"
+    ],
+    "weather": "coins",
+    "snowAmt": 0.05
    }
   ],
   [
@@ -61,7 +77,11 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "cast": [
+     "mayor:stand"
+    ],
+    "face": "neutral"
    }
   ],
   [
@@ -76,7 +96,12 @@
      "box"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "cast": [
+     "mayor:stand",
+     "adult:look"
+    ],
+    "face": "neutral"
    }
   ],
   [
@@ -91,7 +116,11 @@
      "flashlight"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "cast": [
+     "hero:hide",
+     "kid:hide"
+    ]
    }
   ],
   [
@@ -106,7 +135,10 @@
      "person"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "cast": [
+     "mayor:walk"
+    ]
    }
   ],
   [
@@ -122,7 +154,10 @@
      "lamp"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "cast": [
+     "hero:look"
+    ]
    }
   ],
   [
@@ -130,14 +165,19 @@
    "SORRY. SORRY. SORRY.",
    "",
    {
-    "set": "cellar",
+    "set": "room",
     "act": "sit",
     "props": [
      "person",
      "lamp"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "cast": [
+     "adult:sad",
+     "old:sad",
+     "mom:sad"
+    ]
    }
   ],
   [
@@ -145,14 +185,19 @@
    "HE KEPT THE COINS",
    "",
    {
-    "set": "cellar",
+    "set": "room",
     "act": "count",
     "props": [
      "box",
      "person"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "cast": [
+     "mayor:laugh"
+    ],
+    "weather": "coins",
+    "snowAmt": 0.1
    }
   ],
   [
@@ -166,7 +211,14 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:talk",
+     "adult:stand",
+     "kid:stand",
+     "old:stand"
+    ],
+    "shot": "wide"
    }
   ],
   [
@@ -180,7 +232,12 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:point",
+     "adult:point",
+     "kid:point"
+    ]
    }
   ],
   [
@@ -195,7 +252,13 @@
      "box"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:cheer",
+     "adult:cheer"
+    ],
+    "weather": "coins",
+    "snowAmt": 0.2
    }
   ],
   [
@@ -209,7 +272,11 @@
      "person"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "cast": [
+     "mayor:sad",
+     "hero:stand"
+    ]
    }
   ],
   [
@@ -223,7 +290,13 @@
      "person"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "cast": [
+     "hero:look"
+    ],
+    "weather": "coins",
+    "snowAmt": 0.03,
+    "face": "shock"
    }
   ]
  ],
