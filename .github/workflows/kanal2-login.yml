@@ -1,0 +1,44 @@
+# Logger kanal 2 (In This Town) ind på YouTube uden at nøglen skal kopieres rundt.
+# 1) Kør uden kode: viser hvilken OAuth-klient (desktop/web) kanal 1 bruger.
+# 2) Log ind på Google med kanal 2's mail via login-linket, og kopiér "code=..." fra adresselinjen.
+# 3) Kør igen med koden: nøglen hentes hos Google, krypteres med YT_CLIENT_SECRET og gemmes i town/login.enc.
+name: Kanal 2 login
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: 'Koden fra adresselinjen efter login (alt efter code= og før &scope)'
+        required: false
+        default: ''
+permissions:
+  contents: write
+jobs:
+  login:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hvilken klient
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+        run: |
+          case "$YT_CLIENT_ID" in *rkotil98*) echo "KLIENT: desktop";; *he4inkheu*) echo "KLIENT: web";; *) echo "KLIENT: ukendt";; esac
+      - name: Hent og gem nøgle
+        if: inputs.code != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          CODE: ${{ inputs.code }}
+        run: |
+          echo "::add-mask::$CODE"
+          CODE=$(python3 -c 'import sys,urllib.parse;print(urllib.parse.unquote(sys.argv[1].strip()))' "$CODE")
+          R=$(curl -s https://oauth2.googleapis.com/token --data-urlencode "code=$CODE" --data-urlencode "client_id=$YT_CLIENT_ID" --data-urlencode "client_secret=$YT_CLIENT_SECRET" --data-urlencode "redirect_uri=http://localhost:8080" --data-urlencode "grant_type=authorization_code")
+          RT=$(echo "$R" | python3 -c 'import sys,json;print(json.load(sys.stdin).get("refresh_token",""))')
+          if [ -z "$RT" ]; then echo "Google sagde nej:"; echo "$R" | python3 -c 'import sys,json;d=json.load(sys.stdin);print(d.get("error"),d.get("error_description"))'; exit 1; fi
+          echo "::add-mask::$RT"
+          AT=$(echo "$R" | python3 -c 'import sys,json;print(json.load(sys.stdin)["access_token"])')
+          curl -s -H "Authorization: Bearer $AT" "https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true" | python3 -c 'import sys,json;d=json.load(sys.stdin);print("KANAL:",[i["snippet"]["title"] for i in d.get("items",[])])'
+          printf '%s' "$RT" | openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:YT_CLIENT_SECRET -out town/login.enc
+          git add town/login.enc
+          git -c user.name="town-bot" -c user.email="town-bot@users.noreply.github.com" commit -m "Kanal 2 logget ind (krypteret nøgle)"
+          git pull --rebase -q || true
+          git push

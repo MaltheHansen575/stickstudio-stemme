@@ -39,6 +39,7 @@ jobs:
           FORCE: ${{ inputs.force || inputs.dryrun }}
           HAS_LOGIN: ${{ secrets.YT2_REFRESH_TOKEN != '' || inputs.dryrun }}
         run: |
+          [ -f site/town/login.enc ] && HAS_LOGIN=true
           if [ "$HAS_LOGIN" != "true" ]; then echo "Login til kanal 2 (YT2_REFRESH_TOKEN) mangler endnu - springer over"; exit 0; fi
           node site/auto/next.cjs site/town
 
@@ -66,9 +67,12 @@ jobs:
         env:
           YT_CLIENT_ID: ${{ secrets.YT2_CLIENT_ID || secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT2_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
+          YT2_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
           MUSIC_CREDIT: ${{ steps.make.outputs.music }}
-        run: node site/auto/upload.cjs video.mp4 "${{ steps.next.outputs.file }}"
+        run: |
+          export YT_REFRESH_TOKEN="$YT2_REFRESH_TOKEN"
+          if [ -z "$YT_REFRESH_TOKEN" ]; then export YT_REFRESH_TOKEN=$(openssl enc -d -aes-256-cbc -pbkdf2 -pass env:YT_CLIENT_SECRET -in site/town/login.enc); echo "::add-mask::$YT_REFRESH_TOKEN"; fi
+          node site/auto/upload.cjs video.mp4 "${{ steps.next.outputs.file }}"
 
       - name: Flyt manus til done
         if: steps.up.outputs.id
