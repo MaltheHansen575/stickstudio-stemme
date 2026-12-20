@@ -8,7 +8,7 @@ const env = k => { const v = process.env[k]; if (!v) { console.error('Mangler he
 (async () => {
   const tok = await fetch('https://oauth2.googleapis.com/token', {
     method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({ client_id: env('YT_CLIENT_ID'), client_secret: env('YT_CLIENT_SECRET'), refresh_token: env('YT_REFRESH_TOKEN'), grant_type: 'refresh_token' })
+    body: new URLSearchParams({ client_id: process.env.YT_CLIENT_ID || '563346779903-he4inkheu0qkpag5dmks3ua345uoio69.apps.googleusercontent.com', client_secret: env('YT_CLIENT_SECRET'), refresh_token: env('YT_REFRESH_TOKEN'), grant_type: 'refresh_token' })
   }).then(r => r.json());
   if (!tok.access_token) throw new Error('Kunne ikke logge ind hos Google: ' + JSON.stringify(tok));
   const size = fs.statSync(video).size;
