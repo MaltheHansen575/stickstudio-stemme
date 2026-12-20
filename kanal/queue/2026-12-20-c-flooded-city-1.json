@@ -1,0 +1,190 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "yellow jacket",
+ "ti": "30 Days in a Flooded City (Part 1)",
+ "b": [
+  [
+   "You wake up because your bed is wet. The water in your apartment is already up to your knees.",
+   "WAKE UP",
+   1,
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "bed",
+     "water"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Outside, the street is a river. Cars float past your window like toys.",
+   "STREET = RIVER",
+   1,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "window",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "First rule of a flood: go up, never out. Moving water this deep can knock you off your feet.",
+   "GO UP",
+   1,
+   {
+    "set": "house",
+    "act": "run",
+    "props": [
+     "door"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You grab three things. Your phone, a bag of bread, and every bottle of water in the kitchen.",
+   "GRAB 3 THINGS",
+   1,
+   {
+    "set": "room",
+    "act": "carry",
+    "props": [
+     "water",
+     "backpack"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Because flood water is not water. It's sewage, oil and gasoline. One sip can make you sick for a week.",
+   "DON'T DRINK IT",
+   1,
+   {
+    "set": "street",
+    "act": "think",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day two. You're on the roof. The water stopped rising at the second floor.",
+   "ROOF",
+   2,
+   {
+    "set": "roof",
+    "act": "sit",
+    "props": [
+     "rain"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Your phone has twelve percent battery. You turn it off and only check it once a day.",
+   "12%",
+   2,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day three. The rain stops. The city is silent except for helicopters far away.",
+   "SILENCE",
+   3,
+   {
+    "set": "city",
+    "act": "stand",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You paint HELP on the roof with a can of paint from the storage room. Big letters.",
+   "HELP",
+   3,
+   {
+    "set": "roof",
+    "act": "carry",
+    "props": [
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day four. A helicopter flies right over you. It doesn't stop.",
+   "IT FLIES BY",
+   4,
+   {
+    "set": "roof",
+    "act": "point",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Then at night you see a flashlight blinking in the building across the street. Three short, three long, three short.",
+   "S.O.S.",
+   4,
+   {
+    "set": "city",
+    "act": "look",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Someone over there needs help more than you do. Follow for part two.",
+   "SOMEONE ELSE",
+   4,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The City Flooded Overnight… and I Was on the Ground Floor (Part 1)",
+  "description": "Day 1–4: rising water, the roof, and a light in the building across the street.\n\nA storm. A city under water. 30 days until the water goes down. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "survival story",
+   "30 days",
+   "shorts",
+   "flood",
+   "city"
+  ]
+ }
+}

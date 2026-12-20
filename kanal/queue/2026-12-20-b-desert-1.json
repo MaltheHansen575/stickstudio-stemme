@@ -1,0 +1,166 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "white cap",
+ "ti": "30 Days Lost in the Desert (Part 1)",
+ "b": [
+  [
+   "The engine dies in the middle of the desert. Two hundred kilometers to the nearest town.",
+   "ENGINE DEAD",
+   1,
+   {
+    "set": "car",
+    "act": "panic",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Fifty degrees. No signal. Four liters of water in the trunk.",
+   "4 LITERS",
+   1,
+   {
+    "set": "desert",
+    "act": "look",
+    "props": [
+     "water",
+     "phone"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The number one rule: stay with the car. A car is easier to spot than a person.",
+   "STAY WITH THE CAR",
+   1,
+   {
+    "set": "car",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "And don't walk in the sun. In this heat you lose a liter of sweat every hour you move.",
+   "1 L / HOUR",
+   1,
+   {
+    "set": "desert",
+    "act": "walk",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "So you rest in the shade during the day, and only move at night.",
+   "MOVE AT NIGHT",
+   1,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day two. You don't ration your water too hard. People have died with water still in their bottles.",
+   "DRINK IT",
+   2,
+   {
+    "set": "car",
+    "act": "drink",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Drink when you're thirsty. Your body is a better place to store water than a bottle.",
+   "BODY = BOTTLE",
+   2,
+   {
+    "set": "desert",
+    "act": "drink",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day three. You pull out the rearview mirror. A mirror flash can be seen thirty kilometers away.",
+   "MIRROR",
+   3,
+   {
+    "set": "car",
+    "act": "reach",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You burn a spare tire. Black smoke goes straight up into the clear sky.",
+   "BLACK SMOKE",
+   3,
+   {
+    "set": "desert",
+    "act": "stand",
+    "props": [
+     "fire"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day four. Water left: half a liter. Nobody saw the smoke.",
+   "0.5 L",
+   4,
+   {
+    "set": "car",
+    "act": "count",
+    "props": [
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Then, in the moonlight, you see something in the sand. Footprints. Fresh ones. Follow for part two.",
+   "FOOTPRINTS",
+   4,
+   {
+    "set": "desert",
+    "act": "look",
+    "props": [],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Car Broke Down in the Desert… 200 km From Anyone (Part 1)",
+  "description": "Day 1–4: stay with the car, shade first, and the water math.\n\nA broken car. A desert. 50 degrees in the shade. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "survival story",
+   "30 days",
+   "shorts",
+   "desert",
+   "heat"
+  ]
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "white cap",
+ "ti": "30 Days Lost in the Desert (Part 4)",
+ "b": [
+  [
+   "One liter for two people. Thirty degrees at sunrise. You need water from nowhere.",
+   "FROM NOWHERE",
+   16,
+   {
+    "set": "desert",
+    "act": "think",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "So you dig a hole, put a cup in the middle, and cover it with a plastic bag and a stone.",
+   "SOLAR STILL",
+   16,
+   {
+    "set": "desert",
+    "act": "reach",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The sun heats the sand. The water evaporates and drips into the cup. One cup per day.",
+   "1 CUP / DAY",
+   17,
+   {
+    "set": "desert",
+    "act": "sit",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "It's not enough. But it buys you time. And the kid finds a cactus fruit. Sweet and wet.",
+   "CACTUS FRUIT",
+   18,
+   {
+    "set": "desert",
+    "act": "eat",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day nineteen. In the distance: a straight black line across the sand. Asphalt.",
+   "ROAD",
+   19,
+   {
+    "set": "desert",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You wait by the road all day. Nothing. Then at sunset, headlights.",
+   "HEADLIGHTS",
+   20,
+   {
+    "set": "desert",
+    "act": "look",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "A truck. You wave, you jump, you flash the mirror. It doesn't even slow down.",
+   "IT DOESN'T STOP",
+   20,
+   {
+    "set": "desert",
+    "act": "panic",
+    "props": [],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Day twenty-one. You build a roadblock from rocks. Big enough to stop a car, not crash it.",
+   "ROADBLOCK",
+   21,
+   {
+    "set": "desert",
+    "act": "carry",
+    "props": [
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-two. Another engine. Getting closer. And the kid suddenly runs into the road. Follow for the final part.",
+   "RUN!",
+   22,
+   {
+    "set": "car",
+    "act": "run",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "We Ran Out of Water in the Desert (Part 4)",
+  "description": "Day 16–22: a solar still, a road, and a truck that doesn't stop.\n\nA broken car. A desert. 50 degrees in the shade. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "survival story",
+   "30 days",
+   "shorts",
+   "desert",
+   "heat"
+  ]
+ }
+}

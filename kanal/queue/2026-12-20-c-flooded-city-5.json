@@ -1,0 +1,165 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "yellow jacket",
+ "ti": "30 Days in a Flooded City (Part 5)",
+ "b": [
+  [
+   "The man on the fire stairs stops. He looks at the dog. Then at Henrik. Then at you.",
+   "STOP",
+   23,
+   {
+    "set": "roof",
+    "act": "stand",
+    "props": [
+     "dog",
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "He says he's not here to rob you. His little sister is on the boat. She needs insulin.",
+   "INSULIN?",
+   23,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You have pens for Henrik for twenty days. You give her five days' worth.",
+   "SHARE IT",
+   23,
+   {
+    "set": "roof",
+    "act": "reach",
+    "props": [
+     "box",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "In return he gives you water, canned beans, and a working phone charger.",
+   "TRADE",
+   24,
+   {
+    "set": "roof",
+    "act": "carry",
+    "props": [
+     "water",
+     "cans"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-five. You charge the phone and send your exact location to the rescue center.",
+   "GPS",
+   25,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-seven. The water drops. You can see the roofs of cars again.",
+   "WATER DROPS",
+   27,
+   {
+    "set": "city",
+    "act": "look",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day thirty. A gray rescue boat with a blue light stops below your building.",
+   "RESCUE",
+   30,
+   {
+    "set": "street",
+    "act": "cheer",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Henrik goes first. Then the dog. Then you, with one insulin pen left in your pocket.",
+   "LAST PEN",
+   30,
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "dog",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Thirty days. One door raft, one dog, one sailor, and a deal on the fire stairs.",
+   "30 DAYS",
+   30,
+   {
+    "set": "city",
+    "act": "stand",
+    "props": [
+     "dog"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Would you have shared the insulin? Tell me in the comments, and follow for the next survival story.",
+   "WOULD YOU?",
+   30,
+   {
+    "set": "city",
+    "act": "point",
+    "props": [
+     "dog"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Day 30 in the Flooded City: How We Got Out (Final Part)",
+  "description": "Day 23–30: a deal on the fire stairs, a rescue boat, and what happened to the dog.\n\nA storm. A city under water. 30 days until the water goes down. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "survival story",
+   "30 days",
+   "shorts",
+   "flood",
+   "city"
+  ]
+ }
+}

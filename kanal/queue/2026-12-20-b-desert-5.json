@@ -1,0 +1,159 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "white cap",
+ "ti": "30 Days Lost in the Desert (Part 5)",
+ "b": [
+  [
+   "The kid stands in the middle of the road with both arms up. The jeep brakes hard.",
+   "STOP!",
+   23,
+   {
+    "set": "car",
+    "act": "defend",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Inside is a woman in a park ranger uniform. She's been searching for a missing kid for two weeks.",
+   "A RANGER",
+   23,
+   {
+    "set": "car",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "His name is on her list. His whole family was found on day three. They thought he was gone.",
+   "FOUND",
+   23,
+   {
+    "set": "car",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "She gives you water. Slowly, she says. Small sips, or your stomach throws it back up.",
+   "SMALL SIPS",
+   24,
+   {
+    "set": "car",
+    "act": "drink",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-six. You ride back to your broken car. Your note is still on the windshield.",
+   "THE NOTE",
+   26,
+   {
+    "set": "car",
+    "act": "look",
+    "props": [
+     "map"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Under your note, someone has written: we saw the smoke. Day three. We came back. You were gone.",
+   "WE SAW IT",
+   26,
+   {
+    "set": "car",
+    "act": "think",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "They had seen your smoke. You left one day too early.",
+   "ONE DAY",
+   26,
+   {
+    "set": "desert",
+    "act": "sit",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day thirty. You meet the kid's family in the town. His mother hugs you for a full minute.",
+   "FAMILY",
+   30,
+   {
+    "set": "street",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Thirty days. One cave, one kid, one solar still, and one note on a windshield.",
+   "30 DAYS",
+   30,
+   {
+    "set": "desert",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Would you have stayed with the car? Tell me in the comments, and follow for the next survival story.",
+   "WOULD YOU?",
+   30,
+   {
+    "set": "desert",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Day 30 in the Desert: The Rescue (Final Part)",
+  "description": "Day 23–30: the jeep, the kid's family, and the note on the windshield.\n\nA broken car. A desert. 50 degrees in the shade. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "survival story",
+   "30 days",
+   "shorts",
+   "desert",
+   "heat"
+  ]
+ }
+}
