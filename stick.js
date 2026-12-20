@@ -256,6 +256,7 @@ function manX(sc,t){
 }
 function drawScene(c,sc,t,o){
   sc=sc||{};o=o||{};
+  if(o.style==='cine'&&typeof cineScene==='function'){cineScene(c,sc,t,o);cineFinish(c,t);return}
   const th=themeOf(o.style),sig=o.sig||sigOf('');
   c.save();
   const cam=sc.cam==='close'?1.55:1;let m=manX(sc,t);
@@ -338,6 +339,7 @@ function shot(c,beats,tl,i,time,o,extra){
   c.restore();
 }
 function paint(c,beats,tl,time,o){
+  if(o&&o.style==='cine'&&typeof cinePaint==='function')return cinePaint(c,beats,tl,time,o);
   const f=frameAt(beats,tl,time);
   c.save();c.scale(c.canvas.width/SW,c.canvas.height/SH);
   const i=f.i,b=f.b,pb=beats[i-1],cut=i>0&&f.lt<TR&&pb&&((pb.scene||{}).set||'')!==((b.scene||{}).set||'');
