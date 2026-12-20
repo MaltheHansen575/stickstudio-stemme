@@ -1,6 +1,7 @@
 # Laver og lægger videoer op på YouTube helt af sig selv.
-# Manus ligger i kanal/queue/. Hver time tages det næste, hvis der er gået mindst
-# "everyHours" timer siden sidste upload (kanal/config.json). Sæt "paused": true for at holde pause.
+# Shorts ligger i kanal/queue/, lange film (16:9) i kanal/long/. Hver time vælger auto/next.cjs ud fra
+# dansk klokkeslæt: longHours = lang film, skipHours = pause, ellers en Short (kanal/config.json).
+# Sæt "paused": true for at holde pause.
 name: YouTube automatisk
 
 on:
@@ -16,6 +17,11 @@ on:
         description: 'Kun prøve: lav videoen, men upload den ikke'
         type: boolean
         default: false
+      kind:
+        description: 'Hvilken slags (tom = efter klokken)'
+        type: choice
+        options: ['', short, long]
+        default: ''
 
 concurrency:
   group: youtube-auto
@@ -27,7 +33,7 @@ permissions:
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 200
     steps:
       - name: Hent siden
         uses: actions/checkout@v4
@@ -38,6 +44,7 @@ jobs:
         id: next
         env:
           FORCE: ${{ inputs.force || inputs.dryrun }}
+          KIND: ${{ inputs.kind }}
         run: node site/auto/next.cjs site/kanal
 
       - name: Installer Chromium
@@ -50,6 +57,8 @@ jobs:
       - name: Lav videoen
         id: make
         if: steps.next.outputs.file
+        env:
+          RENDER_MIN: 180
         run: |
           cd site
           python3 -m http.server 8765 >/dev/null 2>&1 &
@@ -74,8 +83,8 @@ jobs:
           cd site/kanal
           git pull --rebase -q || true
           mkdir -p done
-          git mv "queue/${{ steps.next.outputs.name }}" "done/${{ steps.next.outputs.name }}"
-          node -e "const fs=require('fs');const f='state.json';const s=fs.existsSync(f)?JSON.parse(fs.readFileSync(f)):{};s.lastUpload=new Date().toISOString();s.uploads=(s.uploads||[]).concat({file:process.argv[1],id:process.argv[2],at:s.lastUpload}).slice(-200);fs.writeFileSync(f,JSON.stringify(s,null,1))" "${{ steps.next.outputs.name }}" "${{ steps.up.outputs.id }}"
+          git mv "${{ steps.next.outputs.sub }}/${{ steps.next.outputs.name }}" "done/${{ steps.next.outputs.name }}"
+          node -e "const fs=require('fs');const f='state.json';const s=fs.existsSync(f)?JSON.parse(fs.readFileSync(f)):{};s.lastUpload=new Date().toISOString();s.lastSlot=process.argv[3];s.uploads=(s.uploads||[]).concat({file:process.argv[1],id:process.argv[2],kind:process.argv[4],at:s.lastUpload}).slice(-200);fs.writeFileSync(f,JSON.stringify(s,null,1))" "${{ steps.next.outputs.name }}" "${{ steps.up.outputs.id }}" "${{ steps.next.outputs.slot }}" "${{ steps.next.outputs.kind }}"
           git add -A .
           git -c user.name="youtube-bot" -c user.email="youtube-bot@users.noreply.github.com" commit -m "Lagt op: ${{ steps.next.outputs.name }} -> ${{ steps.up.outputs.id }}"
           git push

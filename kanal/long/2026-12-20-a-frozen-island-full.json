@@ -1,0 +1,1057 @@
+{
+"v": "am_fenrir",
+"l": "en",
+"st": "cine",
+"a": "16:9",
+"sg": "orange jacket",
+"ti": "30 Days Stranded on a Frozen Island (Full Story)",
+"b": [
+[
+"The plane hits the ice at two hundred kilometers an hour. You're the only one who walks away.",
+"ONLY SURVIVOR",
+1,
+{
+"set": "snow",
+"act": "panic",
+"props": [
+"fire"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"Minus thirty degrees. No signal. The nearest town is four hundred kilometers across frozen sea.",
+"-30°C",
+1,
+{
+"set": "snow",
+"act": "look",
+"props": [
+"phone"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Your phone shows nineteen percent battery. In this cold, a phone battery can die in minutes. You put it inside your jacket, against your skin.",
+"PHONE = SKIN",
+1,
+{
+"set": "snow",
+"act": "think",
+"props": [
+"phone"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Most people would start walking. That's exactly how most people die out here.",
+"DON'T WALK",
+1,
+{
+"set": "snow",
+"act": "think",
+"props": [],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Instead you go back into the wreck. Blankets, a lighter, three bags of peanuts, and a flare gun.",
+"SUPPLIES",
+1,
+{
+"set": "snow",
+"act": "carry",
+"props": [
+"box",
+"backpack"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You also take the seat covers. Not to sit on. To wrap around your feet. Wet socks kill more people in the cold than hunger ever does.",
+"DRY FEET",
+1,
+{
+"set": "snow",
+"act": "sit",
+"props": [
+"box"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Rule one in the cold: get out of the wind before you get out of the dark.",
+"SHELTER FIRST",
+1,
+{
+"set": "snow",
+"act": "defend",
+"props": [
+"tent"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"You dig into a snowdrift and build a cave. Snow traps your body heat. It's warmer than the open air.",
+"SNOW = INSULATION",
+1,
+{
+"set": "cave",
+"act": "sit",
+"props": [
+"lamp"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"You poke a small air hole in the roof with a stick, and you build your bed higher than the entrance. Cold air sinks. Warm air stays with you.",
+"SLEEP HIGH",
+1,
+{
+"set": "cave",
+"act": "sleep",
+"props": [
+"lamp"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"That night it's minus thirty outside. Inside your snow cave, it's almost zero. You're alive. For now.",
+"0°C INSIDE",
+1,
+{
+"set": "cave",
+"act": "sit",
+"props": [
+"lamp"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"Day two. Your water is frozen solid. And eating snow burns more heat than it gives you.",
+"NO SNOW EATING",
+2,
+{
+"set": "snow",
+"act": "drink",
+"props": [
+"water"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"So you melt it over a tiny fire made from airplane seat foam. It stinks, but it works.",
+"MELT IT",
+2,
+{
+"set": "snow",
+"act": "sit",
+"props": [
+"fire",
+"water"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"You ration the peanuts. Ten a day. Three bags. That gives you about a week, if nothing goes wrong.",
+"10 A DAY",
+2,
+{
+"set": "snow",
+"act": "count",
+"props": [
+"tally"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Day three. Something big is walking around your shelter at night. You can hear it breathing.",
+"WHAT IS THAT?",
+3,
+{
+"set": "cave",
+"act": "hide",
+"props": [
+"flashlight"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"In the morning you find the tracks. Polar bear. Bigger than your hand. Bigger than your head.",
+"POLAR BEAR",
+3,
+{
+"set": "snow",
+"act": "look",
+"props": [],
+"mood": "danger",
+"night": false
+}
+],
+[
+"A polar bear can smell food from more than a kilometer away. And the wreck is full of food. You just made a shelter next to its dinner.",
+"1 KM NOSE",
+3,
+{
+"set": "snow",
+"act": "think",
+"props": [],
+"mood": "danger",
+"night": false
+}
+],
+[
+"Day four. You fire one flare at a plane passing high above. It doesn't turn.",
+"1 FLARE LEFT",
+4,
+{
+"set": "snow",
+"act": "point",
+"props": [],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Then the wind stops, and in the silence you hear it again. Right outside.",
+"IT'S BACK",
+4,
+{
+"set": "cave",
+"act": "panic",
+"props": [
+"flashlight"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"You don't shoot. A bear hates loud noise and fire more than it wants a skinny human.",
+"NOISE + FIRE",
+5,
+{
+"set": "cave",
+"act": "think",
+"props": [
+"fire"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"So you bang a metal tray and wave a burning seat cushion through the entrance.",
+"MAKE NOISE",
+5,
+{
+"set": "snow",
+"act": "defend",
+"props": [
+"fire"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"It works. The bear walks away. But you just burned half of your fuel.",
+"FUEL: 50%",
+5,
+{
+"set": "snow",
+"act": "stand",
+"props": [
+"fire"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"You move the leftover food a hundred meters downwind of your cave. If the bear comes back, it should find the food first. Not you.",
+"FOOD AWAY",
+5,
+{
+"set": "snow",
+"act": "carry",
+"props": [
+"box"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Day six. You go back to the wreck and find something you missed. The pilot's radio.",
+"RADIO",
+6,
+{
+"set": "snow",
+"act": "carry",
+"props": [
+"radio"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"The battery is dead. But you wire it to the plane's emergency light battery. The display flickers on.",
+"POWER HACK",
+6,
+{
+"set": "cave",
+"act": "sit",
+"props": [
+"radio",
+"lamp"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"It's not enough to talk for long. So you turn it on for two minutes every hour, and you listen.",
+"2 MIN / HOUR",
+6,
+{
+"set": "cave",
+"act": "sit",
+"props": [
+"radio"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"Day seven. The radio crackles. A voice in Norwegian. You don't understand a single word.",
+"A VOICE",
+7,
+{
+"set": "cave",
+"act": "talk",
+"props": [
+"radio"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"So you repeat the one word everyone understands. Mayday. Mayday. Mayday.",
+"MAYDAY",
+7,
+{
+"set": "cave",
+"act": "panic",
+"props": [
+"radio"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"Silence. Then, in broken English: what is your position?",
+"POSITION?",
+8,
+{
+"set": "cave",
+"act": "look",
+"props": [
+"radio",
+"map"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"You have no GPS. But you remember the flight was two hours north of the last town.",
+"2 HOURS NORTH",
+8,
+{
+"set": "cave",
+"act": "think",
+"props": [
+"map"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You count back. Takeoff at noon. The crash at about two. The sun was always on your left. You were flying north.",
+"DEAD RECKONING",
+8,
+{
+"set": "cave",
+"act": "think",
+"props": [
+"map"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"Day nine. You climb the highest ice ridge to build a signal a rescue plane can see.",
+"SIGNAL",
+9,
+{
+"set": "snow",
+"act": "walk",
+"props": [
+"map"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"And from the top you see smoke. Someone else is alive out here.",
+"ANOTHER FIRE?",
+9,
+{
+"set": "snow",
+"act": "point",
+"props": [
+"fire"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"You walk four hours to reach it. Your toes stop hurting halfway. That's a bad sign.",
+"NUMB = DANGER",
+10,
+{
+"set": "snow",
+"act": "walk",
+"props": [],
+"mood": "danger",
+"night": false
+}
+],
+[
+"At the fire sits a man in an orange suit. A crew member from your plane. He survived too.",
+"SURVIVOR #2",
+10,
+{
+"set": "snow",
+"act": "talk",
+"props": [
+"fire",
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"His name is on his badge, but he just calls himself the mechanic. He has a knife, a fishing line, and a story about how he survived the first night inside the tail of the plane.",
+"THE MECHANIC",
+10,
+{
+"set": "snow",
+"act": "talk",
+"props": [
+"fire",
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"He's been eating raw fish from a hole in the ice. He shows you how.",
+"ICE FISHING",
+11,
+{
+"set": "snow",
+"act": "reach",
+"props": [
+"water",
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"First, you warm your feet against his stomach. Never by the fire. Fire on frostbite burns the skin.",
+"NO FIRE ON FROSTBITE",
+11,
+{
+"set": "snow",
+"act": "sit",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Two people share heat better than one. From now on you sleep back to back, with every blanket you have on top.",
+"SHARE HEAT",
+11,
+{
+"set": "snow",
+"act": "sleep",
+"props": [
+"tent",
+"person"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"Day twelve. A storm hits. The wind is so strong you can't see your own hand.",
+"WHITEOUT",
+12,
+{
+"set": "snow",
+"act": "defend",
+"props": [
+"tent"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"You tie a rope between you. In a whiteout, people die three meters from their shelter.",
+"ROPE ON",
+12,
+{
+"set": "snow",
+"act": "walk",
+"props": [
+"tent",
+"person"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"For two days you stay in the tent. You talk about home, about food, about anything except the bear.",
+"TWO DAYS",
+12,
+{
+"set": "snow",
+"act": "sit",
+"props": [
+"tent",
+"person"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"Day thirteen. The radio voice says a plane will come when the storm clears. Maybe in three days.",
+"3 DAYS",
+13,
+{
+"set": "snow",
+"act": "talk",
+"props": [
+"radio",
+"tent",
+"person"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"But the fish hole has frozen over. Food left: nine peanuts.",
+"9 PEANUTS",
+14,
+{
+"set": "snow",
+"act": "count",
+"props": [
+"tally"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"The mechanic breaks it open again with an axe from the cockpit. One small fish in six hours. You split it in two.",
+"1 FISH",
+14,
+{
+"set": "snow",
+"act": "eat",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Day fifteen. Your friend says he heard cracking under the ice last night.",
+"CRACKING",
+15,
+{
+"set": "snow",
+"act": "look",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Then you understand. The ice you live on is floating. And it's drifting away from land.",
+"DRIFTING",
+15,
+{
+"set": "snow",
+"act": "panic",
+"props": [
+"map"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"Every hour, the rescue plane is searching the wrong place.",
+"WRONG PLACE",
+15,
+{
+"set": "snow",
+"act": "think",
+"props": [
+"map",
+"person"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"You can't stop it. But you can tell them. Over the radio you describe the stars.",
+"STARS = MAP",
+16,
+{
+"set": "snow",
+"act": "point",
+"props": [
+"radio",
+"person"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"The North Star sits lower every night. That means you're moving south, and they can calculate how fast.",
+"POLARIS",
+17,
+{
+"set": "snow",
+"act": "think",
+"props": [
+"map"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"The radio voice goes quiet for a minute. Then: we understand. We will search further south.",
+"SEARCH SOUTH",
+17,
+{
+"set": "snow",
+"act": "talk",
+"props": [
+"radio",
+"person"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"Day eighteen. No food. Your body starts burning its own muscle to stay warm.",
+"NO FOOD",
+18,
+{
+"set": "snow",
+"act": "sleep",
+"props": [
+"tent"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"Then a seal pops up through a crack in the ice, right next to your tent.",
+"A SEAL",
+18,
+{
+"set": "snow",
+"act": "reach",
+"props": [
+"tent"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Your friend catches it. It isn't pretty. But seal fat is the best food you could find out here.",
+"FAT = HEAT",
+19,
+{
+"set": "snow",
+"act": "eat",
+"props": [
+"fire",
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Day twenty. The radio battery dies in the middle of a sentence.",
+"BATTERY DEAD",
+20,
+{
+"set": "snow",
+"act": "panic",
+"props": [
+"radio"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"Now they only know where you were. Not where you are.",
+"LOST",
+20,
+{
+"set": "snow",
+"act": "sit",
+"props": [
+"radio",
+"person"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"The mechanic says what you're both thinking. If nobody can hear you, you have to make sure somebody can see you.",
+"BE SEEN",
+20,
+{
+"set": "snow",
+"act": "think",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Day twenty-one. You build a giant SOS in the snow with dark rocks from the wreck.",
+"SOS",
+21,
+{
+"set": "snow",
+"act": "carry",
+"props": [
+"box"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Every letter is twenty meters long. Big enough to see from three thousand meters up.",
+"20 M LETTERS",
+21,
+{
+"set": "snow",
+"act": "stand",
+"props": [],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Dark rocks on white snow. Straight lines. Nothing in nature is that straight, and a pilot knows it.",
+"STRAIGHT LINES",
+21,
+{
+"set": "snow",
+"act": "point",
+"props": [],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Day twenty-two. The bear is back. And this time it smelled the seal.",
+"IT'S BACK",
+22,
+{
+"set": "snow",
+"act": "hide",
+"props": [
+"person"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"It walks straight toward the tent, and your friend is still inside.",
+"HE'S INSIDE!",
+22,
+{
+"set": "snow",
+"act": "panic",
+"props": [
+"tent"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"You don't aim at the bear. You fire the flare into the snow, right in front of it.",
+"LIGHT + SMOKE",
+23,
+{
+"set": "snow",
+"act": "defend",
+"props": [
+"fire"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"Red light, smoke, a loud hiss. The bear runs. Your friend has three scratches. Not deep.",
+"IT RUNS",
+23,
+{
+"set": "snow",
+"act": "cheer",
+"props": [
+"person"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"But now there's no flare. If a plane comes, you have nothing to signal with.",
+"NO FLARE",
+24,
+{
+"set": "snow",
+"act": "think",
+"props": [],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You think about it for a whole day. Then you remember what made the most smoke on day one. Seal fat and airplane foam.",
+"BLACK SMOKE",
+25,
+{
+"set": "snow",
+"act": "think",
+"props": [
+"fire"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Day twenty-six. You save every drop of seal fat and build one huge pile, ready to burn.",
+"BEACON",
+26,
+{
+"set": "snow",
+"act": "carry",
+"props": [
+"box"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Day twenty-eight. Clear sky. You hear an engine. Far away. Too far.",
+"ENGINE?",
+28,
+{
+"set": "snow",
+"act": "look",
+"props": [],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You light the pile. Black smoke climbs a kilometer into the sky.",
+"SMOKE SIGNAL",
+28,
+{
+"set": "snow",
+"act": "point",
+"props": [
+"fire"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"The engine fades. Gone. Your friend sits down in the snow and doesn't speak for an hour.",
+"GONE",
+28,
+{
+"set": "snow",
+"act": "sit",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"That night you wonder if anyone saw it at all. You keep the fire going anyway. Hope is just another thing you have to keep warm.",
+"KEEP IT LIT",
+29,
+{
+"set": "snow",
+"act": "sit",
+"props": [
+"fire",
+"person"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"Day thirty. You wake up to a sound you've never heard this close. Rotor blades.",
+"HELICOPTER",
+30,
+{
+"set": "snow",
+"act": "look",
+"props": [],
+"mood": "tense",
+"night": false
+}
+],
+[
+"It's the coast guard. They saw your smoke two days ago, then spent two days tracking your drift.",
+"THEY SAW IT",
+30,
+{
+"set": "snow",
+"act": "cheer",
+"props": [
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Thirty days. Minus thirty. One bear, one seal, nine peanuts, and a giant SOS in the snow.",
+"30 DAYS",
+30,
+{
+"set": "snow",
+"act": "stand",
+"props": [
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"So tell me. On day one, standing next to that burning plane, would you have started walking? Most people would. And that's exactly how most people die out here.",
+"WOULD YOU?",
+30,
+{
+"set": "snow",
+"act": "point",
+"props": [],
+"mood": "calm",
+"night": false
+}
+]
+],
+"yt": {
+"title": "I Survived 30 Days on Drifting Ice After a Plane Crash (Full Story)",
+"description": "A plane crash. Minus thirty. A polar bear that keeps coming back, and ice that is slowly drifting away from rescue.\n\nThe full 30-day survival story in one film, with the real tricks that keep you alive in extreme cold: why you never eat snow, why you never warm frostbite by the fire, and how the North Star can tell rescuers where you are.\n\nWould you have walked away from the wreck on day one? Tell me in the comments.\n#survival #stickman #animation #survivalstory",
+"tags": [
+"survival",
+"stickman",
+"animation",
+"survival story",
+"30 days",
+"frozen",
+"plane crash",
+"polar bear",
+"full story"
+]
+}
+}
