@@ -1,0 +1,184 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "yellow jacket",
+ "ti": "30 Days in a Flooded City (Part 3)",
+ "b": [
+  [
+   "The pharmacy door is two meters under the surface. You can see it through the brown water.",
+   "2 M DOWN",
+   10,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "water",
+     "door"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You don't dive in. You break the upstairs window of the building instead and go down the inside stairs.",
+   "GO IN FROM ABOVE",
+   10,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The stairs end in black water. You hold your breath and feel for the shelves.",
+   "HOLD YOUR BREATH",
+   10,
+   {
+    "set": "cellar",
+    "act": "hide",
+    "props": [
+     "water",
+     "shelf"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Third try. A sealed plastic box. Insulin pens, still dry inside.",
+   "FOUND IT",
+   11,
+   {
+    "set": "cellar",
+    "act": "cheer",
+    "props": [
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "On the way back you hear barking. A dog stuck on the roof of a car, shaking.",
+   "A DOG",
+   11,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "dog",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You pull him onto the door raft. He licks your face the whole way back.",
+   "NEW FRIEND",
+   11,
+   {
+    "set": "street",
+    "act": "sit",
+    "props": [
+     "dog",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day twelve. The old man is awake. He says his name is Henrik and he used to be a sailor.",
+   "HENRIK",
+   12,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "person",
+     "dog"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day thirteen. The second wave comes at night. The water reaches the third floor.",
+   "SECOND WAVE",
+   13,
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You move everyone to the roof. Henrik, the dog, the insulin, two bottles of water.",
+   "ROOF AGAIN",
+   13,
+   {
+    "set": "roof",
+    "act": "carry",
+    "props": [
+     "water",
+     "dog"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Day fifteen. The water stops one step below the roof. One step.",
+   "1 STEP",
+   15,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "And then Henrik points at the horizon and says one word: boat. Follow for part four.",
+   "BOAT",
+   15,
+   {
+    "set": "roof",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "I Had to Get to the Pharmacy Before the Water Rose (Part 3)",
+  "description": "Day 10–15: an underwater store, a dog on a car roof, and the second wave.\n\nA storm. A city under water. 30 days until the water goes down. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "survival story",
+   "30 days",
+   "shorts",
+   "flood",
+   "city"
+  ]
+ }
+}

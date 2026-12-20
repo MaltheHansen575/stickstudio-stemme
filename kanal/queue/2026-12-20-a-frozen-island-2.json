@@ -1,0 +1,192 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "orange jacket",
+ "ti": "30 Days Stranded on a Frozen Island (Part 2)",
+ "b": [
+  [
+   "The bear is right outside your snow cave, and your only weapon is a flare gun with one shot left.",
+   "ONE SHOT",
+   5,
+   {
+    "set": "cave",
+    "act": "hide",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You don't shoot. A bear hates loud noise and fire more than it wants a skinny human.",
+   "NOISE + FIRE",
+   5,
+   {
+    "set": "cave",
+    "act": "think",
+    "props": [
+     "fire"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "So you bang a metal tray and wave a burning seat cushion through the entrance.",
+   "MAKE NOISE",
+   5,
+   {
+    "set": "snow",
+    "act": "defend",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "It works. The bear walks away. But you just burned half of your fuel.",
+   "FUEL: 50%",
+   5,
+   {
+    "set": "snow",
+    "act": "stand",
+    "props": [
+     "fire"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day six. You go back to the wreck and find something you missed. The pilot's radio.",
+   "RADIO",
+   6,
+   {
+    "set": "snow",
+    "act": "carry",
+    "props": [
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The battery is dead. But you wire it to the plane's emergency light battery. The display flickers on.",
+   "POWER HACK",
+   6,
+   {
+    "set": "cave",
+    "act": "sit",
+    "props": [
+     "radio",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day seven. The radio crackles. A voice in Norwegian. You don't understand a single word.",
+   "A VOICE",
+   7,
+   {
+    "set": "cave",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "So you repeat the one word everyone understands. Mayday. Mayday. Mayday.",
+   "MAYDAY",
+   7,
+   {
+    "set": "cave",
+    "act": "panic",
+    "props": [
+     "radio"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Silence. Then, in broken English: what is your position?",
+   "POSITION?",
+   8,
+   {
+    "set": "cave",
+    "act": "look",
+    "props": [
+     "radio",
+     "map"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You have no GPS. But you remember the flight was two hours north of the last town.",
+   "2 HOURS NORTH",
+   8,
+   {
+    "set": "cave",
+    "act": "think",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day nine. You climb the highest ice ridge to build a signal a rescue plane can see.",
+   "SIGNAL",
+   9,
+   {
+    "set": "snow",
+    "act": "walk",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "And from the top you see smoke. Someone else is alive out here. Follow for part three.",
+   "ANOTHER FIRE?",
+   9,
+   {
+    "set": "snow",
+    "act": "point",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "A Polar Bear Was Outside My Shelter… With One Flare Left (Part 2)",
+  "description": "Day 5–9: noise and fire, the pilot's radio, and smoke on the horizon.\n\nA plane crash. A frozen sea. A polar bear. 30 days until rescue. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "polar bear",
+   "survival story",
+   "30 days",
+   "shorts"
+  ]
+ }
+}

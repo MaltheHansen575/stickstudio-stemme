@@ -1,0 +1,180 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "yellow jacket",
+ "ti": "30 Days in a Flooded City (Part 2)",
+ "b": [
+  [
+   "The blinking light across the street keeps going all night. Three short, three long, three short.",
+   "S.O.S.",
+   5,
+   {
+    "set": "city",
+    "act": "look",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Swimming is a bad idea. Cold, dirty water and whatever is under the surface.",
+   "DON'T SWIM",
+   5,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "So you take a door off its hinges. A wooden door floats. It's a raft.",
+   "DOOR = RAFT",
+   5,
+   {
+    "set": "house",
+    "act": "carry",
+    "props": [
+     "door"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You tie a rope from your building and paddle with a broom. Thirty meters feels like three kilometers.",
+   "30 METERS",
+   6,
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "On the third floor sits an old man. He hasn't eaten in three days. But that's not the problem.",
+   "THE PROBLEM",
+   6,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "person",
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "He's diabetic. His insulin is in a fridge that has been under water for two days.",
+   "NO INSULIN",
+   6,
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Insulin can stay good for about a month without a fridge, if it stays cool and dry.",
+   "COOL + DRY",
+   7,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "His spare pens are in the pharmacy two blocks away. Under water.",
+   "2 BLOCKS",
+   7,
+   {
+    "set": "city",
+    "act": "look",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day eight. You paddle back to your roof to get the rope. And the water is rising again.",
+   "RISING",
+   8,
+   {
+    "set": "roof",
+    "act": "panic",
+    "props": [
+     "rain"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Upstream, a dam is releasing water. The radio says one more meter by tomorrow night.",
+   "+1 METER",
+   8,
+   {
+    "set": "roof",
+    "act": "sit",
+    "props": [
+     "radio",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Day nine. You have one day to reach the pharmacy, or the old man won't make it. Follow for part three.",
+   "1 DAY",
+   9,
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "water",
+     "map"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Someone Was Trapped Across the Flooded Street (Part 2)",
+  "description": "Day 5–9: a raft from a door, the swim, and an old man with no insulin.\n\nA storm. A city under water. 30 days until the water goes down. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "survival story",
+   "30 days",
+   "shorts",
+   "flood",
+   "city"
+  ]
+ }
+}

@@ -218,6 +218,7 @@ const TONES=[['Tense and grounded','Spændt og jordnær','Spannend und bodenstä
 const toneLabel=v=>{const r=TONES.find(x=>x[0]===v||x.includes(v));return r?(UI==='en'?r[0]:r[{da:1,de:2,es:3}[UI]]):v};
 
 const STYLE_N={
+ cine:['Filmisk (dæmpede farver, bløde overgange)','Cinematic (muted colours, smooth fades)','Filmisch (gedämpfte Farben, weiche Übergänge)','Cinematográfico (colores suaves, transiciones suaves)'],
  classic:['Klassisk stickman (hvidt rundt hoved)','Classic stickman (round white head)','Klassischer Stickman (runder weißer Kopf)','Stickman clásico (cabeza blanca redonda)'],
  pen:['Kuglepen på papir','Ballpoint pen on paper','Kugelschreiber auf Papier','Bolígrafo sobre papel'],
  flat:['Flad farvestickman (side-view)','Flat colour stickman (side view)','Flacher Farb-Stickman (Seitenansicht)','Stickman plano en color (vista lateral)'],

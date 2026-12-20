@@ -1,0 +1,191 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "orange jacket",
+ "ti": "30 Days Stranded on a Frozen Island (Part 4)",
+ "b": [
+  [
+   "Your ice is drifting south. One kilometer every hour, away from where rescue will look.",
+   "1 KM / HOUR",
+   16,
+   {
+    "set": "snow",
+    "act": "look",
+    "props": [
+     "map"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You can't stop it. But you can tell them. Over the radio you describe the stars.",
+   "STARS = MAP",
+   16,
+   {
+    "set": "snow",
+    "act": "point",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The North Star sits lower every night. That means you're moving south, and they can calculate how fast.",
+   "POLARIS",
+   17,
+   {
+    "set": "snow",
+    "act": "think",
+    "props": [
+     "map"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day eighteen. No food. Your body starts burning its own muscle to stay warm.",
+   "NO FOOD",
+   18,
+   {
+    "set": "snow",
+    "act": "sleep",
+    "props": [
+     "tent"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Then a seal pops up through a crack in the ice, right next to your tent.",
+   "A SEAL",
+   18,
+   {
+    "set": "snow",
+    "act": "reach",
+    "props": [
+     "tent"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Your friend catches it. It isn't pretty. But seal fat is the best food you could find out here.",
+   "FAT = HEAT",
+   19,
+   {
+    "set": "snow",
+    "act": "eat",
+    "props": [
+     "fire",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty. The radio battery dies in the middle of a sentence.",
+   "BATTERY DEAD",
+   20,
+   {
+    "set": "snow",
+    "act": "panic",
+    "props": [
+     "radio"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Now they only know where you were. Not where you are.",
+   "LOST",
+   20,
+   {
+    "set": "snow",
+    "act": "sit",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day twenty-one. You build a giant SOS in the snow with dark rocks from the wreck.",
+   "SOS",
+   21,
+   {
+    "set": "snow",
+    "act": "carry",
+    "props": [
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Every letter is twenty meters long. Big enough to see from three thousand meters up.",
+   "20 M LETTERS",
+   21,
+   {
+    "set": "snow",
+    "act": "stand",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-two. The bear is back. And this time it smelled the seal.",
+   "IT'S BACK",
+   22,
+   {
+    "set": "snow",
+    "act": "hide",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "It walks straight toward the tent, and your friend is still inside. Follow for the final part.",
+   "HE'S INSIDE!",
+   22,
+   {
+    "set": "snow",
+    "act": "panic",
+    "props": [
+     "tent"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "No Food, No Radio, and the Bear Came Back (Part 4)",
+  "description": "Day 16–22: navigating by the stars, a seal, and a giant SOS in the snow.\n\nA plane crash. A frozen sea. A polar bear. 30 days until rescue. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "polar bear",
+   "survival story",
+   "30 days",
+   "shorts"
+  ]
+ }
+}

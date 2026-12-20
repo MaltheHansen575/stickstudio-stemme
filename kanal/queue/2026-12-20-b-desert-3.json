@@ -1,0 +1,163 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "white cap",
+ "ti": "30 Days Lost in the Desert (Part 3)",
+ "b": [
+  [
+   "You wait in the dark with your flashlight off. At midnight, the thief comes back.",
+   "WAIT",
+   10,
+   {
+    "set": "cave",
+    "act": "hide",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "It's a kid. Maybe twelve years old. Skinny, sunburned, and scared of you.",
+   "A KID",
+   10,
+   {
+    "set": "cave",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "His family's truck broke down a week ago. He went for help. They never caught up.",
+   "LOST",
+   10,
+   {
+    "set": "cave",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "He knows the desert better than you. He says there's a road three days north.",
+   "3 DAYS NORTH",
+   11,
+   {
+    "set": "cave",
+    "act": "point",
+    "props": [
+     "map",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day twelve. You walk at night with six liters of water and one kid who never stops talking.",
+   "WALK NORTH",
+   12,
+   {
+    "set": "desert",
+    "act": "walk",
+    "props": [
+     "person",
+     "water"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day thirteen. The sky in the west turns orange. A sandstorm, a wall of sand a kilometer high.",
+   "SANDSTORM",
+   13,
+   {
+    "set": "desert",
+    "act": "panic",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You lie down behind a rock and cover your mouth and nose with wet cloth.",
+   "WET CLOTH",
+   13,
+   {
+    "set": "desert",
+    "act": "hide",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "It lasts six hours. When it's over, the footprints, the road, everything is gone.",
+   "EVERYTHING GONE",
+   14,
+   {
+    "set": "desert",
+    "act": "stand",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The kid looks at the stars and points. North is still north.",
+   "POLARIS",
+   14,
+   {
+    "set": "desert",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day fifteen. Water left: one liter. And the road isn't where it should be. Follow for part four.",
+   "1 LITER",
+   15,
+   {
+    "set": "desert",
+    "act": "count",
+    "props": [
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Thief in the Desert Cave Was a Kid (Part 3)",
+  "description": "Day 10–15: a lost kid, a sandstorm, and the long walk.\n\nA broken car. A desert. 50 degrees in the shade. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "survival story",
+   "30 days",
+   "shorts",
+   "desert",
+   "heat"
+  ]
+ }
+}

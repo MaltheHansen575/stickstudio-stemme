@@ -1,0 +1,183 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "orange jacket",
+ "ti": "30 Days Stranded on a Frozen Island (Part 5)",
+ "b": [
+  [
+   "The bear tears open the tent. Your friend is inside. And you have exactly one flare left.",
+   "ONE FLARE",
+   23,
+   {
+    "set": "snow",
+    "act": "panic",
+    "props": [
+     "tent",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You don't aim at the bear. You fire the flare into the snow, right in front of it.",
+   "LIGHT + SMOKE",
+   23,
+   {
+    "set": "snow",
+    "act": "defend",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Red light, smoke, a loud hiss. The bear runs. Your friend has three scratches. Not deep.",
+   "IT RUNS",
+   23,
+   {
+    "set": "snow",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "But now there's no flare. If a plane comes, you have nothing to signal with.",
+   "NO FLARE",
+   24,
+   {
+    "set": "snow",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-six. You save every drop of seal fat and build one huge pile, ready to burn.",
+   "BEACON",
+   26,
+   {
+    "set": "snow",
+    "act": "carry",
+    "props": [
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-eight. Clear sky. You hear an engine. Far away. Too far.",
+   "ENGINE?",
+   28,
+   {
+    "set": "snow",
+    "act": "look",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You light the pile. Black smoke climbs a kilometer into the sky.",
+   "SMOKE SIGNAL",
+   28,
+   {
+    "set": "snow",
+    "act": "point",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The engine fades. Gone. Your friend sits down in the snow and doesn't speak for an hour.",
+   "GONE",
+   28,
+   {
+    "set": "snow",
+    "act": "sit",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day thirty. You wake up to a sound you've never heard this close. Rotor blades.",
+   "HELICOPTER",
+   30,
+   {
+    "set": "snow",
+    "act": "look",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "It's the coast guard. They saw your smoke two days ago, then spent two days tracking your drift.",
+   "THEY SAW IT",
+   30,
+   {
+    "set": "snow",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Thirty days. Minus thirty. One bear, one seal, nine peanuts, and a giant SOS in the snow.",
+   "30 DAYS",
+   30,
+   {
+    "set": "snow",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Would you have walked away from the wreck on day one? Tell me in the comments, and follow for the next survival story.",
+   "WOULD YOU?",
+   30,
+   {
+    "set": "snow",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Day 30 on the Frozen Island: The Rescue (Final Part)",
+  "description": "Day 23–30: the last flare, the smoke signal, and the sound of rotor blades.\n\nA plane crash. A frozen sea. A polar bear. 30 days until rescue. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "polar bear",
+   "survival story",
+   "30 days",
+   "shorts"
+  ]
+ }
+}

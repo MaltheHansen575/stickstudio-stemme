@@ -32,7 +32,7 @@ $('uilang').addEventListener('change',e=>applyUI(e.target.value,true));
 // ---------- valgmenuer ----------
 function fillStyles(){
   const k=kind(),c0=$('style').value;
-  const keys=k==='stick'?['classic','pen','flat','dark','chalk']:['cartoon','anime','real','dark','flat'];
+  const keys=k==='stick'?['cine','classic','pen','flat','dark','chalk']:['cartoon','anime','real','dark','flat'];
   $('style').innerHTML=keys.map(x=>`<option value="${x}">${esc(STYLE_N[x][L.indexOf(UI)])}</option>`).join('');
   if(keys.includes(c0))$('style').value=c0;
   drawStylePv();

@@ -1,0 +1,194 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "orange jacket",
+ "ti": "30 Days Stranded on a Frozen Island (Part 3)",
+ "b": [
+  [
+   "Smoke means fire. Fire means people. But it can also mean someone who won't share.",
+   "FRIEND OR ENEMY?",
+   10,
+   {
+    "set": "snow",
+    "act": "look",
+    "props": [
+     "fire"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You walk four hours to reach it. Your toes stop hurting halfway. That's a bad sign.",
+   "NUMB = DANGER",
+   10,
+   {
+    "set": "snow",
+    "act": "walk",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "At the fire sits a man in an orange suit. A crew member from your plane. He survived too.",
+   "SURVIVOR #2",
+   10,
+   {
+    "set": "snow",
+    "act": "talk",
+    "props": [
+     "fire",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "He's been eating raw fish from a hole in the ice. He shows you how.",
+   "ICE FISHING",
+   11,
+   {
+    "set": "snow",
+    "act": "reach",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "First, you warm your feet against his stomach. Never by the fire. Fire on frostbite burns the skin.",
+   "NO FIRE ON FROSTBITE",
+   11,
+   {
+    "set": "snow",
+    "act": "sit",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twelve. A storm hits. The wind is so strong you can't see your own hand.",
+   "WHITEOUT",
+   12,
+   {
+    "set": "snow",
+    "act": "defend",
+    "props": [
+     "tent"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You tie a rope between you. In a whiteout, people die three meters from their shelter.",
+   "ROPE ON",
+   12,
+   {
+    "set": "snow",
+    "act": "walk",
+    "props": [
+     "tent",
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Day thirteen. The radio voice says a plane will come when the storm clears. Maybe in three days.",
+   "3 DAYS",
+   13,
+   {
+    "set": "snow",
+    "act": "talk",
+    "props": [
+     "radio",
+     "tent",
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "But the fish hole has frozen over. Food left: nine peanuts.",
+   "9 PEANUTS",
+   14,
+   {
+    "set": "snow",
+    "act": "count",
+    "props": [
+     "tally"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day fifteen. Your friend says he heard cracking under the ice last night.",
+   "CRACKING",
+   15,
+   {
+    "set": "snow",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Then you understand. The ice you live on is floating. And it's drifting away from land.",
+   "DRIFTING",
+   15,
+   {
+    "set": "snow",
+    "act": "panic",
+    "props": [
+     "map"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Every hour, the rescue plane is searching the wrong place. Follow for part four.",
+   "WRONG PLACE",
+   15,
+   {
+    "set": "snow",
+    "act": "think",
+    "props": [
+     "map",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "I Wasn't the Only Survivor… And the Ice Started Moving (Part 3)",
+  "description": "Day 10–15: a second survivor, a whiteout, and ice that drifts away from rescue.\n\nA plane crash. A frozen sea. A polar bear. 30 days until rescue. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "polar bear",
+   "survival story",
+   "30 days",
+   "shorts"
+  ]
+ }
+}

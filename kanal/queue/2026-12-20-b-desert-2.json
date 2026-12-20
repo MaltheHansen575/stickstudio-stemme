@@ -1,0 +1,156 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "white cap",
+ "ti": "30 Days Lost in the Desert (Part 2)",
+ "b": [
+  [
+   "The footprints are fresh. Someone walked past your car while you were sleeping.",
+   "FRESH",
+   5,
+   {
+    "set": "desert",
+    "act": "look",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You leave a note on the windshield: gone east, following tracks, day five.",
+   "LEAVE A NOTE",
+   5,
+   {
+    "set": "car",
+    "act": "point",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Walking at night, the desert is cold. Ten degrees. You wrap the car seat cover around you.",
+   "10°C AT NIGHT",
+   5,
+   {
+    "set": "desert",
+    "act": "walk",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The tracks lead to a cave in the rocks. Inside, it's twenty degrees cooler.",
+   "COOL CAVE",
+   6,
+   {
+    "set": "cave",
+    "act": "stand",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "On the wall, someone has painted arrows. They all point deeper inside.",
+   "ARROWS",
+   6,
+   {
+    "set": "cave",
+    "act": "look",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "At the end you hear dripping. A small pool of water under the rock.",
+   "WATER!",
+   7,
+   {
+    "set": "cave",
+    "act": "reach",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You don't drink it straight. You boil it in the car's hubcap first.",
+   "BOIL IT",
+   7,
+   {
+    "set": "cave",
+    "act": "sit",
+    "props": [
+     "fire",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day eight. You fill every bottle. Six liters. You could survive here for weeks.",
+   "6 LITERS",
+   8,
+   {
+    "set": "cave",
+    "act": "carry",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day nine. Someone has been in the cave while you slept. Your bread is gone.",
+   "BREAD GONE",
+   9,
+   {
+    "set": "cave",
+    "act": "panic",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "And in the sand there are new footprints. Much smaller than yours. Follow for part three.",
+   "SMALL FEET",
+   9,
+   {
+    "set": "cave",
+    "act": "look",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Fresh Footprints in the Desert at Night… (Part 2)",
+  "description": "Day 5–9: following the tracks, a cave, and a hidden well.\n\nA broken car. A desert. 50 degrees in the shade. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "survival story",
+   "30 days",
+   "shorts",
+   "desert",
+   "heat"
+  ]
+ }
+}

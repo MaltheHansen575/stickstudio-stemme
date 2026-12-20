@@ -1,4 +1,5 @@
 const STYLES={
+ cine:{n:'Filmisk',p:'cinematic flat vector illustration, characters with big round dark heads and white dot eyes, coloured clothes, muted cold blue-grey exteriors and warm brown interiors, soft vignette, film grain, glowing lights'},
  classic:{n:'Klassisk stickman (hvidt rundt hoved)',p:'hand-drawn 2D cartoon stick figure, round white head, black dot eyes, thin black stick limbs, bold black ink outlines with slight sketchy wobble, painterly digital color, textured environments, warm light against cool blue shadows, muted palette, clean composition'},
  pen:{n:'Kuglepen på papir',p:'black ballpoint pen stick figure doodle on lined white notebook paper, hand-drawn sketchy lines, simple crosshatch shading, a few red pen accents, flat camera'},
  flat:{n:'Flad farvestickman (side-view)',p:'side-view stick figure at ground level, flat color layers, simple geometric shapes, soft fog layers, limited palette, minimal clean vector look'},

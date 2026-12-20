@@ -1,0 +1,166 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "yellow jacket",
+ "ti": "30 Days in a Flooded City (Part 4)",
+ "b": [
+  [
+   "It's a boat. But it's not the coast guard. It's three men loading TVs from empty apartments.",
+   "LOOTERS",
+   16,
+   {
+    "set": "city",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Henrik whispers: don't wave. People who steal in a disaster don't want witnesses.",
+   "DON'T WAVE",
+   16,
+   {
+    "set": "roof",
+    "act": "hide",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You lie flat on the roof until the boat is gone. The dog doesn't make a sound.",
+   "STAY DOWN",
+   16,
+   {
+    "set": "roof",
+    "act": "hide",
+    "props": [
+     "dog"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Day eighteen. Water: one bottle left. You start collecting rain in every plastic bag you have.",
+   "RAIN WATER",
+   18,
+   {
+    "set": "roof",
+    "act": "reach",
+    "props": [
+     "rain",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Rain from the sky is clean. Rain that touched the roof first needs boiling.",
+   "FROM THE SKY",
+   18,
+   {
+    "set": "roof",
+    "act": "drink",
+    "props": [
+     "rain"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day nineteen. Henrik builds a radio antenna from a coat hanger and a gutter. He was a sailor after all.",
+   "ANTENNA",
+   19,
+   {
+    "set": "roof",
+    "act": "sit",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The radio finally answers. A rescue center. They're drowning in calls. Your wait: four more days.",
+   "4 DAYS",
+   20,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day twenty-one. The boat with the three men comes back. And this time it stops at your building.",
+   "THEY'RE BACK",
+   21,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "One of them climbs the fire stairs. Then he sees the dog. And the dog sees him.",
+   "THE DOG",
+   22,
+   {
+    "set": "roof",
+    "act": "defend",
+    "props": [
+     "dog",
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The dog growls, louder than you've ever heard a dog growl. Follow for the final part.",
+   "GRRR",
+   22,
+   {
+    "set": "roof",
+    "act": "panic",
+    "props": [
+     "dog"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "A Boat Came… But It Wasn't a Rescue (Part 4)",
+  "description": "Day 16–22: looters, a trade, and a radio that finally answers.\n\nA storm. A city under water. 30 days until the water goes down. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "survival story",
+   "30 days",
+   "shorts",
+   "flood",
+   "city"
+  ]
+ }
+}
