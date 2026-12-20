@@ -1,0 +1,21 @@
+// Laver én video fra et manus (JSON) med stemme-siden i en usynlig Chromium.
+// Brug: node auto/render.cjs manus.json ud.mp4   (siden skal køre på http://localhost:8765)
+const { chromium } = require('playwright');
+const fs = require('fs'), zlib = require('zlib');
+const [,, file, out] = process.argv;
+const d = JSON.parse(fs.readFileSync(file, 'utf8'));
+const data = { v: d.v, l: d.l, st: d.st || 'cine', sg: d.sg || '', ti: d.ti || '', b: d.b };
+const hash = zlib.deflateRawSync(Buffer.from(JSON.stringify(data)), { level: 9 }).toString('base64url');
+(async () => {
+  const t0 = Date.now();
+  const b = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
+  const p = await b.newPage({ acceptDownloads: true, viewport: { width: 1000, height: 900 } });
+  p.on('pageerror', e => console.log('sidefejl:', e.message));
+  await p.goto('http://localhost:8765/stemme.html#p=' + hash);
+  await p.waitForSelector('#make');
+  const dl = p.waitForEvent('download', { timeout: 40 * 60e3 });
+  await p.click('#make');
+  const iv = setInterval(async () => { try { console.log(((Date.now() - t0) / 1000 | 0) + 's', await p.textContent('#state')) } catch (e) {} }, 30000);
+  const f = await dl; await f.saveAs(out); clearInterval(iv);
+  console.log('færdig på', ((Date.now() - t0) / 1000 | 0), 'sek.'); await b.close();
+})().catch(e => { console.error(e); process.exit(1) });

@@ -1,0 +1,82 @@
+# Laver og lægger videoer op på YouTube helt af sig selv.
+# Manus ligger i kanal/queue/. Hver time tages det næste, hvis der er gået mindst
+# "everyHours" timer siden sidste upload (kanal/config.json). Sæt "paused": true for at holde pause.
+name: YouTube automatisk
+
+on:
+  schedule:
+    - cron: '7 * * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Lav og upload den næste video nu, uanset tidspunkt'
+        type: boolean
+        default: false
+
+concurrency:
+  group: youtube-auto
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Hent siden
+        uses: actions/checkout@v4
+        with:
+          path: site
+
+      - name: Find næste manus
+        id: next
+        env:
+          FORCE: ${{ inputs.force }}
+        run: node site/auto/next.cjs site/kanal
+
+      - name: Installer Chromium
+        if: steps.next.outputs.file
+        run: |
+          cd site && npm i --no-save --no-package-lock playwright@1 >/dev/null
+          npx playwright install --with-deps chromium
+
+      - name: Lav videoen
+        if: steps.next.outputs.file
+        run: |
+          cd site
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 2
+          node auto/render.cjs "../${{ steps.next.outputs.file }}" raw.mp4
+          # lyden laves om til AAC, som YouTube altid kan lide
+          ffmpeg -v error -y -i raw.mp4 -c:v copy -c:a aac -b:a 192k -movflags +faststart ../video.mp4
+
+      - name: Upload til YouTube
+        id: up
+        if: steps.next.outputs.file
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: node site/auto/upload.cjs video.mp4 "${{ steps.next.outputs.file }}"
+
+      - name: Flyt manus til done
+        if: steps.up.outputs.id
+        run: |
+          cd site/kanal
+          git pull --rebase -q || true
+          mkdir -p done
+          git mv "queue/${{ steps.next.outputs.name }}" "done/${{ steps.next.outputs.name }}"
+          node -e "const fs=require('fs');const f='state.json';const s=fs.existsSync(f)?JSON.parse(fs.readFileSync(f)):{};s.lastUpload=new Date().toISOString();s.uploads=(s.uploads||[]).concat({file:process.argv[1],id:process.argv[2],at:s.lastUpload}).slice(-200);fs.writeFileSync(f,JSON.stringify(s,null,1))" "${{ steps.next.outputs.name }}" "${{ steps.up.outputs.id }}"
+          git add -A .
+          git -c user.name="youtube-bot" -c user.email="youtube-bot@users.noreply.github.com" commit -m "Lagt op: ${{ steps.next.outputs.name }} -> ${{ steps.up.outputs.id }}"
+          git push
+
+      - name: Gem videoen i 7 dage (til kontrol)
+        if: steps.next.outputs.file
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: video.mp4
+          retention-days: 7

@@ -1,0 +1,186 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "orange jacket",
+ "ti": "30 Days Stranded on a Frozen Island (Part 1)",
+ "b": [
+  [
+   "The plane hits the ice at two hundred kilometers an hour. You're the only one who walks away.",
+   "ONLY SURVIVOR",
+   1,
+   {
+    "set": "snow",
+    "act": "panic",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Minus thirty degrees. No signal. The nearest town is four hundred kilometers across frozen sea.",
+   "-30°C",
+   1,
+   {
+    "set": "snow",
+    "act": "look",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Most people would start walking. That's exactly how most people die out here.",
+   "DON'T WALK",
+   1,
+   {
+    "set": "snow",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Instead you go back into the wreck. Blankets, a lighter, three bags of peanuts, and a flare gun.",
+   "SUPPLIES",
+   1,
+   {
+    "set": "snow",
+    "act": "carry",
+    "props": [
+     "box",
+     "backpack"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Rule one in the cold: get out of the wind before you get out of the dark.",
+   "SHELTER FIRST",
+   1,
+   {
+    "set": "snow",
+    "act": "defend",
+    "props": [
+     "tent"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You dig into a snowdrift and build a cave. Snow traps your body heat. It's warmer than the open air.",
+   "SNOW = INSULATION",
+   1,
+   {
+    "set": "cave",
+    "act": "sit",
+    "props": [
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day two. Your water is frozen solid. And eating snow burns more heat than it gives you.",
+   "NO SNOW EATING",
+   2,
+   {
+    "set": "snow",
+    "act": "drink",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "So you melt it over a tiny fire made from airplane seat foam. It stinks, but it works.",
+   "MELT IT",
+   2,
+   {
+    "set": "snow",
+    "act": "sit",
+    "props": [
+     "fire",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day three. Something big is walking around your shelter at night. You can hear it breathing.",
+   "WHAT IS THAT?",
+   3,
+   {
+    "set": "cave",
+    "act": "hide",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "In the morning you find the tracks. Polar bear. Bigger than your hand. Bigger than your head.",
+   "POLAR BEAR",
+   3,
+   {
+    "set": "snow",
+    "act": "look",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Day four. You fire one flare at a plane passing high above. It doesn't turn.",
+   "1 FLARE LEFT",
+   4,
+   {
+    "set": "snow",
+    "act": "point",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Then the wind stops, and in the silence you hear it again. Right outside. Follow for part two.",
+   "IT'S BACK",
+   4,
+   {
+    "set": "cave",
+    "act": "panic",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Plane Went Down on the Ice… I Was the Only Survivor (Part 1)",
+  "description": "Day 1–4: minus thirty, a snow cave, and tracks bigger than your head.\n\nA plane crash. A frozen sea. A polar bear. 30 days until rescue. Would you survive?\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "polar bear",
+   "survival story",
+   "30 days",
+   "shorts"
+  ]
+ }
+}
