@@ -1,6 +1,6 @@
 {
- "lastUpload": "2026-12-21T05:02:52.549Z",
- "lastSlot": "2026-12-21T05",
+ "lastUpload": "2026-12-21T07:30:05.418Z",
+ "lastSlot": "2026-12-21T08",
  "uploads": [
   {
    "file": "2026-12-20-a-frozen-island-1.json",
@@ -67,6 +67,12 @@
    "id": "BiZwPR0sakk",
    "kind": "short",
    "at": "2026-12-21T05:02:52.549Z"
+  },
+  {
+   "file": "2026-12-20-c-flooded-city-1.json",
+   "id": "HLE4Bb4Sceg",
+   "kind": "short",
+   "at": "2026-12-21T07:30:05.418Z"
   }
  ]
 }
