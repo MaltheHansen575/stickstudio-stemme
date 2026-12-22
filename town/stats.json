@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:39:34.388Z",
+ "updated": "2026-12-22T02:29:25.895Z",
  "videos": [
   {
    "id": "-zlEj7ay5GA",
@@ -7,8 +7,8 @@
    "published": "2026-12-21T00:46:36Z",
    "privacy": "public",
    "duration": "PT52S",
-   "views": 454,
-   "likes": 3,
+   "views": 1118,
+   "likes": 8,
    "comments": 2,
    "script": "done/2026-12-20-h-gaming.json"
   },
@@ -18,7 +18,7 @@
    "published": "2026-12-20T23:40:53Z",
    "privacy": "public",
    "duration": "PT55S",
-   "views": 3,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-g-lies-sink.json"
@@ -29,7 +29,7 @@
    "published": "2026-12-20T22:30:31Z",
    "privacy": "public",
    "duration": "PT56S",
-   "views": 0,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-f-shadow.json"
@@ -40,8 +40,8 @@
    "published": "2026-12-20T21:47:23Z",
    "privacy": "public",
    "duration": "PT7M22S",
-   "views": 0,
-   "likes": 0,
+   "views": 159,
+   "likes": 2,
    "comments": 0
   },
   {
@@ -50,7 +50,7 @@
    "published": "2026-12-20T21:21:34Z",
    "privacy": "public",
    "duration": "PT55S",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-e-zombie-pet.json"
@@ -61,7 +61,7 @@
    "published": "2026-12-20T20:12:41Z",
    "privacy": "public",
    "duration": "PT54S",
-   "views": 0,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-d-bedtime.json"
@@ -72,8 +72,8 @@
    "published": "2026-12-20T18:34:21Z",
    "privacy": "public",
    "duration": "PT56S",
-   "views": 1213,
-   "likes": 14,
+   "views": 1233,
+   "likes": 13,
    "comments": 2,
    "script": "done/2026-12-20-c-sorry-coin.json"
   },
@@ -83,7 +83,7 @@
    "published": "2026-12-20T16:48:56Z",
    "privacy": "public",
    "duration": "PT57S",
-   "views": 1024,
+   "views": 1027,
    "likes": 10,
    "comments": 0,
    "script": "done/2026-12-20-b-laugh-snow.json"
@@ -94,7 +94,7 @@
    "published": "2026-12-20T15:06:04Z",
    "privacy": "public",
    "duration": "PT1M",
-   "views": 1098,
+   "views": 1105,
    "likes": 15,
    "comments": 2,
    "script": "done/2026-12-20-a-superpower.json"
@@ -117,7 +117,11 @@
    "duration": "PT1H8M3S",
    "views": 5,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "avgViewSec": 92,
+   "avgViewPct": 2.27,
+   "subsGained": 0,
+   "shares": 0
   },
   {
    "id": "yundVQ7bj2M",
@@ -125,11 +129,11 @@
    "published": "2026-12-18T21:32:56Z",
    "privacy": "public",
    "duration": "PT1M9S",
-   "views": 3,
+   "views": 4,
    "likes": 1,
    "comments": 0,
-   "avgViewSec": 0,
-   "avgViewPct": 0,
+   "avgViewSec": 22,
+   "avgViewPct": 32.2,
    "subsGained": 0,
    "shares": 0
   },
@@ -139,11 +143,11 @@
    "published": "2026-02-15T16:10:22Z",
    "privacy": "public",
    "duration": "PT1M1S",
-   "views": 137,
+   "views": 138,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 12,
-   "avgViewPct": 20.95,
+   "avgViewPct": 20.42,
    "subsGained": 0,
    "shares": 0
   },
@@ -157,7 +161,7 @@
    "likes": 1,
    "comments": 0,
    "avgViewSec": 17,
-   "avgViewPct": 49.3,
+   "avgViewPct": 48.75,
    "subsGained": 0,
    "shares": 0
   },
@@ -167,11 +171,11 @@
    "published": "2026-02-14T15:06:06Z",
    "privacy": "public",
    "duration": "PT40S",
-   "views": 189,
+   "views": 190,
    "likes": 4,
    "comments": 0,
    "avgViewSec": 16,
-   "avgViewPct": 40.18,
+   "avgViewPct": 40.86,
    "subsGained": 0,
    "shares": 0
   },
@@ -181,11 +185,11 @@
    "published": "2026-02-14T14:58:55Z",
    "privacy": "public",
    "duration": "PT42S",
-   "views": 384,
+   "views": 385,
    "likes": 11,
    "comments": 3,
-   "avgViewSec": 33,
-   "avgViewPct": 79.38,
+   "avgViewSec": 32,
+   "avgViewPct": 78.22,
    "subsGained": 3,
    "shares": 0
   },
@@ -195,7 +199,7 @@
    "published": "2026-02-12T18:33:50Z",
    "privacy": "public",
    "duration": "PT1M14S",
-   "views": 22,
+   "views": 23,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 17,
@@ -233,11 +237,11 @@
    "published": "2026-02-12T17:55:12Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 0,
-   "avgViewSec": 15,
-   "avgViewPct": 31.55,
+   "avgViewSec": 22,
+   "avgViewPct": 44.99,
    "subsGained": 0,
    "shares": 0
   },
@@ -261,11 +265,11 @@
    "published": "2026-02-10T18:42:56Z",
    "privacy": "public",
    "duration": "PT1M11S",
-   "views": 20,
+   "views": 21,
    "likes": 0,
    "comments": 0,
-   "avgViewSec": 15,
-   "avgViewPct": 21.97,
+   "avgViewSec": 14,
+   "avgViewPct": 20.49,
    "subsGained": 0,
    "shares": 0
   },
@@ -275,11 +279,11 @@
    "published": "2026-02-10T18:37:11Z",
    "privacy": "public",
    "duration": "PT41S",
-   "views": 86,
+   "views": 87,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 15,
-   "avgViewPct": 38.61,
+   "avgViewPct": 37.71,
    "subsGained": 0,
    "shares": 0
   },
@@ -302,8 +306,8 @@
    "views": 6,
    "likes": 0,
    "comments": 0,
-   "avgViewSec": 33,
-   "avgViewPct": 52.59,
+   "avgViewSec": 30,
+   "avgViewPct": 47.88,
    "subsGained": 0,
    "shares": 0
   },
@@ -317,7 +321,7 @@
    "likes": 0,
    "comments": 0,
    "avgViewSec": 11,
-   "avgViewPct": 23.81,
+   "avgViewPct": 23.52,
    "subsGained": 0,
    "shares": 0
   },
@@ -331,7 +335,7 @@
    "likes": 28,
    "comments": 3,
    "avgViewSec": 53,
-   "avgViewPct": 59.25,
+   "avgViewPct": 59.03,
    "subsGained": 4,
    "shares": 1
   },
@@ -358,8 +362,8 @@
    "views": 51,
    "likes": 1,
    "comments": 2,
-   "avgViewSec": 43,
-   "avgViewPct": 110.37000000000002,
+   "avgViewSec": 41,
+   "avgViewPct": 106.76,
    "subsGained": 0,
    "shares": 0
   },
@@ -373,7 +377,7 @@
    "likes": 3,
    "comments": 2,
    "avgViewSec": 28,
-   "avgViewPct": 55.50000000000001,
+   "avgViewPct": 53.99,
    "subsGained": 0,
    "shares": 0
   },
@@ -386,16 +390,16 @@
    "views": 37,
    "likes": 3,
    "comments": 2,
-   "avgViewSec": 143,
-   "avgViewPct": 410.86,
+   "avgViewSec": 137,
+   "avgViewPct": 392.23,
    "subsGained": 1,
    "shares": 0
   }
  ],
  "errors": [],
  "channel": {
-  "viewCount": "2945",
-  "subscriberCount": "17",
+  "viewCount": "7603",
+  "subscriberCount": "19",
   "hiddenSubscriberCount": false,
   "videoCount": "30"
  }
