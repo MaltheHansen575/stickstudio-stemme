@@ -1,0 +1,23 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey hoodie",
+ "ti": "5 Days on a Roof During a Blackout (Part 4)",
+ "b": [
+  ["Day four. The valve was welded shut, and painted over with the same grey as the wall.", "WELDED SHUT", 4, {"set": "roof", "act": "think", "props": ["door"], "mood": "danger", "night": true}],
+  ["Tomas swore it was open last winter. Mara ran her hand along the seam and found a second handle behind the pipe.", "SECOND HANDLE", 4, {"set": "roof", "act": "point", "props": ["door"], "mood": "tense", "night": true}],
+  ["Real rule: when a manual valve will not turn, never force it with a pipe for leverage. You shear the stem and lose it forever.", "DON'T FORCE IT", 4, {"set": "roof", "act": "reach", "props": ["door"], "mood": "danger", "night": true}],
+  ["Instead she cleaned the grit from the thread with the edge of her sleeve and turned it a quarter inch at a time.", "QUARTER INCH", 4, {"set": "roof", "act": "knock", "props": ["door"], "mood": "tense", "night": true}],
+  ["Below us the roar dropped one full note. The water stopped rising at the third floor.", "ONE NOTE LOWER", 4, {"set": "roof", "act": "look", "props": ["lamp"], "mood": "calm", "night": true}],
+  ["Then a light came on in the building across the street. One window, then six, then the whole block.", "ONE WINDOW", 4, {"set": "roof", "act": "cheer", "props": ["lamp"], "mood": "calm", "night": false}],
+  ["Tomas sat down on the concrete and cried without making a sound. He had not been home in four days.", "NO SOUND", 4, {"set": "roof", "act": "sit", "props": ["lamp"], "mood": "sad", "night": false}],
+  ["Mara handed him the rope back. She said the knot was never about the water. It was about not letting go of each other.", "NOT THE WATER", 4, {"set": "roof", "act": "talk", "props": ["rope"], "mood": "calm", "night": false}],
+  ["Follow for part five. The power came back, but the stairwell door was still locked from the inside.", "FOLLOW FOR PART 5", 4, {"set": "roof", "act": "look", "props": ["door"], "mood": "tense", "night": false}]
+ ],
+ "yt": {
+  "title": "The Valve Was Painted the Same Grey as the Wall (Part 4)",
+  "description": "Day four: a hidden handle, a real rule for a stuck valve, and the water dropping one full note.\n\nNew part every hour. Follow so you don't miss the finale.\n#story #survival #blackout #shorts",
+  "tags": ["story", "survival", "blackout", "shorts", "part 4"]
+ }
+}

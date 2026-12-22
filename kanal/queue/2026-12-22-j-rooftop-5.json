@@ -1,0 +1,23 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey hoodie",
+ "ti": "5 Days on a Roof During a Blackout (Part 5)",
+ "b": [
+  ["Day five. The power was back, the sirens were quiet, and the stairwell door was still locked from the inside.", "LOCKED INSIDE", 5, {"set": "roof", "act": "panic", "props": ["door"], "mood": "danger", "night": false}],
+  ["Tomas put his ear to the steel. Someone was stacking furniture against the other side, two floors down.", "STACKING", 5, {"set": "roof", "act": "look", "props": ["door"], "mood": "danger", "night": false}],
+  ["Real rule: never kick a door that is barred from the other side. Step back and signal through the narrow gap instead.", "NEVER KICK", 5, {"set": "roof", "act": "point", "props": ["door", "flashlight"], "mood": "tense", "night": false}],
+  ["Mara knocked the same pattern she used on the elevator wall. One tap, two, one. Mara is telling you to stay quiet.", "ONE, TWO, ONE", 5, {"set": "roof", "act": "knock", "props": ["door"], "mood": "tense", "night": false}],
+  ["Three minutes later the bolt slid back. A woman opened it with a wrench in her hand and a baby on her hip.", "A WRENCH", 5, {"set": "roof", "act": "stand", "props": ["door", "person"], "mood": "calm", "night": false}],
+  ["She said she had heard us moving for five days but was afraid to open up while the water was still high.", "FIVE DAYS", 5, {"set": "roof", "act": "talk", "props": ["door", "person"], "mood": "calm", "night": false}],
+  ["Tomas walked down the stairs first, then stopped and looked back at the rope still tied to the chimney.", "LOOKED BACK", 5, {"set": "roof", "act": "look", "props": ["rope"], "mood": "calm", "night": false}],
+  ["Mara untied the bowline with cold hands, just like she said you have to. Then she handed me the end.", "COLD HANDS", 5, {"set": "roof", "act": "reach", "props": ["rope"], "mood": "calm", "night": false}],
+  ["Five days on a roof, and the thing that saved us was not the knot. It was who was holding the other end.", "THE OTHER END", 5, {"set": "roof", "act": "cheer", "props": ["rope", "lamp"], "mood": "calm", "night": false}]
+ ],
+ "yt": {
+  "title": "The Door Was Locked From the Inside (Part 5)",
+  "description": "Day five, the finale: a barred stairwell door, a knock in the dark, and who was holding the other end of the rope.\n\nFull story out now on the channel. Follow for the next one.\n#story #survival #blackout #shorts",
+  "tags": ["story", "survival", "blackout", "shorts", "part 5"]
+ }
+}

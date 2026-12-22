@@ -1,0 +1,23 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey hoodie",
+ "ti": "5 Days on a Roof During a Blackout (Part 2)",
+ "b": [
+  ["Day two. There was a man sitting on the next roof with a flashlight pointed at our rope.", "FLASHLIGHT", 2, {"set": "roof", "act": "hide", "props": ["flashlight", "rope"], "mood": "danger", "night": true}],
+  ["Mara put one finger to her lips. Above her, a heavy door opens and someone walks into the freight shaft.", "STAY QUIET", 2, {"set": "roof", "act": "hide", "props": ["door"], "mood": "danger", "night": true}],
+  ["It is the building inspector. He thinks the shafts are empty, so he starts the test lift.", "THE TEST LIFT", 2, {"set": "roof", "act": "panic", "props": ["alarm"], "mood": "danger", "night": true}],
+  ["Real rule for a stuck shaft: never stand under a moving counterweight. You move to the low corner and cover your head.", "LOW CORNER", 2, {"set": "roof", "act": "hide", "props": ["door"], "mood": "danger", "night": true}],
+  ["The cable groans. Dust fills the box. For nine seconds the whole building holds its breath.", "NINE SECONDS", 2, {"set": "roof", "act": "stand", "props": ["door", "clock"], "mood": "danger", "night": true}],
+  ["Then the weight passes. Three slow taps from the pipe. Mara is alive.", "SHE'S ALIVE", 2, {"set": "roof", "act": "knock", "props": ["door"], "mood": "calm", "night": true}],
+  ["But the stranger is gone from the corner. Only his jacket is left, folded on the wet concrete.", "WHERE DID HE GO?", 2, {"set": "roof", "act": "look", "props": ["person", "door"], "mood": "tense", "night": true}],
+  ["There is a service hatch above the ceiling panel. It is open.", "OPEN HATCH", 2, {"set": "roof", "act": "point", "props": ["door", "flashlight"], "mood": "danger", "night": true}],
+  ["Follow for part three. Was he climbing up, or coming down?", "FOLLOW FOR PART 3", 2, {"set": "roof", "act": "look", "props": ["door"], "mood": "danger", "night": true}]
+ ],
+ "yt": {
+  "title": "The Flashlight on the Next Roof (Part 2)",
+  "description": "Day two: a stranger with a flashlight, a real rule for a stuck shaft, and a jacket folded on the wet roof.\n\nNew part every hour. Follow so you don't miss part three.\n#story #survival #blackout #shorts",
+  "tags": ["story", "survival", "blackout", "shorts", "part 2"]
+ }
+}

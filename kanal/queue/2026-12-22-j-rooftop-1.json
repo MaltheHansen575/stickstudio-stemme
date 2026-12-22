@@ -1,0 +1,23 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey hoodie",
+ "ti": "5 Days on a Roof During a Blackout (Part 1)",
+ "b": [
+  ["Day one. A wall of water came over the roof, and the only way up was a rope I had never tied.", "WALL OF WATER", 1, {"set": "roof", "act": "panic", "props": ["rope", "lamp"], "mood": "danger", "night": true}],
+  ["The power failed at 2 a.m. Every stairwell filled with smoke, so Mara and I climbed out the maintenance hatch.", "2 AM", 1, {"set": "roof", "act": "run", "props": ["rope", "door"], "mood": "danger", "night": true}],
+  ["Real rule: in a blackout, never use the elevator even if it still lights up. It can drop to the basement with no warning.", "NO ELEVATOR", 1, {"set": "roof", "act": "point", "props": ["door"], "mood": "danger", "night": true}],
+  ["From the ledge we counted seven roofs still dry, and the street below was already knee deep.", "SEVEN ROOFS", 1, {"set": "roof", "act": "look", "props": ["lamp"], "mood": "danger", "night": true}],
+  ["Mara tied a bowline around the chimney in four seconds. She said it has to be a knot you can undo with cold hands.", "BOWLINE", 1, {"set": "roof", "act": "knock", "props": ["rope"], "mood": "tense", "night": true}],
+  ["I tried twice and made a slip knot that tightened every time I pulled it.", "SLIP KNOT", 1, {"set": "roof", "act": "think", "props": ["rope"], "mood": "tense", "night": true}],
+  ["Then the water reached the second step. There was no third try.", "NO THIRD TRY", 1, {"set": "roof", "act": "panic", "props": ["rope"], "mood": "danger", "night": true}],
+  ["She wrapped the rope around her waist and went over the edge first, so if I froze she would still be on the line.", "OVER THE EDGE", 1, {"set": "roof", "act": "reach", "props": ["rope"], "mood": "danger", "night": true}],
+  ["Follow for part two. The knot held, but something was waiting on the next roof.", "FOLLOW FOR PART 2", 1, {"set": "roof", "act": "look", "props": ["rope", "lamp"], "mood": "danger", "night": true}]
+ ],
+ "yt": {
+  "title": "A Wall of Water Hit the Roof at 2 A.M. (Part 1)",
+  "description": "Day one of five on a roof during a blackout. A real rule for elevators, a knot you can undo with cold hands, and one ledge.\n\nNew part every hour. Follow so you don't miss part two.\n#story #survival #blackout #shorts",
+  "tags": ["story", "survival", "blackout", "shorts", "part 1"]
+ }
+}

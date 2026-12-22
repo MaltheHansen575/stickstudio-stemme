@@ -1,0 +1,23 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey hoodie",
+ "ti": "5 Days on a Roof During a Blackout (Part 3)",
+ "b": [
+  ["Day three. The hatch above us opened, and a boot came down inches from Mara's face.", "A BOOT", 3, {"set": "roof", "act": "panic", "props": ["door", "flashlight"], "mood": "danger", "night": true}],
+  ["It was the man from the next roof. His name was Tomas, and he had been sleeping in the stairwell for two nights.", "TOMAS", 3, {"set": "roof", "act": "talk", "props": ["flashlight"], "mood": "tense", "night": true}],
+  ["He said the water was not rain. It was the reservoir on the hill, and it had a crack nobody reported.", "THE CRACK", 3, {"set": "roof", "act": "look", "props": ["lamp"], "mood": "danger", "night": true}],
+  ["Real rule: during a blackout, stay off the low ground near reservoirs and underpasses. Water moves faster than you can run.", "LOW GROUND", 3, {"set": "roof", "act": "point", "props": ["lamp"], "mood": "danger", "night": true}],
+  ["Mara shared half a bottle of water with him. She said you can go three days without food, not three hours without a plan.", "HALF A BOTTLE", 3, {"set": "roof", "act": "drink", "props": ["can"], "mood": "calm", "night": true}],
+  ["Tomas knew the valve that fed the hill reservoir. It was two roofs over, on the service deck.", "THE VALVE", 3, {"set": "roof", "act": "point", "props": ["rope"], "mood": "tense", "night": true}],
+  ["But between us and the deck was a gap of twelve feet with no bridge, only a rusted cable.", "TWELVE FEET", 3, {"set": "roof", "act": "look", "props": ["rope"], "mood": "danger", "night": true}],
+  ["Mara wrapped the bowline around her waist again. This time I tied it, and it held.", "IT HELD", 3, {"set": "roof", "act": "carry", "props": ["rope"], "mood": "tense", "night": true}],
+  ["Follow for part four. The valve was not where he said it was.", "FOLLOW FOR PART 4", 3, {"set": "roof", "act": "look", "props": ["rope", "lamp"], "mood": "danger", "night": true}]
+ ],
+ "yt": {
+  "title": "The Man With the Flashlight Told Us the Truth (Part 3)",
+  "description": "Day three: Tomas explains the crack in the hill reservoir, a real rule about low ground, and a twelve-foot gap on a rusted cable.\n\nNew part every hour. Follow so you don't miss part four.\n#story #survival #blackout #shorts",
+  "tags": ["story", "survival", "blackout", "shorts", "part 3"]
+ }
+}
