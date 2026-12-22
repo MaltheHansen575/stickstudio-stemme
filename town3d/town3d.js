@@ -302,13 +302,18 @@ function setupBeat(i) {
     cast.push({ ch, act, base: ch.root.position.clone(), ph: k * 1.3, emo });
   });
   addProps(sc, P, inside); spawnExtras(i, P, inside, sc.night);
-  b.P = P; b.inside = inside; b.shot = sc.shot || (i === 0 && !inside ? 'aerial' : inside ? (i % 2 ? 'close' : 'medium') : SHOTS[i % SHOTS.length]);
-  const solo = cast.length === 1, alt = { aerial: 'medium', wide: solo ? 'close' : 'medium', medium: solo ? 'close' : 'wide', close: 'medium', low: solo ? 'close' : 'medium', over: 'medium' };
-  b.shots = b.dur > 2.8 && !sc.oneShot ? [b.shot, sc.shot2 || alt[b.shot] || 'medium'] : [b.shot];
+  b.P = P; b.inside = inside; b.shot = sc.shot || (i === 0 ? (inside ? 'close' : 'medium') : inside ? (i % 2 ? 'close' : 'medium') : SHOTS[i % SHOTS.length]);
+  b.shots = shotsFor(b);
   const lead = cast[0];
   b.focus = lead ? lead.ch.root.position : P;
   spot.position.set(P.x + 2, 3.5, P.z + 3); spot.intensity = sc.night || inside ? 18 : 0;
   sun.position.set(P.x + 10, 18, P.z + 9); sun.target.position.copy(P);
+}
+function shotsFor(b) {
+  if (b.scene.oneShot) return [b.shot];
+  const alt = { aerial: 'medium', wide: 'close', medium: 'close', close: 'medium', low: 'close', over: 'medium' };
+  const second = b.scene.shot2 || alt[b.shot] || 'medium', n = Math.max(1, Math.min(5, Math.round(b.dur / 1.35)));
+  const s = []; for (let j = 0; j < n; j++) s.push(j % 2 ? second : b.shot); return s;
 }
 function camFor(b, k, t) {
   const n = b.shots.length, si = Math.min(n - 1, Math.floor(k * n)); b.shot = b.shots[si]; k = k * n - si;
@@ -344,11 +349,11 @@ function wordAt(t) {
 }
 function caption(t) {
   const c = wordAt(t); if (!c) return;
-  const word = c.w.replace(/^["“]|["”]$/g, '').toUpperCase(), pop = c.since < .09 ? 1.25 - c.since / .09 * .25 : 1;
+  const word = c.w.replace(/^["“]|["”]$/g, '').toLowerCase(), pop = c.since < .09 ? 1.25 - c.since / .09 * .25 : 1;
   const S0 = Math.min(W, H) / 1080; let size = Math.round(185 * S0); ctx.font = `800 ${size}px Cap`; while (ctx.measureText(word).width > W * .86 && size > 60 * S0) { size -= 6; ctx.font = `800 ${size}px Cap` }
   ctx.save(); ctx.translate(W / 2, H * (W > H ? .8 : .66)); ctx.scale(pop, pop); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.lineJoin = 'round'; ctx.lineWidth = size * .24; ctx.strokeStyle = '#111'; ctx.strokeText(word, 0, 0);
-  ctx.fillStyle = /[!?]/.test(word) ? '#ff5a4a' : '#ffe14d'; ctx.fillText(word, 0, 0); ctx.restore();
+  ctx.fillStyle = '#fff'; ctx.fillText(word, 0, 0); ctx.restore();
 }
 
 // ---------- API ----------
@@ -390,5 +395,5 @@ window.FRAME = (f, q = .9) => {
   caption(t);
   return out.toDataURL('image/jpeg', q);
 };
-window.CUTS = () => { const c = []; beats.forEach(b => { c.push(b.start); if (b.dur > 2.8 && !b.scene.oneShot) c.push(b.start + b.dur / 2) }); return c.slice(1) };
+window.CUTS = () => { const c = []; beats.forEach(b => { c.push(b.start); const s = shotsFor(b); for (let j = 1; j < s.length; j++) c.push(b.start + b.dur * j / s.length) }); return c.slice(1) };
 window.READY = document.fonts.load('800 100px Cap').then(() => true);

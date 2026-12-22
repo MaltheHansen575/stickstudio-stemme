@@ -13,6 +13,7 @@ function pickMusic(d) {
   const idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'music/index.json'), 'utf8'));
   const have = idx.filter(m => fs.existsSync(path.join(ROOT, 'music', m.file)));
   if (!have.length) return null;
+  if (kind === 'town') return have.find(x => x.title === 'In This Town Classic') || have[0];
   if (d.music) { const m = have.find(x => x.title === d.music || x.file === d.music); if (m) return m }
   const sc = (d.b || []).map(b => (b[3] || {}).mood || 'calm');
   const danger = sc.filter(m => m === 'danger').length / Math.max(1, sc.length), tense = sc.filter(m => m === 'tense').length / Math.max(1, sc.length);
@@ -35,12 +36,18 @@ if (m) {
   const att = Math.exp(-1 / (SR * .03)), rel = Math.exp(-1 / (SR * .35));
   for (let i = 0; i < N; i++) { const v = i < voice.length ? Math.abs(voice[i]) : 0; acc = acc * (1 - 1 / win) + v / win; const tgt = Math.min(1, acc * 12); env = tgt > env ? tgt + (env - tgt) * att : tgt + (env - tgt) * rel; envA[i] = env }
   const base = m.gain || .22, duck = base * .38, start = Math.round((m.start || 0) * SR);
+  let quiet = 0, drop = 0;
   for (let i = 0; i < N; i++) {
-    let g = base - (base - duck) * envA[i];
-    const t = i / SR, left = (N - i) / SR; if (t < .4) g *= t / .4; if (left < 1.5) g *= Math.max(0, left / 1.5);
+    quiet = envA[i] < .04 ? quiet + 1 : 0;
+    const want = kind === 'town' && quiet > SR * .45 ? 1 : 0;
+    drop += (want - drop) * (want ? .0015 : .02);
+    let g = (base - (base - duck) * envA[i]) * (1 - drop * .78);
+    const t = i / SR, left = (N - i) / SR; if (t < .12) g *= t / .12; if (left < 1.5) g *= Math.max(0, left / 1.5);
     outA[i] += mus[(start + i) % mus.length] * g;
   }
-  credit = `Music: "${m.title}" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/`;
+  credit = m.original
+    ? `Music: "${m.title}" - original composition for this channel, CC0 (public domain, no third-party rights).`
+    : `Music: "${m.title}" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/`;
   console.log('musik:', m.title);
 }
 

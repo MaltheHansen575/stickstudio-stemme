@@ -1,6 +1,19 @@
 [
- {
-  "title": "Sneaky Snitch",
+  {
+   "title": "In This Town Classic",
+   "file": "In_This_Town_Classic.wav",
+   "mood": [
+    "funny",
+    "mystery"
+   ],
+   "use": [
+    "town"
+   ],
+   "gain": 0.2,
+   "original": true
+  },
+  {
+   "title": "Sneaky Snitch",
   "file": "Sneaky_Snitch.mp3",
   "mood": [
    "funny",

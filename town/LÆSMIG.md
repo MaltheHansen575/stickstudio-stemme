@@ -18,8 +18,10 @@ Ekstra felter i scene-objektet (alle valgfri):
 - Baggrunden har af sig selv biler, skyer og forbipasserende.
 
 ## Musik og lyd
-`auto/mix.cjs` lægger baggrundsmusik fra `music/` (Kevin MacLeod, CC BY 4.0, krediteres automatisk i beskrivelsen) under stemmen og whoosh ved klip.
-Musikken vælges ud fra stemningen (mange danger-scener → mystery, ellers funny). Sæt `"music": "Sneaky Snitch"` eller `"musicMood": "mystery"` i manus for at vælge selv. Numrene står i `music/index.json`.
+`auto/mix.cjs` bruger **altid** `"In This Town Classic"` (`music/In_This_Town_Classic.wav`) på alle videoer med `kind = town`, både Shorts og samlevideoer. Det er en original, licensfri (CC0) 40-sek. loop i samme mørke, drømmende stemning som "Numbers"/TEMPOREX, som de største In This Town-videoer bruger – dog uden ophavsret, så kanalen kan monetariseres.
+Musikken ligger ca. 9 dB under stemmen, duckes ved tale, falder ud i stilhedsmomentet og krediteres automatisk i beskrivelsen. `whoosh` ved hvert klip.
+Sæt `"rate": 1.32` i manus for den hurtige, lidt højere fortællerstemme (`auto/tts.cjs` resampler lyd + ord-tider sammen, svarende til CapCut 1,3x med "keep pitch" fra).
+`town3d/town3d.js` klipper ca. hvert 1,3. sekund, bruger ét stort hvidt ord med tyk sort kant ad gangen og starter på et tæt skud, ikke en aerial.
 
 ## Lange samlevideoer (4 om dagen)
 `.github/workflows/long-kanal2.yml` kører kl. ca. 08.41, 12.41, 16.41 og 20.41 dansk tid. `auto/long.cjs town` samler 8 historier (helst nogle der allerede er lagt op som Shorts) til én "In This Town Stories Compilation #N" i 16:9 (1280×720, ca. 9-10 min), som laves i 3D og lægges op som almindelig video. Brugte historier huskes i `town/long.json`.

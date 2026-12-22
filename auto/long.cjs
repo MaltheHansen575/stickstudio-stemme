@@ -37,11 +37,11 @@ if (kind !== 'town') {
   const free = all.filter(x => !st.used.includes(x.f)).sort((a, b) => (b.sub === 'done') - (a.sub === 'done') || a.f.localeCompare(b.f));
   if (free.length < 6) { console.log('For få historier at samle'); process.exit(0) }
   const pick = free.slice(0, 8), ds = pick.map(x => read(x.p)), b = [];
-  ds.forEach(d => d.b.forEach((x, j) => { const y = JSON.parse(JSON.stringify(x)); y[3] = Object.assign({}, y[3]); if (j === 0) { y[3].shot = 'aerial'; y[3].storyStart = true } b.push(y) }));
+  ds.forEach(d => d.b.forEach((x, j) => { const y = JSON.parse(JSON.stringify(x)); y[3] = Object.assign({}, y[3]); if (j === 0) { y[3].shot = y[3].shot || 'medium'; y[3].storyStart = true } b.push(y) }));
   const n = (st.uploads || []).length + 1;
   const rules = ds.map(d => String((d.yt && d.yt.title) || d.ti).replace(/\s*[#].*$/, '').trim());
   const title = `In This Town Stories Compilation #${n} | ${ds.length} Strange Town Rules`.slice(0, 100);
-  const d = { v: ds[0].v, l: ds[0].l, st: 'cine', sg: ds[0].sg, ti: title, b,
+  const d = { v: ds[0].v, l: ds[0].l, st: 'cine', sg: ds[0].sg, ti: title, rate: 1.32, b,
     yt: { title, description: `${ds.length} towns, ${ds.length} strange rules, ${ds.length} twists, all in one video.\n\n` + rules.map((r, i) => `${i + 1}. ${r}`).join('\n') + `\n\nWhich rule would YOUR town have? Tell us in the comments!\n#inthistown #animation #story #compilation`, tags: ['in this town', 'in this town compilation', 'animation', 'story', 'compilation', 'town rules'] } };
   fs.writeFileSync(out, JSON.stringify(d)); emit('name=' + pick.map(x => x.f).join(','));
 }

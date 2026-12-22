@@ -3,26 +3,29 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "ti": "In This Town, the Clock Runs Backward Every Noon",
+ "rate": 1.32,
+ "ti": "In This Town, the Clock Runs Backward Every Night",
  "b": [
-  ["In this town, at exactly noon, every clock runs backward until it is morning again.", "BACKWARD", "", {"set": "city", "act": "look", "mood": "calm", "cast": ["adult:look", "kid:look"], "shot": "wide"}],
-  ["You live the same morning over and over, but you keep the memories. The baker knows this and always burns the first loaf on purpose.", "BURNED LOAF", "", {"set": "street", "act": "stand", "mood": "calm", "cast": ["adult:stand", "adult:think"], "shot": "medium"}],
-  ["The dentist has the best teeth in town. He has practiced the same morning four thousand times.", "4,000 TIMES", "", {"set": "hospital", "act": "cheer", "mood": "calm", "cast": ["doctor:laugh"], "shot": "close"}],
-  ["Except me. I'm the only one who forgets. Every noon wipes my memory clean, so I am always genuinely surprised.", "EXCEPT ME", "", {"set": "room", "act": "sleep", "mood": "calm", "cast": ["hero:sleep"], "shot": "medium"}],
-  ["That makes me the town's favorite. People save their funniest jokes just to watch me laugh again at nine.", "SAME JOKE", "", {"set": "street", "act": "cheer", "mood": "calm", "cast": ["hero:laugh", "kid:laugh", "adult:laugh"], "shot": "medium"}],
-  ["But one day I wrote myself a note and hid it under my cap: DON'T BUY THE BLUE BUS TICKET.", "THE NOTE", "", {"set": "room", "act": "think", "mood": "tense", "cast": ["hero:think"], "shot": "close"}],
-  ["Noon came. I forgot everything, bought the blue ticket, and the bus drove out of town.", "BLUE TICKET", "", {"set": "street", "act": "walk", "mood": "tense", "cast": ["hero:walk"], "shot": "wide"}],
-  ["This time the clocks did not run backward. The town kept going, and nobody followed us.", "NO REWIND", "", {"set": "city", "act": "look", "mood": "danger", "cast": ["hero:look", "adult:look"], "shot": "aerial"}],
-  ["The driver said I was the first person in twenty years who finally chose a different morning.", "FIRST ONE", "", {"set": "car", "act": "talk", "mood": "tense", "cast": ["hero:talk", "adult:talk"], "shot": "medium"}],
-  ["He handed me a stack of notes, all in my handwriting, from mornings I never remembered.", "MY HANDWRITING", "", {"set": "car", "act": "look", "mood": "danger", "cast": ["hero:look"], "shot": "close"}],
-  ["Every one of them said the same thing: DON'T LET THEM REWIND YOU AGAIN.", "DON'T REWIND", "", {"set": "car", "act": "panic", "mood": "danger", "cast": ["hero:panic"], "shot": "close"}],
-  ["Back in town, the baker looked at the empty street and put away the burnt loaf for good.", "NO MORE MORNING", "", {"set": "street", "act": "think", "mood": "tense", "cast": ["adult:sad"], "shot": "wide", "sky": "grey"}],
-  ["At noon the bell rang. Every clock stopped. And for the first time, it was afternoon.", "AFTERNOON", "", {"set": "city", "act": "cheer", "mood": "calm", "cast": ["hero:cheer"], "shot": "aerial", "sky": "party"}],
-  ["If your town repeated one morning forever, would you break the rule? Tell me in the comments.", "YOUR MORNING?", "", {"set": "city", "act": "point", "mood": "calm", "cast": ["hero:point"], "shot": "close"}]
+  ["In this town, the clock runs backward every night, and everybody gets their yesterday back. Except me. I remember everything. Huss, huss, huss.", "BACKWARD", "", {"set": "street", "act": "stand", "mood": "calm", "cast": ["hero:stand", "adult:look"], "shot": "medium", "sky": "night"}],
+  ["You see, at midnight the bell rings twice and the whole street walks home in reverse.", "MIDNIGHT", "", {"set": "street", "act": "walk", "mood": "calm", "cast": ["adult:walk", "kid:walk"], "shot": "wide", "sky": "night"}],
+  ["The baker unbakes the bread. The mayor unsigns the papers.", "UNBAKE", "", {"set": "city", "act": "carry", "mood": "calm", "cast": ["adult:carry", "mayor:think"], "shot": "medium"}],
+  ["Even the school erases every test before the kids get home.", "ERASED", "", {"set": "school", "act": "think", "mood": "calm", "cast": ["kid:think"], "shot": "close"}],
+  ["My best friend Kevin forgets his broken arm by breakfast.", "KEVIN", "", {"set": "street", "act": "cheer", "mood": "calm", "cast": ["kid:cheer"], "shot": "wide"}],
+  ["My neighbor Linda forgets the argument. My grandma forgets she's sad.", "FORGET", "", {"set": "street", "act": "stand", "mood": "calm", "cast": ["adult:stand", "old:stand"], "shot": "medium"}],
+  ["But not me. Every mistake, every bruise, every word stays with me.", "BUT NOT ME", "", {"set": "street", "act": "think", "mood": "calm", "cast": ["hero:think"], "shot": "close"}],
+  ["Huss, huss, huss. Day by day, I kept a list in my head.", "THE LIST", "", {"set": "street", "act": "count", "mood": "calm", "cast": ["hero:think"], "shot": "medium"}],
+  ["They said I was the only one who never got a fresh start.", "NO RESET", "", {"set": "street", "act": "point", "mood": "calm", "cast": ["kid:point", "hero:stand"], "shot": "wide"}],
+  ["Then one night the clock stopped. The hands stayed at midnight, and nobody remembered how the dam was built.", "STOPPED", "", {"set": "city", "act": "panic", "mood": "tense", "cast": ["adult:panic", "mayor:panic"], "shot": "aerial", "sky": "night"}],
+  ["The water rose against the square. Everybody laughed at the kid who never forgets.", "WATER", "", {"set": "city", "act": "cheer", "mood": "danger", "cast": ["clown:laugh", "hero:stand"], "shot": "low", "weather": "rain"}],
+  ["I walked to the old valve and turned it. Three hundred bolts, all by myself. Silence.", "300 BOLTS", "", {"set": "city", "act": "run", "mood": "tense", "cast": ["hero:run"], "shot": "close"}],
+  ["The water dropped. The clock ticked forward for the first time in years.", "FORWARD", "", {"set": "city", "act": "cheer", "mood": "calm", "cast": ["hero:cheer", "kid:cheer"], "shot": "wide", "weather": "confetti"}],
+  ["The mayor asked, how did you know? I said, while you were forgetting.", "WHILE YOU...", "", {"set": "city", "act": "talk", "mood": "calm", "cast": ["mayor:look", "hero:talk"], "shot": "medium"}],
+  ["Now the whole town writes everything down before bed and practices all day.", "NOTES", "", {"set": "city", "act": "think", "mood": "calm", "cast": ["adult:think", "kid:think", "old:think"], "shot": "wide"}],
+  ["In this town, nobody gets their yesterday back anymore. Except me. I still remember. Huss, huss, huss.", "EXCEPT ME", "", {"set": "street", "act": "point", "mood": "calm", "cast": ["hero:point"], "shot": "close", "sky": "party"}]
  ],
  "yt": {
-  "title": "In This Town, the Clock Runs Backward Every Noon ⏰",
-  "description": "In this town, every clock rewinds at noon. I'm the only one who forgets — until I found notes in my own handwriting.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #animation #story #shorts",
-  "tags": ["in this town", "animation", "story", "funny", "shorts"]
+  "title": "In This Town, the Clock Runs Backward Every Night ⏪",
+  "description": "In this town, the clock runs backward every night and everybody gets their yesterday back. Except me. I remember everything.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #huss #animation #story #shorts",
+  "tags": ["in this town", "animation", "story", "funny", "shorts", "huss"]
  }
 }

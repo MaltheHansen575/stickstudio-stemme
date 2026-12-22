@@ -3,17 +3,24 @@
 const { chromium } = require('playwright'); const fs = require('fs'), zlib = require('zlib');
 const [,, file, out, max] = process.argv; const d = JSON.parse(fs.readFileSync(file, 'utf8'));
 if (max) d.b = d.b.slice(0, +max);
+const rate = Math.max(.5, Math.min(2, +d.rate || 1));
 const CH = 18;
 async function chunk(browser, bb) {
   const hash = zlib.deflateRawSync(Buffer.from(JSON.stringify({ v: d.v, l: d.l, st: d.st, sg: d.sg, ti: d.ti, b: bb })), { level: 9 }).toString('base64url');
   const p = await browser.newPage();
   await p.goto('http://localhost:8765/stemme.html#p=' + hash); await p.waitForSelector('#make');
-  const r = await p.evaluate(async ([v, bb]) => {
+  const r = await p.evaluate(async ([v, bb, rate]) => {
     const beats = bb.map(x => ({ say: x[0], onscreen: x[1], day: x[2], scene: x[3] })); const res = await AI.say(v, beats.map(b => b.say), 1, () => {}); const t = VM.voiceTrack(res, beats);
+    if (rate !== 1) {
+      const n = Math.floor(t.pcm.length / rate), pcm = new Float32Array(n);
+      for (let j = 0; j < n; j++) { const x = j * rate, a = Math.floor(x), f = x - a; pcm[j] = t.pcm[a] * (1 - f) + (t.pcm[a + 1] || 0) * f }
+      t.pcm = pcm; t.total /= rate;
+      t.tl.forEach(x => { x.start /= rate; x.voiceAt /= rate; x.sp /= rate; x.dur /= rate; x.words.forEach(w => { w.s /= rate; w.e /= rate }) });
+    }
     const i16 = new Int16Array(t.pcm.length); for (let j = 0; j < i16.length; j++) i16[j] = Math.max(-1, Math.min(1, t.pcm[j])) * 32767;
     let s = ''; const u = new Uint8Array(i16.buffer); for (let j = 0; j < u.length; j += 32768) s += String.fromCharCode.apply(null, u.subarray(j, j + 32768));
     return { sr: t.sr, total: t.total, tl: t.tl.map((x, i) => ({ ...x, say: beats[i].say, kw: beats[i].onscreen, scene: beats[i].scene })), pcm: btoa(s) }
-  }, [d.v, bb]);
+  }, [d.v, bb, rate]);
   await p.close(); return r;
 }
 (async () => {
