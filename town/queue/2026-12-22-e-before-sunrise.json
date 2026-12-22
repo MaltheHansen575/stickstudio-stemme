@@ -1,0 +1,265 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Everybody Runs Before Sunrise",
+ "b": [
+  [
+   "In this town, everybody runs before sunrise. Except me. I run after dark. Huss, huss, huss.",
+   "BEFORE SUNRISE",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand",
+     "adult:run"
+    ],
+    "shot": "medium",
+    "sky": "grey"
+   }
+  ],
+  [
+   "You see, at five a.m. the whole street is pounding the pavement in the dark.",
+   "5 AM",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "adult:run",
+     "kid:run",
+     "mom:run"
+    ],
+    "shot": "wide"
+   }
+  ],
+  [
+   "The baker runs with a rolling pin. The mayor runs in his suit and tie.",
+   "SUIT",
+   "",
+   {
+    "set": "city",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "mayor:run",
+     "adult:run"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Even my grandma jogs backwards just to be different.",
+   "GRANDMA",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "old:run"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "My best friend Kevin trains two laps before breakfast and calls it easy.",
+   "KEVIN",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "kid:run"
+    ],
+    "shot": "wide"
+   }
+  ],
+  [
+   "My neighbor Linda says anyone who runs at night is up to no good.",
+   "LINDA",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "adult:talk",
+     "hero:stand"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "But not me. The streets are empty when I go out. Just me and the streetlights.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk"
+    ],
+    "shot": "low",
+    "night": true
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day. Night by night. Nobody watching.",
+   "NOBODY",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "hero:run"
+    ],
+    "shot": "wide",
+    "night": true
+   }
+  ],
+  [
+   "They called me lazy because I never showed up at dawn.",
+   "LAZY",
+   "",
+   {
+    "set": "street",
+    "act": "point",
+    "mood": "calm",
+    "cast": [
+     "kid:point",
+     "hero:stand"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "Then came the sunrise race. Every runner in town lined up. The sun rose, and half of them stopped.",
+   "THE RACE",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "tense",
+    "cast": [
+     "adult:panic",
+     "mayor:panic",
+     "kid:panic"
+    ],
+    "shot": "wide"
+   }
+  ],
+  [
+   "They had trained for dark streets. Nobody had ever run in daylight.",
+   "DAYLIGHT",
+   "",
+   {
+    "set": "city",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "adult:look",
+     "clown:look"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Everybody laughed at the kid who never ran before sunrise.",
+   "LAUGHED",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "tense",
+    "cast": [
+     "clown:laugh",
+     "hero:stand"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "I ran three laps in the sun, all by myself, without stopping once. Silence.",
+   "3 LAPS",
+   "",
+   {
+    "set": "city",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "hero:run"
+    ],
+    "shot": "wide",
+    "weather": "confetti"
+   }
+  ],
+  [
+   "Kevin asked, how did you train for the sun? I said, while you were running in the dark.",
+   "WHILE YOU...",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "kid:look",
+     "hero:talk"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Now the whole town runs at midnight, under the streetlights.",
+   "MIDNIGHT",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "adult:run",
+     "kid:run",
+     "old:run"
+    ],
+    "shot": "wide",
+    "night": true
+   }
+  ],
+  [
+   "In this town, everybody runs after dark now. Except me. I sleep in and run in the morning. Huss, huss, huss.",
+   "EXCEPT ME",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer"
+    ],
+    "shot": "close"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everybody Runs Before Sunrise 🏃",
+  "description": "In this town, everybody runs before sunrise. Except me. I trained after dark instead. Then the sun came up on race day.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "huss"
+  ]
+ }
+}

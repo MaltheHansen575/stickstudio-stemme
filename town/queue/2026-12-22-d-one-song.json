@@ -1,0 +1,260 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Every Birthday Gets the Same Song",
+ "b": [
+  [
+   "In this town, every birthday gets the same song. Except me. I'm the only one who never learned it. Huss, huss, huss.",
+   "SAME SONG",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand",
+     "adult:talk"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "You see, the song plays at breakfast, at school, even at the dentist.",
+   "BREAKFAST",
+   "",
+   {
+    "set": "house",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "mom:cheer",
+     "kid:cheer"
+    ],
+    "shot": "wide"
+   }
+  ],
+  [
+   "The baker hums it while he kneads. The mayor sings it at every ribbon cutting.",
+   "HUM",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "adult:talk",
+     "mayor:talk"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Even my grandma knows all six verses. She says the seventh is none of your business.",
+   "SIX VERSES",
+   "",
+   {
+    "set": "street",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "old:laugh"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "My best friend Kevin has a trophy for singing it the loudest.",
+   "KEVIN",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kid:cheer"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "My neighbor Linda plays it on the church bell. Nobody has ever heard anything else.",
+   "LINDA",
+   "",
+   {
+    "set": "city",
+    "act": "point",
+    "mood": "calm",
+    "cast": [
+     "adult:point"
+    ],
+    "shot": "wide"
+   }
+  ],
+  [
+   "But not me. I stood in the alley with a tin can and tried to find a different note.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "street",
+    "act": "think",
+    "mood": "calm",
+    "cast": [
+     "hero:think"
+    ],
+    "shot": "low"
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day. Night by night. One note at a time.",
+   "ONE NOTE",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "They said there was no other song in this town. I said that's why I'd write one.",
+   "NO OTHER",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "hero:talk",
+     "kid:point"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "Then the biggest birthday came. The whole square gathered. The singer opened her mouth, and nothing came out.",
+   "NO SOUND",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "tense",
+    "cast": [
+     "adult:panic",
+     "mayor:panic",
+     "clown:panic"
+    ],
+    "shot": "wide"
+   }
+  ],
+  [
+   "Everybody laughed at the kid with the tin can. Who asked you to play?",
+   "LAUGHED",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "tense",
+    "cast": [
+     "clown:laugh",
+     "hero:stand"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "I tapped twelve notes on the can. Twelve notes nobody in town had ever heard. Silence.",
+   "12 NOTES",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "tense",
+    "cast": [
+     "hero:point"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "Then the square sang along. Not the old song. Mine.",
+   "SANG ALONG",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "adult:cheer",
+     "kid:cheer",
+     "old:cheer"
+    ],
+    "shot": "wide",
+    "weather": "confetti"
+   }
+  ],
+  [
+   "Kevin asked, where did you get that? I said, while you were singing.",
+   "WHILE YOU...",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "kid:look",
+     "hero:talk"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Now every birthday has a new song, and the whole town practices all week.",
+   "NEW SONG",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "adult:cheer",
+     "mayor:cheer"
+    ],
+    "shot": "wide"
+   }
+  ],
+  [
+   "In this town, everybody writes their own song now. Except me. I'm the only one still allowed to keep the old one. Huss, huss, huss.",
+   "EXCEPT ME",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer"
+    ],
+    "shot": "close",
+    "sky": "party"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Every Birthday Gets the Same Song 🎵",
+  "description": "In this town, every birthday gets the same song. Except me. I couldn't sing it. Then the singer lost her voice.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "huss"
+  ]
+ }
+}
