@@ -1,13 +1,90 @@
 {
- "updated": "2026-12-21T02:26:02.215Z",
+ "updated": "2026-12-22T02:18:44.302Z",
  "videos": [
+  {
+   "id": "KaUKS3gp754",
+   "title": "Day 30 in the Flooded City: How We Got Out (Final Part)",
+   "published": "2026-12-21T21:48:56Z",
+   "privacy": "public",
+   "duration": "PT52S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-20-c-flooded-city-5.json"
+  },
+  {
+   "id": "z0-ZpYUVi7s",
+   "title": "A Boat Came… But It Wasn't a Rescue (Part 4)",
+   "published": "2026-12-21T20:51:56Z",
+   "privacy": "public",
+   "duration": "PT58S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-20-c-flooded-city-4.json"
+  },
+  {
+   "id": "t00tkwiomRc",
+   "title": "I Had to Get to the Pharmacy Before the Water Rose (Part 3)",
+   "published": "2026-12-21T11:03:44Z",
+   "privacy": "public",
+   "duration": "PT57S",
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-20-c-flooded-city-3.json"
+  },
+  {
+   "id": "jrciCgieRrY",
+   "title": "Someone Was Trapped Across the Flooded Street (Part 2)",
+   "published": "2026-12-21T09:07:39Z",
+   "privacy": "public",
+   "duration": "PT1M1S",
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-20-c-flooded-city-2.json"
+  },
+  {
+   "id": "HLE4Bb4Sceg",
+   "title": "The City Flooded Overnight… and I Was on the Ground Floor (Part 1)",
+   "published": "2026-12-21T07:30:36Z",
+   "privacy": "public",
+   "duration": "PT1M6S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-20-c-flooded-city-1.json"
+  },
+  {
+   "id": "BiZwPR0sakk",
+   "title": "Day 30 in the Desert: The Rescue (Final Part)",
+   "published": "2026-12-21T05:03:21Z",
+   "privacy": "public",
+   "duration": "PT53S",
+   "views": 149,
+   "likes": 1,
+   "comments": 0,
+   "script": "done/2026-12-20-b-desert-5.json"
+  },
+  {
+   "id": "KnOa_01kGto",
+   "title": "We Ran Out of Water in the Desert (Part 4)",
+   "published": "2026-12-21T02:59:33Z",
+   "privacy": "public",
+   "duration": "PT50S",
+   "views": 320,
+   "likes": 2,
+   "comments": 0,
+   "script": "done/2026-12-20-b-desert-4.json"
+  },
   {
    "id": "JRmfpQ2QKJw",
    "title": "The Thief in the Desert Cave Was a Kid (Part 3)",
    "published": "2026-12-21T01:33:57Z",
    "privacy": "public",
    "duration": "PT51S",
-   "views": 8,
+   "views": 26,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-b-desert-3.json"
@@ -29,7 +106,7 @@
    "published": "2026-12-20T22:55:06Z",
    "privacy": "public",
    "duration": "PT56S",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-b-desert-1.json"
@@ -40,7 +117,7 @@
    "published": "2026-12-20T21:56:31Z",
    "privacy": "public",
    "duration": "PT1M4S",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-a-frozen-island-5.json"
@@ -62,7 +139,7 @@
    "published": "2026-12-20T17:57:50Z",
    "privacy": "public",
    "duration": "PT1M3S",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-a-frozen-island-3.json"
@@ -73,7 +150,7 @@
    "published": "2026-12-20T17:20:19Z",
    "privacy": "public",
    "duration": "PT7M1S",
-   "views": 1,
+   "views": 12,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-a-frozen-island-full.json"
@@ -84,7 +161,7 @@
    "published": "2026-12-20T15:45:06Z",
    "privacy": "public",
    "duration": "PT1M4S",
-   "views": 7,
+   "views": 11,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-a-frozen-island-2.json"
@@ -95,7 +172,7 @@
    "published": "2026-12-20T14:30:55Z",
    "privacy": "public",
    "duration": "PT1M8S",
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-a-frozen-island-1.json"
@@ -106,7 +183,7 @@
    "published": "2026-12-20T13:00:34Z",
    "privacy": "public",
    "duration": "PT1M8S",
-   "views": 8,
+   "views": 9,
    "likes": 1,
    "comments": 0
   },
@@ -126,7 +203,7 @@
    "published": "2026-12-20T11:00:00Z",
    "privacy": "public",
    "duration": "PT1M8S",
-   "views": 1100,
+   "views": 1108,
    "likes": 8,
    "comments": 1
   },
@@ -136,7 +213,7 @@
    "published": "2026-12-20T10:00:07Z",
    "privacy": "public",
    "duration": "PT1M4S",
-   "views": 1003,
+   "views": 1013,
    "likes": 6,
    "comments": 0
   },
@@ -146,7 +223,7 @@
    "published": "2026-12-20T09:19:05Z",
    "privacy": "public",
    "duration": "PT1M2S",
-   "views": 1198,
+   "views": 1211,
    "likes": 15,
    "comments": 0
   },
@@ -158,14 +235,18 @@
    "duration": "PT1M28S",
    "views": 247,
    "likes": 3,
-   "comments": 0
+   "comments": 0,
+   "avgViewSec": 12,
+   "avgViewPct": 14.04,
+   "subsGained": 0,
+   "shares": 0
   }
  ],
  "errors": [],
  "channel": {
-  "viewCount": "248",
-  "subscriberCount": "6",
+  "viewCount": "4060",
+  "subscriberCount": "5",
   "hiddenSubscriberCount": false,
-  "videoCount": "15"
+  "videoCount": "22"
  }
 }
