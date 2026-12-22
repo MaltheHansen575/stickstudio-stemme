@@ -1,0 +1,28 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "In This Town, Every Lie Adds a Stone to Your Backpack",
+ "b": [
+  ["In this town, every lie adds a stone to your backpack. You feel it hit your shoulders the second the words leave your mouth.", "STONE", "", {"set": "street", "act": "stand", "mood": "calm", "cast": ["hero:stand", "adult:talk"], "shot": "wide"}],
+  ["The baker told his customers the bread was fresh. He lied. Six stones dropped into his sack before lunch.", "FRESH BREAD", "", {"set": "street", "act": "talk", "mood": "calm", "cast": ["adult:talk", "adult:carry"], "shot": "medium"}],
+  ["The mayor said the bridge was safe. The bridge is still closed. Today he needed two people to help him stand up.", "MAYOR'S SACK", "", {"set": "city", "act": "carry", "mood": "tense", "cast": ["mayor:sad", "adult:carry"], "shot": "wide"}],
+  ["Kids learn to count stones before they learn to count money.", "COUNT THE STONES", "", {"set": "school", "act": "sit", "mood": "calm", "cast": ["kid:sit", "kid:think"], "shot": "medium"}],
+  ["Except me. I told the truth so often my backpack stayed empty, and people started calling me weird.", "EXCEPT ME", "", {"set": "street", "act": "walk", "mood": "calm", "cast": ["hero:walk", "kid:point"], "shot": "wide"}],
+  ["I said the soup was cold. I said I broke the window. I said I didn't like the parade.", "I SAID IT", "", {"set": "room", "act": "talk", "mood": "calm", "cast": ["hero:talk"], "shot": "close"}],
+  ["But one day a truck rolled into town with a sign that said: TELL US THE TRUTH ABOUT THIS TOWN.", "THE TRUCK", "", {"set": "city", "act": "look", "mood": "tense", "cast": ["hero:look", "adult:look", "mayor:look"], "shot": "aerial"}],
+  ["Nobody moved. Every single person was already carrying too much to raise a hand.", "TOO HEAVY", "", {"set": "city", "act": "think", "mood": "tense", "cast": ["adult:sad", "kid:sad", "old:sad"], "shot": "wide"}],
+  ["Then the baker stepped forward. He said the bread was stale, and the mayor said the bridge was rigged.", "THEY CONFESSED", "", {"set": "city", "act": "talk", "mood": "tense", "cast": ["adult:talk", "mayor:talk"], "shot": "medium"}],
+  ["One by one, stones fell out of every backpack in the square. The sound was like hail on tin roofs.", "LIKE HAIL", "", {"set": "city", "act": "cheer", "mood": "calm", "cast": ["adult:cheer", "kid:cheer", "old:cheer"], "shot": "wide", "weather": "rain"}],
+  ["The square was clean in ten minutes. Everyone lighter than air. Except the mayor, who still had one stone left.", "ONE STONE LEFT", "", {"set": "city", "act": "look", "mood": "tense", "cast": ["mayor:look", "hero:look"], "shot": "medium"}],
+  ["He looked at me and said: I never lied about the bridge. I just knew which way it would fall.", "KNEW THE WAY", "", {"set": "city", "act": "talk", "mood": "danger", "cast": ["mayor:talk", "hero:stand"], "shot": "close"}],
+  ["That night the bridge collapsed. And my backpack, which had been empty all year, suddenly got heavy.", "MY BACKPACK", "", {"set": "city", "act": "panic", "mood": "danger", "cast": ["hero:panic"], "shot": "low", "sky": "night"}],
+  ["What lie would your town put in your backpack? Tell me in the comments.", "YOUR LIE?", "", {"set": "street", "act": "point", "mood": "calm", "cast": ["hero:point"], "shot": "close", "sky": "night"}]
+ ],
+ "yt": {
+  "title": "In This Town, Every Lie Adds a Stone to Your Backpack 🪨",
+  "description": "In this town, every lie weighs you down. I was the only one with an empty backpack. Then the truck came.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #animation #story #shorts",
+  "tags": ["in this town", "animation", "story", "funny", "shorts"]
+ }
+}

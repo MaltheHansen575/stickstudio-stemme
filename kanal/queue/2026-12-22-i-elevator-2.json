@@ -1,0 +1,23 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey hoodie",
+ "ti": "5 Days in a Stuck Elevator (Part 2)",
+ "b": [
+  ["Day two. You tap the wall three times. Three taps come back, faster this time.", "THREE BACK", 2, {"set": "elevator", "act": "knock", "props": ["door"], "mood": "tense", "night": false}],
+  ["Her name is Mara. She is in the freight shaft with a first-aid kit and no water at all.", "MARA", 2, {"set": "elevator", "act": "talk", "props": ["door", "person"], "mood": "tense", "night": false}],
+  ["You cannot open the wall. But sound travels through the steel if you keep the rhythm slow.", "SLOW RHYTHM", 2, {"set": "elevator", "act": "knock", "props": ["door", "clock"], "mood": "calm", "night": false}],
+  ["Three taps means yes. Two means no. One means danger. You agree on the code in the dark.", "A CODE", 2, {"set": "elevator", "act": "think", "props": ["door"], "mood": "calm", "night": false}],
+  ["Then the stranger in your corner says he has been counting your sips since yesterday.", "HE WATCHED YOU", 2, {"set": "elevator", "act": "look", "props": ["person", "water"], "mood": "danger", "night": false}],
+  ["You pour one capful for him. He drinks it in a second and asks for more.", "ONE CAPFUL", 2, {"set": "elevator", "act": "reach", "props": ["water", "person"], "mood": "tense", "night": false}],
+  ["Two taps from the wall. Mara heard the argument. She has a question of her own.", "MARA HEARD", 2, {"set": "elevator", "act": "knock", "props": ["door"], "mood": "danger", "night": false}],
+  ["Something is dripping inside her shaft. And it is not water.", "NOT WATER", 2, {"set": "elevator", "act": "panic", "props": ["door"], "mood": "danger", "night": true}],
+  ["Follow for part three. What would you do with one capful left?", "FOLLOW FOR PART 3", 2, {"set": "elevator", "act": "look", "props": ["water"], "mood": "tense", "night": true}]
+ ],
+ "yt": {
+  "title": "The Man in Floor 9's Elevator Counted Your Water (Part 2)",
+  "description": "Day two: a woman in the next shaft, a tap code, and a stranger who noticed every sip.\n\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": ["survival", "stickman", "animation", "survival story", "5 days", "shorts", "elevator"]
+ }
+}

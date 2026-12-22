@@ -1,0 +1,23 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey hoodie",
+ "ti": "5 Days in a Stuck Elevator (Part 3)",
+ "b": [
+  ["Day three. One tap from the wall, then two, then one. Mara is telling you to stay quiet.", "STAY QUIET", 3, {"set": "elevator", "act": "hide", "props": ["door"], "mood": "danger", "night": false}],
+  ["You press your ear to the steel. Above her, a heavy door opens and someone walks into the freight shaft.", "FOOTSTEPS", 3, {"set": "elevator", "act": "look", "props": ["door"], "mood": "danger", "night": false}],
+  ["It is the building inspector. He thinks the shafts are empty, so he starts the test lift.", "THE TEST LIFT", 3, {"set": "elevator", "act": "panic", "props": ["alarm"], "mood": "danger", "night": false}],
+  ["Real rule for a stuck shaft: never stand under a moving counterweight. You move to the low corner and cover your head.", "LOW CORNER", 3, {"set": "elevator", "act": "hide", "props": ["door"], "mood": "danger", "night": false}],
+  ["The cable groans. Dust fills the box. For nine seconds the whole building holds its breath.", "NINE SECONDS", 3, {"set": "elevator", "act": "stand", "props": ["door", "clock"], "mood": "danger", "night": false}],
+  ["Then the weight passes. Three slow taps. Mara is alive.", "SHE'S ALIVE", 3, {"set": "elevator", "act": "knock", "props": ["door"], "mood": "calm", "night": false}],
+  ["But the stranger is gone from the corner. Only his jacket is left, folded on the floor.", "WHERE DID HE GO?", 3, {"set": "elevator", "act": "look", "props": ["person", "door"], "mood": "tense", "night": false}],
+  ["There is a service hatch above the ceiling panel. It is open.", "OPEN HATCH", 3, {"set": "elevator", "act": "point", "props": ["door", "flashlight"], "mood": "danger", "night": true}],
+  ["Follow for part four. Was he climbing up, or coming down?", "FOLLOW FOR PART 4", 3, {"set": "elevator", "act": "look", "props": ["door"], "mood": "danger", "night": true}]
+ ],
+ "yt": {
+  "title": "The Counterweight Dropped Nine Seconds From Us (Part 3)",
+  "description": "Day three: a test lift, a real rule for a stuck shaft, and an open hatch above us.\n\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": ["survival", "stickman", "animation", "survival story", "5 days", "shorts", "elevator"]
+ }
+}

@@ -23,7 +23,7 @@ if (want === 'skip') { console.log('Pausetime kl. ' + hour); process.exit(0) }
 const list = sub => fs.existsSync(path.join(dir, sub)) ? fs.readdirSync(path.join(dir, sub)).filter(f => f.endsWith('.json')).sort() : [];
 let kind = want, sub = kind === 'long' ? 'long' : 'queue', files = list(sub);
 if (!files.length && kind === 'long') { console.log('Ingen lange film i kø, laver en Short i stedet'); kind = 'short'; sub = 'queue'; files = list(sub) }
-if (!files.length) { console.log('Køen er tom'); process.exit(0) }
+if (!files.length) { console.log('::warning::Køen er tom i ' + dir + '/' + sub + ' - ingen video kan laves'); process.exit(0) }
 out('file=' + path.join(dir, sub, files[0]));
 out('name=' + files[0]);
 out('sub=' + sub);

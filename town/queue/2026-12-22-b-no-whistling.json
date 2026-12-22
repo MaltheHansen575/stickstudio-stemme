@@ -1,0 +1,28 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "In This Town, Nobody Is Allowed to Whistle",
+ "b": [
+  ["In this town, nobody is allowed to whistle. Not once, not for a song, not even for a dog.", "NO WHISTLING", "", {"set": "street", "act": "stand", "mood": "calm", "cast": ["adult:stand", "dog:stand"], "shot": "wide"}],
+  ["The mailman hums instead. The barber taps his scissors. The whole town communicates in clicks and coughs.", "CLICKS AND COUGHS", "", {"set": "street", "act": "talk", "mood": "calm", "cast": ["adult:talk", "kid:stand"], "shot": "medium"}],
+  ["If you whistle, the town bell rings and everyone points at you. It happened to my dad at a wedding.", "THE BELL", "", {"set": "city", "act": "point", "mood": "tense", "cast": ["dad:panic", "adult:point", "old:point"], "shot": "wide"}],
+  ["Except me. I can't whistle at all, so I fit right in and nobody ever notices me.", "EXCEPT ME", "", {"set": "street", "act": "walk", "mood": "calm", "cast": ["hero:walk"], "shot": "medium"}],
+  ["I even won the silence award three years in a row. The prize was a bag of Mint sweets.", "SILENCE AWARD", "", {"set": "city", "act": "cheer", "mood": "calm", "cast": ["hero:cheer", "mayor:stand"], "shot": "medium", "weather": "confetti"}],
+  ["But one morning, the dog ran into the river and I needed to call him back. So I tried to whistle.", "THE DOG", "", {"set": "street", "act": "panic", "mood": "tense", "cast": ["hero:panic", "dog:run"], "shot": "wide"}],
+  ["Nothing came out. I tried again, and this time a tiny sound slipped through my teeth.", "A TINY SOUND", "", {"set": "street", "act": "look", "mood": "danger", "cast": ["hero:look", "dog:run"], "shot": "close"}],
+  ["The bell rang. Then it rang again. Every window in town opened at once.", "THE BELL RANG", "", {"set": "city", "act": "panic", "mood": "danger", "cast": ["adult:panic", "kid:look", "mayor:look"], "shot": "aerial"}],
+  ["The dog turned around, swam back, and sat beside me like nothing happened.", "DOG CAME BACK", "", {"set": "street", "act": "sit", "mood": "calm", "cast": ["hero:sit", "dog:sit"], "shot": "medium"}],
+  ["The whole town marched over to arrest me. But the dog started barking at the bell tower.", "BARKING", "", {"set": "city", "act": "look", "mood": "tense", "cast": ["adult:walk", "hero:look", "dog:stand"], "shot": "wide"}],
+  ["Inside the tower, they found a man who had been whistling for thirty years. He was the one ringing the bell.", "THE BELL RINGER", "", {"set": "city", "act": "panic", "mood": "danger", "cast": ["old:panic", "mayor:look"], "shot": "close"}],
+  ["He said the rule was made to keep everyone quiet while he slept. The bell was his alarm clock.", "HIS ALARM", "", {"set": "city", "act": "talk", "mood": "tense", "cast": ["old:talk", "adult:look"], "shot": "medium"}],
+  ["So the town changed the rule: whistling is allowed, but only after breakfast.", "NEW RULE", "", {"set": "city", "act": "cheer", "mood": "calm", "cast": ["hero:cheer", "adult:cheer", "kid:cheer"], "shot": "wide", "weather": "confetti", "sky": "party"}],
+  ["Now I practice every morning. Nobody notices me, and the dog finally comes when I call. What rule would YOUR town have?", "YOUR RULE?", "", {"set": "street", "act": "point", "mood": "calm", "cast": ["hero:point", "dog:sit"], "shot": "close"}]
+ ],
+ "yt": {
+  "title": "In This Town, Nobody Is Allowed to Whistle 🎵",
+  "description": "In this town, one whistle rings the town bell. I couldn't whistle at all — until my dog ran into the river.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #animation #story #shorts",
+  "tags": ["in this town", "animation", "story", "funny", "shorts"]
+ }
+}

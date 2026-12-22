@@ -1,0 +1,28 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "In This Town, the Clock Runs Backward Every Noon",
+ "b": [
+  ["In this town, at exactly noon, every clock runs backward until it is morning again.", "BACKWARD", "", {"set": "city", "act": "look", "mood": "calm", "cast": ["adult:look", "kid:look"], "shot": "wide"}],
+  ["You live the same morning over and over, but you keep the memories. The baker knows this and always burns the first loaf on purpose.", "BURNED LOAF", "", {"set": "street", "act": "stand", "mood": "calm", "cast": ["adult:stand", "adult:think"], "shot": "medium"}],
+  ["The dentist has the best teeth in town. He has practiced the same morning four thousand times.", "4,000 TIMES", "", {"set": "hospital", "act": "cheer", "mood": "calm", "cast": ["doctor:laugh"], "shot": "close"}],
+  ["Except me. I'm the only one who forgets. Every noon wipes my memory clean, so I am always genuinely surprised.", "EXCEPT ME", "", {"set": "room", "act": "sleep", "mood": "calm", "cast": ["hero:sleep"], "shot": "medium"}],
+  ["That makes me the town's favorite. People save their funniest jokes just to watch me laugh again at nine.", "SAME JOKE", "", {"set": "street", "act": "cheer", "mood": "calm", "cast": ["hero:laugh", "kid:laugh", "adult:laugh"], "shot": "medium"}],
+  ["But one day I wrote myself a note and hid it under my cap: DON'T BUY THE BLUE BUS TICKET.", "THE NOTE", "", {"set": "room", "act": "think", "mood": "tense", "cast": ["hero:think"], "shot": "close"}],
+  ["Noon came. I forgot everything, bought the blue ticket, and the bus drove out of town.", "BLUE TICKET", "", {"set": "street", "act": "walk", "mood": "tense", "cast": ["hero:walk"], "shot": "wide"}],
+  ["This time the clocks did not run backward. The town kept going, and nobody followed us.", "NO REWIND", "", {"set": "city", "act": "look", "mood": "danger", "cast": ["hero:look", "adult:look"], "shot": "aerial"}],
+  ["The driver said I was the first person in twenty years who finally chose a different morning.", "FIRST ONE", "", {"set": "car", "act": "talk", "mood": "tense", "cast": ["hero:talk", "adult:talk"], "shot": "medium"}],
+  ["He handed me a stack of notes, all in my handwriting, from mornings I never remembered.", "MY HANDWRITING", "", {"set": "car", "act": "look", "mood": "danger", "cast": ["hero:look"], "shot": "close"}],
+  ["Every one of them said the same thing: DON'T LET THEM REWIND YOU AGAIN.", "DON'T REWIND", "", {"set": "car", "act": "panic", "mood": "danger", "cast": ["hero:panic"], "shot": "close"}],
+  ["Back in town, the baker looked at the empty street and put away the burnt loaf for good.", "NO MORE MORNING", "", {"set": "street", "act": "think", "mood": "tense", "cast": ["adult:sad"], "shot": "wide", "sky": "grey"}],
+  ["At noon the bell rang. Every clock stopped. And for the first time, it was afternoon.", "AFTERNOON", "", {"set": "city", "act": "cheer", "mood": "calm", "cast": ["hero:cheer"], "shot": "aerial", "sky": "party"}],
+  ["If your town repeated one morning forever, would you break the rule? Tell me in the comments.", "YOUR MORNING?", "", {"set": "city", "act": "point", "mood": "calm", "cast": ["hero:point"], "shot": "close"}]
+ ],
+ "yt": {
+  "title": "In This Town, the Clock Runs Backward Every Noon ⏰",
+  "description": "In this town, every clock rewinds at noon. I'm the only one who forgets — until I found notes in my own handwriting.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #animation #story #shorts",
+  "tags": ["in this town", "animation", "story", "funny", "shorts"]
+ }
+}

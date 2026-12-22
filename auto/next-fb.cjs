@@ -30,7 +30,7 @@ if (!slot) { console.log('Intet tidspunkt inden for den næste time'); process.e
 if (cfg.startAt && slot < Date.parse(cfg.startAt) && !force) { console.log('Starter først ' + cfg.startAt); process.exit(0) }
 if (!force && (st.slots || []).includes(new Date(slot).toISOString())) { console.log('Tidspunktet er allerede brugt'); process.exit(0) }
 const files = fs.readdirSync(path.join(dir, 'queue')).filter(f => f.endsWith('.json')).sort();
-if (!files.length) { console.log('Køen er tom'); process.exit(0) }
+if (!files.length) { console.log('::warning::Køen er tom i ' + dir + '/queue - ingen video kan laves'); process.exit(0) }
 out('file=' + path.join(dir, 'queue', files[0]));
 out('name=' + files[0]);
 out('slot=' + new Date(slot).toISOString());

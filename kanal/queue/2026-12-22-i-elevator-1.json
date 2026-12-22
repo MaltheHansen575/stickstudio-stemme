@@ -1,0 +1,23 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey hoodie",
+ "ti": "5 Days in a Stuck Elevator (Part 1)",
+ "b": [
+  ["The doors close on floor nine. Then the lights die. The elevator does not move.", "FLOOR 9", 1, {"set": "elevator", "act": "stand", "props": ["door", "clock"], "mood": "danger", "night": false}],
+  ["You have one bottle of water, a phone at three percent, and a stranger in the corner.", "3% BATTERY", 1, {"set": "elevator", "act": "look", "props": ["water", "phone", "person"], "mood": "tense", "night": false}],
+  ["Do not smash the doors. Steel doors seal tighter when you hit them, and you waste water sweating.", "DON'T SMASH", 1, {"set": "elevator", "act": "defend", "props": ["door"], "mood": "tense", "night": false}],
+  ["Take off your jacket now, before you get hot. Sweating in a sealed box costs you a cup of water an hour.", "TAKE IT OFF", 1, {"set": "elevator", "act": "stand", "props": ["clock"], "mood": "calm", "night": false}],
+  ["Press the alarm button once. One long press is enough. The emergency light runs on its own battery.", "PRESS ONCE", 1, {"set": "elevator", "act": "point", "props": ["alarm", "door"], "mood": "calm", "night": false}],
+  ["Then you sit on the floor and count. Two hours between sips. One liter has to last five days.", "COUNT THE SIPS", 1, {"set": "elevator", "act": "sit", "props": ["water", "clock"], "mood": "calm", "night": false}],
+  ["At midnight, the stranger taps the steel wall three times. The sound comes back from somewhere beside you.", "TAP TAP TAP", 1, {"set": "elevator", "act": "knock", "props": ["door", "person"], "mood": "danger", "night": true}],
+  ["Someone else is stuck in the next shaft. And they just answered.", "SOMEONE IS THERE", 1, {"set": "elevator", "act": "look", "props": ["door"], "mood": "danger", "night": true}],
+  ["Follow for part two. Would you have shared your water?", "FOLLOW FOR PART 2", 1, {"set": "elevator", "act": "look", "props": ["water"], "mood": "tense", "night": true}]
+ ],
+ "yt": {
+  "title": "The Elevator Stopped on Floor 9: One Bottle of Water, Five Days (Part 1)",
+  "description": "A stuck elevator, a dead phone, and one real rule that saves water. Day one of five.\n\nNew part every hour. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": ["survival", "stickman", "animation", "survival story", "5 days", "shorts", "elevator"]
+ }
+}

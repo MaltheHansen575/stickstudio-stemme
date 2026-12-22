@@ -1,0 +1,23 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey hoodie",
+ "ti": "5 Days in a Stuck Elevator (Part 5)",
+ "b": [
+  ["Day five. The one tap was not from Mara. It was the counterweight settling against her shaft wall.", "THE WEIGHT", 5, {"set": "elevator", "act": "look", "props": ["door"], "mood": "tense", "night": false}],
+  ["Then you hear the sound you have waited five days for: a key turning in the service lock.", "A KEY", 5, {"set": "elevator", "act": "stand", "props": ["door"], "mood": "tense", "night": false}],
+  ["Two rescuers pry the doors from floor nine. Daylight hits the floor like a wave.", "DAYLIGHT", 5, {"set": "street", "act": "cheer", "props": ["door", "person"], "mood": "calm", "night": false}],
+  ["The stranger is lowered from the cables alive. Mara climbs out of the freight shaft with her first-aid kit.", "ALL THREE", 5, {"set": "street", "act": "cheer", "props": ["person"], "mood": "calm", "night": false}],
+  ["You ask why the evacuation never came. The rescuer looks at the building behind you.", "WHAT EVACUATION?", 5, {"set": "city", "act": "look", "props": ["person"], "mood": "tense", "night": false}],
+  ["The whole block is still standing. The only alarm that ran was the test lift.", "NO ALARM", 5, {"set": "city", "act": "think", "props": ["alarm"], "mood": "tense", "night": false}],
+  ["Someone set the lift to test on day three on purpose. Someone wanted the shafts moving.", "ON PURPOSE", 5, {"set": "city", "act": "look", "props": ["person"], "mood": "danger", "night": false}],
+  ["Five days. One bottle. Three taps. And a stranger who knew the evacuation was a lie.", "FIVE DAYS", 5, {"set": "street", "act": "stand", "props": ["water"], "mood": "tense", "night": false}],
+  ["Would you have shared the last capful? Tell me in the comments, and follow for the next survival story.", "WOULD YOU?", 5, {"set": "city", "act": "point", "props": ["person"], "mood": "calm", "night": false}]
+ ],
+ "yt": {
+  "title": "Day 5: We Got Out of the Elevator — But the Alarm Was Never Pulled",
+  "description": "Day 1-5: the hatch, the last capful, and the twist about the test lift.\n\nA stuck elevator. One bottle of water. Five days. Would you have made it?\nNew story every day. Follow so you don't miss the next one.\n#survival #stickman #animation #shorts",
+  "tags": ["survival", "stickman", "animation", "survival story", "5 days", "shorts", "elevator"]
+ }
+}

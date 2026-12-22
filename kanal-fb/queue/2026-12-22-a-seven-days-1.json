@@ -1,0 +1,34 @@
+{
+ "v": "bm_george",
+ "l": "en",
+ "st": "cine",
+ "a": "16:9",
+ "sg": "yellow raincoat",
+ "ti": "Seven Days, One Road Map, and a Notebook (Part 1)",
+ "b": [
+  ["You have seven days, one road map, and a notebook. The bridge out of town fell at midnight, and the stores will be empty by Thursday.", "SEVEN DAYS", 1, {"set": "street", "act": "stand", "props": ["map", "backpack"], "mood": "tense", "night": false}],
+  ["Write down three things before you move: water, calories, and who still has a car with fuel.", "WRITE THREE", 1, {"set": "room", "act": "think", "props": ["map", "lamp"], "mood": "calm", "night": false}],
+  ["Rule one of a road exit: never take the main highway first. Everyone else takes the main highway.", "NOT THE HIGHWAY", 1, {"set": "city", "act": "look", "props": ["map"], "mood": "tense", "night": false}],
+  ["At dawn you walk to the service road behind the water plant. It is dry, and nobody is on it.", "SERVICE ROAD", 1, {"set": "street", "act": "walk", "props": ["map", "backpack"], "mood": "calm", "night": false}],
+  ["Your neighbor Eli stops you. He is sixty-two, has a cane, and owns a van with half a tank of diesel.", "ELI", 1, {"set": "street", "act": "talk", "props": ["person", "box"], "mood": "calm", "night": false}],
+  ["He says the map is wrong: the north pass flooded in March and the road is still under a foot of silt.", "THE MAP IS WRONG", 1, {"set": "street", "act": "point", "props": ["map", "person"], "mood": "tense", "night": false}],
+  ["You check the notebook. If the pass is gone, the only crossing left is the old rail bridge, eleven miles east.", "RAIL BRIDGE", 1, {"set": "street", "act": "think", "props": ["map"], "mood": "tense", "night": false}],
+  ["Real rule: a rail bridge has sleepers spaced for train wheels, not shoes. Walk the steel beam, or you twist an ankle in the first mile.", "WALK THE BEAM", 1, {"set": "city", "act": "walk", "props": ["backpack"], "mood": "danger", "night": false}],
+  ["You fill both bottles at the water plant before you leave. Two liters each, and you do not drink the first one until noon.", "TWO LITERS", 1, {"set": "street", "act": "carry", "props": ["water", "backpack"], "mood": "calm", "night": false}],
+  ["By evening you reach the rail bridge. The steel is warm from the sun and the valley below is silent.", "THE BRIDGE", 1, {"set": "city", "act": "look", "props": ["map"], "mood": "tense", "night": false}],
+  ["Eli points at the far end. A single lantern is moving across the bridge toward you.", "A LANTERN", 1, {"set": "street", "act": "point", "props": ["person", "flashlight"], "mood": "danger", "night": true}],
+  ["Whoever is carrying it knows the crossing is open. And they are walking with the confidence of someone who has done this before.", "THEY KNOW", 1, {"set": "street", "act": "hide", "props": ["person"], "mood": "danger", "night": true}],
+  ["You write one line in the notebook: Day one, we were not the first ones on the road.", "NOT THE FIRST", 1, {"set": "street", "act": "sit", "props": ["map"], "mood": "danger", "night": true}],
+  ["Six days left. One bridge. One lantern. Would you have walked toward it, or turned back? Tell me in the comments, and follow for part two.", "WOULD YOU WALK?", 1, {"set": "city", "act": "look", "props": ["flashlight"], "mood": "danger", "night": true}]
+ ],
+ "fb": {
+  "title": "You Have Seven Days, One Road Map, and a Notebook (Full Story, Part 1)",
+  "description": "The bridge out of town fell at midnight. You have seven days to reach the coast, one road map that might be wrong, and a neighbor who knows something you don't.\n\nWhat would you do on day one?",
+  "tags": ["survival story", "full story", "stickman animation", "zombie apocalypse", "story"]
+ },
+ "yt": {
+  "title": "You Have Seven Days, One Road Map, and a Notebook (Full Story, Part 1)",
+  "description": "The bridge out of town fell at midnight. You have seven days to reach the coast, one road map that might be wrong, and a neighbor who knows something you don't.\n\nWhat would you do on day one?",
+  "tags": ["survival story", "full story", "stickman animation", "story"]
+ }
+}

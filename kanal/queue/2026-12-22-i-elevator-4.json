@@ -1,0 +1,23 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey hoodie",
+ "ti": "5 Days in a Stuck Elevator (Part 4)",
+ "b": [
+  ["Day four. The emergency light flickers out. The shaft is not airtight, so you will not run out of air.", "NOT AIRLESS", 4, {"set": "elevator", "act": "think", "props": ["door"], "mood": "calm", "night": false}],
+  ["What kills people in a sealed box is panic. Fast breathing burns oxygen and doubles the CO2 you breathe back in.", "SLOW BREATHING", 4, {"set": "elevator", "act": "sit", "props": ["clock"], "mood": "calm", "night": false}],
+  ["You clear the vent with two fingers and breathe through your nose. Four seconds in, six seconds out.", "FOUR IN, SIX OUT", 4, {"set": "elevator", "act": "stand", "props": ["door"], "mood": "calm", "night": false}],
+  ["Then the stranger's voice comes from above the ceiling panel. He is wedged between the cables.", "I'M UP HERE", 4, {"set": "elevator", "act": "look", "props": ["door"], "mood": "danger", "night": false}],
+  ["He tried to climb to the eleventh floor and the lift woke up halfway. Now he cannot move.", "CAN'T MOVE", 4, {"set": "elevator", "act": "talk", "props": ["door", "person"], "mood": "tense", "night": false}],
+  ["He says the building is being evacuated today. That is why the lift ran.", "EVACUATION", 4, {"set": "elevator", "act": "panic", "props": ["alarm"], "mood": "danger", "night": false}],
+  ["You have half a bottle left and two people who need it. You push the last capful up through the hatch.", "LAST CAPFUL", 4, {"set": "elevator", "act": "reach", "props": ["water", "door"], "mood": "tense", "night": false}],
+  ["Below you, Mara taps once. Then stops. Then taps once again, very slowly.", "ONE TAP", 4, {"set": "elevator", "act": "knock", "props": ["door"], "mood": "danger", "night": true}],
+  ["Follow for the final part. One tap meant danger.", "FOLLOW FOR PART 5", 4, {"set": "elevator", "act": "look", "props": ["water"], "mood": "danger", "night": true}]
+ ],
+ "yt": {
+  "title": "One Tap Meant Danger: Day Four in the Elevator (Part 4)",
+  "description": "Day four: no light, slow breathing, and a stranger stuck between the cables above us.\n\nNew part every hour. Follow so you don't miss the final part.\n#survival #stickman #animation #shorts",
+  "tags": ["survival", "stickman", "animation", "survival story", "5 days", "shorts", "elevator"]
+ }
+}
