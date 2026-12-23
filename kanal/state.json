@@ -1,6 +1,6 @@
 {
- "lastUpload": "2026-12-22T23:42:12.397Z",
- "lastSlot": "2026-12-23T00",
+ "lastUpload": "2026-12-23T01:07:36.854Z",
+ "lastSlot": "2026-12-23T02",
  "uploads": [
   {
    "file": "2026-12-20-a-frozen-island-1.json",
@@ -139,6 +139,12 @@
    "id": "MV-GSy4Vbs4",
    "kind": "short",
    "at": "2026-12-22T23:42:12.397Z"
+  },
+  {
+   "file": "2026-12-22-j-rooftop-3.json",
+   "id": "agpFgatD4t8",
+   "kind": "short",
+   "at": "2026-12-23T01:07:36.854Z"
   }
  ]
 }
