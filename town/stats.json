@@ -1,15 +1,95 @@
 {
- "updated": "2026-12-22T02:29:25.895Z",
+ "updated": "2026-12-23T02:27:37.115Z",
  "videos": [
+  {
+   "id": "8-q8zMJOb7g",
+   "title": "In This Town, Every House Has a Secret Room Except Mine 🚪",
+   "published": "2026-12-22T23:52:53Z",
+   "privacy": "public",
+   "duration": "PT54S",
+   "views": 884,
+   "likes": 23,
+   "comments": 1,
+   "script": "done/2026-12-22-f-secret-room.json"
+  },
+  {
+   "id": "ffuBNGnY_CQ",
+   "title": "In This Town, Everybody Runs Before Sunrise 🏃",
+   "published": "2026-12-22T22:39:08Z",
+   "privacy": "public",
+   "duration": "PT51S",
+   "views": 1198,
+   "likes": 15,
+   "comments": 0,
+   "script": "done/2026-12-22-e-before-sunrise.json"
+  },
+  {
+   "id": "nWLwDcCOEkM",
+   "title": "In This Town Stories Compilation #2 | 6 Strange Town Rules",
+   "published": "2026-12-22T21:34:08Z",
+   "privacy": "public",
+   "duration": "PT5M25S",
+   "views": 48,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "FQZEBbrqwZI",
+   "title": "In This Town, Every Birthday Gets the Same Song 🎵",
+   "published": "2026-12-22T21:32:21Z",
+   "privacy": "public",
+   "duration": "PT55S",
+   "views": 1032,
+   "likes": 11,
+   "comments": 0,
+   "script": "done/2026-12-22-d-one-song.json"
+  },
+  {
+   "id": "dBunZmHEGxU",
+   "title": "In This Town, the Clock Runs Backward Every Night ⏪",
+   "published": "2026-12-22T20:26:27Z",
+   "privacy": "public",
+   "duration": "PT54S",
+   "views": 1132,
+   "likes": 15,
+   "comments": 0,
+   "script": "done/2026-12-22-c-backward-clock.json"
+  },
+  {
+   "id": "s5vc3io7my8",
+   "title": "In This Town, Everybody Whistles to Wake the Sun ☀️",
+   "published": "2026-12-22T19:12:35Z",
+   "privacy": "public",
+   "duration": "PT50S",
+   "views": 1210,
+   "likes": 14,
+   "comments": 0,
+   "script": "done/2026-12-22-b-no-whistling.json"
+  },
+  {
+   "id": "gQ0vXqSf1fY",
+   "title": "In This Town, Every Lie Adds a Stone to Your Backpack 🪨",
+   "published": "2026-12-22T17:57:06Z",
+   "privacy": "public",
+   "duration": "PT1M14S",
+   "views": 1112,
+   "likes": 20,
+   "comments": 0,
+   "script": "done/2026-12-22-a-lie-stones.json"
+  },
   {
    "id": "-zlEj7ay5GA",
    "title": "In This Town, Everyone Plays Video Games All Day… Except Me 🎮",
    "published": "2026-12-21T00:46:36Z",
    "privacy": "public",
    "duration": "PT52S",
-   "views": 1118,
-   "likes": 8,
+   "views": 1315,
+   "likes": 10,
    "comments": 2,
+   "avgViewSec": 23,
+   "avgViewPct": 45.97,
+   "subsGained": 2,
+   "shares": 0,
    "script": "done/2026-12-20-h-gaming.json"
   },
   {
@@ -18,9 +98,13 @@
    "published": "2026-12-20T23:40:53Z",
    "privacy": "public",
    "duration": "PT55S",
-   "views": 5,
-   "likes": 0,
+   "views": 1111,
+   "likes": 14,
    "comments": 0,
+   "avgViewSec": 155,
+   "avgViewPct": 283.56,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-g-lies-sink.json"
   },
   {
@@ -29,9 +113,13 @@
    "published": "2026-12-20T22:30:31Z",
    "privacy": "public",
    "duration": "PT56S",
-   "views": 7,
-   "likes": 0,
+   "views": 1088,
+   "likes": 12,
    "comments": 0,
+   "avgViewSec": 526,
+   "avgViewPct": 940.9600000000002,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-f-shadow.json"
   },
   {
@@ -40,9 +128,13 @@
    "published": "2026-12-20T21:47:23Z",
    "privacy": "public",
    "duration": "PT7M22S",
-   "views": 159,
+   "views": 180,
    "likes": 2,
-   "comments": 0
+   "comments": 0,
+   "avgViewSec": 40,
+   "avgViewPct": 9.26,
+   "subsGained": 1,
+   "shares": 0
   },
   {
    "id": "c29BMFwAbfY",
@@ -50,9 +142,13 @@
    "published": "2026-12-20T21:21:34Z",
    "privacy": "public",
    "duration": "PT55S",
-   "views": 4,
-   "likes": 0,
+   "views": 1169,
+   "likes": 12,
    "comments": 0,
+   "avgViewSec": 55,
+   "avgViewPct": 100.98,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-e-zombie-pet.json"
   },
   {
@@ -61,9 +157,13 @@
    "published": "2026-12-20T20:12:41Z",
    "privacy": "public",
    "duration": "PT54S",
-   "views": 3,
-   "likes": 0,
+   "views": 533,
+   "likes": 4,
    "comments": 0,
+   "avgViewSec": 36,
+   "avgViewPct": 67.18,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-d-bedtime.json"
   },
   {
@@ -75,6 +175,10 @@
    "views": 1233,
    "likes": 13,
    "comments": 2,
+   "avgViewSec": 35,
+   "avgViewPct": 63.7,
+   "subsGained": 2,
+   "shares": 0,
    "script": "done/2026-12-20-c-sorry-coin.json"
   },
   {
@@ -83,9 +187,13 @@
    "published": "2026-12-20T16:48:56Z",
    "privacy": "public",
    "duration": "PT57S",
-   "views": 1027,
-   "likes": 10,
+   "views": 1270,
+   "likes": 12,
    "comments": 0,
+   "avgViewSec": 46,
+   "avgViewPct": 82.27,
+   "subsGained": 1,
+   "shares": 0,
    "script": "done/2026-12-20-b-laugh-snow.json"
   },
   {
@@ -94,9 +202,13 @@
    "published": "2026-12-20T15:06:04Z",
    "privacy": "public",
    "duration": "PT1M",
-   "views": 1105,
-   "likes": 15,
+   "views": 1348,
+   "likes": 19,
    "comments": 2,
+   "avgViewSec": 31,
+   "avgViewPct": 52.51,
+   "subsGained": 1,
+   "shares": 0,
    "script": "done/2026-12-20-a-superpower.json"
   },
   {
@@ -115,7 +227,7 @@
    "published": "2026-12-19T19:16:09Z",
    "privacy": "public",
    "duration": "PT1H8M3S",
-   "views": 5,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 92,
@@ -175,7 +287,7 @@
    "likes": 4,
    "comments": 0,
    "avgViewSec": 16,
-   "avgViewPct": 40.86,
+   "avgViewPct": 40.13,
    "subsGained": 0,
    "shares": 0
   },
@@ -240,8 +352,8 @@
    "views": 7,
    "likes": 0,
    "comments": 0,
-   "avgViewSec": 22,
-   "avgViewPct": 44.99,
+   "avgViewSec": 19,
+   "avgViewPct": 38.4,
    "subsGained": 0,
    "shares": 0
   },
@@ -398,9 +510,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "7603",
-  "subscriberCount": "19",
+  "viewCount": "8300",
+  "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "30"
+  "videoCount": "37"
  }
 }
