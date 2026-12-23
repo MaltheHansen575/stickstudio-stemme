@@ -1,14 +1,113 @@
 {
- "updated": "2026-12-22T02:18:44.302Z",
+ "updated": "2026-12-23T02:17:42.451Z",
  "videos": [
+  {
+   "id": "PAYNJ3ddWyg",
+   "title": "The Valve Was Painted the Same Grey as the Wall (Part 4)",
+   "published": "2026-12-23T02:10:43Z",
+   "privacy": "public",
+   "duration": "PT1M",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-22-j-rooftop-4.json"
+  },
+  {
+   "id": "agpFgatD4t8",
+   "title": "The Man With the Flashlight Told Us the Truth (Part 3)",
+   "published": "2026-12-23T01:08:28Z",
+   "privacy": "public",
+   "duration": "PT57S",
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-22-j-rooftop-3.json"
+  },
+  {
+   "id": "MV-GSy4Vbs4",
+   "title": "The Flashlight on the Next Roof (Part 2)",
+   "published": "2026-12-22T23:42:49Z",
+   "privacy": "public",
+   "duration": "PT49S",
+   "views": 29,
+   "likes": 1,
+   "comments": 0,
+   "script": "done/2026-12-22-j-rooftop-2.json"
+  },
+  {
+   "id": "Wc8X2QaYfnk",
+   "title": "A Wall of Water Hit the Roof at 2 A.M. (Part 1)",
+   "published": "2026-12-22T22:50:46Z",
+   "privacy": "public",
+   "duration": "PT55S",
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-22-j-rooftop-1.json"
+  },
+  {
+   "id": "inv6XlBFyHY",
+   "title": "Day 5: We Got Out of the Elevator — But the Alarm Was Never Pulled",
+   "published": "2026-12-22T21:43:39Z",
+   "privacy": "public",
+   "duration": "PT53S",
+   "views": 99,
+   "likes": 1,
+   "comments": 0,
+   "script": "done/2026-12-22-i-elevator-5.json"
+  },
+  {
+   "id": "KRuS9rWZEBQ",
+   "title": "One Tap Meant Danger: Day Four in the Elevator (Part 4)",
+   "published": "2026-12-22T20:53:44Z",
+   "privacy": "public",
+   "duration": "PT52S",
+   "views": 75,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-22-i-elevator-4.json"
+  },
+  {
+   "id": "nt4jRKAPkwo",
+   "title": "The Counterweight Dropped Nine Seconds From Us (Part 3)",
+   "published": "2026-12-22T19:57:10Z",
+   "privacy": "public",
+   "duration": "PT48S",
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-22-i-elevator-3.json"
+  },
+  {
+   "id": "z4BYwNg6eT0",
+   "title": "The Man in Floor 9's Elevator Counted Your Water (Part 2)",
+   "published": "2026-12-22T18:56:39Z",
+   "privacy": "public",
+   "duration": "PT44S",
+   "views": 20,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-22-i-elevator-2.json"
+  },
+  {
+   "id": "GxctOAirhSg",
+   "title": "The Elevator Stopped on Floor 9: One Bottle of Water, Five Days (Part 1)",
+   "published": "2026-12-22T17:51:31Z",
+   "privacy": "public",
+   "duration": "PT50S",
+   "views": 103,
+   "likes": 1,
+   "comments": 0,
+   "script": "done/2026-12-22-i-elevator-1.json"
+  },
   {
    "id": "KaUKS3gp754",
    "title": "Day 30 in the Flooded City: How We Got Out (Final Part)",
    "published": "2026-12-21T21:48:56Z",
    "privacy": "public",
    "duration": "PT52S",
-   "views": 0,
-   "likes": 0,
+   "views": 568,
+   "likes": 2,
    "comments": 0,
    "script": "done/2026-12-20-c-flooded-city-5.json"
   },
@@ -18,8 +117,8 @@
    "published": "2026-12-21T20:51:56Z",
    "privacy": "public",
    "duration": "PT58S",
-   "views": 0,
-   "likes": 0,
+   "views": 39,
+   "likes": 1,
    "comments": 0,
    "script": "done/2026-12-20-c-flooded-city-4.json"
   },
@@ -29,7 +128,7 @@
    "published": "2026-12-21T11:03:44Z",
    "privacy": "public",
    "duration": "PT57S",
-   "views": 3,
+   "views": 58,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-c-flooded-city-3.json"
@@ -40,7 +139,7 @@
    "published": "2026-12-21T09:07:39Z",
    "privacy": "public",
    "duration": "PT1M1S",
-   "views": 3,
+   "views": 12,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-c-flooded-city-2.json"
@@ -51,8 +150,8 @@
    "published": "2026-12-21T07:30:36Z",
    "privacy": "public",
    "duration": "PT1M6S",
-   "views": 0,
-   "likes": 0,
+   "views": 897,
+   "likes": 12,
    "comments": 0,
    "script": "done/2026-12-20-c-flooded-city-1.json"
   },
@@ -62,9 +161,13 @@
    "published": "2026-12-21T05:03:21Z",
    "privacy": "public",
    "duration": "PT53S",
-   "views": 149,
+   "views": 155,
    "likes": 1,
    "comments": 0,
+   "avgViewSec": 23,
+   "avgViewPct": 44.99,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-b-desert-5.json"
   },
   {
@@ -73,9 +176,13 @@
    "published": "2026-12-21T02:59:33Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 320,
+   "views": 332,
    "likes": 2,
    "comments": 0,
+   "avgViewSec": 43,
+   "avgViewPct": 86.23,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-b-desert-4.json"
   },
   {
@@ -84,9 +191,13 @@
    "published": "2026-12-21T01:33:57Z",
    "privacy": "public",
    "duration": "PT51S",
-   "views": 26,
+   "views": 27,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 20,
+   "avgViewPct": 39.74,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-b-desert-3.json"
   },
   {
@@ -95,7 +206,7 @@
    "published": "2026-12-20T23:48:05Z",
    "privacy": "public",
    "duration": "PT47S",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-b-desert-2.json"
@@ -109,6 +220,10 @@
    "views": 2,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 4,
+   "avgViewPct": 7.32,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-b-desert-1.json"
   },
   {
@@ -117,9 +232,9 @@
    "published": "2026-12-20T21:56:31Z",
    "privacy": "public",
    "duration": "PT1M4S",
-   "views": 2,
-   "likes": 0,
-   "comments": 0,
+   "views": 30,
+   "likes": 4,
+   "comments": 1,
    "script": "done/2026-12-20-a-frozen-island-5.json"
   },
   {
@@ -128,8 +243,8 @@
    "published": "2026-12-20T21:08:49Z",
    "privacy": "public",
    "duration": "PT1M1S",
-   "views": 0,
-   "likes": 0,
+   "views": 51,
+   "likes": 2,
    "comments": 0,
    "script": "done/2026-12-20-a-frozen-island-4.json"
   },
@@ -139,9 +254,13 @@
    "published": "2026-12-20T17:57:50Z",
    "privacy": "public",
    "duration": "PT1M3S",
-   "views": 6,
-   "likes": 0,
+   "views": 96,
+   "likes": 3,
    "comments": 0,
+   "avgViewSec": 18,
+   "avgViewPct": 29.49,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-3.json"
   },
   {
@@ -153,6 +272,10 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 12,
+   "avgViewPct": 2.96,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-full.json"
   },
   {
@@ -161,9 +284,13 @@
    "published": "2026-12-20T15:45:06Z",
    "privacy": "public",
    "duration": "PT1M4S",
-   "views": 11,
-   "likes": 0,
+   "views": 35,
+   "likes": 5,
    "comments": 0,
+   "avgViewSec": 38,
+   "avgViewPct": 59.540000000000006,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-2.json"
   },
   {
@@ -172,9 +299,13 @@
    "published": "2026-12-20T14:30:55Z",
    "privacy": "public",
    "duration": "PT1M8S",
-   "views": 8,
-   "likes": 0,
+   "views": 17,
+   "likes": 1,
    "comments": 0,
+   "avgViewSec": 14,
+   "avgViewPct": 21.77,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-1.json"
   },
   {
@@ -183,9 +314,13 @@
    "published": "2026-12-20T13:00:34Z",
    "privacy": "public",
    "duration": "PT1M8S",
-   "views": 9,
-   "likes": 1,
-   "comments": 0
+   "views": 20,
+   "likes": 2,
+   "comments": 0,
+   "avgViewSec": 39,
+   "avgViewPct": 57.47,
+   "subsGained": 0,
+   "shares": 0
   },
   {
    "id": "3hBk5SG6DxQ",
@@ -193,9 +328,13 @@
    "published": "2026-12-20T12:00:33Z",
    "privacy": "public",
    "duration": "PT1M13S",
-   "views": 8,
+   "views": 10,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "avgViewSec": 42,
+   "avgViewPct": 58.050000000000004,
+   "subsGained": 0,
+   "shares": 0
   },
   {
    "id": "v-X6ilEV4zg",
@@ -203,9 +342,13 @@
    "published": "2026-12-20T11:00:00Z",
    "privacy": "public",
    "duration": "PT1M8S",
-   "views": 1108,
+   "views": 1112,
    "likes": 8,
-   "comments": 1
+   "comments": 1,
+   "avgViewSec": 21,
+   "avgViewPct": 31.34,
+   "subsGained": 1,
+   "shares": 0
   },
   {
    "id": "1AvuStzhQLQ",
@@ -213,9 +356,13 @@
    "published": "2026-12-20T10:00:07Z",
    "privacy": "public",
    "duration": "PT1M4S",
-   "views": 1013,
+   "views": 1019,
    "likes": 6,
-   "comments": 0
+   "comments": 0,
+   "avgViewSec": 67,
+   "avgViewPct": 104.91,
+   "subsGained": 2,
+   "shares": 1
   },
   {
    "id": "_IhJR85K28k",
@@ -223,9 +370,13 @@
    "published": "2026-12-20T09:19:05Z",
    "privacy": "public",
    "duration": "PT1M2S",
-   "views": 1211,
+   "views": 1220,
    "likes": 15,
-   "comments": 0
+   "comments": 0,
+   "avgViewSec": 29,
+   "avgViewPct": 47.01,
+   "subsGained": 2,
+   "shares": 0
   },
   {
    "id": "5Q3LlNu3wuk",
@@ -233,20 +384,20 @@
    "published": "2026-12-19T20:50:15Z",
    "privacy": "public",
    "duration": "PT1M28S",
-   "views": 247,
+   "views": 250,
    "likes": 3,
    "comments": 0,
    "avgViewSec": 12,
-   "avgViewPct": 14.04,
+   "avgViewPct": 13.69,
    "subsGained": 0,
    "shares": 0
   }
  ],
  "errors": [],
  "channel": {
-  "viewCount": "4060",
-  "subscriberCount": "5",
+  "viewCount": "6078",
+  "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "22"
+  "videoCount": "31"
  }
 }
