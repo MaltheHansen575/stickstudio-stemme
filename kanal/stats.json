@@ -1,13 +1,24 @@
 {
- "updated": "2026-12-23T02:17:42.451Z",
+ "updated": "2026-12-24T02:19:55.565Z",
  "videos": [
+  {
+   "id": "1Jx_babtITE",
+   "title": "The Door Was Locked From the Inside (Part 5)",
+   "published": "2026-12-23T05:00:51Z",
+   "privacy": "public",
+   "duration": "PT1M1S",
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-22-j-rooftop-5.json"
+  },
   {
    "id": "PAYNJ3ddWyg",
    "title": "The Valve Was Painted the Same Grey as the Wall (Part 4)",
    "published": "2026-12-23T02:10:43Z",
    "privacy": "public",
    "duration": "PT1M",
-   "views": 0,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-22-j-rooftop-4.json"
@@ -18,8 +29,8 @@
    "published": "2026-12-23T01:08:28Z",
    "privacy": "public",
    "duration": "PT57S",
-   "views": 2,
-   "likes": 0,
+   "views": 6,
+   "likes": 1,
    "comments": 0,
    "script": "done/2026-12-22-j-rooftop-3.json"
   },
@@ -29,7 +40,7 @@
    "published": "2026-12-22T23:42:49Z",
    "privacy": "public",
    "duration": "PT49S",
-   "views": 29,
+   "views": 34,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-22-j-rooftop-2.json"
@@ -51,7 +62,7 @@
    "published": "2026-12-22T21:43:39Z",
    "privacy": "public",
    "duration": "PT53S",
-   "views": 99,
+   "views": 106,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-22-i-elevator-5.json"
@@ -62,7 +73,7 @@
    "published": "2026-12-22T20:53:44Z",
    "privacy": "public",
    "duration": "PT52S",
-   "views": 75,
+   "views": 95,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-22-i-elevator-4.json"
@@ -73,7 +84,7 @@
    "published": "2026-12-22T19:57:10Z",
    "privacy": "public",
    "duration": "PT48S",
-   "views": 2,
+   "views": 0,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-22-i-elevator-3.json"
@@ -84,7 +95,7 @@
    "published": "2026-12-22T18:56:39Z",
    "privacy": "public",
    "duration": "PT44S",
-   "views": 20,
+   "views": 17,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-22-i-elevator-2.json"
@@ -106,7 +117,7 @@
    "published": "2026-12-21T21:48:56Z",
    "privacy": "public",
    "duration": "PT52S",
-   "views": 568,
+   "views": 578,
    "likes": 2,
    "comments": 0,
    "script": "done/2026-12-20-c-flooded-city-5.json"
@@ -131,6 +142,10 @@
    "views": 58,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 6,
+   "avgViewPct": 11.3,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-c-flooded-city-3.json"
   },
   {
@@ -142,6 +157,10 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 10,
+   "avgViewPct": 17.67,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-c-flooded-city-2.json"
   },
   {
@@ -150,7 +169,7 @@
    "published": "2026-12-21T07:30:36Z",
    "privacy": "public",
    "duration": "PT1M6S",
-   "views": 897,
+   "views": 909,
    "likes": 12,
    "comments": 0,
    "script": "done/2026-12-20-c-flooded-city-1.json"
@@ -164,8 +183,8 @@
    "views": 155,
    "likes": 1,
    "comments": 0,
-   "avgViewSec": 23,
-   "avgViewPct": 44.99,
+   "avgViewSec": 21,
+   "avgViewPct": 39.7,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-b-desert-5.json"
@@ -176,11 +195,11 @@
    "published": "2026-12-21T02:59:33Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 332,
+   "views": 334,
    "likes": 2,
    "comments": 0,
-   "avgViewSec": 43,
-   "avgViewPct": 86.23,
+   "avgViewSec": 42,
+   "avgViewPct": 84.83,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-b-desert-4.json"
@@ -206,7 +225,7 @@
    "published": "2026-12-20T23:48:05Z",
    "privacy": "public",
    "duration": "PT47S",
-   "views": 1,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-20-b-desert-2.json"
@@ -217,7 +236,7 @@
    "published": "2026-12-20T22:55:06Z",
    "privacy": "public",
    "duration": "PT56S",
-   "views": 2,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 4,
@@ -232,9 +251,13 @@
    "published": "2026-12-20T21:56:31Z",
    "privacy": "public",
    "duration": "PT1M4S",
-   "views": 30,
+   "views": 32,
    "likes": 4,
    "comments": 1,
+   "avgViewSec": 0,
+   "avgViewPct": 0,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-5.json"
   },
   {
@@ -243,7 +266,7 @@
    "published": "2026-12-20T21:08:49Z",
    "privacy": "public",
    "duration": "PT1M1S",
-   "views": 51,
+   "views": 52,
    "likes": 2,
    "comments": 0,
    "script": "done/2026-12-20-a-frozen-island-4.json"
@@ -254,11 +277,11 @@
    "published": "2026-12-20T17:57:50Z",
    "privacy": "public",
    "duration": "PT1M3S",
-   "views": 96,
+   "views": 99,
    "likes": 3,
    "comments": 0,
-   "avgViewSec": 18,
-   "avgViewPct": 29.49,
+   "avgViewSec": 27,
+   "avgViewPct": 43.44,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-3.json"
@@ -272,8 +295,8 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "avgViewSec": 12,
-   "avgViewPct": 2.96,
+   "avgViewSec": 21,
+   "avgViewPct": 5.18,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-full.json"
@@ -287,8 +310,8 @@
    "views": 35,
    "likes": 5,
    "comments": 0,
-   "avgViewSec": 38,
-   "avgViewPct": 59.540000000000006,
+   "avgViewSec": 34,
+   "avgViewPct": 53.6,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-2.json"
@@ -317,8 +340,8 @@
    "views": 20,
    "likes": 2,
    "comments": 0,
-   "avgViewSec": 39,
-   "avgViewPct": 57.47,
+   "avgViewSec": 27,
+   "avgViewPct": 40.42,
    "subsGained": 0,
    "shares": 0
   },
@@ -346,7 +369,7 @@
    "likes": 8,
    "comments": 1,
    "avgViewSec": 21,
-   "avgViewPct": 31.34,
+   "avgViewPct": 31.25,
    "subsGained": 1,
    "shares": 0
   },
@@ -356,11 +379,11 @@
    "published": "2026-12-20T10:00:07Z",
    "privacy": "public",
    "duration": "PT1M4S",
-   "views": 1019,
+   "views": 1022,
    "likes": 6,
    "comments": 0,
-   "avgViewSec": 67,
-   "avgViewPct": 104.91,
+   "avgViewSec": 66,
+   "avgViewPct": 104.32,
    "subsGained": 2,
    "shares": 1
   },
@@ -370,11 +393,11 @@
    "published": "2026-12-20T09:19:05Z",
    "privacy": "public",
    "duration": "PT1M2S",
-   "views": 1220,
+   "views": 1224,
    "likes": 15,
    "comments": 0,
    "avgViewSec": 29,
-   "avgViewPct": 47.01,
+   "avgViewPct": 46.92,
    "subsGained": 2,
    "shares": 0
   },
@@ -395,9 +418,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "6078",
+  "viewCount": "6362",
   "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "31"
+  "videoCount": "32"
  }
 }
