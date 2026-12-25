@@ -24,7 +24,6 @@ jobs:
         run: node auto/stats.cjs kanal
       - name: Gem
         run: |
-          git pull --rebase -q || true
           git add kanal/stats.json
           git -c user.name="youtube-bot" -c user.email="youtube-bot@users.noreply.github.com" commit -m "Tal fra YouTube $(date -u +%F)" || exit 0
-          git push
+          for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git pull --rebase -q; done; exit 1
