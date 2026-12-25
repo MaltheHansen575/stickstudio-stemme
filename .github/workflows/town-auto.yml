@@ -91,6 +91,21 @@ jobs:
           git -c user.name="town-bot" -c user.email="town-bot@users.noreply.github.com" commit -m "Lagt op: ${{ steps.next.outputs.name }} -> ${{ steps.up.outputs.id }}"
           for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" pull --rebase -q || true; done; exit 1
 
+      # Samme video til Instagram, til samme tid. En fejl her må aldrig stoppe YouTube.
+      - name: Læg i kø til Instagram
+        if: steps.up.outputs.id
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HAS_IG: ${{ secrets.IG_TOKEN != '' }}
+          MUSIC_CREDIT: ${{ steps.make.outputs.music }}
+          PUBLISH_AT: ${{ steps.next.outputs.publishAt }}
+        run: |
+          [ "$HAS_IG" = "true" ] || { echo "Instagram er ikke sat op endnu"; exit 0; }
+          cd site
+          node auto/instagram.cjs add ../video.mp4 "town/done/${{ steps.next.outputs.name }}" "${{ steps.up.outputs.id }}"
+          gh workflow run instagram.yml -R "${{ github.repository }}" --ref main
+
       # Et manus, der ikke kan blive til en god video, må ikke stoppe hele køen. Højst 3, så en fejl i motoren ikke tømmer køen.
       - name: Læg et manus med fejl til side
         if: failure() && !inputs.dryrun && (steps.make.outcome == 'failure' || steps.check.outcome == 'failure')
