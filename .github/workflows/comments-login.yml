@@ -1,17 +1,15 @@
 # Gemmer en nøgle, der KUN bruges til kommentarer (youtube.force-ssl), krypteret i <mappe>/reply.enc.
-# Upload-nøglerne røres ikke. Kør med koden fra Google, eller læg den i comments-login.txt som "mappe kode".
+# Upload-nøglerne røres ikke. Kør med koden fra Google, eller læg den i comments-login.txt.
+# Kanalen findes selv ud fra den konto, der blev logget ind med.
 # Koden virker kun én gang, udløber efter få minutter og er ubrugelig uden YT_CLIENT_SECRET.
 name: Kommentar-login
 
 on:
   push:
-    branches: [main, claude/project-thread-64shii]
+    branches: [main]
     paths: ['comments-login.txt']
   workflow_dispatch:
     inputs:
-      dir:
-        description: 'kanal eller town'
-        required: true
       code:
         description: 'Koden fra adresselinjen (alt efter code= og før &scope)'
         required: true
@@ -28,11 +26,9 @@ jobs:
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          IN_DIR: ${{ inputs.dir }}
           IN_CODE: ${{ inputs.code }}
         run: |
-          if [ -z "$IN_CODE" ]; then read -r IN_DIR IN_CODE < comments-login.txt; fi
-          case "$IN_DIR" in kanal) WANT=UCHuZUfONaIHI81lO77Ivnkg;; town) WANT=UCA5Pho3nEAGrO2qH-Vqc4aA;; *) echo "Ukendt mappe"; exit 1;; esac
+          if [ -z "$IN_CODE" ]; then read -r IN_CODE < comments-login.txt; fi
           echo "::add-mask::$IN_CODE"
           CODE=$(python3 -c 'import sys,urllib.parse;print(urllib.parse.unquote(sys.argv[1].strip()))' "$IN_CODE")
           R=$(curl -s https://oauth2.googleapis.com/token --data-urlencode "code=$CODE" --data-urlencode "client_id=$YT_CLIENT_ID" --data-urlencode "client_secret=$YT_CLIENT_SECRET" --data-urlencode "redirect_uri=https://developers.google.com/oauthplayground" --data-urlencode "grant_type=authorization_code")
@@ -41,7 +37,8 @@ jobs:
           echo "::add-mask::$RT"
           AT=$(echo "$R" | python3 -c 'import sys,json;print(json.load(sys.stdin)["access_token"])')
           GOT=$(curl -s -H "Authorization: Bearer $AT" "https://www.googleapis.com/youtube/v3/channels?part=id&mine=true" | python3 -c 'import sys,json;d=json.load(sys.stdin);print(*[i["id"] for i in d.get("items",[])])')
-          if [ "$GOT" != "$WANT" ]; then echo "Forkert kanal valgt ved login ($GOT)"; exit 1; fi
+          case "$GOT" in UCHuZUfONaIHI81lO77Ivnkg) IN_DIR=kanal;; UCA5Pho3nEAGrO2qH-Vqc4aA) IN_DIR=town;; *) echo "Ukendt kanal valgt ved login ($GOT)"; exit 1;; esac
+          echo "Login til $IN_DIR"
           printf '%s' "$RT" | openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:YT_CLIENT_SECRET -out "$IN_DIR/reply.enc"
           git add "$IN_DIR/reply.enc"
           git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" commit -m "Kommentar-login til $IN_DIR (krypteret)"
