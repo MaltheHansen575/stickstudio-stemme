@@ -21,9 +21,12 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: node auto/stats.cjs kanal
+        run: |
+          node auto/stats.cjs kanal
+          node auto/niche.cjs kanal || echo "::warning::Andre kanaler ikke hentet"
       - name: Gem
         run: |
           git add kanal/stats.json
+          git add kanal/niche.tsv 2>/dev/null || true
           git -c user.name="youtube-bot" -c user.email="youtube-bot@users.noreply.github.com" commit -m "Tal fra YouTube $(date -u +%F)" || exit 0
           for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" pull --rebase -q || true; done; exit 1

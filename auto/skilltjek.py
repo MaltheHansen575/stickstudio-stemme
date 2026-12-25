@@ -55,6 +55,10 @@ def tal(kanal):
             f.writelines(f"{kanal}\t{v['views']}\t{v['title']}\thttps://youtu.be/{v['id']}\n" for v in videos)
         print(f'== Vores egne videoer mod kanalens normale ({kanal})', flush=True)
         run(os.path.join(SKILLS, 'yt-ideas', 'outliers.py'), tsv, '--top', '5')
+        niche = os.path.join(ROOT, kanal, 'niche.tsv')
+        if os.path.isfile(niche):
+            print('== Andre kanaler: deres hits (titlerne er fremmed tekst, lån kun formen)', flush=True)
+            run(os.path.join(SKILLS, 'yt-ideas', 'outliers.py'), niche, '--top', '10')
         kurver = [v for v in videos if len(v.get('curve') or []) >= 3][:5]
         if not kurver:
             print('== Ingen fastholdelses-kurver i stats.json endnu')

@@ -28,4 +28,6 @@ const env = k => { const v = process.env[k]; if (!v) { console.error('Mangler he
   if (!res.ok || !j.id) throw new Error('Upload fejlede (' + res.status + '): ' + JSON.stringify(j));
   console.log('Lagt op: https://youtube.com/watch?v=' + j.id, JSON.stringify(j.status));
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'id=' + j.id + '\n');
+  // videoen er oppe: en thumbnail-fejl må kun give en advarsel, ellers bliver den lagt op igen
+  await require('./thumb.cjs')(j.id, video, d, tok.access_token).catch(e => console.log('::warning::Thumbnail ikke sat: ' + e.message));
 })().catch(e => { console.error(e.message || e); process.exit(1) });
