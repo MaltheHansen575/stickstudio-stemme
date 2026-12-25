@@ -15,12 +15,12 @@ Kun kanaler med status "kører" får nye manus.
 Brug så lidt forbrug som muligt: ingen underagenter, og læs kun de filer, der er nævnt.
 
 1. **Hent** `origin/main`. Tæl manus i køen for hver kanal, der kører, og se antal uploads pr. dag i `config.json`.
-2. **Skriv** først til den kanal, der løber tør først. Mål: 2 døgns Shorts pr. kanal (ca. 6 om dagen, altså 12). Skriv højst én lang film til Stickmind pr. runde, og kun når begge køer er fyldt. Kan du ikke nå det hele, så stop efter en hel serie eller historie. Følg `LÆSMIG.md` og `laering.md` i kanalens mappe og tabellen over skills i `CLAUDE.md`.
+2. **Skriv** først til den kanal, der løber tør først. Mål: 2 døgns Shorts pr. kanal (ca. 6 om dagen, altså 12). Skriv højst én lang film til Stickmind pr. runde, og kun når begge køer er fyldt. Kan du ikke nå det hele, så stop efter en hel serie eller historie. Følg `LÆSMIG.md` og `laering.md` i kanalens mappe. **Hent og følg disse skills én gang pr. runde, før du skriver:** `yt-ideas` (kun hvis du mangler idéer), `yt-hook`, `yt-script`, `yt-title`, `yt-seo`, og kør `yt-human` på teksten, før manus gemmes. Reglerne for, hvordan de bruges her, står i `CLAUDE.md`.
 3. **Tjek** alle nye manus med `node auto/manus.cjs <filer>`. Ingen fejl, og ret advarsler om, at billedet ikke viser det, der siges.
 4. **Commit og push** kun manus til `main`, så de er i sikkerhed før analysen. En pauset kanal må gerne få manus, men slå den aldrig til.
-5. **Lær**: læs `stats.json` for hver kanal. Skriv 1-3 linjer i kanalens `laering.md`. Højst ét eksperiment ad gangen pr. kanal.
+5. **Lær**: læs `stats.json` for hver kanal. Brug tankegangen i `yt-stats` på de tal, ikke Chrome. Skriv 1-3 linjer i kanalens `laering.md`. Højst ét eksperiment ad gangen pr. kanal.
 6. **Del det, der virker**: gælder en læring hooks, tempo, lyd eller titler, så skriv den under "Fælles læring" herunder, så den anden kanal også bruger den.
-7. **Fejl**: se de seneste kørsler på GitHub. Skriv til Malthe, hvis noget fejler. Ellers én kort besked om dagen på enkelt dansk.
+7. **Fejl**: se de seneste kørsler på GitHub. Skriv til Malthe, hvis noget fejler. Ellers én kort besked om dagen på enkelt dansk. Skriv også, hvilke skills du brugte.
 
 Ændringer i videomotoren, workflows og `config.json` kræver Malthes ja.
 

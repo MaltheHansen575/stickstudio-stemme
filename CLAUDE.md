@@ -5,7 +5,13 @@
 - GitHub Actions laver og uploader videoerne fra `main`. Alt på `main` bliver derfor offentligt af sig selv: læg kun manus i `queue/` på `main`, og ret kun `config.json` (pause), når Malthe har sagt ja.
 
 ## Skills: vælg dem selv
-Malthe vil ikke slå skills til og fra. Vælg den, der passer til opgaven, og brug den uden at spørge. Brug kun dem, opgaven har brug for, for Malthe vil spare på sit forbrug. Mangler en skill (de ligger på Mac'en, ikke i skyen), så følg reglerne her i filen.
+Skills ligger i `.claude/skills/` og er med i alle chats og i den daglige runde. Malthe vil ikke slå dem til og fra: **før du går i gang med en opgave i tabellen, så hent skillen med Skill-værktøjet og følg den, uden at spørge.** Det gælder også, når Malthe bare skriver fx "gør layoutet bedre". Står den ikke på listen, så læs `.claude/skills/<navn>/SKILL.md` direkte. Brug kun dem, opgaven har brug for, for Malthe vil spare på sit forbrug.
+
+Skills er generelle, så reglerne i dette projekt vinder:
+- Spørg ikke Malthe om det, en skill beder dig spørge om (fx valg mellem tre hooks). Vælg selv det bedste.
+- `~/.claude/youtube/` findes ikke. Brug kanalens `LÆSMIG.md` som stemme og kanalprofil, og `laering.md` som noter om, hvor folk falder fra.
+- Scripts ligger i `.claude/skills/<navn>/`, ikke i `~/.claude/skills/`.
+- Remotion bruges ikke her. Brug kun skillens regler for bevægelse, farver, tekst og tempo.
 
 | Opgave | Skill |
 |---|---|
@@ -15,8 +21,9 @@ Malthe vil ikke slå skills til og fra. Vælg den, der passer til opgaven, og br
 | Se tal, og hvor folk falder fra | `yt-stats`, `yt-retention` (først `stats.json`, den er gratis) |
 | Svare på kommentarer | `yt-reply` (send først, når Malthe har sagt ja) |
 | Klippe, måle lyd, tjekke en videofil | `ffmpeg-skill` |
-| Ændre animation, klip eller tekst på skærmen | reglerne i `remotion-motion-graphics` (motoren er stadig Three.js og canvas) |
-| En helt ny videotype, der ikke er town3d eller stickman | `hyperframes` |
+| Bedre layout, design, animation, klip eller tekst på skærmen | reglerne i `remotion-motion-graphics`, også `references/design-rules.md` (motoren er stadig Three.js og canvas) |
+| Thumbnail til en lang video | `yt-thumb` |
+| En helt ny videotype, der ikke er town3d eller stickman | `hyperframes` (kun på Mac'en) |
 | Fejl | `systematic-debugging` |
 | Ændre kode | `ponytail` (den erstatter `karpathy-guidelines`, brug ikke begge), og `verification-before-completion` før du siger, det virker |
 
