@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:24:12.987Z",
+ "updated": "2026-12-25T18:18:22.321Z",
  "videos": [
   {
    "id": "8vIFWWlcMo4",
@@ -18,7 +18,7 @@
    "published": "2026-12-25T16:00:19Z",
    "privacy": "public",
    "duration": "PT57S",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-l-blackout-2.json"
@@ -29,7 +29,7 @@
    "published": "2026-12-25T15:00:26Z",
    "privacy": "public",
    "duration": "PT1M2S",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-l-blackout-1.json"
@@ -62,7 +62,7 @@
    "published": "2026-12-25T10:52:08Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-k-subway-4.json"
@@ -106,7 +106,7 @@
    "published": "2026-12-25T05:06:33Z",
    "privacy": "public",
    "duration": "PT1M3S",
-   "views": 10,
+   "views": 13,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-k-subway-1.json"
