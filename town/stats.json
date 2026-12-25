@@ -1,13 +1,35 @@
 {
- "updated": "2026-12-25T02:28:05.119Z",
+ "updated": "2026-12-25T15:10:10.437Z",
  "videos": [
+  {
+   "id": "AKHS01liUB0",
+   "title": "In This Town, Everybody Is Invisible 👕",
+   "published": "2026-12-25T15:06:23Z",
+   "privacy": "public",
+   "duration": "PT1M13S",
+   "views": 0,
+   "likes": 2,
+   "comments": 0,
+   "script": "done/2026-12-22-h-invisible.json"
+  },
+  {
+   "id": "P581-Lhiu54",
+   "title": "In This Town, Everybody Floats One Meter Off the Ground 🎈",
+   "published": "2026-12-25T13:52:16Z",
+   "privacy": "public",
+   "duration": "PT1M11S",
+   "views": 745,
+   "likes": 17,
+   "comments": 0,
+   "script": "done/2026-12-22-g-float.json"
+  },
   {
    "id": "8-q8zMJOb7g",
    "title": "In This Town, Every House Has a Secret Room Except Mine 🚪",
    "published": "2026-12-22T23:52:53Z",
    "privacy": "public",
    "duration": "PT54S",
-   "views": 1278,
+   "views": 1279,
    "likes": 21,
    "comments": 1,
    "avgViewSec": 26,
@@ -22,7 +44,7 @@
    "published": "2026-12-22T22:39:08Z",
    "privacy": "public",
    "duration": "PT51S",
-   "views": 1243,
+   "views": 1244,
    "likes": 15,
    "comments": 0,
    "avgViewSec": 23,
@@ -37,7 +59,7 @@
    "published": "2026-12-22T21:34:08Z",
    "privacy": "public",
    "duration": "PT5M25S",
-   "views": 146,
+   "views": 167,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 37,
@@ -51,7 +73,7 @@
    "published": "2026-12-22T21:32:21Z",
    "privacy": "public",
    "duration": "PT55S",
-   "views": 1307,
+   "views": 1308,
    "likes": 12,
    "comments": 0,
    "avgViewSec": 28,
@@ -96,7 +118,7 @@
    "published": "2026-12-22T17:57:06Z",
    "privacy": "public",
    "duration": "PT1M14S",
-   "views": 1352,
+   "views": 1353,
    "likes": 21,
    "comments": 0,
    "avgViewSec": 60,
@@ -111,11 +133,11 @@
    "published": "2026-12-21T00:46:36Z",
    "privacy": "public",
    "duration": "PT52S",
-   "views": 1320,
+   "views": 1321,
    "likes": 10,
    "comments": 2,
    "avgViewSec": 34,
-   "avgViewPct": 66.52,
+   "avgViewPct": 66.63,
    "subsGained": 2,
    "shares": 0,
    "script": "done/2026-12-20-h-gaming.json"
@@ -159,8 +181,8 @@
    "views": 216,
    "likes": 2,
    "comments": 0,
-   "avgViewSec": 54,
-   "avgViewPct": 12.43,
+   "avgViewSec": 56,
+   "avgViewPct": 12.740000000000002,
    "subsGained": 1,
    "shares": 0
   },
@@ -204,7 +226,7 @@
    "likes": 13,
    "comments": 2,
    "avgViewSec": 35,
-   "avgViewPct": 63.54,
+   "avgViewPct": 63.73,
    "subsGained": 2,
    "shares": 0,
    "script": "done/2026-12-20-c-sorry-coin.json"
@@ -219,7 +241,7 @@
    "likes": 12,
    "comments": 0,
    "avgViewSec": 43,
-   "avgViewPct": 75.88,
+   "avgViewPct": 76.03,
    "subsGained": 1,
    "shares": 0,
    "script": "done/2026-12-20-b-laugh-snow.json"
@@ -234,7 +256,7 @@
    "likes": 19,
    "comments": 2,
    "avgViewSec": 31,
-   "avgViewPct": 52.959999999999994,
+   "avgViewPct": 52.62,
    "subsGained": 1,
    "shares": 1,
    "script": "done/2026-12-20-a-superpower.json"
@@ -255,7 +277,7 @@
    "published": "2026-12-19T19:16:09Z",
    "privacy": "public",
    "duration": "PT1H8M3S",
-   "views": 13,
+   "views": 15,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 1055,
@@ -538,9 +560,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "20055",
-  "subscriberCount": "31",
+  "viewCount": "20095",
+  "subscriberCount": "32",
   "hiddenSubscriberCount": false,
-  "videoCount": "37"
+  "videoCount": "39"
  }
 }
