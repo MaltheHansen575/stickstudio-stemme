@@ -39,6 +39,19 @@
   "original": true
  },
  {
+  "title": "In This Town Weekend",
+  "file": "In_This_Town_Weekend.flac",
+  "mood": [
+   "funny",
+   "mystery"
+  ],
+  "use": [
+   "town"
+  ],
+  "gain": 0.17,
+  "original": true
+ },
+ {
   "title": "Sneaky Snitch",
   "file": "Sneaky_Snitch.mp3",
   "mood": [
