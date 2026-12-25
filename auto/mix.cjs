@@ -9,7 +9,7 @@ const ROOT = path.join(__dirname, '..');
 const decode = f => { const r = spawnSync('ffmpeg', ['-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', String(SR), '-'], { maxBuffer: 1 << 30 }); if (r.status) throw new Error('ffmpeg: ' + r.stderr); const b = r.stdout; return new Float32Array(b.buffer, b.byteOffset, b.length / 4) };
 
 // ---------- vælg musik ----------
-const TOWN = 'In This Town Slowed 1'; // den ene melodi, alle In This Town-videoer bruger
+const TOWN = 'In This Town Roblox'; // den ene melodi, alle In This Town-videoer bruger
 function pickMusic(d) {
   const idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'music/index.json'), 'utf8'));
   const have = idx.filter(m => fs.existsSync(path.join(ROOT, 'music', m.file)));
@@ -50,7 +50,7 @@ if (m) {
     const t = i / SR, left = (N - i) / SR; if (t < .12) g *= t / .12; if (left < 1.5) g *= Math.max(0, left / 1.5);
     outA[i] += mus[(start + i) % mus.length] * g;
   }
-  credit = m.original
+  credit = m.credit != null ? m.credit : m.original
     ? `Music: "${m.title}" - original composition for this channel, CC0 (public domain, no third-party rights).`
     : `Music: "${m.title}" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/`;
   console.log('musik:', m.title);

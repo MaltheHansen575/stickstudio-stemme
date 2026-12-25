@@ -23,7 +23,7 @@ Kilder: vidIQ-tal for @inthistown-q5v (16.900 følgere, 7,8 mio. visninger), mak
 - **Én historie, ikke en liste med jokes**: regel, problem, forkert forsøg, sandheden, slutning der vender første linje. Mindst ét stille, rørende øjeblik.
 - **Ca. 3,5 ord i sekundet, 180-230 ord.** Rolig, flad stemme. "Huss, huss, huss" kun først og sidst.
 - **Nyt billede hvert 1-2,5 sek**, også reaktionen på den anden persons ansigt. Ingen smil i fare.
-- **Musikken er en genkendelig melodi, der kan høres**, og den falder ud lige før den vigtigste linje. "Numbers" af TEMPOREX (℗ 2017 NBI) er beskyttet og må ikke bruges, heller ikke de langsomme udgaver på TikTok med teksten "free to use" (målt 25. dec: det er "Numbers" i 80 % fart); vi har vores eget tema.
+- **Musikken er en genkendelig melodi, der kan høres**, og den falder ud lige før den vigtigste linje. Fra 25. dec 2026 bruger alle videoer Malthes lyd "In This Town Roblox" (han oplyser, at han har bekræftelse). Se "Musik og lyd" i `LÆSMIG.md`.
 - Den samme person skal se ens ud hele vejen (fx `girl` for Maya/Nora, `zkevin` for Kevin som zombie).
 
 ## Eksperimenter (én ting ad gangen)
