@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Everybody Sneezes Confetti… Except Me",
  "hook": "EVERYBODY|SNEEZES CONFETTI|except me",
  "b": [
@@ -98,20 +98,6 @@
    }
   ],
   [
-   "My neighbor Linda's confetti matches her dress. Every single time.",
-   "LINDA",
-   "",
-   {
-    "set": "street",
-    "act": "sneeze",
-    "mood": "calm",
-    "cast": [
-     "linda:sneeze+sneeze=pink"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "Grandma sneezes tiny snowflakes, even in the middle of July.",
    "JULY SNOW",
    "",
@@ -140,7 +126,7 @@
    }
   ],
   [
-   "Huss, huss, huss. Day by day, I cut confetti with my own two hands.",
+   "Day by day, I cut confetti with my own two hands.",
    "MY OWN HANDS",
    "",
    {

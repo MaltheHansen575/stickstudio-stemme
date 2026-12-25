@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Everybody Sleeps All Day",
  "hook": "EVERYBODY SLEEPS|ALL DAY|except me",
  "b": [
@@ -41,21 +41,6 @@
    }
   ],
   [
-   "The teacher snores the alphabet. She's never made it past G.",
-   "NEVER PAST G",
-   "",
-   {
-    "set": "school",
-    "act": "stand",
-    "mood": "calm",
-    "cast": [
-     "teacher:stand+face=blink+emo=z+say=E..._F..._G...+at=.5",
-     "kid:stand+face=blink+emo=z+at=-1.2,.3"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "And the bus driver sleeps at the wheel, so the bus has been at the same stop since March.",
    "SINCE MARCH",
    "",
@@ -70,41 +55,6 @@
     "shot": "medium",
     "props": [
      "bench"
-    ]
-   }
-  ],
-  [
-   "My best friend Kevin sleeps on the bench at basketball. He's the captain.",
-   "THE CAPTAIN",
-   "",
-   {
-    "set": "street",
-    "act": "sit",
-    "mood": "calm",
-    "cast": [
-     "kevin:sit+face=blink+emo=z+hold=ball"
-    ],
-    "shot": "medium",
-    "props": [
-     "bench",
-     "hoop@1.9,-1"
-    ]
-   }
-  ],
-  [
-   "My neighbor Linda waters the same flower every day, right through her nap. It's a puddle now.",
-   "IT'S A PUDDLE",
-   "",
-   {
-    "set": "street",
-    "act": "stand",
-    "mood": "calm",
-    "cast": [
-     "linda:stand+face=blink+emo=z+hold=can"
-    ],
-    "shot": "medium",
-    "props": [
-     "puddle"
     ]
    }
   ],
@@ -124,7 +74,7 @@
    }
   ],
   [
-   "Huss, huss, huss. So day by day, I did the rounds. I turned off ovens, I closed gates, I put blankets on the mayor.",
+   "So day by day, I did the rounds. I turned off ovens, I closed gates, I put blankets on the mayor.",
    "THE ROUNDS",
    "",
    {

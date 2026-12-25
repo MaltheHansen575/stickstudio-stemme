@@ -1,0 +1,239 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Zombies Forget Everything… One Remembered Our Handshake",
+ "hook": "ZOMBIES FORGET|EVERYTHING|one remembered me",
+ "b": [
+  [
+   "In this town, zombies forget everything. But one of them still knows our secret handshake.",
+   "ONE REMEMBERED",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "zkevin:reach+scale=.8+at=.8+face=neutral",
+     "hero:look+at=-.9"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "There's a fence down Main Street. People on this side. Zombies on that side.",
+   "THE FENCE",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand+at=-1.4",
+     "zombie:stand+at=1.2,-.3+face=neutral",
+     "zombie:stand+at=2.1,-.6+face=neutral"
+    ],
+    "shot": "wide",
+    "props": [
+     "fence@.1,-.2"
+    ]
+   }
+  ],
+  [
+   "My best friend Kevin and I had a handshake. Clap, clap, elbow, jump. It took us all summer.",
+   "ALL SUMMER",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer+at=.8",
+     "hero:cheer+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then Kevin got bitten, saving my dog. They walked him over to the other side.",
+   "THE OTHER SIDE",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "tense",
+    "cast": [
+     "kevin:walk",
+     "guard:walk+at=1.4,-.2"
+    ],
+    "shot": "medium",
+    "sky": "grey"
+   }
+  ],
+  [
+   "Everybody said, he's gone. Don't stand there. He doesn't know you.",
+   "HE'S GONE",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "linda:sad+at=.9",
+     "hero:sad+at=-.9"
+    ],
+    "shot": "medium",
+    "sky": "grey"
+   }
+  ],
+  [
+   "I stood there every day for a year. Clap, clap, elbow, jump. He just stared at the fence.",
+   "EVERY DAY",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+at=-1.1",
+     "zkevin:stand+scale=.8+at=1.1,-.2+face=neutral"
+    ],
+    "shot": "medium",
+    "props": [
+     "fence@0,-.3"
+    ]
+   }
+  ],
+  [
+   "Then on Monday, the fence fell down.",
+   "IT FELL",
+   "",
+   {
+    "set": "street",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "guard:panic+at=-1",
+     "adult:panic+at=1"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 6,
+     "act": "panic"
+    }
+   }
+  ],
+  [
+   "Everybody ran. I tripped. And when I looked up, there were nine of them around me.",
+   "NINE OF THEM",
+   "",
+   {
+    "set": "street",
+    "act": "fall",
+    "mood": "danger",
+    "cast": [
+     "hero:fall+at=0,.6",
+     "zombie:reach+at=-1.4,-.3+face=neutral",
+     "zombie:reach+at=1.4,-.3+face=neutral",
+     "zombie:reach+at=.3,-1+face=neutral"
+    ],
+    "shot": "medium",
+    "count": 9
+   }
+  ],
+  [
+   "One of them pushed through to the front. A small one, in torn shoes. He lifted his hand.",
+   "A SMALL ONE",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "danger",
+    "cast": [
+     "zkevin:reach+scale=.8+at=.7+face=neutral",
+     "hero:sit+face=shock+at=-.9"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Clap.",
+   "CLAP",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "tense",
+    "cast": [
+     "zkevin:reach+scale=.8+at=.5+face=neutral",
+     "hero:reach+at=-.6"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Clap. Elbow. And then this zombie, who can't even open a door, jumped.",
+   "HE JUMPED",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "tense",
+    "cast": [
+     "zkevin:cheer+scale=.8+at=.7+face=neutral",
+     "hero:cheer+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "The others stopped. They looked at their own hands, like they were trying to remember something.",
+   "THEY REMEMBERED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "zombie:look+at=-1.1+face=neutral",
+     "zombie:look+at=.2,-.3+face=neutral",
+     "zombie:look+at=1.4,-.1+face=neutral"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "There's no fence in this town anymore. There's a line down Main Street, and it's people, teaching handshakes.",
+   "HANDSHAKES",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "zkevin:cheer+scale=.8+at=.8+face=neutral",
+     "hero:cheer+at=-.8"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 8,
+     "act": "cheer"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Zombies Forget Everything… One Remembered Our Handshake 🧟",
+  "description": "Zombies don't know their own name in this town. My best friend had been one for a year when he raised his hand.\n\nNew strange towns every day. Which one would you move to?\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "zombie",
+   "friendship"
+  ]
+ }
+}

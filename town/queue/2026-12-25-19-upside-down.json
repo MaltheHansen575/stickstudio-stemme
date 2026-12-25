@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Everybody Lives Upside Down",
  "rule": "upside=1",
  "hook": "EVERYBODY LIVES|UPSIDE DOWN|except me",
@@ -40,21 +40,6 @@
    }
   ],
   [
-   "The mailman delivers from above. If you want your letter, you have to jump.",
-   "JUMP FOR IT",
-   "",
-   {
-    "set": "street",
-    "act": "reach",
-    "mood": "calm",
-    "cast": [
-     "mailman:reach+hold=letter+at=-.7",
-     "kid:cheer+free+at=.9,.3"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "And grandpa has been trying to eat the same bowl of soup since Easter.",
    "SOUP SINCE EASTER",
    "",
@@ -72,37 +57,6 @@
    }
   ],
   [
-   "My best friend Kevin dunks with his feet. Nobody can block it.",
-   "FOOT DUNK",
-   "",
-   {
-    "set": "street",
-    "act": "cheer",
-    "mood": "calm",
-    "cast": [
-     "kevin:cheer+hold=ball"
-    ],
-    "shot": "medium",
-    "props": [
-     "hoop"
-    ]
-   }
-  ],
-  [
-   "My neighbor Linda waters the sky. She says the clouds look thirsty.",
-   "WATERS THE SKY",
-   "",
-   {
-    "set": "street",
-    "act": "reach",
-    "mood": "calm",
-    "cast": [
-     "linda:reach+hold=can"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "But not me. I tried a headstand every night for a year, and I fell over every night for a year.",
    "BUT NOT ME",
    "",
@@ -117,7 +71,7 @@
    }
   ],
   [
-   "Huss, huss, huss. So day by day, I did the one thing nobody else could. I walked on the ground, and I learned every inch of it.",
+   "So day by day, I did the one thing nobody else could. I walked on the ground, and I learned every inch of it.",
    "THE GROUND",
    "",
    {
@@ -247,22 +201,6 @@
      "hero:talk+at=-.8+hold=umbrella"
     ],
     "shot": "medium"
-   }
-  ],
-  [
-   "The next morning Kevin came down and stood on his own two feet. He lasted four seconds. Then he tried again.",
-   "FOUR SECONDS",
-   "",
-   {
-    "set": "street",
-    "act": "fall",
-    "mood": "calm",
-    "cast": [
-     "kevin:fall+free+at=.8",
-     "hero:laugh+at=-.8"
-    ],
-    "shot": "medium",
-    "rule": ""
    }
   ],
   [

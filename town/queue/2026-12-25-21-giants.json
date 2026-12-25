@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Everybody Is a Giant",
  "rule": "scale=1.7",
  "hook": "EVERYBODY|IS A GIANT|except me",
@@ -40,21 +40,6 @@
    }
   ],
   [
-   "The teacher writes so high on the board that I've only ever seen the bottom of the alphabet.",
-   "BOTTOM OF THE ALPHABET",
-   "",
-   {
-    "set": "school",
-    "act": "reach",
-    "mood": "calm",
-    "cast": [
-     "teacher:reach+hold=chalk+at=.6",
-     "hero:look+at=-1.2,.5"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "And when grandma sneezes, they close two streets.",
    "TWO STREETS CLOSED",
    "",
@@ -85,20 +70,6 @@
    }
   ],
   [
-   "My neighbor Linda drinks from a watering can and calls it a small coffee.",
-   "SMALL COFFEE",
-   "",
-   {
-    "set": "street",
-    "act": "cheer",
-    "mood": "calm",
-    "cast": [
-     "linda:cheer+hold=can"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "But not me. I drank my milk, I hung from the fence, and I measured myself every Sunday. Same line every time.",
    "SAME LINE",
    "",
@@ -116,7 +87,7 @@
    }
   ],
   [
-   "Huss, huss, huss. Day by day, I stopped trying to be tall. I practiced being small. Under benches, through fences, into every gap in town.",
+   "Day by day, I stopped trying to be tall. I practiced being small. Under benches, through fences, into every gap in town.",
    "BEING SMALL",
    "",
    {
@@ -176,29 +147,6 @@
    }
   ],
   [
-   "No giant could fit a hand in there. Forty of them lay down on their bellies and pushed. The whole street shook.",
-   "NO HAND FITS",
-   "",
-   {
-    "set": "city",
-    "act": "fall",
-    "mood": "danger",
-    "cast": [
-     "adult:fall+at=-1.4",
-     "kevin:reach+at=1.4"
-    ],
-    "shot": "wide",
-    "props": [
-     "porch"
-    ],
-    "crowd": {
-     "n": 6,
-     "act": "panic",
-     "mods": "scale=1.5"
-    }
-   }
-  ],
-  [
    "I just walked in. I didn't even bend my knees.",
    "WALKED IN",
    "",
@@ -236,22 +184,7 @@
    }
   ],
   [
-   "The mayor got down on one knee and he still had to look down. Then he lay down flat, so we could talk like people.",
-   "EYE TO EYE",
-   "",
-   {
-    "set": "city",
-    "act": "sit",
-    "mood": "calm",
-    "cast": [
-     "mayor:sit+at=.9",
-     "hero:talk+at=-1,.5"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
-   "He asked how I wasn't scared in there. I said, while you were measuring me, I was measuring the town.",
+   "The mayor asked how I wasn't scared in there. I said, while you were measuring me, I was measuring the town.",
    "MEASURING THE TOWN",
    "",
    {

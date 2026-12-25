@@ -1,0 +1,221 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Everybody Freezes at Midnight… Then Someone Moved",
+ "hook": "EVERYBODY FREEZES|AT MIDNIGHT|except me",
+ "b": [
+  [
+   "In this town, everybody freezes at midnight. Everybody except me.",
+   "FROZEN",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=0,.4",
+     "linda:walk+frozen=.3+at=-1.6,-.3",
+     "mailman:run+frozen=.3+at=1.6,-.3"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "Mom stops with a cup in her hand. The dog stops in the middle of a bark.",
+   "MID BARK",
+   "",
+   {
+    "set": "house",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "mom:reach+hold=soup+frozen=.4",
+     "hero:sad+at=-1.4,.3"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "At sunrise they all start again, and nobody believes me.",
+   "NOBODY BELIEVES ME",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+at=0,.4",
+     "linda:laugh+at=1.4,-.2",
+     "kevin:laugh+at=-1.5,-.3"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "So for six years, I've had the nights to myself. I put blankets on people. I close their windows.",
+   "SIX YEARS",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+at=-.6",
+     "grandpa:stand+frozen=.1+at=1.2,-.2"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "But last night, the baker's hand was up. When I walked back, it was down.",
+   "THE BAKER'S HAND",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "tense",
+    "cast": [
+     "baker:cheer+frozen=.2+at=.9",
+     "hero:panic+at=-.9"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "I stood very still. And behind me, somebody else was walking.",
+   "SOMEBODY ELSE",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "hero:stand+at=-.6,.5+face=shock",
+     "girl:walk+at=1.9,-1.6"
+    ],
+    "shot": "wide",
+    "night": true
+   }
+  ],
+  [
+   "A girl. Seven years old, maybe. With a blanket in her arms.",
+   "A GIRL",
+   "",
+   {
+    "set": "street",
+    "act": "carry",
+    "mood": "tense",
+    "cast": [
+     "girl:carry+hold=bag+at=.8",
+     "hero:look+at=-.9"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "She looked at me like I was the ghost. She said, you moved.",
+   "YOU MOVED",
+   "",
+   {
+    "set": "street",
+    "act": "panic",
+    "mood": "tense",
+    "cast": [
+     "girl:panic+say=You_moved!+at=.9",
+     "hero:panic+at=-.9"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "I said, how long have you been awake? She said, always. I thought I was the only one.",
+   "THE ONLY ONE",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+at=-.9",
+     "girl:sad+at=.9"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "She did the east side of town. I did the west. Six years of blankets, one street apart.",
+   "ONE STREET APART",
+   "",
+   {
+    "set": "street",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "grandma:sit+frozen=.1+at=-1.5,-.3",
+     "hero:look+at=0,.3",
+     "girl:point+at=1.4"
+    ],
+    "shot": "wide",
+    "night": true
+   }
+  ],
+  [
+   "We sat down on the bench and waited for the sun. For the first time, the night was too short.",
+   "TOO SHORT",
+   "",
+   {
+    "set": "street",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "hero:sit+at=-.6,.2+face=smile",
+     "girl:sit+at=.6,.2+face=smile"
+    ],
+    "shot": "medium",
+    "night": true,
+    "props": [
+     "bench@0,-.3"
+    ]
+   }
+  ],
+  [
+   "In this town, everybody freezes at midnight. Everybody except us. And tonight, we counted three sets of footprints.",
+   "THREE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:look+at=-.7",
+     "girl:point+at=.7"
+    ],
+    "shot": "medium",
+    "night": true,
+    "count": 3
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everybody Freezes at Midnight… Then Someone Moved 🕛",
+  "description": "At midnight this whole town freezes until sunrise. I was the only one who could move. Until last night.\n\nNew strange towns every day. Which one would you move to?\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "mystery",
+   "scary story"
+  ]
+ }
+}

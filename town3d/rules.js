@@ -11,6 +11,10 @@ export const PEOPLE = {
   baker: { base: 'adult', skin: '#f2c9a8', shirt: '#ffffff', pants: '#7b4a2f', hairC: '#5a3a22', long: false, chef: true },
   mailman: { base: 'adult', skin: '#8d5524', shirt: '#5aa9e6', pants: '#1f3a5f', hairC: '#1b1b1b', long: false, cap: '#1f3a5f' },
   guard: { base: 'adult', skin: '#e8b48c', shirt: '#c6f432', pants: '#2b2b3a', hairC: '#2b1d14', long: false, cap: '#ff7a1a' },
+  girl: { base: 'kid', skin: '#f2c9a8', shirt: '#ffc928', pants: '#3f7d8c', hairC: '#b5452c', long: true },
+  // Kevin og Linda som zombier, så man kan kende dem
+  zkevin: { base: 'zombie', shirt: '#c9731f', pants: '#34495e', hairC: '#b79a4e', long: false, torn: false },
+  zlinda: { base: 'zombie', shirt: '#a83a70', pants: '#5d4037', hairC: '#7a4426', long: true, torn: false },
   driver: { base: 'adult', skin: '#c68642', shirt: '#2e6b8a', pants: '#1b1b1b', hairC: '#1b1b1b', long: false, cap: '#1b1b1b' },
 };
 export const KINDS = ['hero', 'kid', 'adult', 'mom', 'dad', 'old', 'clown', 'doctor', 'mayor', 'zombie', 'dog', ...Object.keys(PEOPLE)];

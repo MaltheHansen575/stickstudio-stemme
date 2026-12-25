@@ -110,7 +110,8 @@ function makeChar(kind0, seed, mods = {}) {
     add(at(box(hs + .05, L.long ? .62 : .3, .12, L.hairC, .04), 0, hy - (L.long ? .34 : .17), -hs / 2 - .03));
     if (L.long) [-1, 1].forEach(sx => add(at(box(.1, .5, hs * .7, L.hairC, .03), sx * (hs / 2 + .03), hy - .28, -.08)));
   }
-  if (L.glasses) [-1, 1].forEach(sx => neck.add(at(box(.15, .1, .02, '#222', .01), sx * .13, hs / 2 + .08, hs / 2 + .02)));
+  // brillestel, så øjnene kan ses (før var glassene helt sorte)
+  if (L.glasses) { [-1, 1].forEach(sx => [[.15, .018, 0, .066], [.15, .018, 0, -.066], [.018, .15, .066, 0], [.018, .15, -.066, 0]].forEach(([w, h, x, y]) => neck.add(at(box(w, h, .02, '#222', 0), sx * .083 + x, hs / 2 + .055 + y, hs / 2 + .02)))); neck.add(at(box(.03, .018, .02, '#222', 0), 0, hs / 2 + .06, hs / 2 + .02)) }
   // hår der viser noget: stor manke i fem striber, så farven kan ses på en telefon
   let mane = null;
   if (mods.hair) { hairM.forEach(m => m.visible = false); mane = []; const cap = !!L.cap;
@@ -348,6 +349,8 @@ function actorFrame(c, b, t) {
     if (m.wall) { const w = String(m.wall), L = w[0] !== 'R', h = parseFloat(w.slice(1)) || 2.6, go = c.act === 'walk' ? dt * .45 : c.act === 'run' ? dt * 1.3 : 0; r.position.set(b.P.x + (L ? -1 : 1) * WALLX, h + go, b.P.z + .55); r.rotation.set(0, 0, (L ? -1 : 1) * Math.PI / 2) }
     if (ch.mane) { const v = String(m.hair); ch.mane.forEach((mm, k) => { if (v === 'rainbow') HC.setHSL((k / 5 + t * .35) % 1, .9, .55); else if (v === 'mood' || v === 'true') HC.setHSL(MOOD[Math.floor((t - b.start) * 1.1 + c.ph * 1.7) % 6], .9, .52); else if (v === 'gold') HC.set(Math.sin(t * 9) > 0 ? '#ffd21f' : '#b8860b'); else if (v === 'turnblue') HC.set('#e8a13a').lerp(new THREE.Color('#2f7bff'), ease((dt / b.dur - .3 - (c.ph % 1.3) * .2) * 4)); else HC.set(v); mm.color.copy(HC) }) }
   }
+  // ingen smil midt i en fare
+  if (face === 'smile' && ['tense', 'danger'].includes(b.scene.mood)) face = b.scene.mood === 'danger' || c.act === 'run' ? 'shock' : 'neutral';
   if (m.face) face = m.face; else if (b.scene.face && c === cast[0]) face = b.scene.face;
   if (!m.frozen && face !== 'laugh' && face !== 'shock' && ((t + .5 + c.ph * 1.7) % 3.3) < .13) face = 'blink';
   ch.setFace(face);
@@ -411,15 +414,19 @@ function setupBeat(i) {
   spot.position.set(P.x + 2, 3.5, P.z + 3); spot.intensity = sc.night || inside ? 18 : 0;
   sun.position.set(P.x + 9, 14, P.z + 14); sun.target.position.copy(P);
 }
+const canClose = c => !c.ch.dog && !['wall', 'float', 'upside', 'mirror', 'say', 'frozen', 'glass', 'scale', 'blow'].some(m => c.mods[m]) && !BIG.includes(c.mods.hold) && !['fall', 'sleep', 'sit', 'hide', 'walk', 'run', 'carry'].includes(c.act);
 function shotsFor(b) {
   if (b.scene.oneShot) return [b.shot];
   const alt = { aerial: 'medium', wide: 'close', medium: 'close', close: 'medium', low: 'close', over: 'medium' };
   const l0 = parseCast(b.scene, 0)[0], second = b.scene.shot2 || (b.scene.hook || (l0 && l0.mods.float) ? 'low' : null) || alt[b.shot] || 'medium', n = Math.max(1, Math.min(5, Math.round(b.dur / 1.35)));
-  const s = []; for (let j = 0; j < n; j++) s.push(j % 2 ? second : b.shot); return s;
+  // tredje og fjerde klip viser noget nyt: ansigtet på den anden person, og scenen fra den modsatte side
+  const c1 = cast[1], third = c1 && canClose(c1) ? 'react' : 'low';
+  const s = []; for (let j = 0; j < n; j++) s.push([b.shot, second, third, b.shot][j % 4]); return s;
 }
 function camFor(b, k, t) {
   const n = b.shots.length, si = Math.min(n - 1, Math.floor(k * n)); b.shot = b.shots[si]; k = k * n - si;
-  const e = ease(k), lead = cast[0], hp = new THREE.Vector3();
+  const react = b.shot === 'react'; if (react) b.shot = 'close';
+  const e = ease(k), lead = cast[react ? 1 : 0], hp = new THREE.Vector3();
   if (lead && !lead.ch.dog) lead.ch.neck.getWorldPosition(hp); else hp.set(b.focus.x, 1.3, b.focus.z);
   const H = hp.y + .3, people = cast.filter(c => !c.ch.dog);
   const xs = people.map(c => c.ch.root.position.x), gx = xs.length ? (Math.min(...xs) + Math.max(...xs)) / 2 : b.focus.x, spread = xs.length ? Math.max(...xs) - Math.min(...xs) : 0;
@@ -437,7 +444,7 @@ function camFor(b, k, t) {
   const cs = b.scene.camShift; if (cs) { cp[0] += cs[0]; look[0] += cs[0]; cp[1] += cs[1] || 0; look[1] += cs[1] || 0 }
   // Alt det vigtige skal være med, og fødderne skal stå over underteksten
   if (!['aerial', 'close', 'over'].includes(b.shot)) {
-    const X = extents(b), top = b.scene.hook || b.scene.count ? .43 : .57, d = Math.max(PORTRAIT ? 4.3 : 5, (X.x1 - X.x0 + .35) / (.975 * W0 / H0), X.y1 / top) * (b.shot === 'wide' ? 1.18 : 1), cx = (X.x0 + X.x1) / 2, a = b.shot === 'wide' ? lerp(-.38, -.28, e) : b.shot === 'low' ? lerp(.2, -.12, e) : lerp(.2, .1, e), dd = d * lerp(1.05, .98, e), ly = .185 * d;
+    const X = extents(b), top = b.scene.hook || b.scene.count ? .43 : .57, d = Math.max(PORTRAIT ? 4.3 : 5, (X.x1 - X.x0 + .35) / (.975 * W0 / H0), X.y1 / top) * (b.shot === 'wide' ? 1.18 : 1), cx = (X.x0 + X.x1) / 2, a = (si > 2 ? -1.4 : 1) * (b.shot === 'wide' ? lerp(-.38, -.28, e) : b.shot === 'low' ? lerp(.2, -.12, e) : lerp(.2, .1, e)), dd = d * lerp(1.05, .98, e), ly = .185 * d;
     cp = [cx + Math.sin(a) * dd, b.shot === 'low' ? .5 : ly + d * .07, gz + Math.cos(a) * dd]; look = [cx, ly, gz];
   } else if (b.shot === 'close') look[1] -= .12;
   const sh = b.scene.mood === 'danger' ? .05 : .015;
@@ -446,7 +453,7 @@ function camFor(b, k, t) {
   // figurer foran fokus skjules
   const v = hp.clone().sub(camera.position), L = v.length(); v.normalize();
   if (b.shot !== 'close') cast.forEach(c => { c.ch.root.visible = true });
-  else cast.forEach((c, i) => { if (i === 0) { c.ch.root.visible = true; return } const w = c.ch.root.position.clone().setY(H * .6).sub(camera.position), pr = w.dot(v), perp = w.sub(v.clone().multiplyScalar(pr)).length();
+  else cast.forEach(c => { if (c === lead) { c.ch.root.visible = true; return } const w = c.ch.root.position.clone().setY(H * .6).sub(camera.position), pr = w.dot(v), perp = w.sub(v.clone().multiplyScalar(pr)).length();
     c.ch.root.visible = !(pr > 0 && pr < L - .6 && perp < .9); if (c.emo) c.emo.visible = c.ch.root.visible });
   b.head = hp;
 }

@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, The Wind Takes You Away at Noon",
  "hook": "AT NOON THE WIND|TAKES EVERYBODY|except me",
  "b": [
@@ -25,23 +25,7 @@
    }
   ],
   [
-   "You see, the mailman lets it carry him. Your letters arrive, but so does he, through the window.",
-   "THROUGH THE WINDOW",
-   "",
-   {
-    "set": "street",
-    "act": "panic",
-    "mood": "calm",
-    "cast": [
-     "mailman:panic+blow+hold=letter"
-    ],
-    "shot": "medium",
-    "wind": true,
-    "weather": "papers"
-   }
-  ],
-  [
-   "The mayor ties himself to the town hall, so he can finish his sentence.",
+   "You see, the mayor ties himself to the town hall, so he can finish his sentence.",
    "TIED DOWN",
    "",
    {
@@ -89,24 +73,6 @@
    }
   ],
   [
-   "My neighbor Linda never does laundry. She hangs it out and gets somebody else's back.",
-   "SOMEBODY ELSE'S",
-   "",
-   {
-    "set": "street",
-    "act": "look",
-    "mood": "calm",
-    "cast": [
-     "linda:look"
-    ],
-    "shot": "medium",
-    "props": [
-     "laundry"
-    ],
-    "wind": true
-   }
-  ],
-  [
    "But not me. I wanted to stay where I was. So I filled my backpack with stones.",
    "STONES",
    "",
@@ -121,7 +87,7 @@
    }
   ],
   [
-   "Huss, huss, huss. Day by day, I leaned into it. One step at noon. Then two. Then a whole street.",
+   "Day by day, I leaned into it. One step at noon. Then two. Then a whole street.",
    "ONE STEP",
    "",
    {
@@ -245,24 +211,6 @@
      "hero:talk+pack+at=-.8"
     ],
     "shot": "medium"
-   }
-  ],
-  [
-   "Now there's a rope on every porch, and a bench in the square with my name on it. It's the heaviest one they could find.",
-   "THE HEAVIEST BENCH",
-   "",
-   {
-    "set": "city",
-    "act": "sit",
-    "mood": "calm",
-    "cast": [
-     "hero:sit",
-     "grandma:cheer+at=1.4,-.2"
-    ],
-    "shot": "medium",
-    "props": [
-     "bench"
-    ]
    }
   ],
   [

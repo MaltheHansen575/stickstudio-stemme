@@ -1,7 +1,7 @@
 [
   {
-   "title": "In This Town Classic",
-   "file": "In_This_Town_Classic.wav",
+   "title": "In This Town Theme",
+   "file": "In_This_Town_Theme.flac",
    "mood": [
     "funny",
     "mystery"
@@ -9,7 +9,7 @@
    "use": [
     "town"
    ],
-   "gain": 0.2,
+   "gain": 0.17,
    "original": true
   },
   {

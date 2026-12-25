@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Everybody's Candle Never Goes Out",
  "rule": "hold=candle",
  "hook": "EVERYBODY'S CANDLE|NEVER GOES OUT|except mine",
@@ -65,40 +65,6 @@
    }
   ],
   [
-   "And grandpa has had his in the bath. Twice. He told the whole town about it.",
-   "IN THE BATH",
-   "",
-   {
-    "set": "street",
-    "act": "talk",
-    "mood": "calm",
-    "cast": [
-     "grandpa:talk",
-     "kid:laugh+at=1.4,-.2"
-    ],
-    "shot": "medium",
-    "night": true,
-    "props": [
-     "puddle"
-    ]
-   }
-  ],
-  [
-   "My best friend Kevin runs with his. It just makes him look faster.",
-   "LOOKS FASTER",
-   "",
-   {
-    "set": "street",
-    "act": "run",
-    "mood": "calm",
-    "cast": [
-     "kevin:run"
-    ],
-    "shot": "medium",
-    "night": true
-   }
-  ],
-  [
    "My neighbor Linda put hers on a birthday cake, and they sang for six days.",
    "SIX DAYS",
    "",
@@ -132,7 +98,7 @@
    }
   ],
   [
-   "Huss, huss, huss. So day by day, I learned to light it. With wet wood. With cold hands. With my eyes closed.",
+   "So day by day, I learned to light it. With wet wood. With cold hands. With my eyes closed.",
    "I LEARNED TO LIGHT IT",
    "",
    {
@@ -215,28 +181,6 @@
    }
   ],
   [
-   "They held on to each other and waited for the light to come back by itself. It doesn't do that. I would know.",
-   "I WOULD KNOW",
-   "",
-   {
-    "set": "city",
-    "act": "walk",
-    "mood": "tense",
-    "cast": [
-     "hero:walk",
-     "adult:sad+free+at=1.5,-.4"
-    ],
-    "shot": "medium",
-    "night": true,
-    "rule": "",
-    "crowd": {
-     "n": 6,
-     "act": "sad",
-     "mods": ""
-    }
-   }
-  ],
-  [
    "I knelt down, cupped my hands, and lit mine. Then I went from one to the next. Two hundred and twelve candles. All by myself.",
    "TWO HUNDRED AND TWELVE",
    "",
@@ -272,25 +216,6 @@
     ],
     "shot": "medium",
     "night": true
-   }
-  ],
-  [
-   "Now, once a year, the whole town blows out its candles on purpose. And every kid has to light their own.",
-   "ON PURPOSE",
-   "",
-   {
-    "set": "city",
-    "act": "reach",
-    "mood": "calm",
-    "cast": [
-     "kid:reach+at=-1",
-     "kevin:reach+at=1"
-    ],
-    "shot": "medium",
-    "night": true,
-    "props": [
-     "fire@0,-.8"
-    ]
    }
   ],
   [

@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Your Hair Color Shows Your Mood… Except Mine",
  "hook": "HAIR SHOWS YOUR MOOD|except mine",
  "rule": "hair=mood",
@@ -89,21 +89,6 @@
    }
   ],
   [
-   "My neighbor Linda's goes fire red when kids step on her flowers.",
-   "LINDA",
-   "",
-   {
-    "set": "street",
-    "act": "panic",
-    "mood": "calm",
-    "cast": [
-     "linda:panic+hair=#ff2a1a+emo=bang"
-    ],
-    "shot": "medium",
-    "face": "neutral"
-   }
-  ],
-  [
    "But not me. Grey in the morning, grey at night, grey on my birthday.",
    "BUT NOT ME",
    "",
@@ -118,7 +103,7 @@
    }
   ],
   [
-   "Huss, huss, huss. Day by day, I said my feelings out loud instead.",
+   "Day by day, I said my feelings out loud instead.",
    "OUT LOUD",
    "",
    {
@@ -129,20 +114,6 @@
      "hero:talk+hair=#8d9299"
     ],
     "shot": "medium"
-   }
-  ],
-  [
-   "No color ever spoke for me. I had to learn a smile the honest way.",
-   "THE HONEST WAY",
-   "",
-   {
-    "set": "room",
-    "act": "think",
-    "mood": "calm",
-    "cast": [
-     "hero:think+hair=#8d9299"
-    ],
-    "shot": "close"
    }
   ],
   [

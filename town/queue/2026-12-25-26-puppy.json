@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Every Kid Gets a Puppy at Ten",
  "hook": "EVERYBODY GETS|A PUPPY AT TEN|except me",
  "b": [
@@ -57,24 +57,6 @@
    }
   ],
   [
-   "And the mayor's puppy signs the laws. Nobody can read them, but they're very cute.",
-   "SIGNED BY PAW",
-   "",
-   {
-    "set": "city",
-    "act": "cheer",
-    "mood": "calm",
-    "cast": [
-     "mayor:cheer+hold=puppy"
-    ],
-    "shot": "medium",
-    "props": [
-     "podium"
-    ],
-    "weather": "papers"
-   }
-  ],
-  [
    "My best friend Kevin's puppy picked him in four seconds. She's slept on his face ever since.",
    "FOUR SECONDS",
    "",
@@ -84,20 +66,6 @@
     "mood": "calm",
     "cast": [
      "kevin:cheer+hold=puppy"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
-   "My neighbor Linda's puppy matches her dress. She says it's an accident.",
-   "BY ACCIDENT",
-   "",
-   {
-    "set": "street",
-    "act": "cheer",
-    "mood": "calm",
-    "cast": [
-     "linda:cheer+hold=puppy"
     ],
     "shot": "medium"
    }
@@ -121,7 +89,7 @@
    }
   ],
   [
-   "Huss, huss, huss. Day by day, I walked everybody else's dogs instead. I learned who bites, who limps, and who's scared of thunder.",
+   "Day by day, I walked everybody else's dogs instead. I learned who bites, who limps, and who's scared of thunder.",
    "EVERYBODY ELSE'S",
    "",
    {
@@ -180,27 +148,6 @@
     "props": [
      "dog@1.9,.5"
     ]
-   }
-  ],
-  [
-   "Kids were crying, whistles were blowing, and nobody knew where to look.",
-   "NOBODY KNEW",
-   "",
-   {
-    "set": "city",
-    "act": "panic",
-    "mood": "danger",
-    "cast": [
-     "kid:panic",
-     "mayor:panic+at=1.4,-.3"
-    ],
-    "shot": "wide",
-    "weather": "rain",
-    "sky": "grey",
-    "crowd": {
-     "n": 8,
-     "act": "panic"
-    }
    }
   ],
   [

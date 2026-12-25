@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Nobody Can Stop Laughing",
  "hook": "NOBODY CAN|STOP LAUGHING|except me",
  "b": [
@@ -43,20 +43,6 @@
    }
   ],
   [
-   "The teacher laughs at the math. She's right about that one.",
-   "AT THE MATH",
-   "",
-   {
-    "set": "school",
-    "act": "laugh",
-    "mood": "calm",
-    "cast": [
-     "teacher:laugh+hold=chalk+say=HAHA!_Seven!"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "And at the last town meeting they voted for eleven hours, because nobody could say yes with a straight face.",
    "ELEVEN HOURS",
    "",
@@ -75,24 +61,6 @@
      "n": 10,
      "act": "laugh"
     }
-   }
-  ],
-  [
-   "My best friend Kevin laughs so hard he has to sit down. He does most of his basketball from the bench.",
-   "FROM THE BENCH",
-   "",
-   {
-    "set": "street",
-    "act": "laugh",
-    "mood": "calm",
-    "cast": [
-     "kevin:laugh+hold=ball"
-    ],
-    "shot": "medium",
-    "props": [
-     "bench",
-     "hoop@1.9,-1"
-    ]
    }
   ],
   [
@@ -124,7 +92,7 @@
    }
   ],
   [
-   "Huss, huss, huss. So day by day, while they laughed, I listened. Under all that noise, people were saying things.",
+   "So day by day, while they laughed, I listened. Under all that noise, people were saying things.",
    "I LISTENED",
    "",
    {
@@ -244,21 +212,6 @@
     "cast": [
      "linda:talk+at=.9",
      "hero:talk+at=-.8"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
-   "Now every joke in town comes with a question after it. Are you okay? And they wait for the answer.",
-   "ARE YOU OKAY",
-   "",
-   {
-    "set": "street",
-    "act": "talk",
-    "mood": "calm",
-    "cast": [
-     "kevin:talk+say=Are_you_okay?+at=-.8",
-     "grandpa:cheer+at=1"
     ],
     "shot": "medium"
    }

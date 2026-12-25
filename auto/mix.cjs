@@ -13,7 +13,7 @@ function pickMusic(d) {
   const idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'music/index.json'), 'utf8'));
   const have = idx.filter(m => fs.existsSync(path.join(ROOT, 'music', m.file)));
   if (!have.length) return null;
-  if (kind === 'town') return have.find(x => x.title === 'In This Town Classic') || have[0];
+  if (kind === 'town') return have.find(x => x.title === 'In This Town Theme') || have[0];
   if (d.music) { const m = have.find(x => x.title === d.music || x.file === d.music); if (m) return m }
   const sc = (d.b || []).map(b => (b[3] || {}).mood || 'calm');
   const danger = sc.filter(m => m === 'danger').length / Math.max(1, sc.length), tense = sc.filter(m => m === 'tense').length / Math.max(1, sc.length);
@@ -29,13 +29,17 @@ const voice = decode(video), N = voice.length + Math.round(SR * .2), outA = new 
 for (let i = 0; i < voice.length; i++) outA[i] = voice[i];
 
 // ---------- musik med ducking ----------
+const UNDER = -16; // dB i forhold til stemmen, mens der tales
 const m = pickMusic(d); let credit = '';
 if (m) {
   const mus = decode(path.join(ROOT, 'music', m.file));
   const win = Math.round(SR * .05); let env = 0, acc = 0; const envA = new Float32Array(N);
   const att = Math.exp(-1 / (SR * .03)), rel = Math.exp(-1 / (SR * .35));
   for (let i = 0; i < N; i++) { const v = i < voice.length ? Math.abs(voice[i]) : 0; acc = acc * (1 - 1 / win) + v / win; const tgt = Math.min(1, acc * 12); env = tgt > env ? tgt + (env - tgt) * att : tgt + (env - tgt) * rel; envA[i] = env }
-  const base = m.gain || .22, duck = base * .38, start = Math.round((m.start || 0) * SR);
+  // Musikken lægges lige højt under stemmen i alle videoer. Der måles over 250 Hz, for dybere toner kan ikke høres på en telefon
+  // (før lå numrene 13 til 34 dB under stemmen, så mange videoer lød, som om de var uden musik).
+  const rms = (x, hp) => { let a = 0, b = 0, s = 0, n = 0; const k = hp ? 1 - Math.exp(-2 * Math.PI * 250 / SR) : 0; for (let i = 0; i < x.length; i++) { a += (x[i] - a) * k; const y = x[i] - a; b += (y - b) * k; const z = y - b; if (Math.abs(x[i]) > .01) { s += z * z; n++ } } return Math.sqrt(s / Math.max(1, n)) + 1e-6 };
+  const duck = Math.min(rms(voice, true) * 10 ** (UNDER / 20) / rms(mus, true), rms(voice) * .35 / rms(mus)), base = duck / .52, start = Math.round((m.start || 0) * SR);
   let quiet = 0, drop = 0;
   for (let i = 0; i < N; i++) {
     quiet = envA[i] < .04 ? quiet + 1 : 0;
@@ -60,7 +64,8 @@ function boom(at, g = .45) { const s = Math.round(at * SR), L = Math.round(SR * 
 const cutsF = video.replace(/\.[a-z0-9]+$/i, '') + '.cuts.json';
 const cuts = fs.existsSync(cutsF) ? JSON.parse(fs.readFileSync(cutsF, 'utf8')) : [];
 boom(.05, kind === 'town' ? .3 : .45);
-cuts.forEach(c => whoosh(c, kind === 'town' ? .09 : .07));
+// kun et sus af og til: ét ved hvert klip (hvert 1,3 s) larmede og overdøvede musikken
+let lastW = -9; cuts.forEach(c => { if (c - lastW < 4) return; lastW = c; whoosh(c, kind === 'town' ? .05 : .06) });
 // lyde til det, der sker i billedet (tal, nys, vind, pause), skrevet af render3d.cjs
 const tone = (at, L, f) => { const s = Math.round(at * SR); for (let i = 0; i < L * SR && s + i < N; i++) if (s + i >= 0) outA[s + i] += f(i / SR) };
 const S = x => Math.sin(2 * Math.PI * x), sfxF = cutsF.replace('.cuts.json', '.sfx.json');

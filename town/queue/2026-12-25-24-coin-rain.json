@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, It Rains Coins",
  "hook": "IT RAINS COINS|ON EVERYBODY|except me",
  "b": [
@@ -59,24 +59,6 @@
    }
   ],
   [
-   "And the mayor gives speeches in the rain, so it sounds like applause.",
-   "APPLAUSE",
-   "",
-   {
-    "set": "city",
-    "act": "talk",
-    "mood": "calm",
-    "cast": [
-     "mayor:talk"
-    ],
-    "shot": "medium",
-    "props": [
-     "podium"
-    ],
-    "weather": "coins"
-   }
-  ],
-  [
    "My best friend Kevin sleeps with his window open and wakes up rich.",
    "WAKES UP RICH",
    "",
@@ -86,21 +68,6 @@
     "mood": "calm",
     "cast": [
      "kevin:cheer+hold=moneybasket"
-    ],
-    "shot": "medium",
-    "weather": "coins"
-   }
-  ],
-  [
-   "My neighbor Linda has a bump on her head from every quarter since May.",
-   "EVERY QUARTER",
-   "",
-   {
-    "set": "street",
-    "act": "sad",
-    "mood": "calm",
-    "cast": [
-     "linda:sad+hold=coin"
     ],
     "shot": "medium",
     "weather": "coins"
@@ -122,7 +89,7 @@
    }
   ],
   [
-   "Huss, huss, huss. So day by day, I made things. I sewed umbrellas out of old curtains, one every night.",
+   "So day by day, I made things. I sewed umbrellas out of old curtains, one every night.",
    "UMBRELLAS",
    "",
    {
@@ -178,27 +145,6 @@
     "shot": "medium",
     "weather": "coins",
     "sky": "grey"
-   }
-  ],
-  [
-   "Silver dollars. Thousands. Nobody was catching anymore. They were running.",
-   "SILVER DOLLARS",
-   "",
-   {
-    "set": "city",
-    "act": "panic",
-    "mood": "danger",
-    "cast": [
-     "linda:panic+at=-1",
-     "baker:panic+at=1"
-    ],
-    "shot": "wide",
-    "weather": "coins",
-    "sky": "grey",
-    "crowd": {
-     "n": 8,
-     "act": "panic"
-    }
    }
   ],
   [

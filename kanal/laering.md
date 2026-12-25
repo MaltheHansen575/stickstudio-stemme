@@ -27,6 +27,13 @@ Den natlige opgave læser `stats.json`, sammenligner videoerne og skriver her, h
 - 25. dec: **"What if"-format** (inspireret af kvalitetsmålet i /mnt/project-files/kanal/inspiration/): serien `l-blackout` ("What If Every Light on Earth Went Out at Once?") med afstemning "Comment A or B" i del 1. Sammenlign med survival-serierne `k-subway` (zombie i undergrundsbanen, samme formel som supermarkedet) og `m-wildfire` (natur).
 - 25. dec: **Lang film #2** `2026-12-25-a-supermarket-full` (8,4 min, bedste serie som Full Story). Den første lange film (frossen ø, 7:01) fik kun 12 visninger og 5 % set. Den var under 8 min og byggede på en serie, der floppede. Test om en lang film om kanalens bedste serie klarer sig bedre.
 
+## Hvad de største stickman-videoer gør (undersøgt 25. dec 2026)
+Kilder: vidIQ-tal for @guyheadlamp (lange overlevelsesfilm 1,9 mio. og 804.000), pixteller.com og clippie.ai om "what if"-stickman.
+- **"What if you ..." i anden person**, som én linje på skærmen i det første sekund. Seeren er hovedpersonen.
+- **Én fare, der bliver værre, og én beslutning pr. beat.** Slut på et valg, som seeren kan svare på (A eller B).
+- **Byer og zombier vinder hos os** (supermarkedet), natur taber. Læg de serier først i køen.
+- **Ca. 3,2 ord i sekundet**, billedet skifter mindst hvert 2.-3. sekund, musikken skal kunne høres under stemmen.
+
 ## Næste skridt (status)
 - a) Fast maskot: ikke endnu. Ingen figur eller kendetegn skiller sig ud i tallene; emnet betyder mere.
 - b) Lange film: kun 1 lagt op (dårligt resultat). Tester nu med kanalens bedste serie. Lange film skal være mindst 1.500 ord (over 8 min).

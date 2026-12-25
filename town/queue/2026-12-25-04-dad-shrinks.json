@@ -1,0 +1,220 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Every Lie Makes You Smaller… Dad Came Home Tiny",
+ "hook": "LIES MAKE YOU|SMALLER|dad came home tiny",
+ "b": [
+  [
+   "In this town, every lie makes you smaller. Yesterday, my dad came home the size of a loaf of bread.",
+   "EVERY LIE",
+   "",
+   {
+    "set": "street",
+    "act": "panic",
+    "mood": "calm",
+    "cast": [
+     "hero:panic+at=-.8",
+     "dad:sad+scale=.32+at=.8,.5"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "One lie costs one inch. The mayor used to be a giant. Now he gives his speeches from a chair.",
+   "ONE INCH",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mayor:talk+scale=.5"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "But dad never lies. He's the tallest man on our street.",
+   "THE TALLEST",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "dad:cheer+scale=1.25",
+     "hero:cheer+at=-1.5"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then in October, his sleeves got too long. I said, how was work? He said, great.",
+   "GREAT",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "dad:talk+say=Great!+at=.8",
+     "hero:look+at=-.9"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Every day I asked. Every day it was great. And every day I had to look down a little further.",
+   "A LITTLE FURTHER",
+   "",
+   {
+    "set": "house",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "dad:talk+scale=.65+say=Great!+at=.8",
+     "hero:sad+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Yesterday he couldn't reach the door handle. I found him outside in the rain, knocking.",
+   "KNOCKING",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "tense",
+    "cast": [
+     "dad:sad+scale=.32+at=.6,.5",
+     "hero:run+at=-1"
+    ],
+    "shot": "medium",
+    "weather": "rain",
+    "sky": "grey"
+   }
+  ],
+  [
+   "So I followed him to work. He took the bus. He got off at the park. And he sat on a bench until five.",
+   "UNTIL FIVE",
+   "",
+   {
+    "set": "street",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "dad:sit+scale=.45+at=0,.3"
+    ],
+    "shot": "medium",
+    "props": [
+     "bench"
+    ],
+    "sky": "grey"
+   }
+  ],
+  [
+   "There was no work. There hadn't been since October.",
+   "SINCE OCTOBER",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad",
+     "dad:sad+scale=.45+at=1.5,-.2"
+    ],
+    "shot": "close",
+    "sky": "grey"
+   }
+  ],
+  [
+   "I sat down next to him. I said, dad, how was work? He looked at his tiny shoes for a long time.",
+   "HOW WAS WORK",
+   "",
+   {
+    "set": "street",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "hero:sit+at=-.7,.2",
+     "dad:sit+scale=.4+at=.7,.3"
+    ],
+    "shot": "medium",
+    "props": [
+     "bench@0,-.3"
+    ],
+    "sky": "grey"
+   }
+  ],
+  [
+   "He said, I lost my job, and I didn't want you to be scared.",
+   "I LOST MY JOB",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "dad:sad+scale=.5",
+     "hero:look+at=-1.3"
+    ],
+    "shot": "medium",
+    "sky": "grey"
+   }
+  ],
+  [
+   "And he grew. Right there on the bench. Until his feet touched the ground.",
+   "HE GREW",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "dad:cheer+scale=1.1+at=.5",
+     "hero:cheer+at=-1.1"
+    ],
+    "shot": "medium",
+    "props": [
+     "bench@0,-.7"
+    ]
+   }
+  ],
+  [
+   "We walked home, and he asked if I was scared. I said no. My sleeves got a little longer.",
+   "MY SLEEVES",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+scale=.8",
+     "dad:walk+scale=1.1+at=1.2"
+    ],
+    "shot": "medium"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Every Lie Makes You Smaller… Dad Came Home Tiny 📏",
+  "description": "One lie costs one inch. Dad kept saying work was fine, and every evening he came home a little smaller.\n\nNew strange towns every day. Which one would you move to?\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "dad",
+   "emotional"
+  ]
+ }
+}

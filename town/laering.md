@@ -10,14 +10,24 @@ Research: `youtube.com/watch?v=xKDHbRca_gk` (mr miro), `youtube.com/watch?v=mq-l
 6. **Sejren med et hårdt tal** (`"Fifty points. All by myself."`), så **stilhed** (beat uden tale, musikken falder ud).
 7. **Callback**: en lokal spørger hvordan; svaret vender tilbage til reglen (`"While you were out partying."` / `"While you were lying."`).
 8. **Twist**: hele byen vender om og kopierer mig; sidste linje vender første linje om + sidste `"Huss, huss, huss."`
-- 1. person datid, 16-18 beats, ca. 60-90 sek, `"rate": 1.32` i manus (stemme 1,32x hurtigere og højere i tone, som viral-kanalerne). Ingen dag-tæller.
+- 1. person datid, 12-14 beats, 180-230 ord, ca. 50-65 sek, `"rate": 1.2` i manus. Ingen dag-tæller.
 - Titel starter med "In This Town, ..." og gentager hooket. Ingen gore.
 - **Gør den til din egen**: unik byregel, egne biroller og eget twist – ikke ord-for-ord kopi af andresideo. YouTube betaler ikke for "reused content" / masseproduceret template (`semantic ID`).
 - **77% af viewforskellen er ideen + formatet**, ikke animationen. Ét genkendeligt format, ny regel hver gang. Første sekund og ideen er det, der afgør 1K-væggen; hastighed på upload, hashtags og længde betyder næsten ingenting.
 - Når én video går 3x over kanalens normal, lav de næste 5 med præcis samme format og lignende ide. Ved 20-30 flops: skift ideen, ikke upload-tidspunktet.
 - YPP: 500 subs + 3 uploads/90 dage + 3.000 timer eller 3M Shorts-views giver tidligt trin. Fra 1. feb. 2027 fordobles kravet til 8.000 timer / 20M Shorts-views på nye kanaler; lange videoer har ingen 10M-linje.
 
+## Hvad de største videoer i nichen gør (undersøgt 25. dec 2026)
+Kilder: vidIQ-tal for @inthistown-q5v (16.900 følgere, 7,8 mio. visninger), makeviral.ai og songseek.com om originalen (110 mio.).
+- **Reglen rammer én, jeg holder af**, og første linje har et hul ("My dad came home tiny"). "You forget everything when you turn 12" fik 2,6 mio.; en regel uden indsats får ca. 37.000. Undgå "everybody does X except me" som eneste idé: den er slidt.
+- **Én historie, ikke en liste med jokes**: regel, problem, forkert forsøg, sandheden, slutning der vender første linje. Mindst ét stille, rørende øjeblik.
+- **Ca. 3,5 ord i sekundet, 180-230 ord.** Rolig, flad stemme. "Huss, huss, huss" kun først og sidst.
+- **Nyt billede hvert 1-2,5 sek**, også reaktionen på den anden persons ansigt. Ingen smil i fare.
+- **Musikken er en genkendelig melodi, der kan høres**, og den falder ud lige før den vigtigste linje. "Numbers" af TEMPOREX er beskyttet af ophavsret og må ikke bruges; vi har vores eget tema.
+- Den samme person skal se ens ud hele vejen (fx `girl` for Maya/Nora, `zkevin` for Kevin som zombie).
+
 ## Eksperimenter (én ting ad gangen)
+- 25. dec (eftermiddag): **ny pakke efter undersøgelsen**: 10 nye følelsesladede historier (lige numre 02-20 i køen) og 21 strammede gamle (ulige numre) på skift, nyt tema, roligere stemme. Sammenlign `avgViewPct` og visninger mellem de to slags efter 10 uploads.
 - 25. dec: **billeder der viser reglen** (`rule`, `hook`, ting, publikum). Før stod en figur bare på gaden, uanset hvad der blev fortalt. De 10 manus fra `g-float` til `t-year-birthday` er de første, og de 12 fra 26. dec (`a-upside-down` til `l-candle`) følger samme regel, men har friere slutninger. Sammenlign `avgViewPct` med de 14 gamle (43-85 %) efter 5 uploads, og skift ikke andet imens.
 
 ## Log
