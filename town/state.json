@@ -1,5 +1,5 @@
 {
- "lastUpload": "2026-12-25T13:51:47.344Z",
+ "lastUpload": "2026-12-25T15:06:02.552Z",
  "uploads": [
   {
    "file": "2026-12-20-a-superpower.json",
@@ -75,6 +75,16 @@
    "file": "2026-12-22-g-float.json",
    "id": "P581-Lhiu54",
    "at": "2026-12-25T13:51:47.344Z"
+  },
+  {
+   "file": "2026-12-22-h-invisible.json",
+   "id": "AKHS01liUB0",
+   "kind": "short",
+   "at": "2026-12-25T15:06:02.552Z"
   }
+ ],
+ "lastSlot": "2026-12-25T16",
+ "slots": [
+  "2026-12-25T16"
  ]
 }
