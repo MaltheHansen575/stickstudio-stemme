@@ -1,0 +1,1200 @@
+{
+"v": "am_fenrir",
+"l": "en",
+"st": "cine",
+"a": "16:9",
+"sg": "yellow jacket",
+"ti": "30 Days in a Flooded City (Full Story)",
+"b": [
+[
+"You wake up because your bed is wet. The water in your apartment is already up to your knees.",
+"WAKE UP",
+1,
+{
+"set": "room",
+"act": "panic",
+"props": [
+"bed",
+"water"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"It's three in the morning. The power is already out. The only light is the orange glow of street lamps reflecting off the water.",
+"3 A.M.",
+1,
+{
+"set": "house",
+"act": "look",
+"props": [
+"lamp",
+"water"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"Outside, the street is a river. Cars float past your window like toys.",
+"STREET = RIVER",
+1,
+{
+"set": "street",
+"act": "look",
+"props": [
+"window",
+"rain"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"Real fact: just fifteen centimeters of fast-moving water can knock an adult off their feet. Sixty centimeters can float a car.",
+"15 CM",
+1,
+{
+"set": "street",
+"act": "point",
+"props": [
+"water"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"First rule of a flood: go up, never out. Moving water this deep can knock you off your feet.",
+"GO UP",
+1,
+{
+"set": "house",
+"act": "run",
+"props": [
+"door"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"You grab three things. Your phone, a bag of bread, and every bottle of water in the kitchen.",
+"GRAB 3 THINGS",
+1,
+{
+"set": "room",
+"act": "carry",
+"props": [
+"water",
+"backpack"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"You also grab a plastic bag and seal your phone inside it. Water and electronics don't mix, and that phone is your lifeline.",
+"BAG THE PHONE",
+1,
+{
+"set": "house",
+"act": "reach",
+"props": [
+"phone"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"The stairwell is dark and the water is already on the first steps. You climb, step by step, holding the rail.",
+"THE STAIRS",
+1,
+{
+"set": "house",
+"act": "walk",
+"props": [
+"flashlight"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"Because flood water is not water. It's sewage, oil and gasoline. One sip can make you sick for a week.",
+"DON'T DRINK IT",
+1,
+{
+"set": "street",
+"act": "think",
+"props": [
+"water"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Real rule: if you must touch flood water, cover every cut on your hands. Wounds in flood water get infected fast.",
+"COVER CUTS",
+1,
+{
+"set": "roof",
+"act": "sit",
+"props": [
+"water"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"Day two. You're on the roof. The water stopped rising at the second floor.",
+"ROOF",
+2,
+{
+"set": "roof",
+"act": "sit",
+"props": [
+"rain"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"From up here you see the whole neighborhood. Only the top floors stick out of the water, like a city of islands.",
+"CITY OF ISLANDS",
+2,
+{
+"set": "roof",
+"act": "look",
+"props": [
+"water"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Your phone has twelve percent battery. You turn it off and only check it once a day.",
+"12%",
+2,
+{
+"set": "roof",
+"act": "look",
+"props": [
+"phone"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Real trick: text messages get through when calls don't. They use far less network and battery.",
+"TEXT, DON'T CALL",
+2,
+{
+"set": "roof",
+"act": "reach",
+"props": [
+"phone"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"You send one text to your sister: alive, on the roof, ground floor gone. It takes an hour to say delivered.",
+"DELIVERED",
+2,
+{
+"set": "roof",
+"act": "sit",
+"props": [
+"phone"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Day three. The rain stops. The city is silent except for helicopters far away.",
+"SILENCE",
+3,
+{
+"set": "city",
+"act": "stand",
+"props": [],
+"mood": "calm",
+"night": false
+}
+],
+[
+"The silence is the strangest part. No cars, no buses, no music from the neighbors. Just water lapping against the walls.",
+"SILENCE",
+3,
+{
+"set": "roof",
+"act": "sit",
+"props": [
+"water"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You paint HELP on the roof with a can of paint from the storage room. Big letters.",
+"HELP",
+3,
+{
+"set": "roof",
+"act": "carry",
+"props": [
+"box"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Every letter is three meters tall. From a helicopter, small letters just look like stains.",
+"3 METERS",
+3,
+{
+"set": "roof",
+"act": "carry",
+"props": [
+"box"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Day four. A helicopter flies right over you. It doesn't stop.",
+"IT FLIES BY",
+4,
+{
+"set": "roof",
+"act": "point",
+"props": [],
+"mood": "danger",
+"night": false
+}
+],
+[
+"You wave until your arms burn. Real fact: in a big flood, helicopters go to the most urgent people first. Being dry on a roof puts you lower on the list.",
+"LOW ON THE LIST",
+4,
+{
+"set": "roof",
+"act": "point",
+"props": [],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Then at night you see a flashlight blinking in the building across the street. Three short, three long, three short.",
+"S.O.S.",
+4,
+{
+"set": "city",
+"act": "look",
+"props": [
+"flashlight"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"You watch it for an hour to be sure. It's not random. It's a pattern, repeating, again and again. Somebody knows the code.",
+"A PATTERN",
+4,
+{
+"set": "roof",
+"act": "look",
+"props": [
+"flashlight"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"Someone over there needs help more than you do.",
+"SOMEONE ELSE",
+4,
+{
+"set": "roof",
+"act": "think",
+"props": [
+"flashlight"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"Swimming is a bad idea. Cold, dirty water and whatever is under the surface.",
+"DON'T SWIM",
+5,
+{
+"set": "roof",
+"act": "think",
+"props": [
+"water"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Flood water hides things. Fences, open manholes, broken glass, cars. You can't see any of it through the brown surface.",
+"HIDDEN DANGER",
+5,
+{
+"set": "street",
+"act": "look",
+"props": [
+"water"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"So you take a door off its hinges. A wooden door floats. It's a raft.",
+"DOOR = RAFT",
+5,
+{
+"set": "house",
+"act": "carry",
+"props": [
+"door"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You test the raft first in the stairwell. It floats with you on it, but only if you lie flat and keep your weight in the middle.",
+"LIE FLAT",
+5,
+{
+"set": "house",
+"act": "sit",
+"props": [
+"door",
+"water"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"You tie a rope from your building and paddle with a broom. Thirty meters feels like three kilometers.",
+"30 METERS",
+6,
+{
+"set": "street",
+"act": "walk",
+"props": [
+"water"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"On the third floor sits an old man. He hasn't eaten in three days. But that's not the problem.",
+"THE PROBLEM",
+6,
+{
+"set": "room",
+"act": "talk",
+"props": [
+"person",
+"window"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"He's been blinking the flashlight for two nights because it's the only signal he knew. Three short, three long, three short. SOS.",
+"SOS",
+6,
+{
+"set": "house",
+"act": "talk",
+"props": [
+"flashlight",
+"person"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"He's diabetic. His insulin is in a fridge that has been under water for two days.",
+"NO INSULIN",
+6,
+{
+"set": "room",
+"act": "panic",
+"props": [
+"person"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"He shows you his blood sugar meter. The number is low and falling. Without insulin and food, he has a few days at most.",
+"FALLING",
+6,
+{
+"set": "house",
+"act": "look",
+"props": [
+"person"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"Insulin can stay good for about a month without a fridge, if it stays cool and dry.",
+"COOL + DRY",
+7,
+{
+"set": "room",
+"act": "think",
+"props": [
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"His spare pens are in the pharmacy two blocks away. Under water.",
+"2 BLOCKS",
+7,
+{
+"set": "city",
+"act": "look",
+"props": [
+"map"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You give him half your bread and some sugar from his own kitchen. Real rule: a diabetic with low blood sugar needs sugar fast, before anything else.",
+"SUGAR FIRST",
+7,
+{
+"set": "house",
+"act": "reach",
+"props": [
+"box",
+"person"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"Day eight. You paddle back to your roof to get the rope. And the water is rising again.",
+"RISING",
+8,
+{
+"set": "roof",
+"act": "panic",
+"props": [
+"rain"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"Upstream, a dam is releasing water. The radio says one more meter by tomorrow night.",
+"+1 METER",
+8,
+{
+"set": "roof",
+"act": "sit",
+"props": [
+"radio",
+"rain"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"You move everything you own up one floor. Water, bread, the radio, the paint can. Never keep supplies at the edge of rising water.",
+"MOVE IT UP",
+8,
+{
+"set": "house",
+"act": "carry",
+"props": [
+"box",
+"water"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"Day nine. You have one day to reach the pharmacy, or the old man won't make it.",
+"1 DAY",
+9,
+{
+"set": "street",
+"act": "walk",
+"props": [
+"water",
+"map"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"You don't dive in. You break the upstairs window of the building instead and go down the inside stairs.",
+"GO IN FROM ABOVE",
+10,
+{
+"set": "house",
+"act": "reach",
+"props": [
+"window"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"The stairs end in black water. You hold your breath and feel for the shelves.",
+"HOLD YOUR BREATH",
+10,
+{
+"set": "cellar",
+"act": "hide",
+"props": [
+"water",
+"shelf"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"You tie the rope around your waist and give the end to a railing. If you get lost in the dark, the rope brings you back.",
+"ROPE ON",
+10,
+{
+"set": "house",
+"act": "reach",
+"props": [
+"water"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"Third try. A sealed plastic box. Insulin pens, still dry inside.",
+"FOUND IT",
+11,
+{
+"set": "cellar",
+"act": "cheer",
+"props": [
+"box"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"You also take bandages, painkillers and water purification tablets. One tablet makes a liter of clear water safe in about thirty minutes.",
+"TABLETS",
+11,
+{
+"set": "house",
+"act": "carry",
+"props": [
+"box"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"On the way back you hear barking. A dog stuck on the roof of a car, shaking.",
+"A DOG",
+11,
+{
+"set": "street",
+"act": "look",
+"props": [
+"dog",
+"water"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You pull him onto the door raft. He licks your face the whole way back.",
+"NEW FRIEND",
+11,
+{
+"set": "street",
+"act": "sit",
+"props": [
+"dog",
+"water"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"He's a small brown mutt with a red collar. No name tag. Henrik later names him Anker. Anchor.",
+"ANKER",
+11,
+{
+"set": "street",
+"act": "sit",
+"props": [
+"dog",
+"door"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Day twelve. The old man is awake. He says his name is Henrik and he used to be a sailor.",
+"HENRIK",
+12,
+{
+"set": "room",
+"act": "talk",
+"props": [
+"person",
+"dog"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"He tells you about storms in the North Sea, forty years ago. Waves taller than this building. He says this flood is nothing. You almost believe him.",
+"THE NORTH SEA",
+12,
+{
+"set": "roof",
+"act": "talk",
+"props": [
+"person",
+"dog"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"Day thirteen. The second wave comes at night. The water reaches the third floor.",
+"SECOND WAVE",
+13,
+{
+"set": "room",
+"act": "panic",
+"props": [
+"water",
+"person"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"You move everyone to the roof. Henrik, the dog, the insulin, two bottles of water.",
+"ROOF AGAIN",
+13,
+{
+"set": "roof",
+"act": "carry",
+"props": [
+"water",
+"dog"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"You build a shelter from a tarp and two broken chairs. Wind and rain cool your body faster than cold air alone.",
+"TARP SHELTER",
+13,
+{
+"set": "roof",
+"act": "carry",
+"props": [
+"tent"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"Day fifteen. The water stops one step below the roof. One step.",
+"1 STEP",
+15,
+{
+"set": "roof",
+"act": "look",
+"props": [
+"water"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"And then Henrik points at the horizon and says one word: boat.",
+"BOAT",
+15,
+{
+"set": "roof",
+"act": "point",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Henrik whispers: don't wave. People who steal in a disaster don't want witnesses.",
+"DON'T WAVE",
+16,
+{
+"set": "roof",
+"act": "hide",
+"props": [
+"person"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"You lie flat on the roof until the boat is gone. The dog doesn't make a sound.",
+"STAY DOWN",
+16,
+{
+"set": "roof",
+"act": "hide",
+"props": [
+"dog"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"Real rule: in a disaster, most strangers help. But if someone is taking things, stay out of sight. Your safety comes first.",
+"STAY HIDDEN",
+16,
+{
+"set": "roof",
+"act": "hide",
+"props": [
+"dog"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Day eighteen. Water: one bottle left. You start collecting rain in every plastic bag you have.",
+"RAIN WATER",
+18,
+{
+"set": "roof",
+"act": "reach",
+"props": [
+"rain",
+"water"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Real fact: a person needs about two liters a day just to drink. Three people and a dog need a lot more than one bottle.",
+"2 LITERS A DAY",
+18,
+{
+"set": "roof",
+"act": "count",
+"props": [
+"water"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"Rain from the sky is clean. Rain that touched the roof first needs boiling.",
+"FROM THE SKY",
+18,
+{
+"set": "roof",
+"act": "drink",
+"props": [
+"rain"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"You stretch the tarp into a funnel and let it drain into a bucket. One heavy shower fills it halfway.",
+"TARP FUNNEL",
+18,
+{
+"set": "roof",
+"act": "reach",
+"props": [
+"tent",
+"rain"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Day nineteen. Henrik builds a radio antenna from a coat hanger and a gutter. He was a sailor after all.",
+"ANTENNA",
+19,
+{
+"set": "roof",
+"act": "sit",
+"props": [
+"radio",
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"He says on ships they always made antennas from whatever metal was lying around. The higher and longer, the better.",
+"HIGHER = FURTHER",
+19,
+{
+"set": "roof",
+"act": "reach",
+"props": [
+"radio"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"The radio finally answers. A rescue center. They're drowning in calls. Your wait: four more days.",
+"4 DAYS",
+20,
+{
+"set": "roof",
+"act": "talk",
+"props": [
+"radio"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"They ask how many people, any injuries, any medical needs. Henrik says: one diabetic, one dog, and a very tired young man.",
+"HOW MANY?",
+20,
+{
+"set": "roof",
+"act": "talk",
+"props": [
+"radio",
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Day twenty-one. The boat with the three men comes back. And this time it stops at your building.",
+"THEY'RE BACK",
+21,
+{
+"set": "street",
+"act": "look",
+"props": [
+"person"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"One of them climbs the fire stairs. Then he sees the dog. And the dog sees him.",
+"THE DOG",
+22,
+{
+"set": "roof",
+"act": "defend",
+"props": [
+"dog",
+"person"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"The dog growls, louder than you've ever heard a dog growl.",
+"GRRR",
+22,
+{
+"set": "roof",
+"act": "panic",
+"props": [
+"dog"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"He says he's not here to rob you. His little sister is on the boat. She needs insulin.",
+"INSULIN?",
+23,
+{
+"set": "roof",
+"act": "talk",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You have pens for Henrik for twenty days. You give her five days' worth.",
+"SHARE IT",
+23,
+{
+"set": "roof",
+"act": "reach",
+"props": [
+"box",
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Henrik says it himself before you can ask. A sailor shares. That's the rule at sea, and the water is the sea now.",
+"A SAILOR SHARES",
+23,
+{
+"set": "roof",
+"act": "talk",
+"props": [
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"In return he gives you water, canned beans, and a working phone charger.",
+"TRADE",
+24,
+{
+"set": "roof",
+"act": "carry",
+"props": [
+"water",
+"cans"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"His name is Yusuf. He's not a thief. He borrowed the boat to search for his sister and took TVs to trade for medicine. You believe him.",
+"YUSUF",
+24,
+{
+"set": "roof",
+"act": "talk",
+"props": [
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Day twenty-five. You charge the phone and send your exact location to the rescue center.",
+"GPS",
+25,
+{
+"set": "roof",
+"act": "look",
+"props": [
+"phone"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Day twenty-seven. The water drops. You can see the roofs of cars again.",
+"WATER DROPS",
+27,
+{
+"set": "city",
+"act": "look",
+"props": [],
+"mood": "calm",
+"night": false
+}
+],
+[
+"The streets look like a war zone. Mud everywhere, cars on top of each other. But the water is going down by a hand's width every day.",
+"GOING DOWN",
+27,
+{
+"set": "street",
+"act": "look",
+"props": [
+"water"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Real rule: even when the water goes down, don't walk in the mud yet. It can hide live electric cables.",
+"LIVE CABLES",
+28,
+{
+"set": "street",
+"act": "point",
+"props": [],
+"mood": "danger",
+"night": false
+}
+],
+[
+"Day thirty. A gray rescue boat with a blue light stops below your building.",
+"RESCUE",
+30,
+{
+"set": "street",
+"act": "cheer",
+"props": [
+"water"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"The rescuer asks who's in charge up here. Henrik points at you. You didn't know you were.",
+"IN CHARGE",
+30,
+{
+"set": "roof",
+"act": "stand",
+"props": [
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Henrik goes first. Then the dog. Then you, with one insulin pen left in your pocket.",
+"LAST PEN",
+30,
+{
+"set": "street",
+"act": "walk",
+"props": [
+"dog",
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Thirty days. One door raft, one dog, one sailor, and a deal on the fire stairs.",
+"30 DAYS",
+30,
+{
+"set": "city",
+"act": "stand",
+"props": [
+"dog"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"So tell me. Would you have shared Henrik's insulin with a stranger from a looting boat? Comment yes or no.",
+"WOULD YOU?",
+30,
+{
+"set": "roof",
+"act": "point",
+"props": [],
+"mood": "calm",
+"night": false
+}
+]
+],
+"yt": {
+"title": "The City Flooded Overnight: 30 Days on a Rooftop (Full Story)",
+"description": "You wake up and the water is at your knees. The street is a river, and the ground floor is gone.\n\nThe full 30-day survival story in one film, with the real flood rules: go up, never out, why flood water is never drinking water, how a door becomes a raft, and why you text instead of call.\n\nWould you have shared the insulin? Tell me in the comments.\n#survival #stickman #animation #flood #survivalstory",
+"tags": [
+"flood",
+"survival",
+"stickman",
+"animation",
+"survival story",
+"30 days",
+"full story"
+]
+}
+}
