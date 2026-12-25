@@ -32,3 +32,4 @@ Kilder: vidIQ-tal for @inthistown-q5v (16.900 følgere, 7,8 mio. visninger), mak
 
 ## Log
 - 20. dec 2026: start med 8 manus. Ingen tal endnu.
+- 25. dec (kommentar): en seer så, at Kevins mor stod på jorden, selvom alle svæver (`mom:look+free`). Brug kun `free`, når manus selv siger, at personen er undtaget.
