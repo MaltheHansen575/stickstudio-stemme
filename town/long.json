@@ -13,7 +13,14 @@
   "2026-12-22-c-backward-clock.json",
   "2026-12-22-d-one-song.json",
   "2026-12-22-e-before-sunrise.json",
-  "2026-12-22-f-secret-room.json"
+  "2026-12-22-f-secret-room.json",
+  "2026-12-22-g-float.json",
+  "2026-12-22-h-invisible.json",
+  "2026-12-25-02-midnight-freeze.json",
+  "2026-12-25-03-money-garden.json",
+  "2026-12-25-04-dad-shrinks.json",
+  "2026-12-25-06-nobody-says-your-name.json",
+  "2026-12-25-07-pause.json"
  ],
  "uploads": [
   {
@@ -40,6 +47,19 @@
     "2026-12-22-d-one-song.json",
     "2026-12-22-e-before-sunrise.json",
     "2026-12-22-f-secret-room.json"
+   ]
+  },
+  {
+   "id": "4J063o2D30Q",
+   "at": "2026-12-25T21:32:07.750Z",
+   "from": [
+    "2026-12-22-g-float.json",
+    "2026-12-22-h-invisible.json",
+    "2026-12-25-02-midnight-freeze.json",
+    "2026-12-25-03-money-garden.json",
+    "2026-12-25-04-dad-shrinks.json",
+    "2026-12-25-06-nobody-says-your-name.json",
+    "2026-12-25-07-pause.json"
    ]
   }
  ]
