@@ -40,20 +40,6 @@
    }
   ],
   [
-   "And grandpa's reflection waves back two seconds late. Nobody knows why. Not even grandpa.",
-   "TWO SECONDS",
-   "",
-   {
-    "set": "street",
-    "act": "stand",
-    "mood": "calm",
-    "cast": [
-     "grandpa:stand+mirror=cheer"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "Kevin's reflection beats him at basketball every day. Kevin has never won once. Not once.",
    "NEVER ONCE",
    "",

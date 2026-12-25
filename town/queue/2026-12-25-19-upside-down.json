@@ -40,23 +40,6 @@
    }
   ],
   [
-   "And grandpa has been trying to eat the same bowl of soup since Easter.",
-   "SOUP SINCE EASTER",
-   "",
-   {
-    "set": "house",
-    "act": "look",
-    "mood": "calm",
-    "cast": [
-     "grandpa:look+hold=soup"
-    ],
-    "shot": "medium",
-    "props": [
-     "table"
-    ]
-   }
-  ],
-  [
    "But not me. I tried a headstand every night for a year, and I fell over every night for a year.",
    "BUT NOT ME",
    "",

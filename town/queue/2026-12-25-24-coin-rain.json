@@ -41,39 +41,6 @@
    }
   ],
   [
-   "The baker stopped baking years ago. He just puts his cake out as a decoration.",
-   "NO MORE BAKING",
-   "",
-   {
-    "set": "street",
-    "act": "sleep",
-    "mood": "calm",
-    "cast": [
-     "baker:sleep"
-    ],
-    "shot": "medium",
-    "props": [
-     "cake@1.3,.2"
-    ],
-    "weather": "coins"
-   }
-  ],
-  [
-   "My best friend Kevin sleeps with his window open and wakes up rich.",
-   "WAKES UP RICH",
-   "",
-   {
-    "set": "street",
-    "act": "cheer",
-    "mood": "calm",
-    "cast": [
-     "kevin:cheer+hold=moneybasket"
-    ],
-    "shot": "medium",
-    "weather": "coins"
-   }
-  ],
-  [
    "But not me. Wherever I stood, the sun came out.",
    "BUT NOT ME",
    "",

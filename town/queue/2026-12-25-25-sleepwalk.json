@@ -41,24 +41,6 @@
    }
   ],
   [
-   "And the bus driver sleeps at the wheel, so the bus has been at the same stop since March.",
-   "SINCE MARCH",
-   "",
-   {
-    "set": "street",
-    "act": "sit",
-    "mood": "calm",
-    "cast": [
-     "driver:sit+face=blink+emo=z",
-     "old:sit+face=blink+emo=z+at=1.4,-.2"
-    ],
-    "shot": "medium",
-    "props": [
-     "bench"
-    ]
-   }
-  ],
-  [
    "But not me. I counted sheep up to nine thousand. Then the sheep fell asleep.",
    "BUT NOT ME",
    "",
@@ -204,26 +186,6 @@
      "hero:talk+hold=can+at=-.8"
     ],
     "shot": "medium"
-   }
-  ],
-  [
-   "Then something happened that nobody here had ever seen. The whole town stood up, wide awake, and clapped.",
-   "WIDE AWAKE",
-   "",
-   {
-    "set": "city",
-    "act": "cheer",
-    "mood": "calm",
-    "cast": [
-     "mayor:cheer+at=-1.5,-.2",
-     "hero:look+at=0,.4",
-     "linda:cheer+at=1.5,-.2"
-    ],
-    "shot": "wide",
-    "crowd": {
-     "n": 10,
-     "act": "cheer"
-    }
    }
   ],
   [

@@ -28,24 +28,6 @@
    }
   ],
   [
-   "You see, the baker throws the bread at you as you pass. If you miss it, that's Tuesday's lunch gone.",
-   "CATCH YOUR LUNCH",
-   "",
-   {
-    "set": "street",
-    "act": "run",
-    "mood": "calm",
-    "cast": [
-     "baker:run+hold=bread",
-     "kid:run+at=1.4,-.2"
-    ],
-    "shot": "medium",
-    "props": [
-     "breadair"
-    ]
-   }
-  ],
-  [
    "And weddings are a relay. You hope you get the right groom.",
    "RIGHT GROOM",
    "",

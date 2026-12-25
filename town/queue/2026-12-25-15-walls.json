@@ -40,21 +40,6 @@
    }
   ],
   [
-   "The barber cuts hair with his client glued to the wall, and nobody has fallen since Tuesday.",
-   "SINCE TUESDAY",
-   "",
-   {
-    "set": "street",
-    "act": "talk",
-    "mood": "calm",
-    "cast": [
-     "dad:talk+wall=L2.2+hold=scissors",
-     "grandpa:laugh+wall=R2.2"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "Kevin walks the school wall so fast the chalk can't keep up with him.",
    "CHALK",
    "",

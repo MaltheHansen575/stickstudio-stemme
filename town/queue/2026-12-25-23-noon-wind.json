@@ -40,21 +40,6 @@
    }
   ],
   [
-   "And grandpa opens his umbrella at eleven fifty-nine. He calls it his bus.",
-   "HIS BUS",
-   "",
-   {
-    "set": "street",
-    "act": "cheer",
-    "mood": "calm",
-    "cast": [
-     "grandpa:cheer+float=1.4+hold=umbrella"
-    ],
-    "shot": "medium",
-    "wind": true
-   }
-  ],
-  [
    "My best friend Kevin has landed in eleven different swimming pools. He brings a towel now.",
    "ELEVEN POOLS",
    "",

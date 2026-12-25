@@ -43,27 +43,6 @@
    }
   ],
   [
-   "And at the last town meeting they voted for eleven hours, because nobody could say yes with a straight face.",
-   "ELEVEN HOURS",
-   "",
-   {
-    "set": "city",
-    "act": "laugh",
-    "mood": "calm",
-    "cast": [
-     "mayor:laugh"
-    ],
-    "shot": "wide",
-    "props": [
-     "podium"
-    ],
-    "crowd": {
-     "n": 10,
-     "act": "laugh"
-    }
-   }
-  ],
-  [
    "My neighbor Linda laughed at a rake once. That was in June. She still isn't done.",
    "SINCE JUNE",
    "",
