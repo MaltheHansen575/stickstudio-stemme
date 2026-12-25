@@ -39,7 +39,7 @@ Sæt `"rate": 1.32` i manus for den hurtige, lidt højere fortællerstemme (`aut
 `town3d/town3d.js` klipper ca. hvert 1,3. sekund, bruger ét stort hvidt ord med tyk sort kant ad gangen og starter på et tæt skud, ikke en aerial.
 
 ## Lange samlevideoer (4 om dagen)
-`.github/workflows/long-kanal2.yml` kører kl. ca. 08.41, 12.41, 16.41 og 20.41 dansk tid. `auto/long.cjs town` samler 8 historier (helst nogle der allerede er lagt op som Shorts) til én "In This Town Stories Compilation #N" i 16:9 (1280×720, ca. 9-10 min), som laves i 3D og lægges op som almindelig video. Brugte historier huskes i `town/long.json`.
+`.github/workflows/long-kanal2.yml` kører kl. ca. 08.41, 12.41, 16.41 og 20.41 dansk tid. `auto/long.cjs town` samler 8 historier (kun dem, der allerede er lagt op som Shorts; der skal være mindst 6 ubrugte) til én "In This Town Stories Compilation #N" i 16:9 (1280×720, ca. 9-10 min), som laves i 3D og lægges op som almindelig video. Brugte historier huskes i `town/long.json`.
 
 ## Fast lydstyrke og tjek før upload
 `auto/mix.cjs` løfter alle videoer til -14 LUFS (YouTubes niveau) med toppe under -1 dBTP. `auto/check.cjs` tjekker den færdige video og stopper upload ved manglende lyd, forkert format, sort eller frosset billede. Kontrolbillederne ligger sammen med videoen under GitHub Actions i 7 dage.
