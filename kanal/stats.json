@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:19:55.565Z",
+ "updated": "2026-12-25T02:19:49.121Z",
  "videos": [
   {
    "id": "1Jx_babtITE",
@@ -21,6 +21,10 @@
    "views": 5,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 9,
+   "avgViewPct": 15.22,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-22-j-rooftop-4.json"
   },
   {
@@ -29,9 +33,13 @@
    "published": "2026-12-23T01:08:28Z",
    "privacy": "public",
    "duration": "PT57S",
-   "views": 6,
+   "views": 8,
    "likes": 1,
    "comments": 0,
+   "avgViewSec": 10,
+   "avgViewPct": 19.24,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-22-j-rooftop-3.json"
   },
   {
@@ -40,9 +48,13 @@
    "published": "2026-12-22T23:42:49Z",
    "privacy": "public",
    "duration": "PT49S",
-   "views": 34,
+   "views": 36,
    "likes": 1,
    "comments": 0,
+   "avgViewSec": 14,
+   "avgViewPct": 30.09,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-22-j-rooftop-2.json"
   },
   {
@@ -54,6 +66,10 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 32,
+   "avgViewPct": 58.81000000000001,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-22-j-rooftop-1.json"
   },
   {
@@ -62,9 +78,13 @@
    "published": "2026-12-22T21:43:39Z",
    "privacy": "public",
    "duration": "PT53S",
-   "views": 106,
+   "views": 107,
    "likes": 1,
    "comments": 0,
+   "avgViewSec": 15,
+   "avgViewPct": 29.439999999999998,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-22-i-elevator-5.json"
   },
   {
@@ -76,6 +96,10 @@
    "views": 95,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 22,
+   "avgViewPct": 42.44,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-22-i-elevator-4.json"
   },
   {
@@ -87,6 +111,10 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 0,
+   "avgViewPct": 0,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-22-i-elevator-3.json"
   },
   {
@@ -98,6 +126,10 @@
    "views": 17,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 8,
+   "avgViewPct": 19.59,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-22-i-elevator-2.json"
   },
   {
@@ -109,6 +141,10 @@
    "views": 103,
    "likes": 1,
    "comments": 0,
+   "avgViewSec": 31,
+   "avgViewPct": 62.62,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-22-i-elevator-1.json"
   },
   {
@@ -117,9 +153,13 @@
    "published": "2026-12-21T21:48:56Z",
    "privacy": "public",
    "duration": "PT52S",
-   "views": 578,
+   "views": 577,
    "likes": 2,
    "comments": 0,
+   "avgViewSec": 17,
+   "avgViewPct": 34.19,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-c-flooded-city-5.json"
   },
   {
@@ -131,6 +171,10 @@
    "views": 39,
    "likes": 1,
    "comments": 0,
+   "avgViewSec": 72,
+   "avgViewPct": 124.83999999999999,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-c-flooded-city-4.json"
   },
   {
@@ -142,8 +186,8 @@
    "views": 58,
    "likes": 0,
    "comments": 0,
-   "avgViewSec": 6,
-   "avgViewPct": 11.3,
+   "avgViewSec": 25,
+   "avgViewPct": 44.27,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-c-flooded-city-3.json"
@@ -157,8 +201,8 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "avgViewSec": 10,
-   "avgViewPct": 17.67,
+   "avgViewSec": 29,
+   "avgViewPct": 48.97,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-c-flooded-city-2.json"
@@ -172,6 +216,10 @@
    "views": 909,
    "likes": 12,
    "comments": 0,
+   "avgViewSec": 33,
+   "avgViewPct": 50.86999999999999,
+   "subsGained": 2,
+   "shares": 0,
    "script": "done/2026-12-20-c-flooded-city-1.json"
   },
   {
@@ -184,7 +232,7 @@
    "likes": 1,
    "comments": 0,
    "avgViewSec": 21,
-   "avgViewPct": 39.7,
+   "avgViewPct": 39.83,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-b-desert-5.json"
@@ -198,8 +246,8 @@
    "views": 334,
    "likes": 2,
    "comments": 0,
-   "avgViewSec": 42,
-   "avgViewPct": 84.83,
+   "avgViewSec": 41,
+   "avgViewPct": 83.65,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-b-desert-4.json"
@@ -228,6 +276,10 @@
    "views": 3,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 5,
+   "avgViewPct": 12.23,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-20-b-desert-2.json"
   },
   {
@@ -239,8 +291,8 @@
    "views": 5,
    "likes": 0,
    "comments": 0,
-   "avgViewSec": 4,
-   "avgViewPct": 7.32,
+   "avgViewSec": 11,
+   "avgViewPct": 20.63,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-b-desert-1.json"
@@ -254,9 +306,9 @@
    "views": 32,
    "likes": 4,
    "comments": 1,
-   "avgViewSec": 0,
-   "avgViewPct": 0,
-   "subsGained": 0,
+   "avgViewSec": 37,
+   "avgViewPct": 58.03,
+   "subsGained": 1,
    "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-5.json"
   },
@@ -266,9 +318,13 @@
    "published": "2026-12-20T21:08:49Z",
    "privacy": "public",
    "duration": "PT1M1S",
-   "views": 52,
+   "views": 54,
    "likes": 2,
    "comments": 0,
+   "avgViewSec": 20,
+   "avgViewPct": 33.15,
+   "subsGained": 1,
+   "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-4.json"
   },
   {
@@ -280,8 +336,8 @@
    "views": 99,
    "likes": 3,
    "comments": 0,
-   "avgViewSec": 27,
-   "avgViewPct": 43.44,
+   "avgViewSec": 35,
+   "avgViewPct": 55.93,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-3.json"
@@ -311,7 +367,7 @@
    "likes": 5,
    "comments": 0,
    "avgViewSec": 34,
-   "avgViewPct": 53.6,
+   "avgViewPct": 53.15,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-2.json"
@@ -325,8 +381,8 @@
    "views": 17,
    "likes": 1,
    "comments": 0,
-   "avgViewSec": 14,
-   "avgViewPct": 21.77,
+   "avgViewSec": 11,
+   "avgViewPct": 16.51,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-1.json"
@@ -340,8 +396,8 @@
    "views": 20,
    "likes": 2,
    "comments": 0,
-   "avgViewSec": 27,
-   "avgViewPct": 40.42,
+   "avgViewSec": 30,
+   "avgViewPct": 44.28,
    "subsGained": 0,
    "shares": 0
   },
@@ -354,8 +410,8 @@
    "views": 10,
    "likes": 0,
    "comments": 0,
-   "avgViewSec": 42,
-   "avgViewPct": 58.050000000000004,
+   "avgViewSec": 31,
+   "avgViewPct": 42.62,
    "subsGained": 0,
    "shares": 0
   },
@@ -369,7 +425,7 @@
    "likes": 8,
    "comments": 1,
    "avgViewSec": 21,
-   "avgViewPct": 31.25,
+   "avgViewPct": 31.259999999999998,
    "subsGained": 1,
    "shares": 0
   },
@@ -383,7 +439,7 @@
    "likes": 6,
    "comments": 0,
    "avgViewSec": 66,
-   "avgViewPct": 104.32,
+   "avgViewPct": 104.02,
    "subsGained": 2,
    "shares": 1
   },
@@ -393,11 +449,11 @@
    "published": "2026-12-20T09:19:05Z",
    "privacy": "public",
    "duration": "PT1M2S",
-   "views": 1224,
+   "views": 1222,
    "likes": 15,
    "comments": 0,
    "avgViewSec": 29,
-   "avgViewPct": 46.92,
+   "avgViewPct": 47.01,
    "subsGained": 2,
    "shares": 0
   },
@@ -418,9 +474,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "6362",
+  "viewCount": "6381",
   "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "32"
+  "videoCount": "30"
  }
 }
