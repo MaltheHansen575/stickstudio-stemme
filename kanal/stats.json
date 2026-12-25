@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T16:23:25.711Z",
+ "updated": "2026-12-25T17:24:12.987Z",
  "videos": [
   {
    "id": "8vIFWWlcMo4",
    "title": "What If the Only Bridge in Town Was Blocked? (Part 3)",
-   "published": "2026-12-25T17:00:00Z",
-   "privacy": "private",
+   "published": "2026-12-25T17:00:15Z",
+   "privacy": "public",
    "duration": "PT59S",
    "views": 0,
    "likes": 0,
@@ -18,7 +18,7 @@
    "published": "2026-12-25T16:00:19Z",
    "privacy": "public",
    "duration": "PT57S",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-l-blackout-2.json"
@@ -40,7 +40,7 @@
    "published": "2026-12-25T13:24:03Z",
    "privacy": "public",
    "duration": "PT8M38S",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-b-flooded-city-full.json"
@@ -106,7 +106,7 @@
    "published": "2026-12-25T05:06:33Z",
    "privacy": "public",
    "duration": "PT1M3S",
-   "views": 11,
+   "views": 10,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-k-subway-1.json"
@@ -3607,6 +3607,6 @@
   "viewCount": "6391",
   "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "41"
+  "videoCount": "42"
  }
 }
