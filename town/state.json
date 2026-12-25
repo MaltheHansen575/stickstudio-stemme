@@ -1,5 +1,5 @@
 {
- "lastUpload": "2026-12-25T15:29:18.807Z",
+ "lastUpload": "2026-12-25T15:48:37.613Z",
  "uploads": [
   {
    "file": "2026-12-20-a-superpower.json",
@@ -87,11 +87,18 @@
    "id": "0bsMRGfWAGA",
    "kind": "short",
    "at": "2026-12-25T16:00:00.000Z"
+  },
+  {
+   "file": "2026-12-25-03-money-garden.json",
+   "id": "EzR6AjU6F-g",
+   "kind": "short",
+   "at": "2026-12-25T17:00:00.000Z"
   }
  ],
- "lastSlot": "2026-12-25T17",
+ "lastSlot": "2026-12-25T18",
  "slots": [
   "2026-12-25T16",
-  "2026-12-25T17"
+  "2026-12-25T17",
+  "2026-12-25T18"
  ]
 }
