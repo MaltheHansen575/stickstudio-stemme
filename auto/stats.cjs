@@ -33,6 +33,13 @@ const get = (url, tok) => fetch(url, { headers: { Authorization: 'Bearer ' + tok
     const h = a.columnHeaders.map(c => c.name);
     for (const row of a.rows || []) { const o = Object.fromEntries(h.map((n, i) => [n, row[i]])); if (byId[o.video]) Object.assign(byId[o.video], { avgViewSec: o.averageViewDuration, avgViewPct: o.averageViewPercentage, subsGained: o.subscribersGained, shares: o.shares }) }
   } catch (e) { out.errors.push('analytics: ' + e.message) }
+  // fastholdelses-kurve for de 8 mest sete (bruges af yt-retention via auto/skilltjek.py)
+  for (const v of Object.values(byId).filter(v => v.privacy === 'public' && v.views >= 100).sort((a, b) => b.views - a.views).slice(0, 8)) {
+    try {
+      const a = await get(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=2020-01-01&endDate=${new Date().toISOString().slice(0, 10)}&metrics=audienceWatchRatio&dimensions=elapsedVideoTimeRatio&filters=video==${v.id}`, tok);
+      if (a.rows?.length) v.curve = a.rows;
+    } catch (e) { out.errors.push('kurve ' + v.id + ': ' + e.message) }
+  }
   // kobl til manus-filen
   const st = fs.existsSync(path.join(dir, 'state.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'state.json'), 'utf8')) : {};
   for (const u of st.uploads || []) if (byId[u.id]) byId[u.id].script = 'done/' + u.file;
