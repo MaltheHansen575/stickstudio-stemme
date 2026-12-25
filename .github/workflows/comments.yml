@@ -1,0 +1,47 @@
+# Svarer på kommentarer (Malthe sagde ja 25. dec 2026) og gemmer de ubesvarede til næste daglige runde.
+name: Kommentarer
+
+on:
+  schedule:
+    - cron: '23 5,17 * * *'
+  push:
+    branches: [main]
+    paths: ['kanal/replies.json', 'town/replies.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: comments
+
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        dir: [kanal, town]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Svar og hent kommentarer
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          DIR: ${{ matrix.dir }}
+        run: |
+          if [ ! -f "$DIR/reply.enc" ]; then echo "Kommentar-login til $DIR mangler endnu"; exit 0; fi
+          export YT_REFRESH_TOKEN=$(openssl enc -d -aes-256-cbc -pbkdf2 -pass env:YT_CLIENT_SECRET -in "$DIR/reply.enc")
+          echo "::add-mask::$YT_REFRESH_TOKEN"
+          node auto/replies.cjs "$DIR"
+      - name: Gem
+        env:
+          DIR: ${{ matrix.dir }}
+        run: |
+          [ -f "$DIR/comments.json" ] || exit 0
+          git add "$DIR/comments.json"
+          git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" commit -m "Kommentarer $DIR $(date -u +%F)" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" pull --rebase -q || true; done; exit 1
