@@ -1,0 +1,327 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Everybody's Candle Never Goes Out",
+ "rule": "hold=candle",
+ "hook": "EVERYBODY'S CANDLE|NEVER GOES OUT|except mine",
+ "b": [
+  [
+   "In this town, everybody has a candle that never goes out. Except mine. Mine dies if you breathe near it. Huss, huss, huss.",
+   "NEVER GOES OUT",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=0,.4",
+     "linda:cheer+at=1.5,-.3",
+     "kevin:cheer+at=-1.5,-.3"
+    ],
+    "shot": "medium",
+    "night": true,
+    "crowd": {
+     "n": 6,
+     "act": "cheer",
+     "mods": "hold=candle"
+    }
+   }
+  ],
+  [
+   "You see, the mailman's candle burns in the rain. He reads your letters by it. All of them.",
+   "IN THE RAIN",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "mailman:walk"
+    ],
+    "shot": "medium",
+    "night": true,
+    "weather": "rain"
+   }
+  ],
+  [
+   "The baker's candle bakes one very small bun.",
+   "ONE SMALL BUN",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "baker:cheer"
+    ],
+    "shot": "medium",
+    "night": true,
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "And grandpa has had his in the bath. Twice. He told the whole town about it.",
+   "IN THE BATH",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "grandpa:talk",
+     "kid:laugh+at=1.4,-.2"
+    ],
+    "shot": "medium",
+    "night": true,
+    "props": [
+     "puddle"
+    ]
+   }
+  ],
+  [
+   "My best friend Kevin runs with his. It just makes him look faster.",
+   "LOOKS FASTER",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "kevin:run"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "My neighbor Linda put hers on a birthday cake, and they sang for six days.",
+   "SIX DAYS",
+   "",
+   {
+    "set": "house",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "linda:cheer"
+    ],
+    "shot": "medium",
+    "night": true,
+    "props": [
+     "cake@1.1,.3"
+    ]
+   }
+  ],
+  [
+   "But not me. A sneeze, a door, a moth. Poof. Dark again.",
+   "POOF",
+   "",
+   {
+    "set": "room",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad"
+    ],
+    "shot": "close",
+    "night": true
+   }
+  ],
+  [
+   "Huss, huss, huss. So day by day, I learned to light it. With wet wood. With cold hands. With my eyes closed.",
+   "I LEARNED TO LIGHT IT",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=candle"
+    ],
+    "shot": "medium",
+    "night": true,
+    "props": [
+     "fire@1.3,.1"
+    ]
+   }
+  ],
+  [
+   "Then came the Night of Lights. Every candle in town in one square, and they put me in the back, because I was ruining the picture.",
+   "NIGHT OF LIGHTS",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=0,.4",
+     "adult:laugh+at=1.6,-.4",
+     "kid:laugh+at=-1.6,-.4"
+    ],
+    "shot": "wide",
+    "night": true,
+    "crowd": {
+     "n": 10,
+     "act": "laugh",
+     "mods": "hold=candle"
+    },
+    "props": [
+     "bunting"
+    ]
+   }
+  ],
+  [
+   "Then a wind came down from the mountain. The kind that comes once every hundred years.",
+   "ONCE IN A HUNDRED YEARS",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "tense",
+    "cast": [
+     "mayor:panic",
+     "linda:panic+at=1.4,-.3"
+    ],
+    "shot": "medium",
+    "night": true,
+    "wind": true
+   }
+  ],
+  [
+   "Every candle went out. All of them, at once. Nobody in this town had ever been in the dark before.",
+   "ALL OF THEM",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "kevin:panic+free",
+     "grandma:panic+free+at=1.4,-.3"
+    ],
+    "shot": "wide",
+    "night": true,
+    "wind": true,
+    "rule": "",
+    "crowd": {
+     "n": 8,
+     "act": "panic",
+     "mods": ""
+    }
+   }
+  ],
+  [
+   "They held on to each other and waited for the light to come back by itself. It doesn't do that. I would know.",
+   "I WOULD KNOW",
+   "",
+   {
+    "set": "city",
+    "act": "walk",
+    "mood": "tense",
+    "cast": [
+     "hero:walk",
+     "adult:sad+free+at=1.5,-.4"
+    ],
+    "shot": "medium",
+    "night": true,
+    "rule": "",
+    "crowd": {
+     "n": 6,
+     "act": "sad",
+     "mods": ""
+    }
+   }
+  ],
+  [
+   "I knelt down, cupped my hands, and lit mine. Then I went from one to the next. Two hundred and twelve candles. All by myself.",
+   "TWO HUNDRED AND TWELVE",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+hold=candle",
+     "grandma:cheer+at=1.4,-.2"
+    ],
+    "shot": "medium",
+    "night": true,
+    "count": 212,
+    "crowd": {
+     "n": 8,
+     "act": "cheer",
+     "mods": "hold=candle"
+    }
+   }
+  ],
+  [
+   "Linda asked who taught me that. I said, while yours never went out, mine went out every day.",
+   "EVERY DAY",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "linda:talk+at=.9",
+     "hero:talk+hold=candle+at=-.8"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "Now, once a year, the whole town blows out its candles on purpose. And every kid has to light their own.",
+   "ON PURPOSE",
+   "",
+   {
+    "set": "city",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "kid:reach+at=-1",
+     "kevin:reach+at=1"
+    ],
+    "shot": "medium",
+    "night": true,
+    "props": [
+     "fire@0,-.8"
+    ]
+   }
+  ],
+  [
+   "In this town, everybody's candle never goes out. Except mine. It's out right now. I'm not worried. Huss, huss, huss.",
+   "I'M NOT WORRIED",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+at=0,.4",
+     "linda:cheer+at=1.5,-.3",
+     "grandpa:cheer+at=-1.5,-.3"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everybody's Candle Never Goes Out 🕯️",
+  "description": "Everybody here is born with a candle that never goes out. Mine dies in every little wind, so I got good at something nobody else could do.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "candle",
+   "light"
+  ]
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Everybody Is a Giant",
+ "rule": "scale=1.7",
+ "hook": "EVERYBODY|IS A GIANT|except me",
+ "b": [
+  [
+   "In this town, everybody is a giant. Except me. I come up to their belts. Huss, huss, huss.",
+   "GIANTS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=0,.5",
+     "adult:laugh+at=-1.7,-.6",
+     "linda:laugh+at=1.7,-.6"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "You see, the baker's smallest loaf is my bed.",
+   "MY BED",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "baker:cheer+hold=bread+at=-.8",
+     "hero:sad+at=1.1,.5"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "The teacher writes so high on the board that I've only ever seen the bottom of the alphabet.",
+   "BOTTOM OF THE ALPHABET",
+   "",
+   {
+    "set": "school",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "teacher:reach+hold=chalk+at=.6",
+     "hero:look+at=-1.2,.5"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And when grandma sneezes, they close two streets.",
+   "TWO STREETS CLOSED",
+   "",
+   {
+    "set": "street",
+    "act": "sneeze",
+    "mood": "calm",
+    "cast": [
+     "grandma:sneeze+sneeze=wet",
+     "hero:panic+at=1.5,.4"
+    ],
+    "shot": "medium",
+    "wind": true
+   }
+  ],
+  [
+   "My best friend Kevin carries me to school in his lunch bag. I share it with a sandwich.",
+   "LUNCH BAG",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "kevin:walk+hold=bag"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "My neighbor Linda drinks from a watering can and calls it a small coffee.",
+   "SMALL COFFEE",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "linda:cheer+hold=can"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "But not me. I drank my milk, I hung from the fence, and I measured myself every Sunday. Same line every time.",
+   "SAME LINE",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad"
+    ],
+    "shot": "medium",
+    "props": [
+     "fence"
+    ]
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I stopped trying to be tall. I practiced being small. Under benches, through fences, into every gap in town.",
+   "BEING SMALL",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "hero:run"
+    ],
+    "shot": "medium",
+    "props": [
+     "bench@1.6,-.6",
+     "fence@-1.8,-.8"
+    ]
+   }
+  ],
+  [
+   "Then came Giant Day. They measured everybody on the square, and when it was my turn, they got out a spoon.",
+   "GIANT DAY",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=0,.5",
+     "mayor:laugh+at=-1.8,-.6",
+     "kid:laugh+at=1.8,-.6"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 6,
+     "act": "laugh",
+     "mods": "scale=1.5"
+    },
+    "props": [
+     "bunting"
+    ]
+   }
+  ],
+  [
+   "Then the mayor dropped the key to the town tower, and it slid in under the porch.",
+   "THE KEY",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "tense",
+    "cast": [
+     "mayor:panic+at=-1.2",
+     "adult:look+at=1.4,-.4"
+    ],
+    "shot": "medium",
+    "props": [
+     "porch"
+    ]
+   }
+  ],
+  [
+   "No giant could fit a hand in there. Forty of them lay down on their bellies and pushed. The whole street shook.",
+   "NO HAND FITS",
+   "",
+   {
+    "set": "city",
+    "act": "fall",
+    "mood": "danger",
+    "cast": [
+     "adult:fall+at=-1.4",
+     "kevin:reach+at=1.4"
+    ],
+    "shot": "wide",
+    "props": [
+     "porch"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "panic",
+     "mods": "scale=1.5"
+    }
+   }
+  ],
+  [
+   "I just walked in. I didn't even bend my knees.",
+   "WALKED IN",
+   "",
+   {
+    "set": "city",
+    "act": "walk",
+    "mood": "tense",
+    "cast": [
+     "hero:walk"
+    ],
+    "shot": "medium",
+    "props": [
+     "porch"
+    ]
+   }
+  ],
+  [
+   "I came out with the key, three lost balls and nine puppies nobody knew about. Nine. All by myself.",
+   "NINE PUPPIES",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+hold=puppy",
+     "dog:stand+at=1.3,.5"
+    ],
+    "shot": "medium",
+    "count": 9,
+    "props": [
+     "dog@-1.4,.4",
+     "porch@1.8,-1.5"
+    ]
+   }
+  ],
+  [
+   "The mayor got down on one knee and he still had to look down. Then he lay down flat, so we could talk like people.",
+   "EYE TO EYE",
+   "",
+   {
+    "set": "city",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "mayor:sit+at=.9",
+     "hero:talk+at=-1,.5"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "He asked how I wasn't scared in there. I said, while you were measuring me, I was measuring the town.",
+   "MEASURING THE TOWN",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+hold=puppy+at=-.7,.5",
+     "mayor:look+at=1.1"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Now every house in town has one small door, right next to the big one. In this town, everybody is still a giant. But they all knock on mine. Huss, huss, huss.",
+   "ONE SMALL DOOR",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+at=0,.5",
+     "kevin:cheer+at=-1.7,-.5",
+     "linda:cheer+at=1.7,-.5"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 6,
+     "act": "cheer",
+     "mods": "scale=1.5"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everybody Is a Giant 👣",
+  "description": "Everybody in this town is a giant. I'm the smallest kid they ever laughed at, until something got lost where no giant can reach.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "giants",
+   "small"
+  ]
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Everybody Lives Upside Down",
+ "rule": "upside=1",
+ "hook": "EVERYBODY LIVES|UPSIDE DOWN|except me",
+ "b": [
+  [
+   "In this town, everybody lives upside down. Except me. To them, I'm the one hanging wrong. Huss, huss, huss.",
+   "UPSIDE DOWN",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=-.2",
+     "kevin:laugh+at=-1.7,-.3",
+     "linda:cheer+at=1.5,-.3"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "You see, the baker sells his bread upside down, and every loaf hits him in the chin.",
+   "BREAD",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "baker:reach+hold=bread",
+     "hero:look+at=1.5,.2"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "The mailman delivers from above. If you want your letter, you have to jump.",
+   "JUMP FOR IT",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "mailman:reach+hold=letter+at=-.7",
+     "kid:cheer+free+at=.9,.3"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And grandpa has been trying to eat the same bowl of soup since Easter.",
+   "SOUP SINCE EASTER",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:look+hold=soup"
+    ],
+    "shot": "medium",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "My best friend Kevin dunks with his feet. Nobody can block it.",
+   "FOOT DUNK",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer+hold=ball"
+    ],
+    "shot": "medium",
+    "props": [
+     "hoop"
+    ]
+   }
+  ],
+  [
+   "My neighbor Linda waters the sky. She says the clouds look thirsty.",
+   "WATERS THE SKY",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "linda:reach+hold=can"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "But not me. I tried a headstand every night for a year, and I fell over every night for a year.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "room",
+    "act": "fall",
+    "mood": "calm",
+    "cast": [
+     "hero:fall"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Huss, huss, huss. So day by day, I did the one thing nobody else could. I walked on the ground, and I learned every inch of it.",
+   "THE GROUND",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk",
+     "dog:walk+at=1.2,.4"
+    ],
+    "shot": "medium",
+    "rule": ""
+   }
+  ],
+  [
+   "Then came the Hanging Festival. The whole town dangled over the square and laughed at the kid standing under them.",
+   "HANGING FESTIVAL",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=0,.4",
+     "adult:laugh+at=-1.6,-.5",
+     "kid:laugh+at=1.6,-.5"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 8,
+     "act": "laugh",
+     "mods": "upside=1"
+    },
+    "props": [
+     "bunting"
+    ]
+   }
+  ],
+  [
+   "Then it rained. And when you live upside down, rain goes straight up your nose.",
+   "UP THE NOSE",
+   "",
+   {
+    "set": "city",
+    "act": "sneeze",
+    "mood": "tense",
+    "cast": [
+     "linda:sneeze+sneeze=wet+at=-.8",
+     "mayor:panic+at=.9"
+    ],
+    "shot": "medium",
+    "weather": "rain",
+    "sky": "grey"
+   }
+  ],
+  [
+   "The whole square started coughing. They needed a roof over their heads, and their heads were at the bottom.",
+   "COUGHING",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "mayor:panic",
+     "grandma:panic+at=1.4,-.3"
+    ],
+    "shot": "wide",
+    "weather": "rain",
+    "sky": "grey",
+    "crowd": {
+     "n": 8,
+     "act": "panic",
+     "mods": "upside=1"
+    }
+   }
+  ],
+  [
+   "I grabbed every umbrella in town, and I put one under each nose.",
+   "UMBRELLAS",
+   "",
+   {
+    "set": "city",
+    "act": "run",
+    "mood": "tense",
+    "cast": [
+     "hero:run+hold=umbrella",
+     "teacher:cheer+at=1.5,-.3"
+    ],
+    "shot": "medium",
+    "weather": "rain",
+    "sky": "grey"
+   }
+  ],
+  [
+   "Eighty umbrellas. All by myself. And for the first time ever, eighty people looked down at me and nobody laughed.",
+   "EIGHTY",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+hold=umbrella",
+     "kevin:look+at=1.5,-.4"
+    ],
+    "shot": "wide",
+    "count": 80,
+    "weather": "rain",
+    "crowd": {
+     "n": 8,
+     "act": "look",
+     "mods": "upside=1+hold=umbrella"
+    }
+   }
+  ],
+  [
+   "Linda asked how I got around so fast. I said, while you were hanging around, I was learning where everything is.",
+   "HANGING AROUND",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "linda:talk+at=.9",
+     "hero:talk+at=-.8+hold=umbrella"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "The next morning Kevin came down and stood on his own two feet. He lasted four seconds. Then he tried again.",
+   "FOUR SECONDS",
+   "",
+   {
+    "set": "street",
+    "act": "fall",
+    "mood": "calm",
+    "cast": [
+     "kevin:fall+free+at=.8",
+     "hero:laugh+at=-.8"
+    ],
+    "shot": "medium",
+    "rule": ""
+   }
+  ],
+  [
+   "In this town, everybody still lives upside down. But when it rains, they all know which way is up. They ask me. Huss, huss, huss.",
+   "ASK ME",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+hold=umbrella+at=0,.4",
+     "mayor:cheer+at=-1.6,-.3",
+     "linda:cheer+at=1.6,-.3"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 6,
+     "act": "cheer",
+     "mods": "upside=1"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everybody Lives Upside Down 🙃",
+  "description": "Everybody in this town lives upside down. I'm the one kid with his feet on the floor, and then the rain came.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "upside down",
+   "gravity"
+  ]
+ }
+}

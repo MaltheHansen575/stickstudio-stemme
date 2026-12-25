@@ -1,0 +1,312 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, It Rains Coins",
+ "hook": "IT RAINS COINS|ON EVERYBODY|except me",
+ "b": [
+  [
+   "In this town, it rains coins on everybody. Except me. My cloud moved away. Huss, huss, huss.",
+   "IT RAINS COINS",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=-1.2,.2",
+     "linda:cheer+at=.7",
+     "kevin:cheer+at=1.9,-.4"
+    ],
+    "shot": "medium",
+    "weather": "coins"
+   }
+  ],
+  [
+   "You see, nobody here has a job. They have a bucket.",
+   "A BUCKET",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "adult:cheer+hold=moneybasket",
+     "kid:cheer+hold=moneybasket+at=1.4,-.2"
+    ],
+    "shot": "medium",
+    "weather": "coins"
+   }
+  ],
+  [
+   "The baker stopped baking years ago. He just puts his cake out as a decoration.",
+   "NO MORE BAKING",
+   "",
+   {
+    "set": "street",
+    "act": "sleep",
+    "mood": "calm",
+    "cast": [
+     "baker:sleep"
+    ],
+    "shot": "medium",
+    "props": [
+     "cake@1.3,.2"
+    ],
+    "weather": "coins"
+   }
+  ],
+  [
+   "And the mayor gives speeches in the rain, so it sounds like applause.",
+   "APPLAUSE",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mayor:talk"
+    ],
+    "shot": "medium",
+    "props": [
+     "podium"
+    ],
+    "weather": "coins"
+   }
+  ],
+  [
+   "My best friend Kevin sleeps with his window open and wakes up rich.",
+   "WAKES UP RICH",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer+hold=moneybasket"
+    ],
+    "shot": "medium",
+    "weather": "coins"
+   }
+  ],
+  [
+   "My neighbor Linda has a bump on her head from every quarter since May.",
+   "EVERY QUARTER",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "linda:sad+hold=coin"
+    ],
+    "shot": "medium",
+    "weather": "coins"
+   }
+  ],
+  [
+   "But not me. Wherever I stood, the sun came out.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad",
+     "adult:laugh+at=1.7,-.5"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Huss, huss, huss. So day by day, I made things. I sewed umbrellas out of old curtains, one every night.",
+   "UMBRELLAS",
+   "",
+   {
+    "set": "room",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=umbrella"
+    ],
+    "shot": "medium",
+    "props": [
+     "box"
+    ]
+   }
+  ],
+  [
+   "Then came the Big Pour, the richest day of the year. I opened a little table with umbrellas, and they laughed so hard they dropped their buckets.",
+   "THE BIG POUR",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+hold=umbrella+at=0,.4",
+     "adult:laugh+at=-1.6,-.5",
+     "kid:laugh+at=1.6,-.5"
+    ],
+    "shot": "wide",
+    "props": [
+     "table@.9,.3"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "laugh",
+     "mods": "hold=moneybasket"
+    },
+    "weather": "coins"
+   }
+  ],
+  [
+   "Who pays to stay dry from money, they said. Then the sky went dark, and the first coin came down like a hammer.",
+   "LIKE A HAMMER",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "tense",
+    "cast": [
+     "mayor:panic",
+     "adult:panic+at=1.4,-.3"
+    ],
+    "shot": "medium",
+    "weather": "coins",
+    "sky": "grey"
+   }
+  ],
+  [
+   "Silver dollars. Thousands. Nobody was catching anymore. They were running.",
+   "SILVER DOLLARS",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "linda:panic+at=-1",
+     "baker:panic+at=1"
+    ],
+    "shot": "wide",
+    "weather": "coins",
+    "sky": "grey",
+    "crowd": {
+     "n": 8,
+     "act": "panic"
+    }
+   }
+  ],
+  [
+   "The only dry spot in town was the one around me. So I stood in the square and I called them in.",
+   "THE DRY SPOT",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "tense",
+    "cast": [
+     "hero:cheer+hold=umbrella",
+     "grandma:run+at=1.5,-.4"
+    ],
+    "shot": "medium",
+    "sky": "grey",
+    "crowd": {
+     "n": 8,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Then I handed out every umbrella I had. A hundred and forty. All by myself. I didn't charge a cent.",
+   "NOT A CENT",
+   "",
+   {
+    "set": "city",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=umbrella",
+     "kevin:cheer+hold=umbrella+at=1.4,-.2"
+    ],
+    "shot": "medium",
+    "count": 140,
+    "crowd": {
+     "n": 8,
+     "act": "cheer",
+     "mods": "hold=umbrella"
+    },
+    "weather": "coins"
+   }
+  ],
+  [
+   "Linda asked how I had so many. I said, while you were all holding out a bucket, I was holding a needle.",
+   "A NEEDLE",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "linda:talk+hold=umbrella+at=.9",
+     "hero:talk+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "The next day the baker lit his oven again. He asked if he could pay me in bread. It was the best deal I ever made.",
+   "PAID IN BREAD",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "baker:cheer+hold=bread+at=.8",
+     "hero:cheer+hold=bread+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "In this town, it still rains coins on everybody. Except me. But look who they stand next to. Huss, huss, huss.",
+   "NEXT TO ME",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+hold=umbrella+at=0,.4",
+     "linda:cheer+hold=umbrella+at=1.5,-.3",
+     "kevin:cheer+hold=umbrella+at=-1.5,-.3"
+    ],
+    "shot": "wide",
+    "weather": "coins",
+    "crowd": {
+     "n": 6,
+     "act": "cheer",
+     "mods": "hold=umbrella"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, It Rains Coins 🪙",
+  "description": "It rains coins in this town, on everybody except me. My umbrella business was a joke. Then the big storm came.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "money",
+   "rain"
+  ]
+ }
+}
