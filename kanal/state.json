@@ -1,6 +1,6 @@
 {
- "lastUpload": "2026-12-25T07:10:24.965Z",
- "lastSlot": "2026-12-25T08",
+ "lastUpload": "2026-12-25T08:49:21.064Z",
+ "lastSlot": "2026-12-25T09",
  "uploads": [
   {
    "file": "2026-12-20-a-frozen-island-1.json",
@@ -169,6 +169,12 @@
    "id": "6EkvkQSMXwI",
    "kind": "short",
    "at": "2026-12-25T07:10:24.965Z"
+  },
+  {
+   "file": "2026-12-25-a-supermarket-full.json",
+   "id": "oOlQIxcsC_A",
+   "kind": "long",
+   "at": "2026-12-25T08:49:21.064Z"
   }
  ]
 }
