@@ -92,7 +92,7 @@ jobs:
           node auto/done.cjs kanal "${{ steps.next.outputs.sub }}" "${{ steps.next.outputs.name }}" "${{ steps.up.outputs.id }}" "${{ steps.next.outputs.kind }}" "${{ steps.next.outputs.slot }}" "${{ steps.next.outputs.publishAt }}"
           git add -A kanal
           git -c user.name="youtube-bot" -c user.email="youtube-bot@users.noreply.github.com" commit -m "Lagt op: ${{ steps.next.outputs.name }} -> ${{ steps.up.outputs.id }}"
-          for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git pull --rebase -q; done; exit 1
+          for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" pull --rebase -q || true; done; exit 1
 
       # Et manus, der ikke kan blive til en god video, må ikke stoppe hele køen. Højst 3, så en fejl i motoren ikke tømmer køen.
       - name: Læg et manus med fejl til side
@@ -104,7 +104,7 @@ jobs:
           [ "$(ls kanal/failed | wc -l)" -lt 3 ] || { echo "::error::3 manus er allerede lagt til side, se på motoren"; exit 1; }
           git mv "kanal/${{ steps.next.outputs.sub }}/${{ steps.next.outputs.name }}" kanal/failed/
           git -c user.name="youtube-bot" -c user.email="youtube-bot@users.noreply.github.com" commit -m "Lagt til side med fejl: ${{ steps.next.outputs.name }}"
-          for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git pull --rebase -q; done; exit 1
+          for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" pull --rebase -q || true; done; exit 1
 
       - name: Gem videoen i 7 dage (til kontrol)
         if: always() && steps.next.outputs.file
