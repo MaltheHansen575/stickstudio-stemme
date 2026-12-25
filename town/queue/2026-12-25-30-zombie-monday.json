@@ -27,25 +27,6 @@
    }
   ],
   [
-   "You see, they don't bite. They just stand in line. At the bakery, at the bank, at a tree.",
-   "IN LINE",
-   "",
-   {
-    "set": "street",
-    "act": "stand",
-    "mood": "calm",
-    "cast": [
-     "zombie:stand+at=-1.2+face=neutral",
-     "zombie:stand+at=0,-.2+face=neutral",
-     "zombie:stand+at=1.2,-.4+face=neutral"
-    ],
-    "shot": "medium",
-    "props": [
-     "tree@2.3,-.6"
-    ]
-   }
-  ],
-  [
    "The teacher says brains, and we all have to spell it.",
    "SPELL IT",
    "",
@@ -58,23 +39,6 @@
      "hero:look+at=-1.2,.4"
     ],
     "shot": "medium"
-   }
-  ],
-  [
-   "My best friend Kevin still plays basketball. He just walks through the hoop.",
-   "STILL PLAYS",
-   "",
-   {
-    "set": "street",
-    "act": "walk",
-    "mood": "calm",
-    "cast": [
-     "zkevin:walk+hold=ball+scale=.8+face=neutral"
-    ],
-    "shot": "medium",
-    "props": [
-     "hoop"
-    ]
    }
   ],
   [

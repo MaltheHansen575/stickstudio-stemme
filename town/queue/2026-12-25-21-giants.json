@@ -40,22 +40,6 @@
    }
   ],
   [
-   "And when grandma sneezes, they close two streets.",
-   "TWO STREETS CLOSED",
-   "",
-   {
-    "set": "street",
-    "act": "sneeze",
-    "mood": "calm",
-    "cast": [
-     "grandma:sneeze+sneeze=wet",
-     "hero:panic+at=1.5,.4"
-    ],
-    "shot": "medium",
-    "wind": true
-   }
-  ],
-  [
    "My best friend Kevin carries me to school in his lunch bag. I share it with a sandwich.",
    "LUNCH BAG",
    "",

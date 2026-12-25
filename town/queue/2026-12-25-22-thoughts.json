@@ -37,36 +37,6 @@
    }
   ],
   [
-   "The teacher can't give a surprise test. We've all read it before she sits down.",
-   "SURPRISE TEST",
-   "",
-   {
-    "set": "school",
-    "act": "stand",
-    "mood": "calm",
-    "cast": [
-     "teacher:stand+say=Surprise_test!+at=.4",
-     "kid:laugh+at=-1.3,.4"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
-   "Even the dog has them. It's mostly ham.",
-   "MOSTLY HAM",
-   "",
-   {
-    "set": "street",
-    "act": "stand",
-    "mood": "calm",
-    "cast": [
-     "dog:stand+say=Ham.+at=.3,.5",
-     "hero:look+at=-1.1"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "But not me. No bubble, nothing. So the whole town decided I had no thoughts at all.",
    "BUT NOT ME",
    "",

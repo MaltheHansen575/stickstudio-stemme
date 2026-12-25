@@ -47,24 +47,6 @@
    }
   ],
   [
-   "The baker's candle bakes one very small bun.",
-   "ONE SMALL BUN",
-   "",
-   {
-    "set": "street",
-    "act": "cheer",
-    "mood": "calm",
-    "cast": [
-     "baker:cheer"
-    ],
-    "shot": "medium",
-    "night": true,
-    "props": [
-     "table"
-    ]
-   }
-  ],
-  [
    "My neighbor Linda put hers on a birthday cake, and they sang for six days.",
    "SIX DAYS",
    "",

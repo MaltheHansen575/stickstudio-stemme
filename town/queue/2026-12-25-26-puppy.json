@@ -27,36 +27,6 @@
    }
   ],
   [
-   "You see, the baker's puppy tastes the bread first. If he sits down, it's good.",
-   "BREAD TESTER",
-   "",
-   {
-    "set": "street",
-    "act": "cheer",
-    "mood": "calm",
-    "cast": [
-     "baker:cheer+hold=bread",
-     "dog:sit+at=1.3,.5"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
-   "The mailman's puppy chases the mailman. He's very fast now.",
-   "VERY FAST NOW",
-   "",
-   {
-    "set": "street",
-    "act": "run",
-    "mood": "calm",
-    "cast": [
-     "mailman:run+hold=letter",
-     "dog:run+at=1.4,.4"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "My best friend Kevin's puppy picked him in four seconds. She's slept on his face ever since.",
    "FOUR SECONDS",
    "",
