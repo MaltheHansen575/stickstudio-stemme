@@ -1,0 +1,165 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "red jacket",
+ "ti": "Stuck in a Blizzard for 4 Days (Part 1)",
+ "b": [
+  [
+   "The snow comes so fast you can't see the road. Then the car slides into a ditch and the engine dies.",
+   "WHITEOUT",
+   1,
+   {
+    "set": "car",
+    "act": "panic",
+    "props": [
+     "window"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "No signal. Minus fifteen. The nearest town is twelve kilometers back.",
+   "-15°C",
+   1,
+   {
+    "set": "car",
+    "act": "look",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Every instinct says walk for help. That's how most people die in blizzards.",
+   "DON'T WALK",
+   1,
+   {
+    "set": "car",
+    "act": "think",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Real rule: stay with the car. It's shelter, it blocks the wind, and rescuers find cars far more easily than people.",
+   "STAY WITH IT",
+   1,
+   {
+    "set": "car",
+    "act": "point",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The engine starts again. Heat. But there's one thing you have to check first.",
+   "CHECK FIRST",
+   1,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The exhaust pipe. If snow blocks it, the fumes come into the car. Carbon monoxide has no smell.",
+   "THE EXHAUST",
+   1,
+   {
+    "set": "snow",
+    "act": "reach",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You dig it clear with your hands. Then you run the engine ten minutes every hour. No more.",
+   "10 MIN AN HOUR",
+   1,
+   {
+    "set": "snow",
+    "act": "reach",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You crack the window on the side away from the wind. Just a finger's width.",
+   "CRACK IT",
+   1,
+   {
+    "set": "car",
+    "act": "reach",
+    "props": [
+     "window"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You tie your red scarf to the antenna. Something rescuers can see in the white.",
+   "RED FLAG",
+   1,
+   {
+    "set": "snow",
+    "act": "reach",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Night. The snow is up to the windows. It's very quiet.",
+   "UP TO THE WINDOWS",
+   1,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Then you see headlights coming toward you. Too fast.",
+   "HEADLIGHTS",
+   1,
+   {
+    "set": "car",
+    "act": "panic",
+    "props": [
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Never Leave Your Car in a Blizzard… Here's Why (Part 1)",
+  "description": "Day 1: the whiteout, the stalled car, and the exhaust pipe.\n\nA blizzard. A car in a ditch. Minus twenty. 4 days, with the real winter rules that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "blizzard",
+   "snow",
+   "car",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

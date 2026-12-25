@@ -1,0 +1,181 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "brown hat",
+ "ti": "Zombie Outbreak: 30 Days Hiding in a Farmhouse (Part 3)",
+ "b": [
+  [
+   "The dog has a thorn deep in her paw. Real trick: soak it in warm salty water, then pull it out gently with tweezers.",
+   "THE THORN",
+   9,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "dog",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "By morning she's walking again.",
+   "SHE WALKS",
+   10,
+   {
+    "set": "house",
+    "act": "cheer",
+    "props": [
+     "dog"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Fuel. Every farm has a diesel tank for its machines. Usually behind the barn.",
+   "DIESEL TANK",
+   11,
+   {
+    "set": "house",
+    "act": "walk",
+    "props": [
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The neighbor's farm is three kilometers away. You walk there with a bucket and the dog.",
+   "THE NEIGHBOR",
+   12,
+   {
+    "set": "forest",
+    "act": "walk",
+    "props": [
+     "dog",
+     "backpack"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The tank is half full. You fill four cans.",
+   "4 CANS",
+   12,
+   {
+    "set": "forest",
+    "act": "carry",
+    "props": [
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "On the way back you see smoke. Black smoke. From your farm.",
+   "SMOKE",
+   13,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Someone has set the barn on fire. And the tractor is inside.",
+   "THE BARN",
+   13,
+   {
+    "set": "forest",
+    "act": "run",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Real rule: never run into a burning building for things. Stuff can be replaced. You can't.",
+   "LET IT BURN",
+   13,
+   {
+    "set": "forest",
+    "act": "stand",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You watch from the trees. Two men with rifles walk out of the farmhouse with your cans of food.",
+   "TWO MEN",
+   14,
+   {
+    "set": "forest",
+    "act": "hide",
+    "props": [
+     "person",
+     "cans"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Not everything dangerous out here is dead.",
+   "NOT DEAD",
+   14,
+   {
+    "set": "forest",
+    "act": "hide",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "And the dog starts barking.",
+   "BARKING",
+   15,
+   {
+    "set": "forest",
+    "act": "panic",
+    "props": [
+     "dog"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "40 Kilometers on a Tractor With a Quarter Tank (Part 3)",
+  "description": "Day 9–15: the dog's paw, the fuel, and the burning farm.\n\nA zombie outbreak. An empty farmhouse. A dog. 30 days in the countryside. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "farm",
+   "zombie outbreak",
+   "30 days",
+   "dog",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

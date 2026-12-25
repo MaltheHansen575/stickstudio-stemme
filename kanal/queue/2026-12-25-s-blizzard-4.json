@@ -1,0 +1,172 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "red jacket",
+ "ti": "Stuck in a Blizzard for 4 Days (Part 4)",
+ "b": [
+  [
+   "The battery is dead. Too cold. And it's minus twenty-two tonight.",
+   "-22°C",
+   3,
+   {
+    "set": "car",
+    "act": "panic",
+    "props": [],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: a single candle in a closed car can raise the temperature by a few degrees. Mette has one in her emergency kit.",
+   "ONE CANDLE",
+   3,
+   {
+    "set": "car",
+    "act": "reach",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You put it in a metal cup on the dashboard, and crack the window a little more.",
+   "METAL CUP",
+   3,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Real rule: in extreme cold, do small movements every hour. Wiggle toes, clench fists. Keep the blood moving.",
+   "KEEP MOVING",
+   3,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You talk all night. About home, about summer, about anything. Talking keeps you awake.",
+   "TALK",
+   4,
+   {
+    "set": "car",
+    "act": "talk",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "At four in the morning, Mette stops answering. She's shivering, then not shivering.",
+   "NOT SHIVERING",
+   4,
+   {
+    "set": "car",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "When someone stops shivering in cold like this, it's a danger sign. The body has given up trying to heat itself.",
+   "DANGER SIGN",
+   4,
+   {
+    "set": "car",
+    "act": "panic",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You get under the coats with her. Skin to skin heat is the fastest way to warm someone.",
+   "SHARE HEAT",
+   4,
+   {
+    "set": "car",
+    "act": "reach",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Dawn comes grey and silent. No convoy. No engines.",
+   "NO CONVOY",
+   4,
+   {
+    "set": "car",
+    "act": "look",
+    "props": [
+     "window"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Then you hear it. A horn. Long. Far away.",
+   "A HORN",
+   4,
+   {
+    "set": "car",
+    "act": "look",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Coming from the wrong direction.",
+   "WRONG WAY",
+   4,
+   {
+    "set": "car",
+    "act": "think",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Engine Wouldn't Start on the Coldest Night (Part 4)",
+  "description": "Day 3–4: the dead battery, the candle trick, and the long night.\n\nA blizzard. A car in a ditch. Minus twenty. 4 days, with the real winter rules that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "blizzard",
+   "snow",
+   "car",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

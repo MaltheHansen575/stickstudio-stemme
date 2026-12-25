@@ -1,0 +1,175 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "brown hat",
+ "ti": "Zombie Outbreak: 30 Days Hiding in a Farmhouse (Part 2)",
+ "b": [
+  [
+   "Thirty of them, walking in a line across the field. They don't know you're here. Yet.",
+   "THIRTY",
+   4,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Lights off. Fire out. The dog's mouth gently held shut.",
+   "LIGHTS OFF",
+   4,
+   {
+    "set": "house",
+    "act": "hide",
+    "props": [
+     "dog",
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Real rule: smoke and light give you away at night from far away. A fire you can see from the road is a sign.",
+   "NO FIRE AT NIGHT",
+   4,
+   {
+    "set": "house",
+    "act": "point",
+    "props": [
+     "fire"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "They walk past the house, around it, and away. Like water around a rock.",
+   "THEY PASS",
+   5,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day six. You move your bed to the hayloft. A ladder you can pull up behind you.",
+   "THE HAYLOFT",
+   6,
+   {
+    "set": "house",
+    "act": "carry",
+    "props": [
+     "bed"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "They can't climb ladders. Their hands don't grip.",
+   "CAN'T CLIMB",
+   6,
+   {
+    "set": "house",
+    "act": "point",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day eight. In the barn you find a tractor. Old, but the key is in it.",
+   "THE TRACTOR",
+   8,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The fuel gauge reads a quarter. Enough for maybe thirty kilometers.",
+   "1/4 TANK",
+   8,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "On the radio, a farmer's station plays a message: survivors gathering at the grain silo by the river.",
+   "THE SILO",
+   9,
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The silo is forty kilometers away.",
+   "40 KM",
+   9,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Ten kilometers short. And the dog is limping.",
+   "LIMPING",
+   9,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "dog"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Dog Saw Them Crossing the Field at Night (Part 2)",
+  "description": "Day 4–9: the herd, the hayloft, and the tractor.\n\nA zombie outbreak. An empty farmhouse. A dog. 30 days in the countryside. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "farm",
+   "zombie outbreak",
+   "30 days",
+   "dog",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "brown hat",
+ "ti": "Zombie Outbreak: 30 Days Hiding in a Farmhouse (Part 1)",
+ "b": [
+  [
+   "The city is burning behind you, your car is out of fuel, and the only building for ten kilometers is an old farmhouse.",
+   "THE FARMHOUSE",
+   1,
+   {
+    "set": "forest",
+    "act": "walk",
+    "props": [
+     "backpack"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Out here you can see them coming from a kilometer away. In the city you'd see them at the corner.",
+   "SEE THEM COMING",
+   1,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The door is unlocked. Inside, the table is set for breakfast. Nobody's home.",
+   "NOBODY HOME",
+   1,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "door"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "In the yard there's a hand pump on a well. It still works. No power needed.",
+   "HAND PUMP",
+   1,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Real fact: well water can carry bacteria. Boil it for at least one minute before you drink it.",
+   "BOIL IT",
+   1,
+   {
+    "set": "house",
+    "act": "sit",
+    "props": [
+     "fire",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The cellar is full. Jars of jam, potatoes, onions, and two hundred cans.",
+   "THE CELLAR",
+   2,
+   {
+    "set": "cellar",
+    "act": "count",
+    "props": [
+     "cans",
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Potatoes and onions last months in a cool, dark cellar. But never store them together. Onions make potatoes sprout.",
+   "KEEP THEM APART",
+   2,
+   {
+    "set": "cellar",
+    "act": "carry",
+    "props": [
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day three. You find the farmer's dog hiding in the barn. She won't come out.",
+   "THE DOG",
+   3,
+   {
+    "set": "forest",
+    "act": "reach",
+    "props": [
+     "dog"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You leave food by the barn door every night. On day four, she's sleeping on your feet.",
+   "FRIEND",
+   4,
+   {
+    "set": "house",
+    "act": "sleep",
+    "props": [
+     "dog",
+     "bed"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "That night she growls at the window. Low. Not stopping.",
+   "GROWLING",
+   4,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "dog",
+     "window"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "In the moonlight, a line of figures is crossing the field. Toward the house.",
+   "THE FIELD",
+   4,
+   {
+    "set": "forest",
+    "act": "panic",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Zombies Hate Open Fields… So I Hid on a Farm (Part 1)",
+  "description": "Day 1–4: the empty road, the farmhouse, and the well.\n\nA zombie outbreak. An empty farmhouse. A dog. 30 days in the countryside. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "farm",
+   "zombie outbreak",
+   "30 days",
+   "dog",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

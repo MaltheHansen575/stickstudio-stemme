@@ -1,0 +1,182 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "brown hat",
+ "ti": "Zombie Outbreak: 30 Days Hiding in a Farmhouse (Part 4)",
+ "b": [
+  [
+   "The men turn toward the trees. You put your hands up and step out first, before the dog runs at them.",
+   "HANDS UP",
+   15,
+   {
+    "set": "forest",
+    "act": "stand",
+    "props": [
+     "person",
+     "dog"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Real rule: when strangers are armed, show your hands, speak calmly and say your name. Surprise is what makes people shoot.",
+   "SHOW YOUR HANDS",
+   15,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "They're brothers from the next valley. Their own farm was overrun. They burned the barn by accident, smoking out rats.",
+   "AN ACCIDENT",
+   15,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "They know the silo. They have a pickup truck with no fuel. You have four cans of diesel.",
+   "A DEAL",
+   16,
+   {
+    "set": "forest",
+    "act": "think",
+    "props": [
+     "box",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You make a deal. Your fuel, their truck, everyone rides.",
+   "EVERYONE RIDES",
+   16,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [
+     "person",
+     "dog"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day eighteen. The truck dies twenty kilometers short. Wrong fuel filter.",
+   "IT DIES",
+   18,
+   {
+    "set": "car",
+    "act": "panic",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "So you walk. Real trick: walk in the early morning and evening, and rest in shade at midday. You save water and energy.",
+   "WALK EARLY",
+   19,
+   {
+    "set": "forest",
+    "act": "walk",
+    "props": [
+     "person",
+     "dog"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty. You reach the river. The silo is on the other side.",
+   "THE RIVER",
+   20,
+   {
+    "set": "beach",
+    "act": "look",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The bridge is down. And the dog is already swimming.",
+   "SHE'S SWIMMING",
+   21,
+   {
+    "set": "beach",
+    "act": "point",
+    "props": [
+     "dog",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Halfway across she stops. Something's in the water with her.",
+   "IN THE WATER",
+   22,
+   {
+    "set": "beach",
+    "act": "panic",
+    "props": [
+     "dog",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Floating. And reaching.",
+   "REACHING",
+   22,
+   {
+    "set": "beach",
+    "act": "panic",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Most Dangerous Thing on the Farm Wasn't a Zombie (Part 4)",
+  "description": "Day 15–22: the men, the bargain, and the walk.\n\nA zombie outbreak. An empty farmhouse. A dog. 30 days in the countryside. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "farm",
+   "zombie outbreak",
+   "30 days",
+   "dog",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

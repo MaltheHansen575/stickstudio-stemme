@@ -1,0 +1,171 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "orange vest",
+ "ti": "Trapped After an Earthquake for 7 Days (Part 1)",
+ "b": [
+  [
+   "The floor jumps under your feet. Glasses explode out of the cupboard. The whole building is moving.",
+   "EARTHQUAKE",
+   1,
+   {
+    "set": "house",
+    "act": "panic",
+    "props": [
+     "window"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Your instinct says run outside. Most injuries happen exactly then, from falling glass and bricks.",
+   "DON'T RUN OUT",
+   1,
+   {
+    "set": "house",
+    "act": "run",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Real rule: drop, cover, hold on. Get under a sturdy table and hold its leg.",
+   "DROP COVER HOLD",
+   1,
+   {
+    "set": "house",
+    "act": "hide",
+    "props": [
+     "box"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "And the doorway thing is a myth. In modern buildings the doorframe isn't stronger than the rest.",
+   "DOORWAY MYTH",
+   1,
+   {
+    "set": "house",
+    "act": "point",
+    "props": [
+     "door"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Forty seconds. Then silence. Then the ceiling comes down on half the room.",
+   "THE CEILING",
+   1,
+   {
+    "set": "house",
+    "act": "panic",
+    "props": [
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You're under the table. It held. But the door is gone behind a wall of concrete.",
+   "NO WAY OUT",
+   1,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Your phone has twelve percent and no signal. You turn it off. You'll need the light later.",
+   "TURN IT OFF",
+   1,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Dust everywhere. You tie a sock over your mouth. Concrete dust can damage your lungs.",
+   "COVER YOUR MOUTH",
+   1,
+   {
+    "set": "house",
+    "act": "sit",
+    "props": [
+     "mask"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Then you hear it. Tapping. From below. Three taps, pause, three taps.",
+   "TAPPING",
+   1,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Someone else is trapped in the flat underneath you.",
+   "SOMEONE BELOW",
+   1,
+   {
+    "set": "house",
+    "act": "knock",
+    "props": [],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "And the floor between you is cracking.",
+   "CRACKING",
+   1,
+   {
+    "set": "house",
+    "act": "panic",
+    "props": [],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Never Run Outside During an Earthquake… Here's Why (Part 1)",
+  "description": "Day 1: the shaking, the doorway myth, and the dark.\n\nAn earthquake. A collapsed building. 7 days under the rubble, with the real rules that get you out.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "earthquake",
+   "trapped",
+   "rescue",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

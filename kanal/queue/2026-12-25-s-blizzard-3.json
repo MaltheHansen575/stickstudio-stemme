@@ -1,0 +1,170 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "red jacket",
+ "ti": "Stuck in a Blizzard for 4 Days (Part 3)",
+ "b": [
+  [
+   "Frostbite. Real rule: never rub it, and never put it next to the heater vent. Hot air burns numb skin.",
+   "DON'T RUB",
+   2,
+   {
+    "set": "car",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Instead you put her hands in your armpits, under your jacket. Body heat warms them slowly.",
+   "ARMPITS",
+   2,
+   {
+    "set": "car",
+    "act": "reach",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "After half an hour the colour comes back. It hurts. That's a good sign.",
+   "PAIN IS GOOD",
+   2,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day three. The wind blows snow over the whole car. Your red scarf disappears.",
+   "BURIED",
+   3,
+   {
+    "set": "snow",
+    "act": "look",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You dig a path to the antenna and build a snow wall on the windward side. It stops the drift.",
+   "SNOW WALL",
+   3,
+   {
+    "set": "snow",
+    "act": "carry",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real fact: snow is mostly trapped air. A wall of it is a good insulator against the wind.",
+   "SNOW = AIR",
+   3,
+   {
+    "set": "snow",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The radio crackles. The depot says a rescue convoy leaves at dawn tomorrow.",
+   "DAWN",
+   3,
+   {
+    "set": "car",
+    "act": "talk",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "But they need a position. Mette's GPS screen is cracked and dark.",
+   "NO GPS",
+   3,
+   {
+    "set": "car",
+    "act": "look",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You remember the last road sign. Kilometer marker 47.",
+   "MARKER 47",
+   3,
+   {
+    "set": "car",
+    "act": "think",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You tell them. They say they'll find you.",
+   "THEY'LL COME",
+   3,
+   {
+    "set": "car",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Then the engine won't start.",
+   "WON'T START",
+   3,
+   {
+    "set": "car",
+    "act": "panic",
+    "props": [],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Her Fingers Turned White in the Cold (Part 3)",
+  "description": "Day 2–3: the frostbite rule, the snow wall, and the radio message.\n\nA blizzard. A car in a ditch. Minus twenty. 4 days, with the real winter rules that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "blizzard",
+   "snow",
+   "car",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

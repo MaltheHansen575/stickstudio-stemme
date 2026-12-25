@@ -1,0 +1,171 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "orange vest",
+ "ti": "Trapped After an Earthquake for 7 Days (Part 5)",
+ "b": [
+  [
+   "Leo came back. On crutches, against the doctors' orders, with the rescue team behind him.",
+   "HE CAME BACK",
+   6,
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "He knew exactly where you were. He'd been lying under you for three days.",
+   "HE KNEW",
+   6,
+   {
+    "set": "house",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "They dig by hand, so the vibration doesn't bring anything down.",
+   "BY HAND",
+   7,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: when you've been in the dark for days, cover your eyes before the light hits. It can hurt and blind you for a while.",
+   "COVER YOUR EYES",
+   7,
+   {
+    "set": "house",
+    "act": "hide",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "A hand reaches through. You grab it.",
+   "A HAND",
+   7,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "They pull you out into grey morning light. The whole street is rubble. And people are clapping.",
+   "OUT",
+   7,
+   {
+    "set": "street",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Seven days. A toilet tank, a curtain rod, and three taps on a pipe.",
+   "7 DAYS",
+   7,
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Leo sits down next to you on the stretcher. He says, three taps. You say, three taps.",
+   "3 TAPS",
+   7,
+   {
+    "set": "street",
+    "act": "sit",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The rescuers say most people they reach after a week were found because they kept making noise.",
+   "KEEP TAPPING",
+   7,
+   {
+    "set": "street",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "So remember it. Drop, cover, hold on. And if you're trapped, tap. Don't shout.",
+   "REMEMBER",
+   7,
+   {
+    "set": "street",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Did you know the doorway rule was a myth? Tell me in the comments.",
+   "DID YOU KNOW?",
+   7,
+   {
+    "set": "street",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Day 7 Under the Rubble: How I Got Out (Final Part)",
+  "description": "Day 6–7: the hand-dug tunnel, the light, and the boy who came back.\n\nAn earthquake. A collapsed building. 7 days under the rubble, with the real rules that get you out.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "earthquake",
+   "trapped",
+   "rescue",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

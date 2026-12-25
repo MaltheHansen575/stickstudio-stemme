@@ -1,0 +1,173 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "orange vest",
+ "ti": "Trapped After an Earthquake for 7 Days (Part 2)",
+ "b": [
+  [
+   "You tap back. Three times. Then a voice through the crack: I'm Leo. My leg is stuck.",
+   "LEO",
+   1,
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: rescuers listen for tapping on pipes and walls. Tap, don't shout. Shouting wastes your strength and breath.",
+   "TAP, DON'T SHOUT",
+   2,
+   {
+    "set": "house",
+    "act": "knock",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day two. An aftershock. Smaller, but the crack grows to the width of your hand.",
+   "AFTERSHOCK",
+   2,
+   {
+    "set": "house",
+    "act": "hide",
+    "props": [
+     "box"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You can see Leo now. A teenager, pinned under a bookshelf.",
+   "PINNED",
+   2,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "shelf",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You have no water. But the radiator pipe in the wall has been broken by the quake.",
+   "THE PIPE",
+   2,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Real fact: the water in a building's heating pipes isn't clean, but the tank in a toilet is usually drinkable in an emergency.",
+   "TOILET TANK",
+   2,
+   {
+    "set": "house",
+    "act": "drink",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Not the bowl. The tank on the back. You drink, and you pass some down to Leo in a sock.",
+   "THE TANK",
+   2,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day three. You hear engines outside. Diggers. And a dog barking.",
+   "DIGGERS",
+   3,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "dog"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Rescue dogs can smell people under rubble from the surface. But only if air reaches you.",
+   "THE DOG",
+   3,
+   {
+    "set": "house",
+    "act": "think",
+    "props": [
+     "dog"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You push a curtain rod up through a gap in the rubble, and wave it.",
+   "THE ROD",
+   3,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The barking stops.",
+   "SILENCE",
+   3,
+   {
+    "set": "house",
+    "act": "panic",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Tapping Came From the Flat Below Me (Part 2)",
+  "description": "Day 1–3: the tapping code, the aftershock, and water from a pipe.\n\nAn earthquake. A collapsed building. 7 days under the rubble, with the real rules that get you out.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "earthquake",
+   "trapped",
+   "rescue",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "brown hat",
+ "ti": "Zombie Outbreak: 30 Days Hiding in a Farmhouse (Part 5)",
+ "b": [
+  [
+   "A floating one, tangled in branches, reaching for the dog. You throw a stick and shout her name.",
+   "HER NAME",
+   22,
+   {
+    "set": "beach",
+    "act": "defend",
+    "props": [
+     "dog"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "She turns and swims back to you. Good girl.",
+   "GOOD GIRL",
+   22,
+   {
+    "set": "beach",
+    "act": "reach",
+    "props": [
+     "dog",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real rule: never swim across a fast river. Cross at a wide, shallow part where the water is slower, and face upstream.",
+   "FACE UPSTREAM",
+   23,
+   {
+    "set": "beach",
+    "act": "point",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Two kilometers upstream the river spreads out over stones. Knee deep. You cross together.",
+   "KNEE DEEP",
+   24,
+   {
+    "set": "beach",
+    "act": "walk",
+    "props": [
+     "water",
+     "person",
+     "dog"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-six. The silo. A flag on top. A ladder pulled up. Exactly like your hayloft.",
+   "THE FLAG",
+   26,
+   {
+    "set": "city",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "A rope comes down. Someone shouts: show your arms.",
+   "SHOW ARMS",
+   26,
+   {
+    "set": "city",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Inside are twenty families, a vegetable garden on the roof, and a radio with a real voice on it.",
+   "20 FAMILIES",
+   27,
+   {
+    "set": "city",
+    "act": "cheer",
+    "props": [
+     "person",
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The dog gets a job. She barks when something crosses the fields at night.",
+   "HER JOB",
+   28,
+   {
+    "set": "city",
+    "act": "stand",
+    "props": [
+     "dog"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day thirty. You watch the sunset over the fields from the top of the silo. Quiet. For once.",
+   "QUIET",
+   30,
+   {
+    "set": "roof",
+    "act": "sit",
+    "props": [
+     "dog"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Thirty days. A hand pump, a hayloft ladder, and a dog who heard them first.",
+   "30 DAYS",
+   30,
+   {
+    "set": "roof",
+    "act": "stand",
+    "props": [
+     "dog"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Would you have stepped out of the trees with your hands up? Comment yes or no.",
+   "WOULD YOU?",
+   30,
+   {
+    "set": "roof",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Day 30 at the Grain Silo: The End (Final Part)",
+  "description": "Day 22–30: the river, the silo, and the dog's new job.\n\nA zombie outbreak. An empty farmhouse. A dog. 30 days in the countryside. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "farm",
+   "zombie outbreak",
+   "30 days",
+   "dog",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "orange vest",
+ "ti": "Trapped After an Earthquake for 7 Days (Part 4)",
+ "b": [
+  [
+   "Dark again. The camera cable is cut. You're alone.",
+   "ALONE",
+   5,
+   {
+    "set": "house",
+    "act": "sit",
+    "props": [],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Real rule: in a tight space, stay calm and breathe slowly. Panic burns oxygen fast.",
+   "BREATHE SLOW",
+   5,
+   {
+    "set": "house",
+    "act": "sit",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You count your breaths. Four in, hold, four out. It slows your heart.",
+   "4 IN, 4 OUT",
+   5,
+   {
+    "set": "house",
+    "act": "count",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Hours pass. Nobody digs. Maybe the building is too unstable. Maybe they gave up.",
+   "GAVE UP?",
+   6,
+   {
+    "set": "house",
+    "act": "think",
+    "props": [],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You turn on your phone. Three percent. You record a message for your mum, just in case.",
+   "THE MESSAGE",
+   6,
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "phone"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Then you remember. The tapping code. Rescuers keep listening for hours after a collapse.",
+   "KEEP TAPPING",
+   6,
+   {
+    "set": "house",
+    "act": "knock",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You tap on the pipe with your keys. Three. Pause. Three. Every ten minutes.",
+   "EVERY 10 MIN",
+   6,
+   {
+    "set": "house",
+    "act": "knock",
+    "props": [
+     "clock"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Your hand starts bleeding. You keep going.",
+   "KEEP GOING",
+   6,
+   {
+    "set": "house",
+    "act": "knock",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day six, near midnight. Silence. Then three taps back on the same pipe.",
+   "3 TAPS BACK",
+   6,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Then the sound of hands. Not machines. Hands, digging.",
+   "HANDS",
+   6,
+   {
+    "set": "house",
+    "act": "cheer",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "And a voice you know. It's Leo's.",
+   "LEO?",
+   6,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Gap Closed After the Second Aftershock (Part 4)",
+  "description": "Day 5–6: the dark again, the air rule, and the last tap.\n\nAn earthquake. A collapsed building. 7 days under the rubble, with the real rules that get you out.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "earthquake",
+   "trapped",
+   "rescue",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

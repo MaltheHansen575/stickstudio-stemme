@@ -1,0 +1,169 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "red jacket",
+ "ti": "Stuck in a Blizzard for 4 Days (Part 5)",
+ "b": [
+  [
+   "The horn comes from the north. The convoy went past kilometer 47 in the snow. They missed you.",
+   "THEY MISSED US",
+   4,
+   {
+    "set": "snow",
+    "act": "panic",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Mette's kit has one flare. Real rule: fire a flare only when you can hear or see rescuers. Not before.",
+   "NOW",
+   4,
+   {
+    "set": "snow",
+    "act": "reach",
+    "props": [
+     "fire"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You climb on the roof and light it. Red smoke rises straight up into the still air.",
+   "RED SMOKE",
+   4,
+   {
+    "set": "snow",
+    "act": "stand",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The horn stops. Then three short blasts. They've seen it.",
+   "3 BLASTS",
+   4,
+   {
+    "set": "snow",
+    "act": "cheer",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Ten minutes later, a tracked vehicle crawls over the snow toward you.",
+   "HERE",
+   4,
+   {
+    "set": "snow",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "They lift Mette onto a stretcher and wrap her in a foil blanket. She's breathing. She's warm again.",
+   "SHE'S WARM",
+   4,
+   {
+    "set": "snow",
+    "act": "reach",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The medic says the candle and the armpits probably saved her fingers.",
+   "SAVED",
+   4,
+   {
+    "set": "hospital",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Four days. One red scarf, ten minutes an hour, and a car you never left.",
+   "4 DAYS",
+   4,
+   {
+    "set": "hospital",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The rescuers say they find people in cars. They rarely find people who walked.",
+   "STAY WITH THE CAR",
+   4,
+   {
+    "set": "hospital",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "So: clear the exhaust, crack a window, run the engine ten minutes an hour, and stay.",
+   "REMEMBER",
+   4,
+   {
+    "set": "hospital",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Would you have walked for help on the first night? Be honest in the comments.",
+   "WOULD YOU?",
+   4,
+   {
+    "set": "hospital",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Day 4 in the Blizzard: The Rescue (Final Part)",
+  "description": "Day 4: the horn, the flare, and the hospital.\n\nA blizzard. A car in a ditch. Minus twenty. 4 days, with the real winter rules that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "blizzard",
+   "snow",
+   "car",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

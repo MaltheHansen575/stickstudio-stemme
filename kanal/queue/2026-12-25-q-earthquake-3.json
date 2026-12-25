@@ -1,0 +1,170 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "orange vest",
+ "ti": "Trapped After an Earthquake for 7 Days (Part 3)",
+ "b": [
+  [
+   "Then it starts again, louder. Right above you. A voice shouts: we hear you, stay still.",
+   "WE HEAR YOU",
+   3,
+   {
+    "set": "house",
+    "act": "cheer",
+    "props": [
+     "dog"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "They push a tiny camera on a cable through the gap. You wave at it.",
+   "THE CAMERA",
+   3,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real fact: rescue teams dig slowly on purpose. Pulling the wrong piece can bring the rest down.",
+   "DIG SLOWLY",
+   4,
+   {
+    "set": "house",
+    "act": "sit",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "They say they'll get Leo first. He's hurt worse. You agree.",
+   "LEO FIRST",
+   4,
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real rule: a crushed leg that's been pinned for days can be dangerous to free without medics. The rescuers bring a doctor down first.",
+   "DOCTOR FIRST",
+   4,
+   {
+    "set": "house",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The doctor gives Leo fluids through a drip before they lift the shelf. Then they lift it.",
+   "LIFT",
+   4,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "shelf",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Leo is out. You hear people cheering outside.",
+   "LEO IS OUT",
+   4,
+   {
+    "set": "street",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day five. Your turn. The digger is a meter away.",
+   "1 METER",
+   5,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Then a second aftershock. The biggest yet.",
+   "AFTERSHOCK 2",
+   5,
+   {
+    "set": "house",
+    "act": "panic",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The digger stops. The voices go quiet.",
+   "QUIET",
+   5,
+   {
+    "set": "house",
+    "act": "hide",
+    "props": [
+     "box"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "And the gap above you closes.",
+   "GAP CLOSED",
+   5,
+   {
+    "set": "house",
+    "act": "panic",
+    "props": [],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "A Rescue Dog Found Us… Then the Building Moved (Part 3)",
+  "description": "Day 3–5: the camera, the order of rescue, and the second collapse.\n\nAn earthquake. A collapsed building. 7 days under the rubble, with the real rules that get you out.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "earthquake",
+   "trapped",
+   "rescue",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

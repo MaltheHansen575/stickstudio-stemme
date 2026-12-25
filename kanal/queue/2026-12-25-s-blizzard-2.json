@@ -1,0 +1,177 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "red jacket",
+ "ti": "Stuck in a Blizzard for 4 Days (Part 2)",
+ "b": [
+  [
+   "A snowplow. It stops ten meters from your car. The driver didn't see you until the red scarf.",
+   "THE PLOW",
+   1,
+   {
+    "set": "snow",
+    "act": "look",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The driver is called Mette. Her plow is stuck too. The blade broke on a rock under the snow.",
+   "METTE",
+   1,
+   {
+    "set": "snow",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Two stuck vehicles. Two people. One rule: share one vehicle and save the fuel in the other.",
+   "SHARE ONE",
+   2,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Real fact: a car engine idling uses roughly one liter of fuel per hour. Your tank holds about thirty.",
+   "1 L PER HOUR",
+   2,
+   {
+    "set": "car",
+    "act": "count",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Ten minutes an hour. That makes the fuel last about a week.",
+   "ONE WEEK",
+   2,
+   {
+    "set": "car",
+    "act": "think",
+    "props": [
+     "clock"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Mette's plow has a radio. It reaches the depot, but they say every road is closed for two days.",
+   "2 DAYS",
+   2,
+   {
+    "set": "car",
+    "act": "talk",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Food: one bag of crisps, two chocolate bars, and Mette's lunchbox.",
+   "FOOD",
+   2,
+   {
+    "set": "car",
+    "act": "count",
+    "props": [
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Real trick: eat a little before you sleep. Digesting food makes body heat while you rest.",
+   "EAT BEFORE SLEEP",
+   2,
+   {
+    "set": "car",
+    "act": "eat",
+    "props": [
+     "box",
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "You both sleep under every coat you have. Shoes off, dry socks on.",
+   "DRY SOCKS",
+   2,
+   {
+    "set": "car",
+    "act": "sleep",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Middle of the night. Mette shakes you awake. She can't feel her fingers.",
+   "HER FINGERS",
+   2,
+   {
+    "set": "car",
+    "act": "panic",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "They're white. And hard.",
+   "WHITE",
+   2,
+   {
+    "set": "car",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "A Truck Came Through the Blizzard at Full Speed (Part 2)",
+  "description": "Day 1–2: the truck, the stranger, and the fuel math.\n\nA blizzard. A car in a ditch. Minus twenty. 4 days, with the real winter rules that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "blizzard",
+   "snow",
+   "car",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}
