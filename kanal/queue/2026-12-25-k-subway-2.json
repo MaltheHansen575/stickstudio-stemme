@@ -1,0 +1,188 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "Zombie Outbreak: 30 Days Locked in a Subway Station (Part 2)",
+ "b": [
+  [
+   "The voice knows your name because it's printed on the bag you dropped at the gate.",
+   "YOUR BAG",
+   4,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "door",
+     "backpack",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Her name is Ines. Train driver. She's been hiding in the cab of train four for three days.",
+   "INES",
+   4,
+   {
+    "set": "street",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "You open the gate for two seconds. She rolls under it. Something grabs her shoe.",
+   "2 SECONDS",
+   4,
+   {
+    "set": "street",
+    "act": "defend",
+    "props": [
+     "door",
+     "zombie",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "She kicks the shoe off. Never fight for gear you can replace.",
+   "LET IT GO",
+   4,
+   {
+    "set": "street",
+    "act": "run",
+    "props": [
+     "zombie",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Ines has the one thing you don't: the tunnel map, and the keys to the service doors.",
+   "TUNNEL MAP",
+   5,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "map",
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Real fact: subway tunnels have emergency exits every few hundred meters. Most people never notice the green signs.",
+   "GREEN SIGNS",
+   6,
+   {
+    "set": "street",
+    "act": "point",
+    "props": [
+     "map",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The nearest exit is eight hundred meters down the dark tunnel. On foot.",
+   "800 METERS",
+   7,
+   {
+    "set": "street",
+    "act": "think",
+    "props": [
+     "map",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You wrap your shoes in cloth. In a tunnel, every step echoes like a drum.",
+   "SILENT STEPS",
+   8,
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "flashlight",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Ines tapes a red filter over the flashlight. Red light doesn't ruin your night vision.",
+   "RED LIGHT",
+   8,
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "flashlight",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day nine, in the middle of the tunnel. The rails start humming.",
+   "HUMMING",
+   9,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Something is coming down the line, and it isn't a train.",
+   "NOT A TRAIN",
+   9,
+   {
+    "set": "street",
+    "act": "panic",
+    "props": [
+     "zombie",
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Voice at the Gate Knew My Name (Part 2)",
+  "description": "Day 4–9: the voice at the gate, a deal, and the map of the tunnels.\n\nA zombie outbreak. A locked subway station. 30 days underground. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "subway",
+   "zombie outbreak",
+   "30 days",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

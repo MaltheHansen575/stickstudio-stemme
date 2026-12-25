@@ -1,0 +1,178 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "blue scarf",
+ "ti": "What If the Power Went Out Worldwide for 30 Days (Part 3)",
+ "b": [
+  [
+   "You walk to the bridge anyway. Five kilometers with empty bottles on your back.",
+   "5 KM",
+   8,
+   {
+    "set": "city",
+    "act": "walk",
+    "props": [
+     "backpack",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The bridge is blocked by a wall of abandoned cars. And a crowd that's angry and thirsty.",
+   "THE CROWD",
+   8,
+   {
+    "set": "city",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Real rule: in a crowd that's getting tense, move to the edge, not the middle. The middle is where people get crushed.",
+   "STAY AT THE EDGE",
+   8,
+   {
+    "set": "city",
+    "act": "walk",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You turn back. There's always a longer way around.",
+   "TURN BACK",
+   9,
+   {
+    "set": "city",
+    "act": "walk",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The map shows a train bridge two kilometers north. No cars can block a railway.",
+   "RAIL BRIDGE",
+   9,
+   {
+    "set": "city",
+    "act": "point",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You walk the rails across the river at sunset. One wrong step and it's a long fall.",
+   "WALK THE RAILS",
+   10,
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "backpack"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "At the stadium they give you twelve liters. And a paper with rules: two liters per person per day.",
+   "12 LITERS",
+   11,
+   {
+    "set": "city",
+    "act": "carry",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Two liters to drink. Washing comes last. You learn to clean your hands with a cup and a drop of soap.",
+   "2 LITERS",
+   12,
+   {
+    "set": "house",
+    "act": "drink",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day fourteen. The neighbor's baby has a fever. The pharmacies are empty.",
+   "FEVER",
+   14,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The radio says the hospital still has a generator. It's on the other side of the river.",
+   "HOSPITAL",
+   14,
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Back across the rails. In the dark this time.",
+   "IN THE DARK",
+   14,
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "What If the Only Bridge in Town Was Blocked? (Part 3)",
+  "description": "Day 8–14: the bridge, the crowd, and the long way around.\n\nWhat if the whole world lost power for 30 days? Played out step by step, with the real tricks that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "blackout",
+   "what if",
+   "power outage",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

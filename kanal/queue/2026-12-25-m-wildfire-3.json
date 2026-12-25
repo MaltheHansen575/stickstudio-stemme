@@ -1,0 +1,177 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "green jacket",
+ "ti": "Trapped by a Wildfire for 10 Days (Part 3)",
+ "b": [
+  [
+   "You plug in the battery. The radio clicks on. Channel sixteen. Nobody answers.",
+   "CHANNEL 16",
+   4,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real trick: radio signals travel further from high places. That's why the tower is here. You climb to the top floor.",
+   "GO HIGH",
+   4,
+   {
+    "set": "room",
+    "act": "walk",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "From the top you see it. A second fire line, ten kilometers out, coming back with the evening wind.",
+   "SECOND FIRE",
+   4,
+   {
+    "set": "forest",
+    "act": "point",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You call again. And again. Every fifteen minutes, to save battery.",
+   "EVERY 15 MIN",
+   5,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "radio",
+     "clock"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day five, at dawn. A voice. A water-bomber pilot, flying the valley.",
+   "A PILOT",
+   5,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "She asks for your position. You read the coordinates painted on the tower wall. Every fire tower has them.",
+   "COORDINATES",
+   5,
+   {
+    "set": "room",
+    "act": "point",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "She says a helicopter can't land in the smoke today. Maybe tomorrow. Stay where you are.",
+   "STAY PUT",
+   5,
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You clear everything that can burn in a ring around the tower. Dry grass, branches, leaves.",
+   "CLEAR A RING",
+   6,
+   {
+    "set": "forest",
+    "act": "carry",
+    "props": [
+     "tree"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "A firebreak of bare soil, three meters wide. It's how firefighters stop flames without water.",
+   "FIREBREAK",
+   6,
+   {
+    "set": "forest",
+    "act": "reach",
+    "props": [
+     "tree"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Evening. The second fire reaches the bottom of your hill.",
+   "IT'S HERE",
+   6,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "And the radio battery dies.",
+   "BATTERY DEAD",
+   6,
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "radio"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "I Climbed a Fire Tower to Call for Help (Part 3)",
+  "description": "Day 4–6: the radio, the second fire, and the voice of a pilot.\n\nA wildfire. A changed wind. 10 days in a burning forest, with the real tricks that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "wildfire",
+   "forest fire",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

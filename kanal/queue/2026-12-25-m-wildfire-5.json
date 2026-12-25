@@ -1,0 +1,176 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "green jacket",
+ "ti": "Trapped by a Wildfire for 10 Days (Part 5)",
+ "b": [
+  [
+   "Day eight. No helicopter. You drink the last of the tower's water.",
+   "LAST WATER",
+   8,
+   {
+    "set": "room",
+    "act": "drink",
+    "props": [
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Then a sound overhead. A plane, low. A box falls on a parachute fifty meters away.",
+   "A PACKAGE",
+   8,
+   {
+    "set": "forest",
+    "act": "point",
+    "props": [
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Water, food, a new radio, and a note: we saw your flash. Ground team in two days.",
+   "WE SAW YOU",
+   8,
+   {
+    "set": "forest",
+    "act": "cheer",
+    "props": [
+     "box",
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "They saw it. The helicopter left to tell the base, not because it missed you.",
+   "THEY SAW",
+   8,
+   {
+    "set": "forest",
+    "act": "stand",
+    "props": [
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Real fact: after a fire, burned trees can fall without warning for weeks. The team tells you to stay out from under them.",
+   "FALLING TREES",
+   9,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "tree"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day ten. Three firefighters walk up the hill in yellow suits, covered in ash.",
+   "YELLOW SUITS",
+   10,
+   {
+    "set": "forest",
+    "act": "walk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "They look at your firebreak and laugh. One of them says she couldn't have cut it better.",
+   "GOOD BREAK",
+   10,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The walk out takes six hours through a forest that's now completely black.",
+   "6 HOURS",
+   10,
+   {
+    "set": "forest",
+    "act": "walk",
+    "props": [
+     "person",
+     "tree"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "But at the edge of the burn you see it. A tiny green shoot. Already growing.",
+   "GREEN SHOOT",
+   10,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "tree"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Ten days. One stream, one fire tower, and a three meter ring of dirt.",
+   "10 DAYS",
+   10,
+   {
+    "set": "forest",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Would you have run uphill on day one? Be honest. Tell me in the comments.",
+   "WOULD YOU?",
+   10,
+   {
+    "set": "forest",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Day 10 After the Wildfire: The Rescue (Final Part)",
+  "description": "Day 8–10: the waiting, the dropped package, and the way out.\n\nA wildfire. A changed wind. 10 days in a burning forest, with the real tricks that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "wildfire",
+   "forest fire",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

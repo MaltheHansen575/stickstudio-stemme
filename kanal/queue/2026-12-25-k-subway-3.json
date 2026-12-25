@@ -1,0 +1,181 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "Zombie Outbreak: 30 Days Locked in a Subway Station (Part 3)",
+ "b": [
+  [
+   "It's a maintenance cart, rolling on its own, and it's full of them.",
+   "THE CART",
+   9,
+   {
+    "set": "street",
+    "act": "panic",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Ines pulls you down into the gap under the platform edge. Every station has one, built for exactly this.",
+   "SAFETY GAP",
+   9,
+   {
+    "set": "street",
+    "act": "hide",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The cart roars over your heads. Sparks. Then silence.",
+   "SPARKS",
+   9,
+   {
+    "set": "street",
+    "act": "hide",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You reach the next station. It's dark, but someone has written on the wall: SAFE ROOM, PLATFORM 2.",
+   "SAFE ROOM",
+   10,
+   {
+    "set": "street",
+    "act": "point",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Inside: six people, a camping stove, and a rule. Nobody new gets in without showing their arms.",
+   "SHOW ARMS",
+   11,
+   {
+    "set": "room",
+    "act": "stand",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You show yours. Ines doesn't. She says it's just a scratch from the gate.",
+   "JUST A SCRATCH",
+   11,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Real fact: in cold, closed spaces, carbon monoxide from a stove can kill quietly. You crack the vent open.",
+   "OPEN THE VENT",
+   12,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "fire",
+     "window"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day thirteen. The leader says the water main above you is leaking. The tunnel will flood in two days.",
+   "FLOOD IN 2 DAYS",
+   13,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The only way out is up. Through the ventilation shaft. Ten stories of ladder.",
+   "10 STORIES",
+   14,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "door"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "That night Ines stops talking. She just sits in the corner, holding her arm.",
+   "SILENT",
+   15,
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "And the leader is walking toward her with a fire axe.",
+   "THE AXE",
+   15,
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "A Maintenance Cart Full of Zombies Came Down the Tunnel (Part 3)",
+  "description": "Day 9–15: the cart, the gap under the platform, and a choice.\n\nA zombie outbreak. A locked subway station. 30 days underground. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "subway",
+   "zombie outbreak",
+   "30 days",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

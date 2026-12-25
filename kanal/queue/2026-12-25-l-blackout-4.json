@@ -1,0 +1,178 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "blue scarf",
+ "ti": "What If the Power Went Out Worldwide for 30 Days (Part 4)",
+ "b": [
+  [
+   "You cross the rail bridge at midnight with the baby wrapped against your chest.",
+   "MIDNIGHT",
+   14,
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "flashlight",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: let your eyes adjust for twenty minutes before you walk. Your night vision gets up to a hundred times better.",
+   "20 MINUTES",
+   14,
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The hospital is the only lit building in the whole city. You can see it from three kilometers away.",
+   "ONE LIGHT",
+   15,
+   {
+    "set": "city",
+    "act": "point",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "They check the baby. Dehydration. They give her sugar and salt water and she starts crying again. A good sign.",
+   "SUGAR + SALT",
+   15,
+   {
+    "set": "hospital",
+    "act": "reach",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "The nurse writes down the recipe: six teaspoons of sugar and half a teaspoon of salt in a liter of clean water.",
+   "THE RECIPE",
+   15,
+   {
+    "set": "hospital",
+    "act": "talk",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day eighteen. You start a list on your building's door. Who has water. Who has medicine. Who needs help.",
+   "THE LIST",
+   18,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "door",
+     "tally"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Twenty-six people sign it. A blackout makes neighbors out of strangers.",
+   "26 NAMES",
+   19,
+   {
+    "set": "house",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty. Someone steals the water from the basement. All of it.",
+   "STOLEN",
+   20,
+   {
+    "set": "cellar",
+    "act": "panic",
+    "props": [
+     "water"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The door wasn't forced. It was opened with a key.",
+   "A KEY",
+   20,
+   {
+    "set": "cellar",
+    "act": "look",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Only three people have that key. And one of them is you.",
+   "3 KEYS",
+   21,
+   {
+    "set": "cellar",
+    "act": "think",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "And then, in the dark, the hallway light flickers.",
+   "FLICKER",
+   22,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "What If You Had to Cross a River at Night With No Lights? (Part 4)",
+  "description": "Day 14–22: the night crossing, the generator, and the first light.\n\nWhat if the whole world lost power for 30 days? Played out step by step, with the real tricks that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "blackout",
+   "what if",
+   "power outage",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

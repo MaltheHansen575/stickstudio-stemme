@@ -1,0 +1,167 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "green jacket",
+ "ti": "Trapped by a Wildfire for 10 Days (Part 4)",
+ "b": [
+  [
+   "The fire climbs the hill toward the tower, exactly like you knew it would.",
+   "CLIMBING",
+   6,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "It reaches your firebreak and stops. Three meters of dirt beat a wall of flames.",
+   "IT STOPS",
+   6,
+   {
+    "set": "forest",
+    "act": "stand",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "But the embers fly over it. One lands on the tower stairs.",
+   "EMBER",
+   6,
+   {
+    "set": "forest",
+    "act": "panic",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You beat it out with a wet blanket. Smother, don't fan. Waving makes it worse.",
+   "SMOTHER IT",
+   6,
+   {
+    "set": "forest",
+    "act": "defend",
+    "props": [
+     "fire",
+     "bed"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "All night you watch the stairs. Seven more embers. Seven wet slaps.",
+   "7 EMBERS",
+   7,
+   {
+    "set": "forest",
+    "act": "defend",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Day seven. The smoke clears a little. You hear a helicopter, but it can't see you through the haze.",
+   "HELICOPTER",
+   7,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real trick: a mirror flash can be seen from twenty kilometers away. You take the mirror from the tower bathroom.",
+   "MIRROR FLASH",
+   7,
+   {
+    "set": "forest",
+    "act": "reach",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You aim it with two fingers in a V. Sun on your fingers, then on the helicopter.",
+   "AIM WITH A V",
+   7,
+   {
+    "set": "forest",
+    "act": "point",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The helicopter turns. It circles once.",
+   "IT TURNS",
+   7,
+   {
+    "set": "forest",
+    "act": "cheer",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Then it flies away.",
+   "IT LEAVES",
+   8,
+   {
+    "set": "forest",
+    "act": "sit",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "And you have no idea if it saw you.",
+   "DID IT SEE?",
+   8,
+   {
+    "set": "forest",
+    "act": "think",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Fire Came Back… and My Radio Died (Part 4)",
+  "description": "Day 6–8: the firebreak, the long night, and a signal mirror.\n\nA wildfire. A changed wind. 10 days in a burning forest, with the real tricks that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "wildfire",
+   "forest fire",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

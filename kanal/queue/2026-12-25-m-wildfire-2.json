@@ -1,0 +1,180 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "green jacket",
+ "ti": "Trapped by a Wildfire for 10 Days (Part 2)",
+ "b": [
+  [
+   "The fire jumps the ridge behind the animals. Wind carries burning leaves a hundred meters ahead of it.",
+   "EMBERS",
+   2,
+   {
+    "set": "forest",
+    "act": "panic",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Real fact: embers can start new fires far ahead of the main flames. A fire can be in front of you before it reaches you.",
+   "SPOT FIRES",
+   2,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "fire",
+     "tree"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The stream is the only thing that won't burn. You lie down in the water.",
+   "INTO THE WATER",
+   2,
+   {
+    "set": "forest",
+    "act": "hide",
+    "props": [
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You find a hollow under the riverbank, cut by the current. Just big enough for one person.",
+   "THE HOLLOW",
+   2,
+   {
+    "set": "cave",
+    "act": "hide",
+    "props": [
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The fire passes over you in four minutes. The heat feels like an open oven. You keep your face in the water.",
+   "4 MINUTES",
+   2,
+   {
+    "set": "cave",
+    "act": "hide",
+    "props": [
+     "fire",
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Then it's gone. Everything is black, smoking and silent.",
+   "SILENT",
+   3,
+   {
+    "set": "forest",
+    "act": "stand",
+    "props": [
+     "tree"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Burned ground is the safest place now. It can't burn twice.",
+   "BURNED = SAFE",
+   3,
+   {
+    "set": "forest",
+    "act": "walk",
+    "props": [
+     "tree"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Your shoes start melting on the hot ash. You wrap them in wet moss.",
+   "MELTING SHOES",
+   3,
+   {
+    "set": "forest",
+    "act": "sit",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day four. You find a ranger tower on a hill. The door is open.",
+   "RANGER TOWER",
+   4,
+   {
+    "set": "forest",
+    "act": "point",
+    "props": [
+     "door"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Inside: a radio, a map, and a logbook. The last entry says: evacuate. Do not wait.",
+   "DO NOT WAIT",
+   4,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "radio",
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The radio is dead. But there's a spare battery under the desk.",
+   "SPARE BATTERY",
+   4,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "radio",
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Animals Ran Past Me… Then I Saw Why (Part 2)",
+  "description": "Day 2–4: the stream, the firestorm, and the hole in the riverbank.\n\nA wildfire. A changed wind. 10 days in a burning forest, with the real tricks that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "wildfire",
+   "forest fire",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "Zombie Outbreak: 30 Days Locked in a Subway Station (Part 5)",
+ "b": [
+  [
+   "The street above is full of them, and the water below is rising. You're stuck in the middle.",
+   "STUCK",
+   22,
+   {
+    "set": "street",
+    "act": "think",
+    "props": [
+     "zombie",
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Ines remembers something. The station has an alarm system. Loud enough to hear across the city.",
+   "THE ALARM",
+   23,
+   {
+    "set": "street",
+    "act": "talk",
+    "props": [
+     "alarm",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real fact: during evacuations, sound pulls crowds. Noise works on the dead too.",
+   "NOISE PULLS",
+   24,
+   {
+    "set": "street",
+    "act": "point",
+    "props": [
+     "alarm"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You wire the alarm in the next station to go off at noon. Two kilometers away.",
+   "NOON",
+   25,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "alarm",
+     "clock"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Noon. A wail rises across the city. Above you, the fingers leave the grate.",
+   "THEY LEAVE",
+   27,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "alarm",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You push the grate up. The street is empty. Every one of them is walking toward the sound.",
+   "EMPTY STREET",
+   27,
+   {
+    "set": "city",
+    "act": "walk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Six people. Two kilometers to the river. No running. Running is loud.",
+   "WALK, DON'T RUN",
+   28,
+   {
+    "set": "city",
+    "act": "walk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "At the river a boat is waiting. Soldiers, a megaphone, and a red cross.",
+   "THE BOAT",
+   29,
+   {
+    "set": "beach",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "They check everyone's arms. Ines rolls up her sleeve. Just a scar now.",
+   "JUST A SCAR",
+   30,
+   {
+    "set": "beach",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Thirty days underground. One dead escalator, one red flashlight, and an alarm that saved a city block.",
+   "30 DAYS",
+   30,
+   {
+    "set": "beach",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Would you have opened the gate for the voice that knew your name? Comment yes or no.",
+   "WOULD YOU?",
+   30,
+   {
+    "set": "beach",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Day 30 Under the City: How We Finally Got Out (Final Part)",
+  "description": "Day 22–30: the street full of them, the noise trick, and the rescue.\n\nA zombie outbreak. A locked subway station. 30 days underground. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "subway",
+   "zombie outbreak",
+   "30 days",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

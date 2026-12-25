@@ -1,0 +1,177 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "blue scarf",
+ "ti": "What If the Power Went Out Worldwide for 30 Days (Part 5)",
+ "b": [
+  [
+   "The flicker lasts one second. Then darkness again. But it means somebody is working on the grid.",
+   "1 SECOND",
+   22,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The thief turns out to be the man on the third floor. He hid the water for his sick wife.",
+   "THE THIEF",
+   23,
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You don't call anyone. You add his wife to the list. Twenty-seven names.",
+   "27 NAMES",
+   23,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "door",
+     "tally"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Real fact: after big disasters, most people help each other. Panic and looting are far rarer than movies show.",
+   "PEOPLE HELP",
+   25,
+   {
+    "set": "city",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-eight. The radio says power comes back in your district tonight. Maybe.",
+   "TONIGHT",
+   28,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Real rule: when power returns, turn off big appliances first. The surge can blow them, or start a fire.",
+   "SURGE",
+   28,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Midnight. The whole street goes white. Somebody screams, then everybody cheers.",
+   "LIGHTS ON",
+   29,
+   {
+    "set": "city",
+    "act": "cheer",
+    "props": [
+     "lamp",
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day thirty. Water in the taps. A phone with signal. Forty missed messages.",
+   "40 MESSAGES",
+   30,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "phone"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The list stays on the door. Nobody takes it down.",
+   "THE LIST STAYS",
+   30,
+   {
+    "set": "house",
+    "act": "stand",
+    "props": [
+     "door"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Thirty days without power. One bathtub, one crank radio, and twenty-seven names on a door.",
+   "30 DAYS",
+   30,
+   {
+    "set": "city",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "What if it happened tomorrow? What's the first thing you'd do? Tell me in the comments.",
+   "WHAT WOULD YOU DO?",
+   30,
+   {
+    "set": "house",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "What If the Lights Came Back After 30 Days? (Final Part)",
+  "description": "Day 22–30: the thief, the flicker, and what the city learned.\n\nWhat if the whole world lost power for 30 days? Played out step by step, with the real tricks that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "blackout",
+   "what if",
+   "power outage",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

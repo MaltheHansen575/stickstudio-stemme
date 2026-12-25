@@ -1,0 +1,181 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "blue scarf",
+ "ti": "What If the Power Went Out Worldwide for 30 Days (Part 2)",
+ "b": [
+  [
+   "You share. Half the bathtub. She cries, and then she tells you something useful.",
+   "YOU SHARE",
+   3,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Her grandfather left a hand-crank radio in the basement. No batteries needed.",
+   "CRANK RADIO",
+   4,
+   {
+    "set": "cellar",
+    "act": "carry",
+    "props": [
+     "radio",
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "One minute of cranking gives about ten minutes of sound. You crank until your arm burns.",
+   "CRANK IT",
+   4,
+   {
+    "set": "cellar",
+    "act": "sit",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Static. Then a voice. The grid failed in a chain. Restoring it could take weeks.",
+   "WEEKS",
+   5,
+   {
+    "set": "cellar",
+    "act": "look",
+    "props": [
+     "radio"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Day six. The temperature inside drops to eight degrees. No heating anywhere.",
+   "8°C INSIDE",
+   6,
+   {
+    "set": "house",
+    "act": "sit",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: pick one small room, close the door, and hang blankets over the window. Heat the room, not the house.",
+   "ONE ROOM",
+   6,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "window",
+     "bed"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Never burn a grill or camp stove indoors to stay warm. Carbon monoxide has no smell.",
+   "NO GRILLS INSIDE",
+   6,
+   {
+    "set": "room",
+    "act": "point",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You and the neighbor move into one bedroom. Four people breathing warm it by three degrees.",
+   "3 DEGREES",
+   7,
+   {
+    "set": "room",
+    "act": "sleep",
+    "props": [
+     "bed",
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day eight. The radio says the army is handing out water at the stadium. Five kilometers away.",
+   "STADIUM",
+   8,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "But it also says something else. Stay away from the bridge.",
+   "THE BRIDGE",
+   8,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "radio"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The bridge is the only way to the stadium.",
+   "ONLY WAY",
+   8,
+   {
+    "set": "city",
+    "act": "think",
+    "props": [
+     "map"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "What If You Had to Choose: Share Your Water or Keep It? (Part 2)",
+  "description": "Day 3–8: the water choice, the cold, and a radio that still works.\n\nWhat if the whole world lost power for 30 days? Played out step by step, with the real tricks that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "blackout",
+   "what if",
+   "power outage",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

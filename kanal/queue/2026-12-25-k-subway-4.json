@@ -1,0 +1,180 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "Zombie Outbreak: 30 Days Locked in a Subway Station (Part 4)",
+ "b": [
+  [
+   "You step between them. It's been four days. A bite turns you in hours, not days.",
+   "4 DAYS",
+   15,
+   {
+    "set": "room",
+    "act": "defend",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You clean the scratch with boiled water and soap. It's red, but it's healing. Just a gate cut.",
+   "CLEAN IT",
+   15,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: draw a line around a red wound with a pen. If the redness crosses the line, it's spreading.",
+   "DRAW THE LINE",
+   16,
+   {
+    "set": "room",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The next morning the redness is smaller. The leader puts the axe down.",
+   "SMALLER",
+   16,
+   {
+    "set": "room",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day eighteen. Water is ankle deep on the platform. Time to climb.",
+   "ANKLE DEEP",
+   18,
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "water",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You tie everyone together. On a ladder in the dark, one slip shouldn't be a fall.",
+   "TIED TOGETHER",
+   18,
+   {
+    "set": "street",
+    "act": "carry",
+    "props": [
+     "person",
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Three points of contact. Two hands and a foot, or two feet and a hand. Always.",
+   "3 POINTS",
+   19,
+   {
+    "set": "street",
+    "act": "reach",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Halfway up, the ladder bolts start to groan.",
+   "GROANING",
+   20,
+   {
+    "set": "street",
+    "act": "panic",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You climb past seven levels. You can see daylight through a grate above.",
+   "DAYLIGHT",
+   21,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Then the grate rattles. Fingers come through it from the other side.",
+   "FINGERS",
+   22,
+   {
+    "set": "street",
+    "act": "panic",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The street above is full of them.",
+   "THE STREET",
+   22,
+   {
+    "set": "city",
+    "act": "panic",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Scratch Wasn't a Bite… But Nobody Believed Her (Part 4)",
+  "description": "Day 15–22: the scratch, the shaft, and the climb in the dark.\n\nA zombie outbreak. A locked subway station. 30 days underground. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "subway",
+   "zombie outbreak",
+   "30 days",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

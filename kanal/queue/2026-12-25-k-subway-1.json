@@ -1,0 +1,181 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "ti": "Zombie Outbreak: 30 Days Locked in a Subway Station (Part 1)",
+ "b": [
+  [
+   "The last train screams into the station and the doors open on a carriage full of people who aren't people anymore.",
+   "LAST TRAIN",
+   1,
+   {
+    "set": "street",
+    "act": "panic",
+    "props": [
+     "zombie",
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You run up the escalator. It's switched off. And that's the only reason you make it.",
+   "DEAD ESCALATOR",
+   1,
+   {
+    "set": "street",
+    "act": "run",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "They can walk, but steep metal steps trip them. Behind you, they fall over each other like dominoes.",
+   "THEY TRIP",
+   1,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "At the top you pull the steel gate down. The station is now a cage, and you're on the right side of it. For now.",
+   "STEEL GATE",
+   1,
+   {
+    "set": "street",
+    "act": "defend",
+    "props": [
+     "door",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Inventory: half a sandwich, a phone at forty percent, and a ticket office with a locked door.",
+   "INVENTORY",
+   1,
+   {
+    "set": "room",
+    "act": "count",
+    "props": [
+     "phone",
+     "box"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Rule one underground: find the air vents before you find food. No air flow, no life.",
+   "AIR FIRST",
+   1,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You follow the cold draft to a maintenance room. Fans still humming. Fresh air.",
+   "FRESH AIR",
+   2,
+   {
+    "set": "room",
+    "act": "walk",
+    "props": [
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Inside: a vending machine, three fire extinguishers, and a sleeping bag someone left behind.",
+   "SUPPLIES",
+   2,
+   {
+    "set": "room",
+    "act": "carry",
+    "props": [
+     "box",
+     "bed"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "You turn your phone to airplane mode. Searching for signal underground eats battery twice as fast.",
+   "AIRPLANE MODE",
+   3,
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "phone"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day four. Someone is knocking on the steel gate. Three slow knocks. Then a voice says your name.",
+   "KNOCK KNOCK",
+   4,
+   {
+    "set": "street",
+    "act": "hide",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Nobody down here knows your name.",
+   "WHO?",
+   4,
+   {
+    "set": "street",
+    "act": "panic",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Zombies Can't Climb Escalators… That's the Only Reason I'm Alive (Part 1)",
+  "description": "Day 1–4: the last train, the dead escalator, and the gate that saved you.\n\nA zombie outbreak. A locked subway station. 30 days underground. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "subway",
+   "zombie outbreak",
+   "30 days",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

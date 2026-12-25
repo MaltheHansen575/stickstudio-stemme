@@ -1,0 +1,182 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "green jacket",
+ "ti": "Trapped by a Wildfire for 10 Days (Part 1)",
+ "b": [
+  [
+   "The sky turns orange at three in the afternoon. The fire is on the other side of the hill, and the wind just changed.",
+   "WIND CHANGED",
+   1,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "tree",
+     "fire"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Your instinct says run up the hill, away from it. That's the worst thing you can do.",
+   "NOT UPHILL",
+   1,
+   {
+    "set": "forest",
+    "act": "run",
+    "props": [
+     "tree"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Real fact: fire climbs uphill much faster than it moves on flat ground. The slope pulls the flames up toward you.",
+   "FIRE CLIMBS",
+   1,
+   {
+    "set": "forest",
+    "act": "point",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "So you run sideways along the hill instead. Out of its path.",
+   "GO SIDEWAYS",
+   1,
+   {
+    "set": "forest",
+    "act": "run",
+    "props": [
+     "tree",
+     "backpack"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Smoke fills your lungs. You tie a wet t-shirt over your mouth and stay low. The cleanest air is near the ground.",
+   "STAY LOW",
+   1,
+   {
+    "set": "forest",
+    "act": "hide",
+    "props": [
+     "water",
+     "mask"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You find a dirt road. Bare earth doesn't burn. You stop in the middle of it and breathe.",
+   "BARE EARTH",
+   1,
+   {
+    "set": "forest",
+    "act": "stand",
+    "props": [
+     "tree"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Night. The hills glow red all around you. You count the minutes between the gusts.",
+   "RED HILLS",
+   1,
+   {
+    "set": "forest",
+    "act": "sit",
+    "props": [
+     "fire"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day two. Your water bottle is half empty. Your phone has one bar, then none.",
+   "ONE BAR",
+   2,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "phone",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You walk until you find a stream. Then a sound behind you. Branches snapping. Fast.",
+   "SNAPPING",
+   2,
+   {
+    "set": "forest",
+    "act": "walk",
+    "props": [
+     "water",
+     "tree"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "It's a deer. Then ten deer. Then everything that lives in this forest, running past you.",
+   "THEY'RE RUNNING",
+   2,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "tree"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Animals run from fire before people can even see it. And they're running toward you.",
+   "IT'S COMING",
+   2,
+   {
+    "set": "forest",
+    "act": "panic",
+    "props": [
+     "fire",
+     "tree"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Never Run Uphill From a Wildfire… Here's Why (Part 1)",
+  "description": "Day 1–2: the smoke, the wrong direction, and the burned ground.\n\nA wildfire. A changed wind. 10 days in a burning forest, with the real tricks that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "wildfire",
+   "forest fire",
+   "survival tips",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

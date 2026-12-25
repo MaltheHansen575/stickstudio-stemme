@@ -1,0 +1,179 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "blue scarf",
+ "ti": "What If the Power Went Out Worldwide for 30 Days (Part 1)",
+ "b": [
+  [
+   "What if every light on Earth went out at the same second? Not a storm. Everywhere.",
+   "WHAT IF",
+   1,
+   {
+    "set": "city",
+    "act": "look",
+    "props": [
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Minute one. Your phone still works, but every bar of signal is gone. The towers run on power too.",
+   "NO SIGNAL",
+   1,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Hour one. Traffic lights are dark. Every crossing is a guess.",
+   "DARK LIGHTS",
+   1,
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Hour six. Tap water still runs. But water pumps need power, and the towers only hold about a day.",
+   "24H OF WATER",
+   1,
+   {
+    "set": "house",
+    "act": "drink",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "So you do the one thing almost nobody does. You fill the bathtub. Every pot. Every bottle.",
+   "FILL EVERYTHING",
+   1,
+   {
+    "set": "house",
+    "act": "carry",
+    "props": [
+     "water",
+     "box"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day two. The taps cough and stop. The building is quiet in a way you've never heard.",
+   "TAPS STOP",
+   2,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Your freezer is a clock now. Closed, it keeps food frozen about two days. Every time you open it, the clock speeds up.",
+   "FREEZER CLOCK",
+   2,
+   {
+    "set": "house",
+    "act": "think",
+    "props": [
+     "clock"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "So you eat the most perishable food first. Ice cream for breakfast. It feels like a party. It isn't.",
+   "EAT IN ORDER",
+   2,
+   {
+    "set": "house",
+    "act": "eat",
+    "props": [
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day three. Your neighbor knocks. She has a baby, and no water left.",
+   "NEIGHBOR",
+   3,
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "person",
+     "door"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You have a full bathtub. And nobody knows how long this will last.",
+   "SHARE?",
+   3,
+   {
+    "set": "house",
+    "act": "think",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Comment A to share the water, or B to keep it. Part two follows what most of you choose.",
+   "A OR B?",
+   3,
+   {
+    "set": "house",
+    "act": "point",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "What If Every Light on Earth Went Out at Once? (Part 1)",
+  "description": "Day 1–3: what happens in the first hours of a world without power.\n\nWhat if the whole world lost power for 30 days? Played out step by step, with the real tricks that keep you alive.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "blackout",
+   "what if",
+   "power outage",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

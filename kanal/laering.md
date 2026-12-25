@@ -17,8 +17,21 @@ Den natlige opgave læser `stats.json`, sammenligner videoerne og skriver her, h
 - Når en video går mindst 3x over kanalens egen median, gentag formatet og idétypen i de næste 5 med nyt twist. Ved 20-30 flops: skift ideen, ikke tidspunktet.
 - Unikt "menneskeligt fingeraftryk" (egen hovedperson, egne facts, egen vinkel) for at undgå "reused content"/`semantic ID`-afslag ved YPP. Fra 1. feb. 2027 fordobles Shorts-kravet; lange "Full Story"-videoer er den sikre vej til watch-hours.
 
+- Tal 25. dec (32 videoer, 6.381 visninger, 9 abonnenter): **zombie- og by-katastrofer vinder**. Supermarked-zombie (1.222 og 1.022), "200 Zombies Below" (1.112) og "The City Flooded Overnight" (909) ligger i top. Ørken, elevator og tag ligger på 3-150. Skriv flere serier med zombier eller en by i krise.
+- Del 1 afgør serien: når del 1 floppede (frossen ø 17, ørken 5), fik resten også få visninger. Brug ekstra kræfter på første sætning i del 1.
+- Folk ser færdigt og ser igen, når historien er stærk (supermarked del 2: 104 %, ørken del 4: 84 %, båd del 4: 125 %). Loop-slutningen virker.
+- Køen må aldrig løbe tør: den var tom fra 23. dec kl. 6 til 25. dec (ca. 2 døgn uden uploads), fordi den daglige opgave ikke kørte. Hold altid mindst 2 døgns manus (40 Shorts + 8 lange).
+
 ## Eksperimenter (én ting ad gangen)
-- (ingen endnu)
+- 25. dec: **"What if"-format** (inspireret af kvalitetsmålet i /mnt/project-files/kanal/inspiration/): serien `l-blackout` ("What If Every Light on Earth Went Out at Once?") med afstemning "Comment A or B" i del 1. Sammenlign med survival-serierne `k-subway` (zombie i undergrundsbanen, samme formel som supermarkedet) og `m-wildfire` (natur).
+- 25. dec: **Lang film #2** `2026-12-25-a-supermarket-full` (8,4 min, bedste serie som Full Story). Den første lange film (frossen ø, 7:01) fik kun 12 visninger og 5 % set. Den var under 8 min og byggede på en serie, der floppede. Test om en lang film om kanalens bedste serie klarer sig bedre.
+
+## Næste skridt (status)
+- a) Fast maskot: ikke endnu. Ingen figur eller kendetegn skiller sig ud i tallene; emnet betyder mere.
+- b) Lange film: kun 1 lagt op (dårligt resultat). Tester nu med kanalens bedste serie. Lange film skal være mindst 1.500 ord (over 8 min).
+- c) Færre Shorts: ikke endnu. Visningerne pr. video er ujævne, men faldet skyldtes den tomme kø, ikke for mange uploads. Vurder igen efter 3-4 døgn med fuld kø.
+- d) Krav for at tjene penge: 9 af 1.000 abonnenter, ca. 6.400 af 10 mio. Shorts-visninger. Langt væk; vigtigst er flere hits som supermarkedet.
 
 ## Log
 - 20. dec 2026: start. Ingen tal endnu.
+- 25. dec 2026: første analyse. 26 uploads siden 20. dec, så tom kø i ca. 2 døgn. 15 nye Shorts (zombie i undergrundsbane, "What if"-blackout, skovbrand) og 1 lang film (supermarked Full Story) lagt i kø.
