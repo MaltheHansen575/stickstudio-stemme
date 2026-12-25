@@ -26,7 +26,6 @@ jobs:
           node auto/stats.cjs town
       - name: Gem
         run: |
-          git pull --rebase -q || true
           git add town/stats.json || exit 0
           git -c user.name="town-bot" -c user.email="town-bot@users.noreply.github.com" commit -m "Tal fra In This Town $(date -u +%F)" || exit 0
-          git push
+          for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git pull --rebase -q; done; exit 1
