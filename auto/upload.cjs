@@ -14,7 +14,8 @@ const env = k => { const v = process.env[k]; if (!v) { console.error('Mangler he
   const size = fs.statSync(video).size;
   const meta = {
     snippet: { title: String(y.title || d.ti || 'Stickmind').slice(0, 100), description: (String(y.description || '') + (process.env.MUSIC_CREDIT ? '\n\n' + process.env.MUSIC_CREDIT : '')).slice(0, 4900), tags: y.tags || ['stickman', 'animation', 'survival', 'shorts'], categoryId: String(y.categoryId || 24), defaultLanguage: d.l || 'en', defaultAudioLanguage: d.l || 'en' },
-    status: { privacyStatus: y.privacy || 'public', selfDeclaredMadeForKids: false, embeddable: true }
+    // PUBLISH_AT i fremtiden: YouTube gør selv videoen offentlig præcis til tiden. Ellers offentlig med det samme
+    status: { ...(Date.parse(process.env.PUBLISH_AT || '') > Date.now() + 60e3 ? { privacyStatus: 'private', publishAt: process.env.PUBLISH_AT } : { privacyStatus: y.privacy || 'public' }), selfDeclaredMadeForKids: false, embeddable: true }
   };
   const start = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', {
     method: 'POST',
@@ -25,6 +26,6 @@ const env = k => { const v = process.env[k]; if (!v) { console.error('Mangler he
   const res = await fetch(start.headers.get('location'), { method: 'PUT', headers: { 'Content-Type': 'video/mp4', 'Content-Length': String(size) }, body: fs.readFileSync(video) });
   const j = await res.json();
   if (!res.ok || !j.id) throw new Error('Upload fejlede (' + res.status + '): ' + JSON.stringify(j));
-  console.log('Lagt op: https://youtube.com/watch?v=' + j.id);
+  console.log('Lagt op: https://youtube.com/watch?v=' + j.id, JSON.stringify(j.status));
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'id=' + j.id + '\n');
 })().catch(e => { console.error(e.message || e); process.exit(1) });

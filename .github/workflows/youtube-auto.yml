@@ -1,12 +1,12 @@
 # Laver og lægger videoer op på YouTube helt af sig selv.
-# Shorts ligger i kanal/queue/, lange film (16:9) i kanal/long/. Hver time vælger auto/next.cjs ud fra
-# dansk klokkeslæt: longHours = lang film, skipHours = pause, ellers en Short (kanal/config.json).
+# Shorts ligger i kanal/queue/, lange film (16:9) i kanal/long/. auto/next.cjs vælger ud fra
+# de faste danske klokkeslæt i kanal/config.json. Videoen laves i forvejen, og YouTube gør den offentlig til tiden.
 # Sæt "paused": true for at holde pause.
 name: YouTube automatisk
 
 on:
   schedule:
-    - cron: '7 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
     inputs:
       force:
@@ -18,7 +18,7 @@ on:
         type: boolean
         default: false
       kind:
-        description: 'Hvilken slags (tom = efter klokken)'
+        description: 'Hvilken slags, når force eller dryrun er valgt (tom = short)'
         type: choice
         options: ['', short, long]
         default: ''
@@ -29,6 +29,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   video:
@@ -68,6 +69,7 @@ jobs:
           node auto/mix.cjs raw.mp4 "../${{ steps.next.outputs.file }}" ../video.mp4 stick || ffmpeg -v error -y -i raw.mp4 -c:v copy -c:a aac -b:a 192k -movflags +faststart ../video.mp4
 
       - name: Tjek videoen (lyd, format, sort eller frosset billede)
+        id: check
         if: steps.next.outputs.file
         run: node site/auto/check.cjs video.mp4 ${{ steps.next.outputs.kind }}
 
@@ -79,19 +81,30 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           MUSIC_CREDIT: ${{ steps.make.outputs.music }}
+          PUBLISH_AT: ${{ steps.next.outputs.publishAt }}
         run: node site/auto/upload.cjs video.mp4 "${{ steps.next.outputs.file }}"
 
       - name: Flyt manus til done
         if: steps.up.outputs.id
         run: |
-          cd site/kanal
+          cd site
           git pull --rebase -q || true
-          mkdir -p done
-          git mv "${{ steps.next.outputs.sub }}/${{ steps.next.outputs.name }}" "done/${{ steps.next.outputs.name }}"
-          node -e "const fs=require('fs');const f='state.json';const s=fs.existsSync(f)?JSON.parse(fs.readFileSync(f)):{};s.lastUpload=new Date().toISOString();s.lastSlot=process.argv[3];s.uploads=(s.uploads||[]).concat({file:process.argv[1],id:process.argv[2],kind:process.argv[4],at:s.lastUpload}).slice(-200);fs.writeFileSync(f,JSON.stringify(s,null,1))" "${{ steps.next.outputs.name }}" "${{ steps.up.outputs.id }}" "${{ steps.next.outputs.slot }}" "${{ steps.next.outputs.kind }}"
-          git add -A .
+          node auto/done.cjs kanal "${{ steps.next.outputs.sub }}" "${{ steps.next.outputs.name }}" "${{ steps.up.outputs.id }}" "${{ steps.next.outputs.kind }}" "${{ steps.next.outputs.slot }}" "${{ steps.next.outputs.publishAt }}"
+          git add -A kanal
           git -c user.name="youtube-bot" -c user.email="youtube-bot@users.noreply.github.com" commit -m "Lagt op: ${{ steps.next.outputs.name }} -> ${{ steps.up.outputs.id }}"
-          git push
+          for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git pull --rebase -q; done; exit 1
+
+      # Et manus, der ikke kan blive til en god video, må ikke stoppe hele køen. Højst 3, så en fejl i motoren ikke tømmer køen.
+      - name: Læg et manus med fejl til side
+        if: failure() && !inputs.dryrun && (steps.make.outcome == 'failure' || steps.check.outcome == 'failure')
+        run: |
+          cd site
+          git pull --rebase -q || true
+          mkdir -p kanal/failed
+          [ "$(ls kanal/failed | wc -l)" -lt 3 ] || { echo "::error::3 manus er allerede lagt til side, se på motoren"; exit 1; }
+          git mv "kanal/${{ steps.next.outputs.sub }}/${{ steps.next.outputs.name }}" kanal/failed/
+          git -c user.name="youtube-bot" -c user.email="youtube-bot@users.noreply.github.com" commit -m "Lagt til side med fejl: ${{ steps.next.outputs.name }}"
+          for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git pull --rebase -q; done; exit 1
 
       - name: Gem videoen i 7 dage (til kontrol)
         if: always() && steps.next.outputs.file
@@ -103,3 +116,10 @@ jobs:
             video.check.jpg
           if-no-files-found: ignore
           retention-days: 7
+
+      # Laver næste video med det samme, hvis der er et tidspunkt mere inden for leadHours. Planlagte kørsler er reserve.
+      - name: Start næste video
+        if: steps.up.outputs.id
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run youtube-auto.yml -R "${{ github.repository }}" --ref main

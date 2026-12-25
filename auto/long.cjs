@@ -34,7 +34,8 @@ if (kind !== 'town') {
     yt: { title, description: `The whole survival story in one video: all 5 parts, start to finish.\n\n${(y0.description || '').split('\n')[0]}\n\nWould you have made it? Tell me in the comments, and subscribe for a new survival story every day.\n#survival #stickman #animation #fullstory`, tags: [...new Set([...(y0.tags || []).filter(t => t !== 'shorts'), 'full story', 'survival story', 'stickman animation'])].slice(0, 15) } };
   fs.writeFileSync(out, JSON.stringify(d)); emit('name=' + k);
 } else {
-  const free = list('done').filter(x => !st.used.includes(x.f)); // kun historier, der allerede er ude som Shorts
+  const soon = new Set((JSON.parse(fs.readFileSync(path.join(dir, 'state.json'), 'utf8')).uploads || []).filter(u => Date.parse(u.at) > Date.now()).map(u => u.file));
+  const free = list('done').filter(x => !st.used.includes(x.f) && !soon.has(x.f)); // kun historier, der allerede er ude som Shorts
   if (free.length < 6) { console.log('For få historier at samle'); process.exit(0) }
   const pick = free.slice(0, 8), ds = pick.map(x => read(x.p)), b = [];
   ds.forEach(d => d.b.forEach((x, j) => { const y = JSON.parse(JSON.stringify(x)); y[3] = Object.assign({}, y[3]); if (d.rule) y[3].rule = y[3].rule ?? d.rule; if (j === 0) { if (d.hook) y[3].hook = d.hook; y[3].shot = y[3].shot || 'medium'; y[3].storyStart = true } b.push(y) }));
