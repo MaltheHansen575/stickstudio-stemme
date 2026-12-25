@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T17:24:14.346Z",
+ "updated": "2026-12-25T18:18:22.548Z",
  "videos": [
+  {
+   "id": "qGhotZrg3hI",
+   "title": "In This Town, Your Hair Color Shows Your Mood… Except Mine 🎨",
+   "published": "2026-12-25T21:00:00Z",
+   "privacy": "private",
+   "duration": "PT59S",
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-25-05-hair.json"
+  },
   {
    "id": "oQHrghd7zo4",
    "title": "In This Town, Every Lie Makes You Smaller… Dad Came Home Tiny 📏",
@@ -13,12 +24,23 @@
    "script": "done/2026-12-25-04-dad-shrinks.json"
   },
   {
+   "id": "TdZtBnJ0HtE",
+   "title": "In This Town, You Disappear if Nobody Says Your Name 🫥",
+   "published": "2026-12-25T18:01:44Z",
+   "privacy": "public",
+   "duration": "PT55S",
+   "views": 212,
+   "likes": 3,
+   "comments": 0,
+   "script": "done/2026-12-25-06-nobody-says-your-name.json"
+  },
+  {
    "id": "EzR6AjU6F-g",
    "title": "In This Town, Money Grows in Every Garden Except Mine 💵",
    "published": "2026-12-25T17:00:09Z",
    "privacy": "public",
    "duration": "PT1M9S",
-   "views": 9,
+   "views": 26,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-03-money-garden.json"
@@ -29,8 +51,8 @@
    "published": "2026-12-25T16:00:34Z",
    "privacy": "public",
    "duration": "PT49S",
-   "views": 128,
-   "likes": 2,
+   "views": 144,
+   "likes": 3,
    "comments": 0,
    "script": "done/2026-12-25-02-midnight-freeze.json"
   },
@@ -40,7 +62,7 @@
    "published": "2026-12-25T15:06:23Z",
    "privacy": "public",
    "duration": "PT1M13S",
-   "views": 795,
+   "views": 1030,
    "likes": 16,
    "comments": 0,
    "script": "done/2026-12-22-h-invisible.json"
@@ -51,8 +73,8 @@
    "published": "2026-12-25T13:52:16Z",
    "privacy": "public",
    "duration": "PT1M11S",
-   "views": 1257,
-   "likes": 21,
+   "views": 1372,
+   "likes": 22,
    "comments": 2,
    "script": "done/2026-12-22-g-float.json"
   },
@@ -479,7 +501,7 @@
    "published": "2026-12-22T22:39:08Z",
    "privacy": "public",
    "duration": "PT51S",
-   "views": 1246,
+   "views": 1248,
    "likes": 15,
    "comments": 0,
    "avgViewSec": 23,
@@ -896,7 +918,7 @@
    "published": "2026-12-22T21:34:08Z",
    "privacy": "public",
    "duration": "PT5M25S",
-   "views": 167,
+   "views": 172,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 37,
@@ -3114,7 +3136,7 @@
    "published": "2026-12-19T20:07:39Z",
    "privacy": "public",
    "duration": "PT41M",
-   "views": 4,
+   "views": 6,
    "likes": 0,
    "comments": 0
   },
@@ -3124,7 +3146,7 @@
    "published": "2026-12-19T19:16:09Z",
    "privacy": "public",
    "duration": "PT1H8M3S",
-   "views": 15,
+   "views": 17,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 1055,
@@ -3408,8 +3430,8 @@
  "errors": [],
  "channel": {
   "viewCount": "20117",
-  "subscriberCount": "34",
+  "subscriberCount": "35",
   "hiddenSubscriberCount": false,
-  "videoCount": "41"
+  "videoCount": "42"
  }
 }
