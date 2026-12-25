@@ -7,7 +7,7 @@
  "b": [
   [
    "Fifty-nine minutes until the next bell. You climb into the ceiling and crawl above the hallway.",
-   "THE CEILING",
+   "59 MINUTES",
    3,
    {
     "set": "school",
@@ -20,7 +20,7 @@
    }
   ],
   [
-   "Real fact: drop ceilings won't hold your weight. You crawl only on the metal frames, never on the tiles.",
+   "Drop ceilings won't hold your weight. You crawl only on the metal frames, never on the tiles.",
    "STAY ON METAL",
    3,
    {
@@ -118,7 +118,7 @@
    }
   ],
   [
-   "Real fact: lettuce can grow back after you cut it, if you leave the bottom of the plant. Food that keeps coming.",
+   "Lettuce can grow back after you cut it, if you leave the bottom of the plant. Food that keeps coming.",
    "IT GROWS BACK",
    7,
    {

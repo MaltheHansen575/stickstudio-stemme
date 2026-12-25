@@ -105,7 +105,7 @@
    }
   ],
   [
-   "Real fact: rain doesn't stop sound, but it masks it. Every sound you make blends into the noise.",
+   "Rain doesn't stop sound, but it masks it. Every sound you make blends into the noise.",
    "RAIN MASKS",
    20,
    {
@@ -144,7 +144,8 @@
      "window"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "incar"
    }
   ],
   [
@@ -156,7 +157,8 @@
     "act": "panic",
     "props": [],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "incar"
    }
   ]
  ],

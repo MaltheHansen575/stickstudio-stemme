@@ -6,8 +6,8 @@
  "ti": "Trapped After an Earthquake for 7 Days (Part 3)",
  "b": [
   [
-   "Then it starts again, louder. Right above you. A voice shouts: we hear you, stay still.",
-   "WE HEAR YOU",
+   "The barking starts again, louder. Right above you. A voice shouts: we hear you, stay still.",
+   "THE DOG IS BACK",
    3,
    {
     "set": "house",
@@ -16,7 +16,8 @@
      "dog"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "rubble"
    }
   ],
   [
@@ -30,11 +31,12 @@
      "phone"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "rubble"
    }
   ],
   [
-   "Real fact: rescue teams dig slowly on purpose. Pulling the wrong piece can bring the rest down.",
+   "Rescue teams dig slowly on purpose. Pulling the wrong piece can bring the rest down.",
    "DIG SLOWLY",
    4,
    {
@@ -42,7 +44,8 @@
     "act": "sit",
     "props": [],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "rubble"
    }
   ],
   [
@@ -56,7 +59,8 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "rubble"
    }
   ],
   [
@@ -70,7 +74,8 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "rubble"
    }
   ],
   [
@@ -85,7 +90,8 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "rubble"
    }
   ],
   [
@@ -111,7 +117,8 @@
     "act": "look",
     "props": [],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "rubble"
    }
   ],
   [
@@ -123,7 +130,8 @@
     "act": "panic",
     "props": [],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "rubble"
    }
   ],
   [
@@ -137,7 +145,8 @@
      "box"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "rubble"
    }
   ],
   [
@@ -149,7 +158,8 @@
     "act": "panic",
     "props": [],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ]
  ],

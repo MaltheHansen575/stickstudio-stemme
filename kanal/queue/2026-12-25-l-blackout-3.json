@@ -6,8 +6,8 @@
  "ti": "What If the Power Went Out Worldwide for 30 Days (Part 3)",
  "b": [
   [
-   "You walk to the bridge anyway. Five kilometers with empty bottles on your back.",
-   "5 KM",
+   "The only bridge is blocked. You walk to it anyway, five kilometers, with empty bottles on your back.",
+   "THE ONLY BRIDGE",
    8,
    {
     "set": "city",
@@ -17,7 +17,8 @@
      "water"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "bridge"
    }
   ],
   [
@@ -31,7 +32,8 @@
      "person"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "bridge"
    }
   ],
   [
@@ -45,7 +47,8 @@
      "person"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "bridge"
    }
   ],
   [
@@ -59,7 +62,8 @@
      "map"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "bridge"
    }
   ],
   [
@@ -87,7 +91,8 @@
      "backpack"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "bridge"
    }
   ],
   [
@@ -158,7 +163,8 @@
      "flashlight"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "bridge"
    }
   ]
  ],

@@ -6,8 +6,8 @@
  "ti": "Zombie Outbreak: 30 Days Locked Inside a School (Part 3)",
  "b": [
   [
-   "You look through the gym window. Forty of them. Standing still in the dark, swaying.",
-   "FORTY",
+   "Forty of them stand in the dark gym, swaying. The only way to the bus goes through that room.",
+   "40 IN THE GYM",
    8,
    {
     "set": "school",

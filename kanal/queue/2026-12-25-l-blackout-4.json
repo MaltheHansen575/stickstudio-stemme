@@ -7,7 +7,7 @@
  "b": [
   [
    "You cross the rail bridge at midnight with the baby wrapped against your chest.",
-   "MIDNIGHT",
+   "A BABY. NO LIGHT.",
    14,
    {
     "set": "street",
@@ -17,7 +17,8 @@
      "person"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "bridge"
    }
   ],
   [
@@ -29,7 +30,8 @@
     "act": "stand",
     "props": [],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "bridge"
    }
   ],
   [

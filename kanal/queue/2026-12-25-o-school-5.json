@@ -7,14 +7,15 @@
  "b": [
   [
    "He's waving. Not like them. Like a person. You stop the bus.",
-   "STOP",
+   "HE'S WAVING",
    22,
    {
     "set": "car",
     "act": "think",
     "props": [],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "incar"
    }
   ],
   [
@@ -26,7 +27,8 @@
     "act": "sit",
     "props": [],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "incar"
    }
   ],
   [
@@ -41,7 +43,8 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "incar"
    }
   ],
   [

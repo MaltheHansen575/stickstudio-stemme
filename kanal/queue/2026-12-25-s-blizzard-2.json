@@ -6,8 +6,8 @@
  "ti": "Stuck in a Blizzard for 4 Days (Part 2)",
  "b": [
   [
-   "A snowplow. It stops ten meters from your car. The driver didn't see you until the red scarf.",
-   "THE PLOW",
+   "A snowplow, coming straight at you. It stops ten meters from your car. The driver only saw the red scarf.",
+   "10 METERS AWAY",
    1,
    {
     "set": "snow",
@@ -44,11 +44,13 @@
      "person"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
-   "Real fact: a car engine idling uses roughly one liter of fuel per hour. Your tank holds about thirty.",
+   "A car engine idling uses roughly one liter of fuel per hour. Your tank holds about thirty.",
    "1 L PER HOUR",
    2,
    {
@@ -56,7 +58,9 @@
     "act": "count",
     "props": [],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -70,7 +74,9 @@
      "clock"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -85,7 +91,9 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -99,7 +107,9 @@
      "box"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -114,7 +124,9 @@
      "person"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -128,7 +140,9 @@
      "person"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -142,7 +156,9 @@
      "person"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -156,7 +172,9 @@
      "person"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ]
  ],

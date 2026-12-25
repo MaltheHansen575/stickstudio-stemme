@@ -20,9 +20,10 @@ Den natlige opgave læser `stats.json`, sammenligner videoerne og skriver her, h
 - Tal 25. dec (32 videoer, 6.381 visninger, 9 abonnenter): **zombie- og by-katastrofer vinder**. Supermarked-zombie (1.222 og 1.022), "200 Zombies Below" (1.112) og "The City Flooded Overnight" (909) ligger i top. Ørken, elevator og tag ligger på 3-150. Skriv flere serier med zombier eller en by i krise.
 - Del 1 afgør serien: når del 1 floppede (frossen ø 17, ørken 5), fik resten også få visninger. Brug ekstra kræfter på første sætning i del 1.
 - Folk ser færdigt og ser igen, når historien er stærk (supermarked del 2: 104 %, ørken del 4: 84 %, båd del 4: 125 %). Loop-slutningen virker.
-- Køen må aldrig løbe tør: den var tom fra 23. dec kl. 6 til 25. dec (ca. 2 døgn uden uploads), fordi den daglige opgave ikke kørte. Hold altid mindst 2 døgns manus (40 Shorts + 8 lange).
+- Køen må aldrig løbe tør: den var tom fra 23. dec kl. 6 til 25. dec (ca. 2 døgn uden uploads), fordi den daglige opgave ikke kørte. Hold altid mindst 2 døgns manus (20 Shorts).
 
 ## Eksperimenter (én ting ad gangen)
+- 25. dec: **nye billeder** (ansigter, møblerede steder, ting på ordet, stort skilt i første billede). Første serie er `l-blackout`. Sammenlign `avgViewPct` med de gamle efter 10 uploads.
 - 25. dec: **"What if"-format** (inspireret af kvalitetsmålet i /mnt/project-files/kanal/inspiration/): serien `l-blackout` ("What If Every Light on Earth Went Out at Once?") med afstemning "Comment A or B" i del 1. Sammenlign med survival-serierne `k-subway` (zombie i undergrundsbanen, samme formel som supermarkedet) og `m-wildfire` (natur).
 - 25. dec: **Lang film #2** `2026-12-25-a-supermarket-full` (8,4 min, bedste serie som Full Story). Den første lange film (frossen ø, 7:01) fik kun 12 visninger og 5 % set. Den var under 8 min og byggede på en serie, der floppede. Test om en lang film om kanalens bedste serie klarer sig bedre.
 

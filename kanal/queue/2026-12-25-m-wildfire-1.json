@@ -7,7 +7,7 @@
  "b": [
   [
    "The sky turns orange at three in the afternoon. The fire is on the other side of the hill, and the wind just changed.",
-   "WIND CHANGED",
+   "DON'T RUN UPHILL",
    1,
    {
     "set": "forest",
@@ -35,7 +35,7 @@
    }
   ],
   [
-   "Real fact: fire climbs uphill much faster than it moves on flat ground. The slope pulls the flames up toward you.",
+   "Fire climbs uphill much faster than it moves on flat ground. The slope pulls the flames up toward you.",
    "FIRE CLIMBS",
    1,
    {

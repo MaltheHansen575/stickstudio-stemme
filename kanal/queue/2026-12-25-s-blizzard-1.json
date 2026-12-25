@@ -7,7 +7,7 @@
  "b": [
   [
    "The snow comes so fast you can't see the road. Then the car slides into a ditch and the engine dies.",
-   "WHITEOUT",
+   "DON'T LEAVE THE CAR",
    1,
    {
     "set": "car",
@@ -16,7 +16,9 @@
      "window"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -30,7 +32,9 @@
      "phone"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -42,7 +46,9 @@
     "act": "think",
     "props": [],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -54,7 +60,9 @@
     "act": "point",
     "props": [],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -66,7 +74,9 @@
     "act": "sit",
     "props": [],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -104,7 +114,9 @@
      "window"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -130,7 +142,9 @@
      "window"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -144,7 +158,9 @@
      "lamp"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ]
  ],

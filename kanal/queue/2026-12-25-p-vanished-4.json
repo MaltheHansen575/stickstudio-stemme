@@ -7,7 +7,7 @@
  "b": [
   [
    "You keep driving. At the coordinates is a farm, with forty people living in tents.",
-   "40 PEOPLE",
+   "40 SURVIVORS",
    15,
    {
     "set": "forest",
@@ -78,7 +78,7 @@
    }
   ],
   [
-   "Real fact: thick earth and concrete block most radio waves. A few meters of soil stops almost any signal.",
+   "Thick earth and concrete block most radio waves. A few meters of soil stops almost any signal.",
    "EARTH BLOCKS",
    18,
    {

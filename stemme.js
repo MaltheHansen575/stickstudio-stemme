@@ -60,6 +60,7 @@ function ambience(ac, dest, beats, tl, t0, lvl) {
   beats.forEach((b, i) => {
     const s = t0 + tl[i].start;
     if (i) { const w = ac.createBufferSource(); w.buffer = nb; const hp = ac.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 1500; const g = ac.createGain(); g.gain.setValueAtTime(0, s - .15); g.gain.linearRampToValueAtTime(.12, s); g.gain.exponentialRampToValueAtTime(.001, s + .45); w.connect(hp).connect(g).connect(m); w.start(s - .15); w.stop(s + .5) }
+    if (typeof tingIBeat === 'function' && tl[i].words) for (const x of tl[i].ting || (tl[i].ting = tingIBeat(b, tl[i].words, tl[i].dur))) { const p = ac.createOscillator(), g = ac.createGain(), q = s + x.s; p.frequency.setValueAtTime(320, q); p.frequency.exponentialRampToValueAtTime(880, q + .07); g.gain.setValueAtTime(.0001, q); g.gain.exponentialRampToValueAtTime(.32, q + .015); g.gain.exponentialRampToValueAtTime(.001, q + .13); p.connect(g).connect(m); p.start(q); p.stop(q + .15) }
     if (b.scene?.mood === 'danger') { const th = ac.createOscillator(); th.frequency.setValueAtTime(70, s); th.frequency.exponentialRampToValueAtTime(35, s + .5); const tg = ac.createGain(); tg.gain.setValueAtTime(.4, s); tg.gain.exponentialRampToValueAtTime(.001, s + .6); th.connect(tg).connect(m); th.start(s); th.stop(s + .7) }
   });
   return m;

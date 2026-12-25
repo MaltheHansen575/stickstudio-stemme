@@ -7,7 +7,7 @@
  "b": [
   [
    "Two thousand people on a cruise ship, three days from land, and the captain just locked every door from the bridge.",
-   "DOORS LOCKED",
+   "2,000 PEOPLE. LOCKED IN.",
    1,
    {
     "set": "ship",
@@ -32,7 +32,8 @@
      "door"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "cabin"
    }
   ],
   [
@@ -47,7 +48,8 @@
      "door"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "cabin"
    }
   ],
   [
@@ -61,11 +63,12 @@
      "water"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "cabin"
    }
   ],
   [
-   "Real fact: cruise ships make their own drinking water from seawater. If the power fails, the taps stop.",
+   "Cruise ships make their own drinking water from seawater. If the power fails, the taps stop.",
    "SHIP WATER",
    1,
    {
@@ -75,7 +78,8 @@
      "water"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "cabin"
    }
   ],
   [
@@ -89,7 +93,8 @@
      "water"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "look": "cabin"
    }
   ],
   [

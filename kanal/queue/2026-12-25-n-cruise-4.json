@@ -7,7 +7,7 @@
  "b": [
   [
    "The beacon works. But the alarm attached to it brings every one of them toward the control room.",
-   "THEY'RE COMING",
+   "THEY HEARD IT",
    15,
    {
     "set": "room",
@@ -17,7 +17,8 @@
      "zombie"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "control"
    }
   ],
   [
@@ -31,7 +32,8 @@
      "alarm"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "control"
    }
   ],
   [
@@ -102,7 +104,8 @@
      "flashlight"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "lifeboat"
    }
   ],
   [
@@ -117,11 +120,12 @@
      "person"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "lifeboat"
    }
   ],
   [
-   "Real rule: if you fall in cold water, don't swim hard for the first minute. Float and control your breathing first.",
+   "If you fall in cold water, don't swim hard for the first minute. Float and control your breathing first.",
    "FLOAT FIRST",
    18,
    {
@@ -131,7 +135,8 @@
      "water"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "lifeboat"
    }
   ],
   [
@@ -145,7 +150,8 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "lifeboat"
    }
   ],
   [
@@ -159,7 +165,8 @@
      "water"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "lifeboat"
    }
   ]
  ],

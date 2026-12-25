@@ -7,14 +7,16 @@
  "b": [
   [
    "The battery is dead. Too cold. And it's minus twenty-two tonight.",
-   "-22°C",
+   "-22°C. NO ENGINE.",
    3,
    {
     "set": "car",
     "act": "panic",
     "props": [],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -28,7 +30,9 @@
      "lamp"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -42,11 +46,13 @@
      "lamp"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
-   "Real rule: in extreme cold, do small movements every hour. Wiggle toes, clench fists. Keep the blood moving.",
+   "In extreme cold, do small movements every hour. Wiggle toes, clench fists. Keep the blood moving.",
    "KEEP MOVING",
    3,
    {
@@ -56,7 +62,9 @@
      "person"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -71,7 +79,9 @@
      "lamp"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -85,7 +95,9 @@
      "person"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -99,7 +111,9 @@
      "person"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -113,7 +127,9 @@
      "person"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -127,7 +143,9 @@
      "window"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -139,7 +157,9 @@
     "act": "look",
     "props": [],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -151,7 +171,9 @@
     "act": "think",
     "props": [],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ]
  ],

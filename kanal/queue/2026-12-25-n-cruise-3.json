@@ -7,7 +7,7 @@
  "b": [
   [
    "Four people. One boat for three. Ruth says she'll stay. You say nobody stays.",
-   "NOBODY STAYS",
+   "4 PEOPLE. 3 SEATS.",
    9,
    {
     "set": "ship",
@@ -20,7 +20,7 @@
    }
   ],
   [
-   "Real fact: lifeboat capacity is printed on the boat. It's a safe limit, not the most it can float.",
+   "Lifeboat capacity is printed on the boat. It's a safe limit, not the most it can float.",
    "THE LIMIT",
    10,
    {
@@ -87,7 +87,8 @@
      "lamp"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "control"
    }
   ],
   [
@@ -101,7 +102,8 @@
      "zombie"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "control"
    }
   ],
   [
@@ -115,7 +117,8 @@
      "lamp"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "control"
    }
   ],
   [
@@ -130,7 +133,8 @@
      "person"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "control"
    }
   ],
   [
@@ -145,7 +149,8 @@
      "alarm"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "control"
    }
   ],
   [
@@ -160,7 +165,8 @@
      "zombie"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "control"
    }
   ]
  ],

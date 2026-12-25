@@ -7,7 +7,7 @@
  "b": [
   [
    "The city is burning behind you, your car is out of fuel, and the only building for ten kilometers is an old farmhouse.",
-   "THE FARMHOUSE",
+   "ONE HOUSE. 10 KM.",
    1,
    {
     "set": "forest",
@@ -16,7 +16,8 @@
      "backpack"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "field"
    }
   ],
   [
@@ -30,7 +31,8 @@
      "zombie"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "field"
    }
   ],
   [
@@ -62,7 +64,7 @@
    }
   ],
   [
-   "Real fact: well water can carry bacteria. Boil it for at least one minute before you drink it.",
+   "Well water can carry bacteria. Boil it for at least one minute before you drink it.",
    "BOIL IT",
    1,
    {
@@ -116,7 +118,8 @@
      "dog"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "look": "barn"
    }
   ],
   [
@@ -131,7 +134,8 @@
      "bed"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "look": "barn"
    }
   ],
   [
@@ -160,7 +164,8 @@
      "zombie"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "field"
    }
   ]
  ],

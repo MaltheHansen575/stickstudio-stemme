@@ -6,8 +6,8 @@
  "ti": "Trapped by a Wildfire for 10 Days (Part 3)",
  "b": [
   [
-   "You plug in the battery. The radio clicks on. Channel sixteen. Nobody answers.",
-   "CHANNEL 16",
+   "Nobody answers. You plug the last battery into the tower radio and call channel sixteen again.",
+   "NOBODY ANSWERS",
    4,
    {
     "set": "room",
@@ -16,7 +16,8 @@
      "radio"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "tower"
    }
   ],
   [
@@ -30,7 +31,8 @@
      "radio"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "tower"
    }
   ],
   [
@@ -59,7 +61,8 @@
      "clock"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "tower"
    }
   ],
   [
@@ -73,7 +76,8 @@
      "radio"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "tower"
    }
   ],
   [
@@ -87,7 +91,8 @@
      "map"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "tower"
    }
   ],
   [
@@ -101,7 +106,8 @@
      "radio"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "tower"
    }
   ],
   [
@@ -157,7 +163,8 @@
      "radio"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "tower"
    }
   ]
  ],

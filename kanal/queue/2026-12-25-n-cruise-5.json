@@ -6,8 +6,8 @@
  "ti": "Zombie Outbreak: 30 Days Trapped on a Cruise Ship (Part 5)",
  "b": [
   [
-   "No water. Day twenty-two. Ruth says never drink seawater. It makes you thirstier and can kill you.",
-   "NO SEAWATER",
+   "Day twenty-two at sea, and the water is gone. Ruth says never drink seawater. It makes you thirstier and can kill you.",
+   "NO WATER LEFT",
    22,
    {
     "set": "beach",
@@ -17,7 +17,8 @@
      "person"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "lifeboat"
    }
   ],
   [
@@ -32,7 +33,8 @@
      "water"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "lifeboat"
    }
   ],
   [
@@ -47,7 +49,8 @@
      "water"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "look": "lifeboat"
    }
   ],
   [
@@ -61,7 +64,8 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "lifeboat"
    }
   ],
   [
@@ -73,7 +77,8 @@
     "act": "point",
     "props": [],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "lifeboat"
    }
   ],
   [
@@ -87,7 +92,8 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "lifeboat"
    }
   ],
   [
@@ -101,7 +107,8 @@
      "lamp"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "lifeboat"
    }
   ],
   [
@@ -115,7 +122,8 @@
      "person"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "look": "lifeboat"
    }
   ],
   [
