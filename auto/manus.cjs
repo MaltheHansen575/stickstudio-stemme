@@ -7,7 +7,7 @@ const fs = require('fs'), path = require('path');
   const src = fs.readFileSync(path.join(__dirname, '../town3d/rules.js'), 'utf8');
   const R = await import('data:text/javascript;base64,' + Buffer.from(src).toString('base64'));
   const stick = fs.readFileSync(path.join(__dirname, '../stick.js'), 'utf8'), names = k => stick.match(new RegExp(`const ${k}=\\[(.*?)\\]`))[1].match(/\w+/g);
-  const SETS = names('SETS'), ACTS = names('ACTS'), PROPS = names('PROPS');
+  const SETS = names('SETS'), ACTS = names('ACTS'), PROPS = names('PROPS'), LOOKS = fs.readFileSync(path.join(__dirname, '../cine.js'), 'utf8').match(/const CINE_LOOKS=\[(.*?)\]/)[1].match(/\w+/g);
   let bad = 0; const seen = {};
   for (const f of process.argv.slice(2)) {
     const err = [], warn = []; let d; try { d = JSON.parse(fs.readFileSync(f, 'utf8')) } catch (e) { console.log(`FEJL ${f}: ${e.message}`); bad++; continue }
@@ -48,6 +48,7 @@ const fs = require('fs'), path = require('path');
       if (!say.trim()) err.push(`beat ${n}: ingen tale`);
       if (/—|–/.test(say)) warn.push(`beat ${n}: tankestreg i talen`);
       if (!SETS.includes(s.set)) err.push(`beat ${n}: ukendt sted "${s.set}"`);
+      if (s.look && !LOOKS.includes(s.look)) err.push(`beat ${n}: ukendt look "${s.look}"`);
       if (!ACTS.includes(s.act)) err.push(`beat ${n}: ukendt handling "${s.act}"`);
       props.forEach(p => { if (!PROPS.includes(p)) err.push(`beat ${n}: ukendt rekvisit "${p}"`) });
       // nævnes en ting, som motoren kan tegne, skal den også ses

@@ -7,7 +7,7 @@
  "b": [
   [
    "Thirty of them, walking in a line across the field. They don't know you're here. Yet.",
-   "THIRTY",
+   "THIRTY OF THEM",
    4,
    {
     "set": "forest",
@@ -16,7 +16,8 @@
      "zombie"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "field"
    }
   ],
   [
@@ -59,7 +60,8 @@
      "zombie"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "field"
    }
   ],
   [
@@ -73,7 +75,8 @@
      "bed"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "look": "barn"
    }
   ],
   [
@@ -99,7 +102,8 @@
      "box"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "barn"
    }
   ],
   [
@@ -111,7 +115,8 @@
     "act": "sit",
     "props": [],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "incar"
    }
   ],
   [

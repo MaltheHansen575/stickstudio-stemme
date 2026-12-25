@@ -31,11 +31,12 @@
      "dog"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "incar"
    }
   ],
   [
-   "Real fact: abandoned petrol stations still hold fuel in underground tanks. Without power, the pumps won't work.",
+   "Abandoned petrol stations still hold fuel in underground tanks. Without power, the pumps won't work.",
    "NO PUMPS",
    10,
    {
@@ -74,7 +75,8 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "incar"
    }
   ],
   [
@@ -88,7 +90,8 @@
      "person"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "incar"
    }
   ],
   [

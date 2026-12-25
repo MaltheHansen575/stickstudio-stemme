@@ -7,7 +7,7 @@
  "b": [
   [
    "The fire jumps the ridge behind the animals. Wind carries burning leaves a hundred meters ahead of it.",
-   "EMBERS",
+   "FIRE JUMPED THE RIDGE",
    2,
    {
     "set": "forest",
@@ -20,7 +20,7 @@
    }
   ],
   [
-   "Real fact: embers can start new fires far ahead of the main flames. A fire can be in front of you before it reaches you.",
+   "Embers can start new fires far ahead of the main flames. A fire can be in front of you before it reaches you.",
    "SPOT FIRES",
    2,
    {
@@ -145,7 +145,8 @@
      "map"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "tower"
    }
   ],
   [
@@ -160,7 +161,8 @@
      "box"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "tower"
    }
   ]
  ],

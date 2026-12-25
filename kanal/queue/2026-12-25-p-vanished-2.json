@@ -7,7 +7,7 @@
  "b": [
   [
    "You wait for morning. Never cross unknown ground at night when you don't have to.",
-   "WAIT FOR LIGHT",
+   "1 OTHER PERSON?",
    3,
    {
     "set": "street",
@@ -42,7 +42,8 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "library"
    }
   ],
   [
@@ -57,7 +58,8 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "library"
    }
   ],
   [

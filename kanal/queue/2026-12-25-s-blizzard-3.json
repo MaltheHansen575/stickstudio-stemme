@@ -6,8 +6,8 @@
  "ti": "Stuck in a Blizzard for 4 Days (Part 3)",
  "b": [
   [
-   "Frostbite. Real rule: never rub it, and never put it next to the heater vent. Hot air burns numb skin.",
-   "DON'T RUB",
+   "Her fingers are frozen. Never rub them, and never put them next to the heater vent. Hot air burns numb skin.",
+   "FROZEN FINGERS",
    2,
    {
     "set": "car",
@@ -16,7 +16,9 @@
      "person"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -30,7 +32,9 @@
      "person"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -44,7 +48,9 @@
      "person"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -72,7 +78,7 @@
    }
   ],
   [
-   "Real fact: snow is mostly trapped air. A wall of it is a good insulator against the wind.",
+   "Snow is mostly trapped air. A wall of it is a good insulator against the wind.",
    "SNOW = AIR",
    3,
    {
@@ -95,7 +101,9 @@
      "person"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -109,7 +117,9 @@
      "map"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -123,7 +133,9 @@
      "map"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -137,7 +149,9 @@
      "radio"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "look": "incar",
+    "snowy": true
    }
   ],
   [
@@ -149,7 +163,9 @@
     "act": "panic",
     "props": [],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "incar",
+    "snowy": true
    }
   ]
  ],

@@ -6,8 +6,8 @@
  "ti": "Trapped After an Earthquake for 7 Days (Part 2)",
  "b": [
   [
-   "You tap back. Three times. Then a voice through the crack: I'm Leo. My leg is stuck.",
-   "LEO",
+   "Someone taps back. Three times. Then a voice through the crack: I'm Leo. My leg is stuck.",
+   "SOMEONE TAPPED BACK",
    1,
    {
     "set": "house",
@@ -16,7 +16,8 @@
      "person"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ],
   [
@@ -28,7 +29,8 @@
     "act": "knock",
     "props": [],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ],
   [
@@ -42,7 +44,8 @@
      "box"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ],
   [
@@ -57,7 +60,8 @@
      "person"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ],
   [
@@ -71,11 +75,12 @@
      "water"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ],
   [
-   "Real fact: the water in a building's heating pipes isn't clean, but the tank in a toilet is usually drinkable in an emergency.",
+   "The water in a building's heating pipes isn't clean, but the tank in a toilet is usually drinkable in an emergency.",
    "TOILET TANK",
    2,
    {
@@ -85,7 +90,8 @@
      "water"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ],
   [
@@ -100,7 +106,8 @@
      "person"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ],
   [
@@ -114,7 +121,8 @@
      "dog"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "rubble"
    }
   ],
   [
@@ -128,7 +136,8 @@
      "dog"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "rubble"
    }
   ],
   [
@@ -140,7 +149,8 @@
     "act": "reach",
     "props": [],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "rubble"
    }
   ],
   [
@@ -152,7 +162,8 @@
     "act": "panic",
     "props": [],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "rubble"
    }
   ]
  ],

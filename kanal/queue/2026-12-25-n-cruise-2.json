@@ -7,7 +7,7 @@
  "b": [
   [
    "The lifeboats are on deck five, where it started. You're on deck seven.",
-   "2 DECKS DOWN",
+   "WRONG DECK",
    4,
    {
     "set": "ship",
@@ -60,11 +60,12 @@
      "person"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "cabin"
    }
   ],
   [
-   "Real fact: every cabin door has a small map showing the nearest exit. Most people never look at it.",
+   "Every cabin door has a small map showing the nearest exit. Most people never look at it.",
    "LOOK AT THE DOOR",
    6,
    {
@@ -75,7 +76,8 @@
      "map"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "cabin"
    }
   ],
   [
@@ -89,7 +91,8 @@
      "radio"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "cabin"
    }
   ],
   [
@@ -103,7 +106,8 @@
      "person"
     ],
     "mood": "calm",
-    "night": true
+    "night": true,
+    "look": "cabin"
    }
   ],
   [

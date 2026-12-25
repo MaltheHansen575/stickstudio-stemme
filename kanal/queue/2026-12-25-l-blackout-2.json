@@ -7,7 +7,7 @@
  "b": [
   [
    "You share. Half the bathtub. She cries, and then she tells you something useful.",
-   "YOU SHARE",
+   "SHARE THE WATER?",
    3,
    {
     "set": "house",
@@ -161,7 +161,8 @@
      "map"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "bridge"
    }
   ]
  ],

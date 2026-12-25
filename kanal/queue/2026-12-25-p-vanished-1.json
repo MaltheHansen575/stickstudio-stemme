@@ -7,7 +7,7 @@
  "b": [
   [
    "What if you woke up tomorrow, and every other person on Earth was just gone?",
-   "WHAT IF",
+   "EVERYONE IS GONE",
    1,
    {
     "set": "city",
@@ -56,7 +56,7 @@
    }
   ],
   [
-   "Real fact: power plants run themselves for a while. Without people, most grids fail within hours to a few days.",
+   "Power plants run themselves for a while. Without people, most grids fail within hours to a few days.",
    "THE GRID",
    1,
    {

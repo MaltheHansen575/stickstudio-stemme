@@ -7,7 +7,7 @@
  "b": [
   [
    "The floor jumps under your feet. Glasses explode out of the cupboard. The whole building is moving.",
-   "EARTHQUAKE",
+   "DON'T RUN OUT",
    1,
    {
     "set": "house",
@@ -86,7 +86,8 @@
      "door"
     ],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ],
   [
@@ -100,7 +101,8 @@
      "phone"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ],
   [
@@ -114,7 +116,8 @@
      "mask"
     ],
     "mood": "tense",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ],
   [
@@ -126,7 +129,8 @@
     "act": "look",
     "props": [],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ],
   [
@@ -138,7 +142,8 @@
     "act": "knock",
     "props": [],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ],
   [
@@ -150,7 +155,8 @@
     "act": "panic",
     "props": [],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "rubble"
    }
   ]
  ],

@@ -75,7 +75,8 @@
      "dog"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "look": "incar"
    }
   ],
   [
@@ -87,11 +88,12 @@
     "act": "panic",
     "props": [],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "incar"
    }
   ],
   [
-   "So you walk. Real trick: walk in the early morning and evening, and rest in shade at midday. You save water and energy.",
+   "So you walk. Walk in the early morning and evening, and rest in shade at midday. You save water and energy.",
    "WALK EARLY",
    19,
    {
@@ -116,7 +118,8 @@
      "water"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "river"
    }
   ],
   [
@@ -131,7 +134,8 @@
      "water"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "river"
    }
   ],
   [
@@ -146,7 +150,8 @@
      "zombie"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "river"
    }
   ],
   [
@@ -160,7 +165,8 @@
      "zombie"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "river"
    }
   ]
  ],

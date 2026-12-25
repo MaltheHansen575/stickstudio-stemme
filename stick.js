@@ -15,14 +15,14 @@ function themeOf(style){
   if(style==='anime')return{...base,ink:'#1b1b26',head:'#ffe6d2',wall:['#c9d6ea','#9fb2d2'],floor:'#5d6a86',sky:['#7fb6ff','#ffd1e0']};
   return base;
 }
-const SIGC=[[/r[øo]d|red|\brot\b|rojo|roja/i,'#e3311b'],[/bl[åa]|blue|blau|azul/i,'#2f6fd6'],[/gr[øo]n|green|gr[üu]n|verde/i,'#2e9a52'],[/gul|yellow|gelb|amarill/i,'#f2c218'],[/orange|naranja/i,'#ff8a1c'],[/lilla|purple|lila|morad/i,'#8a4fd6'],[/pink|rosa/i,'#ff5fa2'],[/sort|black|schwarz|negr/i,'#1b1b1b'],[/hvid|white|wei[ßs]|blanc/i,'#f4f4f4']];
+const SIGC=[[/r[øo]d|red|\brot\b|rojo|roja/i,'#e3311b'],[/bl[åa]|blue|blau|azul/i,'#2f6fd6'],[/gr[øo]n|green|gr[üu]n|verde/i,'#2e9a52'],[/gul|yellow|gelb|amarill/i,'#f2c218'],[/orange|naranja/i,'#ff8a1c'],[/lilla|purple|lila|morad/i,'#8a4fd6'],[/pink|rosa/i,'#ff5fa2'],[/sort|black|schwarz|negr/i,'#1b1b1b'],[/gr[åa]|gr[ae]y|grau|gris/i,'#8b95a3'],[/brun|brown|braun|marr[oó]n/i,'#8a5a33'],[/hvid|white|wei[ßs]|blanc/i,'#f4f4f4']];
 function sigOf(txt){
   txt=String(txt||'');let color='#e3311b',type='bandana';
   for(const[r,c]of SIGC)if(r.test(txt)){color=c;break}
   if(/kasket|cap|hat|hue|m[üu]tze|gorra|sombrero/i.test(txt))type='cap';
   else if(/ryg|backpack|rucksack|mochila/i.test(txt))type='pack';
   else if(/brille|glasses|gafas/i.test(txt))type='glasses';
-  else if(/jakke|jacket|jacke|chaqueta|hoodie/i.test(txt))type='jacket';
+  else if(/jakke|jacket|jacke|chaqueta|hoodie|shirt|coat|vest|frakke|tr[øo]je/i.test(txt))type='jacket';
   else if(/halst|scarf|t[øo]rkl|schal|bufanda|pa[ñn]uelo|bandana/i.test(txt))type='bandana';
   return{color,type};
 }

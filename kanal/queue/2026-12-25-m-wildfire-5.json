@@ -16,7 +16,8 @@
      "water"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "tower"
    }
   ],
   [
@@ -63,7 +64,7 @@
    }
   ],
   [
-   "Real fact: after a fire, burned trees can fall without warning for weeks. The team tells you to stay out from under them.",
+   "After a fire, burned trees can fall without warning for weeks. The team tells you to stay out from under them.",
    "FALLING TREES",
    9,
    {

@@ -60,7 +60,8 @@
      "backpack"
     ],
     "mood": "tense",
-    "night": false
+    "night": false,
+    "look": "field"
    }
   ],
   [
@@ -74,7 +75,8 @@
      "box"
     ],
     "mood": "calm",
-    "night": false
+    "night": false,
+    "look": "field"
    }
   ],
   [
@@ -88,7 +90,8 @@
      "fire"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "field"
    }
   ],
   [
@@ -102,11 +105,12 @@
      "fire"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "field"
    }
   ],
   [
-   "Real rule: never run into a burning building for things. Stuff can be replaced. You can't.",
+   "Never run into a burning building for things. Stuff can be replaced. You can't.",
    "LET IT BURN",
    13,
    {
@@ -116,7 +120,8 @@
      "fire"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "field"
    }
   ],
   [
@@ -131,7 +136,8 @@
      "cans"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "field"
    }
   ],
   [
@@ -145,7 +151,8 @@
      "person"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "field"
    }
   ],
   [
@@ -159,7 +166,8 @@
      "dog"
     ],
     "mood": "danger",
-    "night": false
+    "night": false,
+    "look": "field"
    }
   ]
  ],
