@@ -30,8 +30,10 @@ Den natlige opgave læser `stats.json`, sammenligner videoerne og skriver her, h
 - a) Fast maskot: ikke endnu. Ingen figur eller kendetegn skiller sig ud i tallene; emnet betyder mere.
 - b) Lange film: kun 1 lagt op (dårligt resultat). Tester nu med kanalens bedste serie. Lange film skal være mindst 1.500 ord (over 8 min).
 - c) Færre Shorts: ikke endnu. Visningerne pr. video er ujævne, men faldet skyldtes den tomme kø, ikke for mange uploads. Vurder igen efter 3-4 døgn med fuld kø.
+- Lange film i kø: 2 (supermarked og oversvømmet by). Målet på 12 er ikke nået; der skrives flere, når supermarked-filmen har vist, om lange film kan trække seere. Når kanal/long/ er tom, laves en Short i stedet.
 - d) Krav for at tjene penge: 9 af 1.000 abonnenter, ca. 6.400 af 10 mio. Shorts-visninger. Langt væk; vigtigst er flere hits som supermarkedet.
 
 ## Log
 - 20. dec 2026: start. Ingen tal endnu.
 - 25. dec 2026: første analyse. 26 uploads siden 20. dec, så tom kø i ca. 2 døgn. 15 nye Shorts (zombie i undergrundsbane, "What if"-blackout, skovbrand) og 1 lang film (supermarked Full Story) lagt i kø.
+- 25. dec 2026 (morgen): 30 nye Shorts (krydstogtskib, skole, "What if" alle forsvandt, jordskælv, bondegård, snestorm) og 1 lang film (oversvømmet by). Kø: 44 Shorts og 2 lange film. Ingen nye tal siden i nat.
