@@ -1,4 +1,5 @@
-# Laver music/In_This_Town_Theme: egen melodi (CC0), rolig og drømmende. 92 slag/min, 24 takter, går op i sig selv.
+# Laver music/In_This_Town_Theme: egen melodi (CC0), rolig og drømmende. 24 takter, går op i sig selv.
+# Spilles ind i 92 slag/min og sænkes så til 75 ("slowed"), som lyden i de store In This Town-videoer. Kun tempo og klang ligner, ikke melodien.
 # Brug: python3 music/lav_tema.py  (skriver tema.wav), derefter: ffmpeg -i tema.wav music/In_This_Town_Theme.flac
 import numpy as np, wave
 SR=48000; BPM=92; b=60/BPM; bars=24; N=int(round(bars*4*b*SR)); rng=np.random.default_rng(7)
@@ -72,7 +73,9 @@ for k,(g,lo,hi,c,v) in dict(gtr=(.100,170,5200,1,.45),keys=(.085,200,3000,1,.4),
     x=filt(bus[k],lo,hi);x=chorus(x) if c else x;x=verb(x,v) if v else x;mix=mix+x/rms(x)*g
 # båndoptager: langsom tone-vaklen og blød mætning
 q=ix+.0009*SR*np.sin(2*np.pi*round(.55*N/SR)*ix/N)+.00012*SR*np.sin(2*np.pi*round(6*N/SR)*ix/N);f=np.floor(q).astype(int);w=q-f;mix=mix[f%N]*(1-w)+mix[(f+1)%N]*w
-mix=np.tanh(mix*1.8);mix*=.8/np.abs(mix).max()
+SLOW=75/92; M=int(round(N/SLOW)); q=np.arange(M)*N/M; f=np.floor(q).astype(int); w=q-f; mix=mix[f%N]*(1-w)+mix[(f+1)%N]*w; N=M
+mix=filt(mix,170,1500)                       # dæmpet og varm: ingen dyb bas og ingen skarpe toner
+mix=mix/rms(mix)*.17; mix=np.tanh(mix*1.8);mix*=.8/np.abs(mix).max()
 wv=wave.open('tema.wav','wb');wv.setnchannels(1);wv.setsampwidth(2);wv.setframerate(SR);wv.writeframes((mix*32767).astype('<i2').tobytes());wv.close()
 S=np.abs(np.fft.rfft(mix));fr=np.fft.rfftfreq(N,1/SR)
 for a,c in((20,120),(120,300),(300,800),(800,2000),(2000,5000),(5000,12000)):print(a,c,round(10*np.log10((S[(fr>a)&(fr<c)]**2).sum()),1))

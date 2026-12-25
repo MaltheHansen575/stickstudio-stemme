@@ -33,7 +33,7 @@ I scenen: `props` (ting som `moneytree`, `podium`, `finish`; plads med `podium@1
 Kameraet finder selv afstanden, så alle kommer med. Hovedpersonen skal stå ved siden af mindst én, der følger reglen, i beat 1.
 
 ## Musik og lyd
-`auto/mix.cjs` bruger **altid** `"In This Town Theme"` (`music/In_This_Town_Theme.flac`) på alle videoer med `kind = town`, både Shorts og samlevideoer. Det er en original, licensfri (CC0) 62-sek. loop i samme mørke, drømmende stemning som "Numbers"/TEMPOREX, som de største In This Town-videoer bruger – dog uden ophavsret, så kanalen kan monetariseres.
+`auto/mix.cjs` bruger **altid** `"In This Town Theme"` (`music/In_This_Town_Theme.flac`) på alle videoer med `kind = town`, både Shorts og samlevideoer. Det er en original, licensfri (CC0) 77-sek. loop i 75 slag/min, sænket som lyden i de store videoer i samme mørke, drømmende stemning som "Numbers"/TEMPOREX, som de største In This Town-videoer bruger – dog uden ophavsret, så kanalen kan monetariseres.
 `auto/mix.cjs` lægger selv musikken 16 dB under stemmen (målt over 250 Hz, så den kan høres på en telefon), falder ud i stilhedsmomentet og krediteres automatisk i beskrivelsen. Højst ét `whoosh` hvert 4. sekund.
 Sæt `"rate": 1.2` i manus: stemmen bliver lidt lysere, men taler ca. 3,5 ord i sekundet (1.32 gav 4,3 og var for hurtigt at følge med i).
 `town3d/town3d.js` klipper ca. hvert 1,3. sekund, bruger ét stort hvidt ord med tyk sort kant ad gangen og starter på et tæt skud, ikke en aerial.
