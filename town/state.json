@@ -1,5 +1,5 @@
 {
- "lastUpload": "2026-12-25T15:06:02.552Z",
+ "lastUpload": "2026-12-25T15:29:18.807Z",
  "uploads": [
   {
    "file": "2026-12-20-a-superpower.json",
@@ -81,10 +81,17 @@
    "id": "AKHS01liUB0",
    "kind": "short",
    "at": "2026-12-25T15:06:02.552Z"
+  },
+  {
+   "file": "2026-12-25-02-midnight-freeze.json",
+   "id": "0bsMRGfWAGA",
+   "kind": "short",
+   "at": "2026-12-25T16:00:00.000Z"
   }
  ],
- "lastSlot": "2026-12-25T16",
+ "lastSlot": "2026-12-25T17",
  "slots": [
-  "2026-12-25T16"
+  "2026-12-25T16",
+  "2026-12-25T17"
  ]
 }
