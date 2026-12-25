@@ -1,0 +1,221 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, You Disappear if Nobody Says Your Name",
+ "hook": "YOU DISAPPEAR|IF NOBODY SAYS|your name",
+ "b": [
+  [
+   "In this town, you disappear if nobody says your name. There's an empty jacket in the back row of my class.",
+   "AN EMPTY JACKET",
+   "",
+   {
+    "set": "school",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=-1",
+     "girl:stand+glass+at=.9,-.2"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "That's why everybody here is so polite. Good morning, Linda. Good morning, Kevin. Good morning, Linda again.",
+   "GOOD MORNING LINDA",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mailman:talk+say=Morning,_Linda!+at=-.8",
+     "linda:cheer+at=.9"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "The mayor has his name on forty signs. He sleeps very well.",
+   "FORTY SIGNS",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "mayor:cheer"
+    ],
+    "shot": "medium",
+    "props": [
+     "podium",
+     "bunting"
+    ],
+    "count": 40
+   }
+  ],
+  [
+   "But that jacket had been empty since August. The teacher counts us every day, and she always gets one wrong.",
+   "ONE WRONG",
+   "",
+   {
+    "set": "school",
+    "act": "point",
+    "mood": "calm",
+    "cast": [
+     "teacher:point+at=-.9",
+     "girl:stand+glass+at=1.1,-.2"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "I asked the jacket its name. It wrote on the board. The chalk moved, but the words disappeared too.",
+   "THE CHALK MOVED",
+   "",
+   {
+    "set": "school",
+    "act": "reach",
+    "mood": "tense",
+    "cast": [
+     "girl:reach+glass+hold=chalk+at=.6",
+     "hero:look+at=-1"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "So I guessed. Anna. Maria. Sophie. All through lunch, all the way home. The sleeves just hung there.",
+   "I GUESSED",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+say=Sophie?+at=-.8",
+     "girl:sad+glass+at=.9"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Four hundred names. I read them out of the phone book until my voice was gone.",
+   "FOUR HUNDRED",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+hold=book+at=-.8",
+     "girl:sit+glass+at=.9"
+    ],
+    "shot": "medium",
+    "count": 400,
+    "props": [
+     "bench@.9,-.4"
+    ]
+   }
+  ],
+  [
+   "By Friday, I could see through the jacket too.",
+   "THE JACKET TOO",
+   "",
+   {
+    "set": "street",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "hero:panic+at=-.9",
+     "girl:look+glass+at=1,-.4"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then I ran to the old lost and found. One tiny mitten. A name sewn on the inside.",
+   "ONE MITTEN",
+   "",
+   {
+    "set": "school",
+    "act": "reach",
+    "mood": "tense",
+    "cast": [
+     "hero:reach+at=0"
+    ],
+    "shot": "medium",
+    "props": [
+     "box@1.2,.2"
+    ]
+   }
+  ],
+  [
+   "I ran back and I yelled it so loud that the whole street turned around. Nora!",
+   "NORA",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "tense",
+    "cast": [
+     "hero:cheer+say=NORA!+at=-.9",
+     "girl:stand+glass+at=1"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "First her hands. Then a nose. Then the biggest smile I've ever seen.",
+   "NORA CAME BACK",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "girl:cheer+at=.7",
+     "hero:laugh+at=-.9"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "She said thank you. And then she said, what's your name? And I realized that nobody had asked me in a while.",
+   "WHAT IS YOURS",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "tense",
+    "cast": [
+     "girl:talk+at=.9",
+     "hero:stand+glass+at=-.9"
+    ],
+    "shot": "medium"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, You Disappear if Nobody Says Your Name 🫥",
+  "description": "If a whole week goes by and nobody says your name, you start to disappear. There was an empty jacket in the back of my class.\n\nNew strange towns every day. Which one would you move to?\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "emotional",
+   "school"
+  ]
+ }
+}

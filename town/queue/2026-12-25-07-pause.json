@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Everyone Can Pause Time for Five Seconds… Except Me",
  "hook": "EVERYBODY CAN|PAUSE TIME|except me",
  "b": [
@@ -95,24 +95,6 @@
    }
   ],
   [
-   "My neighbor Linda pauses to grab the last donut before anyone can see.",
-   "LINDA",
-   "",
-   {
-    "set": "street",
-    "act": "reach",
-    "mood": "calm",
-    "cast": [
-     "linda:reach+hold=donut",
-     "adult:panic+frozen=.1+at=1.5,-.6"
-    ],
-    "shot": "medium",
-    "props": [
-     "table"
-    ]
-   }
-  ],
-  [
    "But not me. My five seconds never came.",
    "BUT NOT ME",
    "",
@@ -127,7 +109,7 @@
    }
   ],
   [
-   "Huss, huss, huss. Day by day, I ran while the world stood still.",
+   "Day by day, I ran while the world stood still.",
    "DAY BY DAY",
    "",
    {
@@ -138,20 +120,6 @@
      "hero:run",
      "adult:walk+frozen=.1+at=-1.4,-1",
      "kid:cheer+frozen=.1+at=1.4,-1"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
-   "No pause. No shortcuts. Just sore legs and a clock that never blinked.",
-   "NO SHORTCUTS",
-   "",
-   {
-    "set": "street",
-    "act": "run",
-    "mood": "calm",
-    "cast": [
-     "hero:run"
     ],
     "shot": "medium"
    }

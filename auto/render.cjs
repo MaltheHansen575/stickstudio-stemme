@@ -14,6 +14,8 @@ const hash = zlib.deflateRawSync(Buffer.from(JSON.stringify(data)), { level: 9 }
   p.on('pageerror', e => console.log('sidefejl:', e.message));
   await p.goto('http://localhost:8765/stemme.html#p=' + hash);
   await p.waitForSelector('#make');
+  // cirka 3,2 ord i sekundet, som de mest sete videoer. "speed" i manus kan være 0.9, 1, 1.1 eller 1.25
+  await p.selectOption('#aiSpeed', String(d.speed || 1.1));
   const dl = p.waitForEvent('download', { timeout: (+process.env.RENDER_MIN || 40) * 60e3 });
   await p.click('#make');
   const iv = setInterval(async () => { try { console.log(((Date.now() - t0) / 1000 | 0) + 's', await p.textContent('#state')) } catch (e) {} }, 30000);

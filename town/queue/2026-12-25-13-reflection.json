@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Your Reflection Lives Its Own Life",
  "hook": "REFLECTIONS LIVE|THEIR OWN LIFE|except mine",
  "b": [
@@ -40,20 +40,6 @@
    }
   ],
   [
-   "The teacher's reflection writes the answers before the test even starts.",
-   "THE ANSWERS",
-   "",
-   {
-    "set": "school",
-    "act": "think",
-    "mood": "calm",
-    "cast": [
-     "teacher:think+mirror=point"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "And grandpa's reflection waves back two seconds late. Nobody knows why. Not even grandpa.",
    "TWO SECONDS",
    "",
@@ -82,20 +68,6 @@
    }
   ],
   [
-   "Linda's reflection locks her out of her own house every Tuesday.",
-   "LOCKED OUT",
-   "",
-   {
-    "set": "street",
-    "act": "panic",
-    "mood": "tense",
-    "cast": [
-     "linda:panic+mirror=laugh"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "But not me. My reflection did exactly what I did, when I did it. Nothing more.",
    "BUT NOT ME",
    "",
@@ -110,7 +82,7 @@
    }
   ],
   [
-   "Huss, huss, huss. Day by day, I trained at the fountain, and my copy trained with me, like a shadow that blinks.",
+   "Day by day, I trained at the fountain, and my copy trained with me, like a shadow that blinks.",
    "DAY BY DAY",
    "",
    {
@@ -227,20 +199,6 @@
      "n": 8,
      "act": "look"
     }
-   }
-  ],
-  [
-   "Now the bus driver waves back on time, and Kevin finally beat his copy. On his own feet.",
-   "ON HIS OWN",
-   "",
-   {
-    "set": "street",
-    "act": "cheer",
-    "mood": "calm",
-    "cast": [
-     "kevin:cheer+hold=ball+mirror"
-    ],
-    "shot": "medium"
    }
   ],
   [

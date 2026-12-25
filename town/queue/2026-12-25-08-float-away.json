@@ -1,0 +1,229 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, You Float Away if Nobody Needs You… Grandpa Left the Ground",
+ "hook": "YOU FLOAT AWAY|IF NOBODY|needs you",
+ "b": [
+  [
+   "In this town, you float away if nobody needs you. On Tuesday, my grandpa left the ground.",
+   "GRANDPA LEFT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:look+float=1.5+at=.7",
+     "hero:panic+at=-1"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Most people here are heavy. The baker has forty customers before seven. He leaves dents in the road.",
+   "HEAVY",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "baker:walk+hold=bread",
+     "adult:walk+at=1.5,-.3"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Grandpa used to fix every bike in town. Then the bike shop opened.",
+   "EVERY BIKE",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "grandpa:stand"
+    ],
+    "shot": "medium",
+    "props": [
+     "bike@1.4,.2"
+    ]
+   }
+  ],
+  [
+   "Mom tied him to the fence. She said, it happens when you're old.",
+   "IT HAPPENS",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sad+float=1.4+tether+at=.7",
+     "mom:sad+at=-1"
+    ],
+    "shot": "medium",
+    "props": [
+     "fence@.6,-.9"
+    ]
+   }
+  ],
+  [
+   "He waved at me every day after school. And every day, the rope was a little longer.",
+   "A LITTLE LONGER",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "grandpa:cheer+float=2.3+tether+at=.7",
+     "hero:sad+at=-1"
+    ],
+    "shot": "medium",
+    "props": [
+     "fence@.6,-.9"
+    ]
+   }
+  ],
+  [
+   "We gave him stones. We gave him a heavy coat. He went up anyway.",
+   "HE WENT UP ANYWAY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "grandpa:look+float=2.6+pack+tether",
+     "adult:look+at=-1.5"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then on Friday the rope snapped.",
+   "IT SNAPPED",
+   "",
+   {
+    "set": "street",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "grandpa:panic+float=3+at=.5",
+     "hero:panic+at=-1"
+    ],
+    "shot": "wide",
+    "wind": true
+   }
+  ],
+  [
+   "I couldn't reach him. So I grabbed my bike, I threw it on the ground, and I kicked the chain off.",
+   "I BROKE MY BIKE",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "tense",
+    "cast": [
+     "hero:run+at=-.6"
+    ],
+    "shot": "medium",
+    "props": [
+     "bike@1.2,.4"
+    ]
+   }
+  ],
+  [
+   "I yelled, grandpa! It's broken! And I don't know how to fix it!",
+   "IT IS BROKEN",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "tense",
+    "cast": [
+     "hero:cheer+say=It_is_broken!+at=-.9",
+     "grandpa:look+float=2.6+at=1"
+    ],
+    "shot": "medium",
+    "props": [
+     "bike@-1.9,.4"
+    ]
+   }
+  ],
+  [
+   "He stopped. He looked down at that chain. And he said, who taught you to hold a wrench like that?",
+   "WHO TAUGHT YOU",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "grandpa:talk+float=1.2+at=.8",
+     "hero:look+at=-.9"
+    ],
+    "shot": "medium",
+    "props": [
+     "bike@-1.9,.4"
+    ]
+   }
+  ],
+  [
+   "His shoes hit the road so hard it shook.",
+   "BACK DOWN",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "grandpa:cheer+at=.7",
+     "hero:cheer+at=-.9"
+    ],
+    "shot": "medium",
+    "props": [
+     "bike@-1.9,.4"
+    ]
+   }
+  ],
+  [
+   "The next morning there were eleven broken bikes outside his door. Nobody in this town is that bad at riding.",
+   "ELEVEN BIKES",
+   "",
+   {
+    "set": "street",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "grandpa:laugh+at=0",
+     "kid:stand+at=-1.5,-.3",
+     "hero:laugh+at=1.5,-.3"
+    ],
+    "shot": "medium",
+    "count": 11,
+    "props": [
+     "bike@-1.9,.6",
+     "bike@2,.5"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, You Float Away if Nobody Needs You… Grandpa Left the Ground 🎈",
+  "description": "In this town, being needed is what keeps your feet on the ground. On Tuesday, grandpa was above the kitchen table.\n\nNew strange towns every day. Which one would you move to?\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "grandpa",
+   "emotional"
+  ]
+ }
+}

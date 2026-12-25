@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Money Grows in Every Garden Except Mine",
  "hook": "MONEY GROWS IN|EVERY GARDEN|except mine",
  "b": [
@@ -46,24 +46,6 @@
    }
   ],
   [
-   "The mayor has a hundred-bill tree, and the city council rakes it every Friday.",
-   "HUNDRED-BILL TREE",
-   "",
-   {
-    "set": "city",
-    "act": "talk",
-    "mood": "calm",
-    "cast": [
-     "mayor:talk+at=-.7"
-    ],
-    "shot": "medium",
-    "props": [
-     "moneytree"
-    ],
-    "weather": "bills"
-   }
-  ],
-  [
    "Grandma's penny bush hums when the bees get into it. Even the dog buries fives and digs up tens.",
    "DOG'S FIVES",
    "",
@@ -101,23 +83,6 @@
    }
   ],
   [
-   "My neighbor Linda clips her money hedge with nail scissors, so the twenties dry flat.",
-   "FLAT TWENTIES",
-   "",
-   {
-    "set": "street",
-    "act": "reach",
-    "mood": "calm",
-    "cast": [
-     "linda:reach+hold=scissors"
-    ],
-    "shot": "medium",
-    "props": [
-     "moneybush"
-    ]
-   }
-  ],
-  [
    "But not me. I planted my last coin, watered it every morning, and grew nothing. Not even weeds.",
    "BUT NOT ME",
    "",
@@ -132,7 +97,7 @@
    }
   ],
   [
-   "Huss, huss, huss. Day by day, I dug where money wouldn't, and planted tomatoes, beans and potatoes.",
+   "Day by day, I dug where money wouldn't, and planted tomatoes, beans and potatoes.",
    "TOMATOES",
    "",
    {
@@ -191,29 +156,6 @@
    }
   ],
   [
-   "Paper money does not keep through winter. By Monday the town had moldy bills and empty cupboards.",
-   "EMPTY CUPBOARDS",
-   "",
-   {
-    "set": "city",
-    "act": "panic",
-    "mood": "danger",
-    "cast": [
-     "mayor:panic",
-     "adult:panic"
-    ],
-    "shot": "wide",
-    "props": [
-     "deadtree@-2,-1"
-    ],
-    "crowd": {
-     "n": 6,
-     "act": "panic"
-    },
-    "sky": "grey"
-   }
-  ],
-  [
    "I carried my basket to the square. Tomatoes. Beans. Potatoes. Real food, from dirt that grew no money.",
    "REAL FOOD",
    "",
@@ -248,25 +190,6 @@
      "crates"
     ],
     "count": 300
-   }
-  ],
-  [
-   "For once, nobody counted anything. The whole square was quiet, except for one bite.",
-   "ONE BITE",
-   "",
-   {
-    "set": "city",
-    "act": "stand",
-    "mood": "tense",
-    "cast": [
-     "hero:stand",
-     "grandma:stand+hold=basket"
-    ],
-    "shot": "wide",
-    "crowd": {
-     "n": 8,
-     "act": "look"
-    }
    }
   ],
   [

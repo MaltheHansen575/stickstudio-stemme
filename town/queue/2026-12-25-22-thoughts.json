@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Everybody Can See Your Thoughts",
  "hook": "EVERYBODY SEES|YOUR THOUGHTS|except mine",
  "b": [
@@ -52,44 +52,6 @@
    }
   ],
   [
-   "And the mayor gives beautiful speeches. Nobody listens, because everyone is reading.",
-   "EVERYONE IS READING",
-   "",
-   {
-    "set": "city",
-    "act": "talk",
-    "mood": "calm",
-    "cast": [
-     "mayor:talk+say=Is_it_lunch_yet?"
-    ],
-    "shot": "medium",
-    "props": [
-     "podium"
-    ],
-    "crowd": {
-     "n": 8,
-     "act": "laugh"
-    }
-   }
-  ],
-  [
-   "My best friend Kevin has never won at cards. Not one single time.",
-   "NEVER WON",
-   "",
-   {
-    "set": "house",
-    "act": "sad",
-    "mood": "calm",
-    "cast": [
-     "kevin:sad+say=I_have_nothing."
-    ],
-    "shot": "medium",
-    "props": [
-     "table"
-    ]
-   }
-  ],
-  [
    "Even the dog has them. It's mostly ham.",
    "MOSTLY HAM",
    "",
@@ -120,7 +82,7 @@
    }
   ],
   [
-   "Huss, huss, huss. Day by day, I learned to say things out loud. The nice ones, the hard ones, and sorry.",
+   "Day by day, I learned to say things out loud. The nice ones, the hard ones, and sorry.",
    "OUT LOUD",
    "",
    {
@@ -169,25 +131,6 @@
      "kevin:panic+say=Uh_oh.+at=1.1"
     ],
     "shot": "medium"
-   }
-  ],
-  [
-   "Then everybody was yelling, and every bubble made it worse.",
-   "EVERYBODY YELLED",
-   "",
-   {
-    "set": "city",
-    "act": "panic",
-    "mood": "danger",
-    "cast": [
-     "mayor:panic+say=I_quit!+at=-.9",
-     "baker:panic+say=ME_TOO!+at=1"
-    ],
-    "shot": "wide",
-    "crowd": {
-     "n": 8,
-     "act": "panic"
-    }
    }
   ],
   [

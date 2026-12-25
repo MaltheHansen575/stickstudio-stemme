@@ -1,0 +1,221 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, It's Illegal to Say Goodbye… My Mom Broke the Law",
+ "hook": "IT'S ILLEGAL|TO SAY GOODBYE|mom broke the law",
+ "b": [
+  [
+   "In this town, it's illegal to say goodbye. This morning, my mom said it to me.",
+   "GOODBYE",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mom:talk+say=Goodbye.+at=.8",
+     "hero:panic+at=-.9"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "You can say see you. You can say later. Most people just back away slowly.",
+   "JUST BACK AWAY",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "linda:talk+say=Uh..._later.+at=-.8",
+     "mailman:walk+at=1"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Because the last man who said goodbye was never seen again. His hat is still on the square.",
+   "NEVER SEEN AGAIN",
+   "",
+   {
+    "set": "city",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mayor:look",
+     "guard:point+at=1.4,-.2"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "So when mom said it, the whole street stopped. Kevin dropped his ball.",
+   "EVERYBODY STOPPED",
+   "",
+   {
+    "set": "street",
+    "act": "panic",
+    "mood": "tense",
+    "cast": [
+     "kevin:panic+at=-1",
+     "linda:panic+frozen=.3+at=1"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 6,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "The guard came running. Mom just looked at me, picked up her bag, and walked off toward the hill.",
+   "TOWARD THE HILL",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "tense",
+    "cast": [
+     "mom:walk+hold=bag",
+     "guard:run+at=1.7,-.3"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "I ran after her. Past the last house. Past the sign where nobody's allowed to go.",
+   "PAST THE LAST HOUSE",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "danger",
+    "cast": [
+     "hero:run"
+    ],
+    "shot": "medium",
+    "props": [
+     "fence@1.5,-1"
+    ]
+   }
+  ],
+  [
+   "I yelled, take it back! She said, I can't. It's the only word that opens the gate.",
+   "THE ONLY WORD",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "danger",
+    "cast": [
+     "mom:talk+at=.9",
+     "hero:panic+at=-.9"
+    ],
+    "shot": "medium",
+    "props": [
+     "fence@1.9,-1"
+    ]
+   }
+  ],
+  [
+   "I said, what gate? And then I saw it. And behind it, a man with no hat, waving.",
+   "A MAN WITH NO HAT",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "tense",
+    "cast": [
+     "dad:cheer+at=1.2,-.6",
+     "hero:look+at=-1"
+    ],
+    "shot": "medium",
+    "props": [
+     "fence@.4,-.9"
+    ]
+   }
+  ],
+  [
+   "I knew that wave. I do it the same way. Everybody always said so, and then they changed the subject.",
+   "I KNEW THAT WAVE",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "tense",
+    "cast": [
+     "dad:cheer+at=.8",
+     "hero:cheer+at=-.9"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "My dad said, I called for you every day. But you can't hear anything through the gate.",
+   "EVERY DAY",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "dad:talk+at=.9",
+     "hero:sad+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Mom held out her hand. Behind us, the whole town stood by the last house, shaking their heads.",
+   "THE WHOLE TOWN",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "tense",
+    "cast": [
+     "mom:reach+at=0",
+     "mayor:sad+at=-1.5,-.5",
+     "guard:stand+at=1.5,-.5"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 8,
+     "act": "stand"
+    }
+   }
+  ],
+  [
+   "I turned around. I took a deep breath. And I said it so loud that everybody heard.",
+   "SO LOUD",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+say=GOODBYE!+at=0,.4",
+     "mom:laugh+at=1.4,-.2",
+     "dad:laugh+at=-1.4,-.2"
+    ],
+    "shot": "medium"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, It's Illegal to Say Goodbye… My Mom Broke the Law 🚫",
+  "description": "You can say see you, or later, or nothing at all. But nobody in this town may say goodbye. One morning, mom said it.\n\nNew strange towns every day. Which one would you move to?\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "mystery",
+   "emotional"
+  ]
+ }
+}

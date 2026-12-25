@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Everybody Is a Zombie on Mondays",
  "hook": "EVERYBODY IS A ZOMBIE|ON MONDAYS|except me",
  "b": [
@@ -61,23 +61,6 @@
    }
   ],
   [
-   "And the mayor's Monday speech is one long groan. Most people think it's his best.",
-   "HIS BEST SPEECH",
-   "",
-   {
-    "set": "city",
-    "act": "talk",
-    "mood": "calm",
-    "cast": [
-     "zombie:talk+say=Uuuurgh.+face=neutral"
-    ],
-    "shot": "medium",
-    "props": [
-     "podium"
-    ]
-   }
-  ],
-  [
    "My best friend Kevin still plays basketball. He just walks through the hoop.",
    "STILL PLAYS",
    "",
@@ -86,26 +69,12 @@
     "act": "walk",
     "mood": "calm",
     "cast": [
-     "zombie:walk+hold=ball+scale=.8+face=neutral"
+     "zkevin:walk+hold=ball+scale=.8+face=neutral"
     ],
     "shot": "medium",
     "props": [
      "hoop"
     ]
-   }
-  ],
-  [
-   "My neighbor Linda tries to eat her watering can, every single week.",
-   "EVERY WEEK",
-   "",
-   {
-    "set": "street",
-    "act": "reach",
-    "mood": "calm",
-    "cast": [
-     "zombie:reach+hold=can+face=neutral"
-    ],
-    "shot": "medium"
    }
   ],
   [
@@ -127,7 +96,7 @@
    }
   ],
   [
-   "Huss, huss, huss. So Monday by Monday, I did their jobs. I baked the bread, I brought the mail, I fed the dogs.",
+   "So Monday by Monday, I did their jobs. I baked the bread, I brought the mail, I fed the dogs.",
    "THEIR JOBS",
    "",
    {
@@ -142,26 +111,6 @@
    }
   ],
   [
-   "On Tuesdays they came back and never believed me. They laughed and asked why I looked so tired.",
-   "ON TUESDAYS",
-   "",
-   {
-    "set": "city",
-    "act": "sad",
-    "mood": "calm",
-    "cast": [
-     "hero:sad+hold=bread+at=0,.4",
-     "linda:laugh+at=1.5,-.3",
-     "kevin:laugh+at=-1.5,-.3"
-    ],
-    "shot": "medium",
-    "crowd": {
-     "n": 6,
-     "act": "laugh"
-    }
-   }
-  ],
-  [
    "Then came the Monday with the holiday. Every visitor from the next town over was coming at noon, and our whole welcome band was dead.",
    "VISITORS AT NOON",
    "",
@@ -173,25 +122,6 @@
      "zombie:stand+at=-1.2+face=neutral",
      "zombie:walk+at=1.2+face=neutral",
      "hero:panic+at=0,.4"
-    ],
-    "shot": "wide",
-    "props": [
-     "bunting"
-    ]
-   }
-  ],
-  [
-   "So I did it all at once. The bread, the band, the bunting and three hundred zombies who kept walking into the fountain.",
-   "ALL AT ONCE",
-   "",
-   {
-    "set": "city",
-    "act": "run",
-    "mood": "danger",
-    "cast": [
-     "hero:run+hold=basket+at=0,.4",
-     "zombie:walk+at=1.5,-.4+face=neutral",
-     "zombie:walk+at=-1.6,-.5+face=neutral"
     ],
     "shot": "wide",
     "props": [

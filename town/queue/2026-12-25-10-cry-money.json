@@ -1,0 +1,243 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, It Rains Money When I Cry",
+ "hook": "IT RAINS MONEY|WHEN I CRY|so they made sure I did",
+ "b": [
+  [
+   "In this town, it rains money when I cry. So everybody makes sure that I do.",
+   "WHEN I CRY",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=0,.4",
+     "linda:cheer+at=-1.6,-.3",
+     "mayor:cheer+at=1.6,-.3"
+    ],
+    "shot": "medium",
+    "weather": "coins"
+   }
+  ],
+  [
+   "I was four the first time. I dropped my donut. It rained coins for an hour.",
+   "I DROPPED MY DONUT",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+scale=.75+at=0,.4",
+     "adult:cheer+at=1.4,-.3",
+     "kid:cheer+at=-1.4,-.3"
+    ],
+    "shot": "medium",
+    "weather": "coins"
+   }
+  ],
+  [
+   "By Monday, the whole town was very sorry to hear about my donut. And they'd brought buckets.",
+   "BUCKETS",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "adult:cheer+hold=moneybasket+at=-1.1",
+     "linda:cheer+hold=moneybasket+at=1.1"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "cheer",
+     "mods": "hold=moneybasket"
+    }
+   }
+  ],
+  [
+   "They moved my birthday to a school day. They told me the ends of all the movies.",
+   "NO BIRTHDAY",
+   "",
+   {
+    "set": "school",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=-.9",
+     "teacher:laugh+say=The_dog_dies.+at=.9"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "The mayor built a new town hall. He named it after me. I wasn't invited.",
+   "NOT INVITED",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "mayor:cheer"
+    ],
+    "shot": "medium",
+    "props": [
+     "podium",
+     "bunting"
+    ],
+    "weather": "coins",
+    "crowd": {
+     "n": 8,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "Then a new kid moved in next door. She saw me on the porch, and she sat down.",
+   "SHE SAT DOWN",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=-.7",
+     "girl:sit+at=.8,.2+face=smile"
+    ],
+    "shot": "medium",
+    "props": [
+     "porch@0,-1.2"
+    ]
+   }
+  ],
+  [
+   "She had no bucket. I looked twice.",
+   "NO BUCKET",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "girl:stand+at=.8",
+     "hero:look+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "She told me a joke about a duck. It was a terrible joke. I laughed so hard I fell over.",
+   "A TERRIBLE JOKE",
+   "",
+   {
+    "set": "street",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "hero:laugh+at=-.8",
+     "girl:laugh+at=.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And the coins stopped. All over town, the whole sky just stopped.",
+   "IT STOPPED",
+   "",
+   {
+    "set": "city",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mayor:look+hold=moneybasket+at=-.9",
+     "linda:look+hold=moneybasket+at=1"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 8,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "They came to our street that night, all of them. The mayor told her she had to go.",
+   "SHE HAD TO GO",
+   "",
+   {
+    "set": "street",
+    "act": "point",
+    "mood": "danger",
+    "cast": [
+     "mayor:point+at=-1.2",
+     "girl:sad+at=1.2",
+     "hero:panic+at=0,.4"
+    ],
+    "shot": "wide",
+    "night": true,
+    "crowd": {
+     "n": 8,
+     "act": "stand"
+    }
+   }
+  ],
+  [
+   "I got scared. I felt it coming. Everybody lifted their buckets. And she whispered, duck.",
+   "DUCK",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "tense",
+    "cast": [
+     "girl:talk+say=Duck.+at=.9",
+     "hero:laugh+at=-.8"
+    ],
+    "shot": "medium",
+    "night": true,
+    "crowd": {
+     "n": 8,
+     "act": "look",
+     "mods": "hold=moneybasket"
+    }
+   }
+  ],
+  [
+   "It hasn't rained since. In this town, everybody is broke now. And I had a birthday on a Saturday.",
+   "ON A SATURDAY",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+hold=cake+at=-.8",
+     "girl:cheer+at=.9"
+    ],
+    "shot": "medium",
+    "props": [
+     "bunting"
+    ],
+    "weather": "confetti"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, It Rains Money When I Cry 💧",
+  "description": "The first time I cried, it rained coins for an hour. After that, nobody in this town wanted me to be happy.\n\nNew strange towns every day. Which one would you move to?\n#inthistown #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "emotional",
+   "money"
+  ]
+ }
+}

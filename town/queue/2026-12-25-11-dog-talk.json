@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Everyone Understands What Dogs Say… Except Me",
  "hook": "EVERYBODY SPEAKS DOG|except me",
  "b": [
@@ -106,24 +106,6 @@
    }
   ],
   [
-   "Grandma's dog tells stories from her puppy years. Twice, if you ask nicely.",
-   "GRANDMA",
-   "",
-   {
-    "set": "house",
-    "act": "stand",
-    "mood": "calm",
-    "cast": [
-     "grandma:stand+at=-.8",
-     "dog:stand+say=Back_in_my_day...+at=.9,.6"
-    ],
-    "shot": "medium",
-    "props": [
-     "bench@-.8,-.8"
-    ]
-   }
-  ],
-  [
    "But not me. Dogs barked, and I heard barking.",
    "BUT NOT ME",
    "",
@@ -139,7 +121,7 @@
    }
   ],
   [
-   "Huss, huss, huss. Day by day, I learned the slow way. Fetch. Treats. Time.",
+   "Day by day, I learned the slow way. Fetch. Treats. Time.",
    "FETCH. TREATS. TIME.",
    "",
    {
@@ -149,21 +131,6 @@
     "cast": [
      "hero:reach+hold=ball+at=-.8",
      "dog:walk+at=.9,.6"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
-   "No translation. Just a tail, a look, and me showing up every single morning.",
-   "EVERY MORNING",
-   "",
-   {
-    "set": "street",
-    "act": "walk",
-    "mood": "calm",
-    "cast": [
-     "hero:walk",
-     "dog:walk+at=-3.4,.4"
     ],
     "shot": "medium"
    }

@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Your Birthday Lasts All Year",
  "hook": "BIRTHDAYS LAST ALL YEAR|except mine",
  "b": [
@@ -64,29 +64,6 @@
    }
   ],
   [
-   "And the mayor's party has lasted so long that the band only remembers the birthday song.",
-   "THE BAND",
-   "",
-   {
-    "set": "city",
-    "act": "cheer",
-    "mood": "calm",
-    "cast": [
-     "mayor:cheer"
-    ],
-    "shot": "low",
-    "props": [
-     "bunting",
-     "podium"
-    ],
-    "crowd": {
-     "n": 10,
-     "act": "cheer"
-    },
-    "weather": "confetti"
-   }
-  ],
-  [
    "Kevin gets a new bike every Monday and never rides the same one twice.",
    "NEW BIKE",
    "",
@@ -100,24 +77,6 @@
     "shot": "medium",
     "props": [
      "bike"
-    ]
-   }
-  ],
-  [
-   "Linda has blown out so many birthday candles that her house is dark by six o'clock.",
-   "DARK BY SIX",
-   "",
-   {
-    "set": "street",
-    "act": "look",
-    "mood": "calm",
-    "cast": [
-     "linda:look"
-    ],
-    "shot": "medium",
-    "night": true,
-    "props": [
-     "cake"
     ]
    }
   ],
@@ -136,7 +95,7 @@
    }
   ],
   [
-   "Huss, huss, huss. Day by day, I built presents in my room. One for every single person in town.",
+   "Day by day, I built presents in my room. One for every single person in town.",
    "ONE BY ONE",
    "",
    {
@@ -170,20 +129,6 @@
      "n": 8,
      "act": "laugh"
     }
-   }
-  ],
-  [
-   "I walked to the square with my sled full of presents. It took three trips.",
-   "THREE TRIPS",
-   "",
-   {
-    "set": "street",
-    "act": "walk",
-    "mood": "calm",
-    "cast": [
-     "hero:walk+hold=presents"
-    ],
-    "shot": "medium"
    }
   ],
   [
@@ -263,25 +208,6 @@
      "n": 8,
      "act": "cheer"
     }
-   }
-  ],
-  [
-   "Now every birthday in town is one day long, loud, and worth the wait. Especially mine.",
-   "WORTH THE WAIT",
-   "",
-   {
-    "set": "street",
-    "act": "cheer",
-    "mood": "calm",
-    "cast": [
-     "kid:cheer+hold=cake",
-     "linda:cheer"
-    ],
-    "shot": "medium",
-    "weather": "confetti",
-    "props": [
-     "bunting"
-    ]
    }
   ],
   [

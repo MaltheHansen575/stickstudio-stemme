@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Everybody Is Invisible",
  "hook": "EVERYBODY IS INVISIBLE|except me",
  "rule": "glass",
@@ -43,27 +43,6 @@
    }
   ],
   [
-   "The mayor gives his speeches from an empty suit on a stick.",
-   "EMPTY SUIT",
-   "",
-   {
-    "set": "city",
-    "act": "talk",
-    "mood": "calm",
-    "cast": [
-     "mayor:talk"
-    ],
-    "shot": "low",
-    "props": [
-     "podium"
-    ],
-    "crowd": {
-     "n": 6,
-     "act": "cheer"
-    }
-   }
-  ],
-  [
    "Even the dog wears a little coat, so people know where he is. Nobody has been found in hide and seek since 1974.",
    "FOUND SINCE 1974",
    "",
@@ -96,23 +75,6 @@
    }
   ],
   [
-   "My neighbor Linda picks her outfits for weeks, because that is all anybody ever sees of her.",
-   "ALL THEY SEE",
-   "",
-   {
-    "set": "street",
-    "act": "look",
-    "mood": "calm",
-    "cast": [
-     "linda:look"
-    ],
-    "shot": "medium",
-    "props": [
-     "laundry"
-    ]
-   }
-  ],
-  [
    "But not me. The whole town looks away when my face walks past.",
    "BUT NOT ME",
    "",
@@ -128,20 +90,6 @@
      "n": 8,
      "act": "look"
     }
-   }
-  ],
-  [
-   "Huss, huss, huss. Day by day, I learned to read faces. Mine was the only one left to read.",
-   "READ FACES",
-   "",
-   {
-    "set": "room",
-    "act": "think",
-    "mood": "calm",
-    "cast": [
-     "hero:think"
-    ],
-    "shot": "medium"
    }
   ],
   [
@@ -183,21 +131,6 @@
     "props": [
      "suitstick@1.4,-.2"
     ]
-   }
-  ],
-  [
-   "Without his suit, the mayor was nothing. A voice in the road, shouting about collars.",
-   "A VOICE IN THE ROAD",
-   "",
-   {
-    "set": "city",
-    "act": "panic",
-    "mood": "danger",
-    "cast": [
-     "mayor:panic"
-    ],
-    "shot": "wide",
-    "wind": true
    }
   ],
   [

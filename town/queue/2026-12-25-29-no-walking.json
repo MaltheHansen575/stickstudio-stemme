@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Walking Is Illegal",
  "hook": "WALKING IS|ILLEGAL|but I walk",
  "b": [
@@ -46,21 +46,6 @@
    }
   ],
   [
-   "The teacher does the whole school day in nine minutes. We learn a lot about doors.",
-   "NINE MINUTES",
-   "",
-   {
-    "set": "school",
-    "act": "run",
-    "mood": "calm",
-    "cast": [
-     "teacher:run",
-     "kid:run+at=-1.3,.3"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "And weddings are a relay. You hope you get the right groom.",
    "RIGHT GROOM",
    "",
@@ -77,40 +62,6 @@
      "bunting"
     ],
     "weather": "confetti"
-   }
-  ],
-  [
-   "My best friend Kevin has run past his own house four times this week.",
-   "PAST HIS HOUSE",
-   "",
-   {
-    "set": "street",
-    "act": "run",
-    "mood": "calm",
-    "cast": [
-     "kevin:run"
-    ],
-    "shot": "medium",
-    "props": [
-     "porch@1.9,-1.4"
-    ]
-   }
-  ],
-  [
-   "My neighbor Linda waters her garden at full speed. One drop per flower.",
-   "ONE DROP",
-   "",
-   {
-    "set": "street",
-    "act": "run",
-    "mood": "calm",
-    "cast": [
-     "linda:run+hold=can"
-    ],
-    "shot": "medium",
-    "props": [
-     "vegplot@1.6,-.8"
-    ]
    }
   ],
   [
@@ -131,7 +82,7 @@
    }
   ],
   [
-   "Huss, huss, huss. Day by day, I walked, and I saw it all. Which step is loose, which dog is friendly, which tower creaks.",
+   "Day by day, I walked, and I saw it all. Which step is loose, which dog is friendly, which tower creaks.",
    "I SAW IT ALL",
    "",
    {
@@ -245,25 +196,6 @@
     "props": [
      "tower@2.4,-2.6"
     ]
-   }
-  ],
-  [
-   "Nobody ran. You could hear four hundred people breathing. Kevin said, I didn't know we had birds.",
-   "WE HAVE BIRDS",
-   "",
-   {
-    "set": "city",
-    "act": "look",
-    "mood": "calm",
-    "cast": [
-     "kevin:look+at=.8",
-     "hero:sit+at=-.8"
-    ],
-    "shot": "medium",
-    "crowd": {
-     "n": 6,
-     "act": "stand"
-    }
    }
   ],
   [

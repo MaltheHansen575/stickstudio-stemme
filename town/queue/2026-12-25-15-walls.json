@@ -3,7 +3,7 @@
  "l": "en",
  "st": "cine",
  "sg": "red cap",
- "rate": 1.32,
+ "rate": 1.2,
  "ti": "In This Town, Everybody Walks on the Walls",
  "hook": "EVERYBODY WALKS|ON THE WALLS|except me",
  "rule": "wall=L3",
@@ -55,21 +55,6 @@
    }
   ],
   [
-   "And grandpa does his shopping on the bakery wall, hanging by his umbrella, backwards.",
-   "UMBRELLA",
-   "",
-   {
-    "set": "street",
-    "act": "walk",
-    "mood": "calm",
-    "cast": [
-     "grandpa:walk+wall=R2.4+hold=umbrella",
-     "kid:laugh+free"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
    "Kevin walks the school wall so fast the chalk can't keep up with him.",
    "CHALK",
    "",
@@ -79,20 +64,6 @@
     "mood": "calm",
     "cast": [
      "kevin:run+wall=L.9"
-    ],
-    "shot": "medium"
-   }
-  ],
-  [
-   "Linda waters her roses from her kitchen wall, and the roses grew straight sideways.",
-   "SIDEWAYS",
-   "",
-   {
-    "set": "street",
-    "act": "reach",
-    "mood": "calm",
-    "cast": [
-     "linda:reach+wall=R2.2+hold=can"
     ],
     "shot": "medium"
    }
@@ -112,7 +83,7 @@
    }
   ],
   [
-   "Huss, huss, huss. Day by day, I filled my backpack with stones and walked every staircase in town.",
+   "Day by day, I filled my backpack with stones and walked every staircase in town.",
    "HEAVY BAG",
    "",
    {
@@ -203,29 +174,6 @@
      "hero:talk+at=-.6"
     ],
     "shot": "medium"
-   }
-  ],
-  [
-   "The town built benches on the walls that day, and the mayor gave the first Ground Day in the town's history.",
-   "GROUND DAY",
-   "",
-   {
-    "set": "city",
-    "act": "cheer",
-    "mood": "calm",
-    "cast": [
-     "mayor:cheer+free"
-    ],
-    "shot": "medium",
-    "props": [
-     "podium",
-     "bunting"
-    ],
-    "crowd": {
-     "n": 8,
-     "act": "cheer",
-     "mods": ""
-    }
    }
   ],
   [
