@@ -1,0 +1,299 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Everybody Can See Your Thoughts",
+ "hook": "EVERYBODY SEES|YOUR THOUGHTS|except mine",
+ "b": [
+  [
+   "In this town, your thoughts float over your head, and everybody can read them. Except mine. Mine stay inside. Huss, huss, huss.",
+   "THOUGHTS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=-1.1,.2",
+     "linda:stand+say=I_forgot_his_name.+at=.8,-.2"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "You see, the baker says his bread is fresh. His head says Tuesday.",
+   "FRESH BREAD",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "baker:talk+hold=bread+say=It_is_from_Tuesday."
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "The teacher can't give a surprise test. We've all read it before she sits down.",
+   "SURPRISE TEST",
+   "",
+   {
+    "set": "school",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "teacher:stand+say=Surprise_test!+at=.4",
+     "kid:laugh+at=-1.3,.4"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And the mayor gives beautiful speeches. Nobody listens, because everyone is reading.",
+   "EVERYONE IS READING",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mayor:talk+say=Is_it_lunch_yet?"
+    ],
+    "shot": "medium",
+    "props": [
+     "podium"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "laugh"
+    }
+   }
+  ],
+  [
+   "My best friend Kevin has never won at cards. Not one single time.",
+   "NEVER WON",
+   "",
+   {
+    "set": "house",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "kevin:sad+say=I_have_nothing."
+    ],
+    "shot": "medium",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "Even the dog has them. It's mostly ham.",
+   "MOSTLY HAM",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "dog:stand+say=Ham.+at=.3,.5",
+     "hero:look+at=-1.1"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "But not me. No bubble, nothing. So the whole town decided I had no thoughts at all.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad",
+     "adult:stand+say=Empty.+at=1.6,-.5"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I learned to say things out loud. The nice ones, the hard ones, and sorry.",
+   "OUT LOUD",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+at=-.7",
+     "grandma:look+at=.9"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then came Honest Day, when the whole town thinks at each other for one hour. They laughed and told me to stay home.",
+   "HONEST DAY",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad",
+     "kid:laugh+say=He_is_blank!+at=1.5,-.3"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 8,
+     "act": "laugh"
+    },
+    "props": [
+     "bunting"
+    ]
+   }
+  ],
+  [
+   "It took four minutes. Linda read what Kevin thought of her singing. Kevin read what the mayor thought of Kevin.",
+   "FOUR MINUTES",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "tense",
+    "cast": [
+     "linda:panic+say=He_said_WHAT?+at=-1",
+     "kevin:panic+say=Uh_oh.+at=1.1"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then everybody was yelling, and every bubble made it worse.",
+   "EVERYBODY YELLED",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "mayor:panic+say=I_quit!+at=-.9",
+     "baker:panic+say=ME_TOO!+at=1"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 8,
+     "act": "panic"
+    }
+   }
+  ],
+  [
+   "I climbed the podium and told them what I was thinking. That a thought is just the first try. You're allowed to pick a better one.",
+   "THE FIRST TRY",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "tense",
+    "cast": [
+     "hero:talk"
+    ],
+    "shot": "medium",
+    "props": [
+     "podium"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Two hundred bubbles popped at once. All by myself. You could hear the bunting move.",
+   "TWO HUNDRED",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand",
+     "linda:look+at=1.5,-.4"
+    ],
+    "shot": "wide",
+    "count": 200,
+    "crowd": {
+     "n": 8,
+     "act": "stand"
+    },
+    "props": [
+     "bunting"
+    ]
+   }
+  ],
+  [
+   "Kevin asked how I knew what to say. I said, while you were all reading heads, I was practicing with my mouth.",
+   "PRACTICING",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "kevin:talk+at=.9",
+     "hero:talk+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Now people here think it first, and then they say something kinder. Even the baker. His bread is from today.",
+   "SOMETHING KINDER",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "baker:cheer+hold=bread+say=Fresh._Really."
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "In this town, everybody can still see what you think. Except me. You have to ask. And now they do. Huss, huss, huss.",
+   "THEY ASK",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer",
+     "kevin:look+say=What_do_you_think?+at=1.5,-.3"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everybody Can See Your Thoughts 💭",
+  "description": "Everybody's thoughts float over their heads in this town. Mine don't. So they decided I had none.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "mind reading",
+   "thoughts"
+  ]
+ }
+}

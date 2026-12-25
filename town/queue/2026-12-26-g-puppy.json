@@ -1,0 +1,314 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Every Kid Gets a Puppy at Ten",
+ "hook": "EVERYBODY GETS|A PUPPY AT TEN|except me",
+ "b": [
+  [
+   "In this town, a puppy picks you when you turn ten. Everybody gets one. Except me. Huss, huss, huss.",
+   "EVERYBODY GETS ONE",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=0,.4",
+     "kevin:cheer+hold=puppy+at=-1.6,-.2",
+     "kid:cheer+hold=puppy+at=1.6,-.2"
+    ],
+    "shot": "medium",
+    "props": [
+     "dog@.9,.9"
+    ]
+   }
+  ],
+  [
+   "You see, the baker's puppy tastes the bread first. If he sits down, it's good.",
+   "BREAD TESTER",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "baker:cheer+hold=bread",
+     "dog:sit+at=1.3,.5"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "The mailman's puppy chases the mailman. He's very fast now.",
+   "VERY FAST NOW",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "mailman:run+hold=letter",
+     "dog:run+at=1.4,.4"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And the mayor's puppy signs the laws. Nobody can read them, but they're very cute.",
+   "SIGNED BY PAW",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "mayor:cheer+hold=puppy"
+    ],
+    "shot": "medium",
+    "props": [
+     "podium"
+    ],
+    "weather": "papers"
+   }
+  ],
+  [
+   "My best friend Kevin's puppy picked him in four seconds. She's slept on his face ever since.",
+   "FOUR SECONDS",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer+hold=puppy"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "My neighbor Linda's puppy matches her dress. She says it's an accident.",
+   "BY ACCIDENT",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "linda:cheer+hold=puppy"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "But not me. I sat on the porch on my birthday until it got dark. Nobody came.",
+   "NOBODY CAME",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad"
+    ],
+    "shot": "medium",
+    "props": [
+     "porch"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I walked everybody else's dogs instead. I learned who bites, who limps, and who's scared of thunder.",
+   "EVERYBODY ELSE'S",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk",
+     "dog:walk+at=1.2,.4"
+    ],
+    "shot": "medium",
+    "props": [
+     "dog@-1.4,.4"
+    ]
+   }
+  ],
+  [
+   "Then came the Puppy Parade. Every kid marched with a dog. I marched with a stick, and the whole street laughed.",
+   "PUPPY PARADE",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=0,.4",
+     "kid:laugh+hold=puppy+at=1.6,-.4",
+     "adult:laugh+at=-1.6,-.4"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 8,
+     "act": "laugh",
+     "mods": "hold=puppy"
+    },
+    "props": [
+     "bunting"
+    ]
+   }
+  ],
+  [
+   "Then thunder cracked right over the square, and every dog in town ran at once.",
+   "THUNDER",
+   "",
+   {
+    "set": "city",
+    "act": "run",
+    "mood": "tense",
+    "cast": [
+     "dog:run+at=-.6,.4",
+     "kevin:panic+at=1"
+    ],
+    "shot": "medium",
+    "weather": "rain",
+    "sky": "grey",
+    "props": [
+     "dog@1.9,.5"
+    ]
+   }
+  ],
+  [
+   "Kids were crying, whistles were blowing, and nobody knew where to look.",
+   "NOBODY KNEW",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "kid:panic",
+     "mayor:panic+at=1.4,-.3"
+    ],
+    "shot": "wide",
+    "weather": "rain",
+    "sky": "grey",
+    "crowd": {
+     "n": 8,
+     "act": "panic"
+    }
+   }
+  ],
+  [
+   "I knew. I knew which one hides under a porch, and which one goes to the bakery when he's sad.",
+   "I KNEW",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "tense",
+    "cast": [
+     "hero:run",
+     "dog:sit+at=1.5,.4"
+    ],
+    "shot": "medium",
+    "weather": "rain",
+    "sky": "grey",
+    "props": [
+     "porch@-1.8,-1.2"
+    ]
+   }
+  ],
+  [
+   "Thirty-one dogs by midnight. All by myself. I carried the last one, because he limps.",
+   "THIRTY-ONE",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+hold=puppy",
+     "dog:stand+at=1.4,.4"
+    ],
+    "shot": "medium",
+    "count": 31,
+    "night": true,
+    "props": [
+     "dog@-1.4,.4",
+     "dog@2,-.4"
+    ]
+   }
+  ],
+  [
+   "Kevin asked how I found them. I said, while your dog was picking you, I was picking all of them.",
+   "ALL OF THEM",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "kevin:talk+hold=puppy+at=1",
+     "hero:talk+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And the one that limps? I put him down by his gate. He looked at it. Then he turned around and followed me home.",
+   "HE TURNED AROUND",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+at=-.5",
+     "dog:walk+at=.9,.4"
+    ],
+    "shot": "medium",
+    "props": [
+     "fence@1.8,-1"
+    ]
+   }
+  ],
+  [
+   "In this town, a puppy picks everybody at ten. Mine took a year longer. He walks slowly, that's all. Huss, huss, huss.",
+   "HE WALKS SLOWLY",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+hold=puppy",
+     "kevin:cheer+hold=puppy+at=1.5,-.3"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "cheer",
+     "mods": "hold=puppy"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Every Kid Gets a Puppy at Ten 🐕",
+  "description": "Every kid in this town gets a puppy when they turn ten. I turned ten, and no puppy came. So I went looking for the ones nobody picked.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "puppy",
+   "dogs"
+  ]
+ }
+}

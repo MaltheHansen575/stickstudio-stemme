@@ -1,0 +1,304 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, The Wind Takes You Away at Noon",
+ "hook": "AT NOON THE WIND|TAKES EVERYBODY|except me",
+ "b": [
+  [
+   "In this town, the wind takes everybody away at noon. Except me. I'm too stubborn to blow. Huss, huss, huss.",
+   "THE NOON WIND",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=0,.4",
+     "kevin:cheer+blow+at=-1.6,-.3",
+     "linda:cheer+blow+at=1.6,-.3"
+    ],
+    "shot": "medium",
+    "wind": true
+   }
+  ],
+  [
+   "You see, the mailman lets it carry him. Your letters arrive, but so does he, through the window.",
+   "THROUGH THE WINDOW",
+   "",
+   {
+    "set": "street",
+    "act": "panic",
+    "mood": "calm",
+    "cast": [
+     "mailman:panic+blow+hold=letter"
+    ],
+    "shot": "medium",
+    "wind": true,
+    "weather": "papers"
+   }
+  ],
+  [
+   "The mayor ties himself to the town hall, so he can finish his sentence.",
+   "TIED DOWN",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mayor:talk+float=1.6+tether"
+    ],
+    "shot": "medium",
+    "wind": true
+   }
+  ],
+  [
+   "And grandpa opens his umbrella at eleven fifty-nine. He calls it his bus.",
+   "HIS BUS",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "grandpa:cheer+float=1.4+hold=umbrella"
+    ],
+    "shot": "medium",
+    "wind": true
+   }
+  ],
+  [
+   "My best friend Kevin has landed in eleven different swimming pools. He brings a towel now.",
+   "ELEVEN POOLS",
+   "",
+   {
+    "set": "street",
+    "act": "fall",
+    "mood": "calm",
+    "cast": [
+     "kevin:fall+blow"
+    ],
+    "shot": "medium",
+    "props": [
+     "puddle"
+    ],
+    "wind": true
+   }
+  ],
+  [
+   "My neighbor Linda never does laundry. She hangs it out and gets somebody else's back.",
+   "SOMEBODY ELSE'S",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "linda:look"
+    ],
+    "shot": "medium",
+    "props": [
+     "laundry"
+    ],
+    "wind": true
+   }
+  ],
+  [
+   "But not me. I wanted to stay where I was. So I filled my backpack with stones.",
+   "STONES",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+pack"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I leaned into it. One step at noon. Then two. Then a whole street.",
+   "ONE STEP",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+pack"
+    ],
+    "shot": "medium",
+    "wind": true,
+    "shot2": "close"
+   }
+  ],
+  [
+   "Then came the Flying Picnic. They all let go of the ground together and laughed at the kid with the heavy bag.",
+   "FLYING PICNIC",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+pack+at=0,.4",
+     "kid:laugh+float=1.8+at=1.5,-.4",
+     "adult:laugh+float=2.2+at=-1.5,-.4"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 8,
+     "act": "laugh",
+     "mods": "float=1.6"
+    },
+    "wind": true
+   }
+  ],
+  [
+   "But that day the wind didn't stop at one o'clock. It got stronger.",
+   "IT GOT STRONGER",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "tense",
+    "cast": [
+     "mayor:panic+float=2.4+at=-.9",
+     "linda:panic+float=2.8+at=1"
+    ],
+    "shot": "medium",
+    "wind": true,
+    "sky": "grey"
+   }
+  ],
+  [
+   "The whole town was drifting toward the sea, holding on to each other's shoes.",
+   "TOWARD THE SEA",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "kevin:panic+float=2.4",
+     "grandma:panic+float=2.8+at=1.4,-.3"
+    ],
+    "shot": "wide",
+    "wind": true,
+    "sky": "grey",
+    "crowd": {
+     "n": 8,
+     "act": "panic",
+     "mods": "float=2.2"
+    }
+   }
+  ],
+  [
+   "I put on my backpack. I walked straight into the wind, and I took hold of the first rope.",
+   "THE FIRST ROPE",
+   "",
+   {
+    "set": "city",
+    "act": "walk",
+    "mood": "tense",
+    "cast": [
+     "hero:walk+pack+at=-.8",
+     "kevin:panic+float=2.2+tether+at=1,-.2"
+    ],
+    "shot": "medium",
+    "wind": true,
+    "sky": "grey"
+   }
+  ],
+  [
+   "Sixty ropes. One at a time. All by myself. I tied the last one with my teeth.",
+   "SIXTY ROPES",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+pack+at=0,.4",
+     "linda:cheer+float=2+tether+at=1.5,-.4",
+     "mayor:cheer+float=2.2+tether+at=-1.5,-.4"
+    ],
+    "shot": "wide",
+    "count": 60,
+    "wind": true
+   }
+  ],
+  [
+   "Kevin asked how I could stand up in that. I said, while you were letting go, I was learning to hold on.",
+   "HOLD ON",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "kevin:talk+at=.9",
+     "hero:talk+pack+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Now there's a rope on every porch, and a bench in the square with my name on it. It's the heaviest one they could find.",
+   "THE HEAVIEST BENCH",
+   "",
+   {
+    "set": "city",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "hero:sit",
+     "grandma:cheer+at=1.4,-.2"
+    ],
+    "shot": "medium",
+    "props": [
+     "bench"
+    ]
+   }
+  ],
+  [
+   "In this town, the wind still takes everybody at noon. Except me. I hold the ropes. Huss, huss, huss.",
+   "I HOLD THE ROPES",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+pack+at=0,.4",
+     "kevin:cheer+float=2+tether+at=-1.5,-.3",
+     "linda:cheer+float=2.4+tether+at=1.5,-.3"
+    ],
+    "shot": "wide",
+    "wind": true,
+    "crowd": {
+     "n": 6,
+     "act": "cheer",
+     "mods": "float=1.8+tether"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, The Wind Takes You Away at Noon 💨",
+  "description": "Every day at noon, the wind picks up everybody in this town. Everybody except the kid with a bag full of stones.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "wind",
+   "flying"
+  ]
+ }
+}

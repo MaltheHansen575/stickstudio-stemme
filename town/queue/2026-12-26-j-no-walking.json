@@ -1,0 +1,314 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Walking Is Illegal",
+ "hook": "WALKING IS|ILLEGAL|but I walk",
+ "b": [
+  [
+   "In this town, walking is illegal. Everybody runs. Except me. I got a ticket for standing still. Huss, huss, huss.",
+   "EVERYBODY RUNS",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand+hold=letter+at=0,.4",
+     "guard:point+at=1.4,-.2",
+     "kevin:run+at=-1.7,-.4"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "run"
+    }
+   }
+  ],
+  [
+   "You see, the baker throws the bread at you as you pass. If you miss it, that's Tuesday's lunch gone.",
+   "CATCH YOUR LUNCH",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "baker:run+hold=bread",
+     "kid:run+at=1.4,-.2"
+    ],
+    "shot": "medium",
+    "props": [
+     "breadair"
+    ]
+   }
+  ],
+  [
+   "The teacher does the whole school day in nine minutes. We learn a lot about doors.",
+   "NINE MINUTES",
+   "",
+   {
+    "set": "school",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "teacher:run",
+     "kid:run+at=-1.3,.3"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And weddings are a relay. You hope you get the right groom.",
+   "RIGHT GROOM",
+   "",
+   {
+    "set": "city",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "dad:run+hold=suit",
+     "mom:run+at=-1.5,-.2"
+    ],
+    "shot": "medium",
+    "props": [
+     "bunting"
+    ],
+    "weather": "confetti"
+   }
+  ],
+  [
+   "My best friend Kevin has run past his own house four times this week.",
+   "PAST HIS HOUSE",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "kevin:run"
+    ],
+    "shot": "medium",
+    "props": [
+     "porch@1.9,-1.4"
+    ]
+   }
+  ],
+  [
+   "My neighbor Linda waters her garden at full speed. One drop per flower.",
+   "ONE DROP",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "linda:run+hold=can"
+    ],
+    "shot": "medium",
+    "props": [
+     "vegplot@1.6,-.8"
+    ]
+   }
+  ],
+  [
+   "But not me. I like looking at things. I have thirty-eight tickets.",
+   "THIRTY-EIGHT TICKETS",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+hold=letter",
+     "guard:run+at=1.6,-.3"
+    ],
+    "shot": "medium",
+    "weather": "papers",
+    "count": 38
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I walked, and I saw it all. Which step is loose, which dog is friendly, which tower creaks.",
+   "I SAW IT ALL",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk",
+     "dog:walk+at=1.2,.4"
+    ],
+    "shot": "medium",
+    "props": [
+     "tower@-2.2,-2"
+    ]
+   }
+  ],
+  [
+   "Then came the Big Run, where the whole town races past the old tower. They laughed and gave me a number. Last.",
+   "THE BIG RUN",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=0,.4",
+     "kid:laugh+at=-1.6,-.4",
+     "mayor:laugh+at=1.6,-.4"
+    ],
+    "shot": "wide",
+    "props": [
+     "finish"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "laugh"
+    }
+   }
+  ],
+  [
+   "I told the guard the tower made a new sound this morning. He was gone before I got to the word tower.",
+   "A NEW SOUND",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "tense",
+    "cast": [
+     "hero:talk+at=-.9",
+     "guard:run+at=1.2"
+    ],
+    "shot": "medium",
+    "props": [
+     "tower@0,-2.4"
+    ]
+   }
+  ],
+  [
+   "They were all running, and nobody could stop, because stopping is illegal.",
+   "NOBODY COULD STOP",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "danger",
+    "cast": [
+     "kevin:run",
+     "linda:run+at=-1.5,-.3"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 8,
+     "act": "run"
+    }
+   }
+  ],
+  [
+   "So I did the worst crime this town has ever seen. I took the shortcut, and I sat down right in the middle of the road.",
+   "THE WORST CRIME",
+   "",
+   {
+    "set": "street",
+    "act": "sit",
+    "mood": "tense",
+    "cast": [
+     "hero:sit",
+     "guard:panic+at=1.6,-.4"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Four hundred people stopped behind me. All by myself. Then the old tower leaned over, and it came down right where we would have been.",
+   "FOUR HUNDRED",
+   "",
+   {
+    "set": "city",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "hero:sit+at=0,.4",
+     "mayor:look+at=-1.5,-.4",
+     "kevin:look+at=1.5,-.4"
+    ],
+    "shot": "wide",
+    "count": 400,
+    "crowd": {
+     "n": 10,
+     "act": "look"
+    },
+    "props": [
+     "tower@2.4,-2.6"
+    ]
+   }
+  ],
+  [
+   "Nobody ran. You could hear four hundred people breathing. Kevin said, I didn't know we had birds.",
+   "WE HAVE BIRDS",
+   "",
+   {
+    "set": "city",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "kevin:look+at=.8",
+     "hero:sit+at=-.8"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "stand"
+    }
+   }
+  ],
+  [
+   "The mayor asked how I knew. I said, while you were running past it, I was walking on it.",
+   "WALKING ON IT",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mayor:talk+at=.9",
+     "hero:talk+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "In this town, walking is legal now. Only on Sundays, and only slowly. The guard still gives me tickets. They're for the movies. Huss, huss, huss.",
+   "FOR THE MOVIES",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+hold=letter+at=0,.4",
+     "guard:cheer+hold=letter+at=1.4,-.2",
+     "grandma:walk+at=-1.5,-.3"
+    ],
+    "shot": "medium"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Walking Is Illegal 🏃",
+  "description": "Everybody runs in this town, because walking is against the law. I got caught walking. Then they all ran the wrong way.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "running",
+   "rules"
+  ]
+ }
+}

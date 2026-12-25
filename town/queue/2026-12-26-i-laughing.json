@@ -1,0 +1,299 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Nobody Can Stop Laughing",
+ "hook": "NOBODY CAN|STOP LAUGHING|except me",
+ "b": [
+  [
+   "In this town, nobody can stop laughing. Except me. I never got the joke. Huss, huss, huss.",
+   "CAN'T STOP LAUGHING",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=0,.4",
+     "linda:laugh+say=HAHAHA!+at=1.5,-.3",
+     "adult:laugh+at=-1.5,-.4"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "laugh"
+    }
+   }
+  ],
+  [
+   "You see, the doctor laughs when he gives you bad news. The good news is, it's the same laugh.",
+   "SAME LAUGH",
+   "",
+   {
+    "set": "street",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "doctor:laugh+say=Hehehe!+at=.5",
+     "old:look+at=-1.1"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "The teacher laughs at the math. She's right about that one.",
+   "AT THE MATH",
+   "",
+   {
+    "set": "school",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "teacher:laugh+hold=chalk+say=HAHA!_Seven!"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And at the last town meeting they voted for eleven hours, because nobody could say yes with a straight face.",
+   "ELEVEN HOURS",
+   "",
+   {
+    "set": "city",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "mayor:laugh"
+    ],
+    "shot": "wide",
+    "props": [
+     "podium"
+    ],
+    "crowd": {
+     "n": 10,
+     "act": "laugh"
+    }
+   }
+  ],
+  [
+   "My best friend Kevin laughs so hard he has to sit down. He does most of his basketball from the bench.",
+   "FROM THE BENCH",
+   "",
+   {
+    "set": "street",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "kevin:laugh+hold=ball"
+    ],
+    "shot": "medium",
+    "props": [
+     "bench",
+     "hoop@1.9,-1"
+    ]
+   }
+  ],
+  [
+   "My neighbor Linda laughed at a rake once. That was in June. She still isn't done.",
+   "SINCE JUNE",
+   "",
+   {
+    "set": "street",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "linda:laugh+hold=rake"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "But not me. I looked at the rake. It was a rake.",
+   "IT WAS A RAKE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+hold=rake"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Huss, huss, huss. So day by day, while they laughed, I listened. Under all that noise, people were saying things.",
+   "I LISTENED",
+   "",
+   {
+    "set": "street",
+    "act": "think",
+    "mood": "calm",
+    "cast": [
+     "hero:think",
+     "grandma:laugh+say=Haha..._I_am_tired.+at=1.3,-.2"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then came the Laughing Contest. They pushed me up on the stage, and when I didn't laugh, that was the funniest thing they'd ever seen.",
+   "LAUGHING CONTEST",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad"
+    ],
+    "shot": "wide",
+    "props": [
+     "podium",
+     "bunting"
+    ],
+    "crowd": {
+     "n": 10,
+     "act": "laugh"
+    }
+   }
+  ],
+  [
+   "But in the front row, grandpa was laughing too, and he was holding on to the bench.",
+   "THE FRONT ROW",
+   "",
+   {
+    "set": "city",
+    "act": "laugh",
+    "mood": "tense",
+    "cast": [
+     "grandpa:laugh"
+    ],
+    "shot": "medium",
+    "props": [
+     "bench"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "laugh"
+    }
+   }
+  ],
+  [
+   "Everybody saw an old man having a great time. I saw his eyes.",
+   "HIS EYES",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "danger",
+    "cast": [
+     "grandpa:sad"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "I jumped off the stage, I sat him down, and I got him water. He whispered that he'd been dizzy since breakfast. He had told nine people.",
+   "SINCE BREAKFAST",
+   "",
+   {
+    "set": "city",
+    "act": "reach",
+    "mood": "tense",
+    "cast": [
+     "hero:reach+hold=can+at=-.7",
+     "grandpa:sit+at=.9"
+    ],
+    "shot": "medium",
+    "props": [
+     "bench@.9,-.3"
+    ]
+   }
+  ],
+  [
+   "Nine people. And all nine had laughed. The square stopped, one face at a time, until it was quiet.",
+   "NINE PEOPLE",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "linda:sad+at=-1.2",
+     "kevin:sad+at=1.2"
+    ],
+    "shot": "wide",
+    "count": 9,
+    "crowd": {
+     "n": 8,
+     "act": "sad"
+    }
+   }
+  ],
+  [
+   "Linda asked how I noticed. I said, while you were laughing, he was talking.",
+   "HE WAS TALKING",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "linda:talk+at=.9",
+     "hero:talk+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Now every joke in town comes with a question after it. Are you okay? And they wait for the answer.",
+   "ARE YOU OKAY",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "kevin:talk+say=Are_you_okay?+at=-.8",
+     "grandpa:cheer+at=1"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then grandpa told me the one about the rake. And I don't know what happened. I laughed for eleven hours. Huss, huss, huss.",
+   "THE RAKE",
+   "",
+   {
+    "set": "street",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "hero:laugh+at=-.6",
+     "grandpa:laugh+hold=rake+at=1"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "laugh"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Nobody Can Stop Laughing 😂",
+  "description": "Everybody in this town laughs at everything, all the time. I never got the joke. Then someone needed help, and nobody could tell.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "funny",
+   "laughing"
+  ]
+ }
+}

@@ -1,0 +1,309 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Everybody Sleeps All Day",
+ "hook": "EVERYBODY SLEEPS|ALL DAY|except me",
+ "b": [
+  [
+   "In this town, everybody sleeps all day. Even at work. Except me. I haven't yawned since birth. Huss, huss, huss.",
+   "EVERYBODY SLEEPS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=0,.4",
+     "mailman:stand+face=blink+emo=z+hold=letter+at=-1.6,-.3",
+     "linda:stand+face=blink+emo=z+hold=can+at=1.6,-.3"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "You see, the baker sleeps on his bread. You pay for the loaf, and the face print is free.",
+   "FREE FACE PRINT",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "baker:stand+face=blink+emo=z+hold=bread"
+    ],
+    "shot": "medium",
+    "props": [
+     "crates"
+    ]
+   }
+  ],
+  [
+   "The teacher snores the alphabet. She's never made it past G.",
+   "NEVER PAST G",
+   "",
+   {
+    "set": "school",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "teacher:stand+face=blink+emo=z+say=E..._F..._G...+at=.5",
+     "kid:stand+face=blink+emo=z+at=-1.2,.3"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And the bus driver sleeps at the wheel, so the bus has been at the same stop since March.",
+   "SINCE MARCH",
+   "",
+   {
+    "set": "street",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "driver:sit+face=blink+emo=z",
+     "old:sit+face=blink+emo=z+at=1.4,-.2"
+    ],
+    "shot": "medium",
+    "props": [
+     "bench"
+    ]
+   }
+  ],
+  [
+   "My best friend Kevin sleeps on the bench at basketball. He's the captain.",
+   "THE CAPTAIN",
+   "",
+   {
+    "set": "street",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "kevin:sit+face=blink+emo=z+hold=ball"
+    ],
+    "shot": "medium",
+    "props": [
+     "bench",
+     "hoop@1.9,-1"
+    ]
+   }
+  ],
+  [
+   "My neighbor Linda waters the same flower every day, right through her nap. It's a puddle now.",
+   "IT'S A PUDDLE",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "linda:stand+face=blink+emo=z+hold=can"
+    ],
+    "shot": "medium",
+    "props": [
+     "puddle"
+    ]
+   }
+  ],
+  [
+   "But not me. I counted sheep up to nine thousand. Then the sheep fell asleep.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "room",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "Huss, huss, huss. So day by day, I did the rounds. I turned off ovens, I closed gates, I put blankets on the mayor.",
+   "THE ROUNDS",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+at=-.6",
+     "mayor:stand+face=blink+emo=z+at=1.2,-.1"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then came the Great Nap, when the whole town sleeps on the square together. They mumbled at me to go home, because I was thinking too loud.",
+   "THE GREAT NAP",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad",
+     "adult:stand+face=blink+emo=z+say=Shhh.+at=1.5,-.3"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 10,
+     "act": "sleep"
+    },
+    "props": [
+     "bunting"
+    ]
+   }
+  ],
+  [
+   "That night I smelled smoke. One candle by the crates, and nobody opened an eye.",
+   "SMOKE",
+   "",
+   {
+    "set": "city",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:look"
+    ],
+    "shot": "medium",
+    "night": true,
+    "props": [
+     "fire",
+     "crates@1.8,-.8"
+    ]
+   }
+  ],
+  [
+   "I yelled. I clapped. I sang. Two hundred people rolled over.",
+   "NOBODY WOKE",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "hero:panic",
+     "adult:stand+face=blink+emo=z+at=1.5,-.4"
+    ],
+    "shot": "wide",
+    "night": true,
+    "crowd": {
+     "n": 10,
+     "act": "sleep"
+    },
+    "props": [
+     "fire@-1.8,-.8"
+    ]
+   }
+  ],
+  [
+   "So I ran to the fountain with Linda's watering can. There and back, there and back.",
+   "THERE AND BACK",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "tense",
+    "cast": [
+     "hero:run+hold=can"
+    ],
+    "shot": "medium",
+    "night": true,
+    "props": [
+     "fire@2,-1"
+    ]
+   }
+  ],
+  [
+   "Fifty-two trips. All by myself. The last flame went out, and somebody snored.",
+   "FIFTY-TWO",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand+hold=can",
+     "kevin:stand+face=blink+emo=z+at=1.5,-.3"
+    ],
+    "shot": "medium",
+    "night": true,
+    "count": 52,
+    "crowd": {
+     "n": 8,
+     "act": "sleep"
+    }
+   }
+  ],
+  [
+   "In the morning, Kevin opened one eye and asked why I was wet. I said, while you were dreaming about a safe town, I was up making one.",
+   "MAKING ONE",
+   "",
+   {
+    "set": "city",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "kevin:look+at=.9",
+     "hero:talk+hold=can+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then something happened that nobody here had ever seen. The whole town stood up, wide awake, and clapped.",
+   "WIDE AWAKE",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "mayor:cheer+at=-1.5,-.2",
+     "hero:look+at=0,.4",
+     "linda:cheer+at=1.5,-.2"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 10,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "In this town, everybody still sleeps all day. Except me. But tonight they gave me a pillow, and Kevin took the first watch. Huss, huss, huss.",
+   "THE FIRST WATCH",
+   "",
+   {
+    "set": "street",
+    "act": "sleep",
+    "mood": "calm",
+    "cast": [
+     "hero:sleep+at=-.7",
+     "kevin:look+hold=candle+at=1"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everybody Sleeps All Day 😴",
+  "description": "Everybody in this town is asleep, even at work. I'm the only one awake, and at night that turned out to matter.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "sleep",
+   "sleepwalking"
+  ]
+ }
+}
