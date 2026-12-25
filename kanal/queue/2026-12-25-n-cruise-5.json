@@ -1,0 +1,176 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "white shirt",
+ "ti": "Zombie Outbreak: 30 Days Trapped on a Cruise Ship (Part 5)",
+ "b": [
+  [
+   "No water. Day twenty-two. Ruth says never drink seawater. It makes you thirstier and can kill you.",
+   "NO SEAWATER",
+   22,
+   {
+    "set": "beach",
+    "act": "talk",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Real trick: stretch a plastic sheet over the boat. When it rains, every drop runs into one bottle.",
+   "CATCH THE RAIN",
+   23,
+   {
+    "set": "beach",
+    "act": "reach",
+    "props": [
+     "rain",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-four, it rains for an hour. Eight liters. You cry, and then you drink.",
+   "8 LITERS",
+   24,
+   {
+    "set": "beach",
+    "act": "drink",
+    "props": [
+     "rain",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You cover your heads with wet cloth. Out here the sun takes more water than the work does.",
+   "WET CLOTH",
+   25,
+   {
+    "set": "beach",
+    "act": "sit",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-seven, Ruth sees a bird. She says birds mean land within a day or two.",
+   "A BIRD",
+   27,
+   {
+    "set": "beach",
+    "act": "point",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-nine. A shape on the horizon. A ship. Grey. Military.",
+   "A SHIP",
+   29,
+   {
+    "set": "beach",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You flash the mirror from the boat's kit. Three short, three long, three short. SOS.",
+   "SOS",
+   29,
+   {
+    "set": "beach",
+    "act": "point",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The grey ship turns toward you. Then it lowers a boat.",
+   "IT TURNS",
+   29,
+   {
+    "set": "beach",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day thirty. On deck, a doctor checks your arms. Clean. All four of you.",
+   "ALL FOUR",
+   30,
+   {
+    "set": "ship",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Thirty days. One bathtub of water, a bedsheet rope, and a woman who'd been a sailor for forty years.",
+   "30 DAYS",
+   30,
+   {
+    "set": "ship",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Would you have taken the fourth seat in a boat built for three? Comment yes or no.",
+   "WOULD YOU?",
+   30,
+   {
+    "set": "ship",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Day 30 at Sea: The Rescue (Final Part)",
+  "description": "Day 22–30: the empty bottles, the rain trick, and the ship on the horizon.\n\nA zombie outbreak on a cruise ship, three days from land. 30 days at sea. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "cruise ship",
+   "zombie outbreak",
+   "30 days",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

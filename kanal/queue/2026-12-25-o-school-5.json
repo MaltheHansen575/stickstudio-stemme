@@ -1,0 +1,172 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "yellow backpack",
+ "ti": "Zombie Outbreak: 30 Days Locked Inside a School (Part 5)",
+ "b": [
+  [
+   "He's waving. Not like them. Like a person. You stop the bus.",
+   "STOP",
+   22,
+   {
+    "set": "car",
+    "act": "think",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You look closer. His skin is grey. His eyes don't follow you. He's just standing where he left himself.",
+   "IT'S NOT HIM",
+   22,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You drive. Amira holds the map. His map.",
+   "DRIVE",
+   22,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [
+     "map",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real rule: drive slowly through crowds of them. A crash at speed ends the trip. Slow and steady keeps the wheels turning.",
+   "SLOW",
+   23,
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-five. A barricade on the highway. Soldiers. Rifles pointed at the bus.",
+   "BARRICADE",
+   25,
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Hands out of the windows. Everyone. Show them your arms.",
+   "HANDS OUT",
+   25,
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "They check every arm. Amira's ankle gets a real cast.",
+   "A REAL CAST",
+   26,
+   {
+    "set": "street",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day thirty. The safe zone is an old airport. Your parents' names are on the arrival list.",
+   "THE LIST",
+   30,
+   {
+    "set": "city",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You give the letter to the soldier in charge. They read it out loud that evening.",
+   "THE LETTER",
+   30,
+   {
+    "set": "city",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Thirty days. One school bell, one roof garden, and a teacher who never stopped teaching.",
+   "30 DAYS",
+   30,
+   {
+    "set": "city",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Would you have opened the science room door? Be honest. Comment yes or no.",
+   "WOULD YOU?",
+   30,
+   {
+    "set": "city",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Day 30: We Drove the School Bus Out (Final Part)",
+  "description": "Day 22–30: the bus, the barricade, and the safe zone.\n\nA zombie outbreak. A locked school. 30 days. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "school",
+   "zombie outbreak",
+   "30 days",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

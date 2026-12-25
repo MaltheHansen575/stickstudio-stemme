@@ -1,0 +1,180 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "white shirt",
+ "ti": "Zombie Outbreak: 30 Days Trapped on a Cruise Ship (Part 4)",
+ "b": [
+  [
+   "The beacon works. But the alarm attached to it brings every one of them toward the control room.",
+   "THEY'RE COMING",
+   15,
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "alarm",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You cut the alarm wire. Silence. But they already know where you are.",
+   "CUT IT",
+   15,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "alarm"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: sound travels through a ship's steel walls. Bang on the far side of the ship, and they follow the noise.",
+   "BANG THE WALL",
+   16,
+   {
+    "set": "ship",
+    "act": "knock",
+    "props": [
+     "door"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The cook goes to the bow and hits the railing with a wrench. They turn and walk toward him.",
+   "DISTRACTION",
+   16,
+   {
+    "set": "ship",
+    "act": "knock",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You, Ruth and the girl run to the stern. The cook says he'll be right behind you.",
+   "RUN",
+   17,
+   {
+    "set": "ship",
+    "act": "run",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You lower the boat into black water. Ruth steers like she's done it a thousand times.",
+   "LOWER IT",
+   17,
+   {
+    "set": "ship",
+    "act": "reach",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Five minutes. Ten. No cook.",
+   "NO COOK",
+   18,
+   {
+    "set": "beach",
+    "act": "look",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Then a splash. He jumped from the deck. He swims to you in the dark.",
+   "HE JUMPED",
+   18,
+   {
+    "set": "beach",
+    "act": "reach",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Real rule: if you fall in cold water, don't swim hard for the first minute. Float and control your breathing first.",
+   "FLOAT FIRST",
+   18,
+   {
+    "set": "beach",
+    "act": "point",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Four people in a boat for three. And no land in any direction.",
+   "NO LAND",
+   20,
+   {
+    "set": "beach",
+    "act": "sit",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-two. The water runs out.",
+   "NO WATER",
+   22,
+   {
+    "set": "beach",
+    "act": "panic",
+    "props": [
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Distress Beacon Woke Up the Whole Ship (Part 4)",
+  "description": "Day 15–22: the alarm, the stern, and the boat in the dark.\n\nA zombie outbreak on a cruise ship, three days from land. 30 days at sea. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "cruise ship",
+   "zombie outbreak",
+   "30 days",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

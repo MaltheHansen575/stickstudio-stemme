@@ -1,0 +1,181 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "white shirt",
+ "ti": "Zombie Outbreak: 30 Days Trapped on a Cruise Ship (Part 3)",
+ "b": [
+  [
+   "Four people. One boat for three. Ruth says she'll stay. You say nobody stays.",
+   "NOBODY STAYS",
+   9,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Real fact: lifeboat capacity is printed on the boat. It's a safe limit, not the most it can float.",
+   "THE LIMIT",
+   10,
+   {
+    "set": "ship",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You take out the heavy engine cover and the spare fuel cans. Lighter boat, four people.",
+   "LIGHTER",
+   10,
+   {
+    "set": "ship",
+    "act": "carry",
+    "props": [
+     "box"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "But before you can lower it, the sky turns black. A storm is coming.",
+   "STORM",
+   11,
+   {
+    "set": "ship",
+    "act": "look",
+    "props": [
+     "rain"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Never launch a small boat in big waves. You'll be safer on the big ship, even with them on it.",
+   "WAIT IT OUT",
+   11,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [
+     "rain"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You hide in the engine control room. Steel doors, no windows, one way in.",
+   "CONTROL ROOM",
+   12,
+   {
+    "set": "room",
+    "act": "hide",
+    "props": [
+     "door",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day thirteen. The storm is so strong the ship leans. You hear them sliding down the corridors.",
+   "THE SHIP LEANS",
+   13,
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The cook finds the emergency generator. Ten minutes of power, once.",
+   "10 MINUTES",
+   14,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Ruth says use it for one thing only: the distress beacon. Not the lights. Not the heat.",
+   "THE BEACON",
+   14,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You flip the switch. A red light blinks. Somewhere, a satellite hears you.",
+   "BEACON ON",
+   15,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "radio",
+     "alarm"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "And so does everything on the ship. The alarm is loud.",
+   "TOO LOUD",
+   15,
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "alarm",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "A Rescue Boat With Room for Three… and We Were Four (Part 3)",
+  "description": "Day 9–15: the boat, the choice, and the storm.\n\nA zombie outbreak on a cruise ship, three days from land. 30 days at sea. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "cruise ship",
+   "zombie outbreak",
+   "30 days",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

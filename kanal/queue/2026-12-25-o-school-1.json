@@ -1,0 +1,184 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "yellow backpack",
+ "ti": "Zombie Outbreak: 30 Days Locked Inside a School (Part 1)",
+ "b": [
+  [
+   "The lockdown alarm goes off during math class. Then the screaming starts in the hallway.",
+   "LOCKDOWN",
+   1,
+   {
+    "set": "school",
+    "act": "panic",
+    "props": [
+     "alarm",
+     "door"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Your teacher locks the door and pulls the blinds. Twenty-two students. One door. One window.",
+   "22 STUDENTS",
+   1,
+   {
+    "set": "school",
+    "act": "hide",
+    "props": [
+     "door",
+     "window",
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Real rule in a lockdown: lights off, stay away from the door, and silence every phone.",
+   "LIGHTS OFF",
+   1,
+   {
+    "set": "school",
+    "act": "point",
+    "props": [
+     "phone",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Through the gap under the door you see shoes walk past. Slowly. Dragging.",
+   "DRAGGING",
+   1,
+   {
+    "set": "school",
+    "act": "look",
+    "props": [
+     "door",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "By evening, half the class has gone home through the window to their parents. You stay. Your parents are abroad.",
+   "YOU STAY",
+   1,
+   {
+    "set": "school",
+    "act": "sit",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Five of you are left. And Mr. Okafor, the science teacher.",
+   "FIVE LEFT",
+   1,
+   {
+    "set": "school",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day two. The school bell rings every hour, on a timer. Every time, they come back to the hallway.",
+   "THE BELL",
+   2,
+   {
+    "set": "school",
+    "act": "look",
+    "props": [
+     "alarm",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Sound draws them. And the bell is the loudest thing in the building.",
+   "SOUND = DANGER",
+   2,
+   {
+    "set": "school",
+    "act": "think",
+    "props": [
+     "alarm"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Mr. Okafor knows where the bell's control box is. In the office. On the other side of the building.",
+   "THE OFFICE",
+   3,
+   {
+    "set": "school",
+    "act": "point",
+    "props": [
+     "map",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You volunteer. You're the fastest runner in your year.",
+   "YOU GO",
+   3,
+   {
+    "set": "school",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The bell rings again. You have exactly fifty-nine minutes.",
+   "59 MINUTES",
+   3,
+   {
+    "set": "school",
+    "act": "run",
+    "props": [
+     "clock"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The School Bell Kept Ringing… and It Brought Them Back (Part 1)",
+  "description": "Day 1–3: the lockdown, the bell, and the science room.\n\nA zombie outbreak. A locked school. 30 days. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "school",
+   "zombie outbreak",
+   "30 days",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

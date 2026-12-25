@@ -1,0 +1,175 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "yellow backpack",
+ "ti": "Zombie Outbreak: 30 Days Locked Inside a School (Part 2)",
+ "b": [
+  [
+   "Fifty-nine minutes until the next bell. You climb into the ceiling and crawl above the hallway.",
+   "THE CEILING",
+   3,
+   {
+    "set": "school",
+    "act": "hide",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Real fact: drop ceilings won't hold your weight. You crawl only on the metal frames, never on the tiles.",
+   "STAY ON METAL",
+   3,
+   {
+    "set": "school",
+    "act": "reach",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You drop into the office. The control box is behind the secretary's desk. One switch: BELL SYSTEM.",
+   "BELL SYSTEM",
+   3,
+   {
+    "set": "school",
+    "act": "reach",
+    "props": [
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You flip it. Forty minutes later, nothing rings. The hallway goes quiet.",
+   "SILENCE",
+   3,
+   {
+    "set": "school",
+    "act": "cheer",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day five. The food runs out. The cafeteria has a whole week's lunches. Down one floor.",
+   "CAFETERIA",
+   5,
+   {
+    "set": "school",
+    "act": "think",
+    "props": [
+     "cans"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You go at night, when they're slowest. Mr. Okafor says cold makes them sluggish.",
+   "GO AT NIGHT",
+   5,
+   {
+    "set": "school",
+    "act": "walk",
+    "props": [
+     "flashlight",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Cans, rice, peanut butter. You fill three backpacks. Nothing that clinks.",
+   "3 BACKPACKS",
+   6,
+   {
+    "set": "school",
+    "act": "carry",
+    "props": [
+     "backpack",
+     "cans"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Mr. Okafor shows you the roof garden. The biology class planted tomatoes and lettuce in September.",
+   "ROOF GARDEN",
+   7,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "tree"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Real fact: lettuce can grow back after you cut it, if you leave the bottom of the plant. Food that keeps coming.",
+   "IT GROWS BACK",
+   7,
+   {
+    "set": "roof",
+    "act": "reach",
+    "props": [
+     "tree"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day eight. From the roof, you see a bus in the parking lot. Keys in it. Full tank.",
+   "THE BUS",
+   8,
+   {
+    "set": "roof",
+    "act": "point",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "But to reach it, you need to cross the gym. And the gym is full.",
+   "THE GYM",
+   8,
+   {
+    "set": "school",
+    "act": "panic",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "I Had 59 Minutes to Turn Off the School Bell (Part 2)",
+  "description": "Day 3–8: the office, the cafeteria, and the roof garden.\n\nA zombie outbreak. A locked school. 30 days. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "school",
+   "zombie outbreak",
+   "30 days",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

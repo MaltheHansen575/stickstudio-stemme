@@ -1,0 +1,181 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "white shirt",
+ "ti": "Zombie Outbreak: 30 Days Trapped on a Cruise Ship (Part 2)",
+ "b": [
+  [
+   "The lifeboats are on deck five, where it started. You're on deck seven.",
+   "2 DECKS DOWN",
+   4,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [
+     "map"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The old woman is called Ruth. She was a sailor for forty years. She says never use the stairs in an emergency on a ship.",
+   "RUTH",
+   4,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "person",
+     "radio"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "You climb across to her balcony on a rope made from bedsheets. Square knots, never granny knots.",
+   "SQUARE KNOTS",
+   5,
+   {
+    "set": "ship",
+    "act": "reach",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Ruth has the real map of the ship. Crew corridors run under every deck. Passengers never see them.",
+   "CREW CORRIDORS",
+   5,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "map",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Real fact: every cabin door has a small map showing the nearest exit. Most people never look at it.",
+   "LOOK AT THE DOOR",
+   6,
+   {
+    "set": "room",
+    "act": "point",
+    "props": [
+     "door",
+     "map"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day seven. The radio crackles. The crew lowered the lifeboats last night. Without the passengers.",
+   "THEY LEFT",
+   7,
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "radio"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Ruth doesn't panic. She says a ship this size carries more boats than it needs. There's always one left.",
+   "ONE LEFT",
+   7,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "You go into the crew corridor at night. It smells of oil and something worse.",
+   "THE CORRIDOR",
+   8,
+   {
+    "set": "ship",
+    "act": "walk",
+    "props": [
+     "flashlight",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Halfway, a door opens. A cook in a white jacket. Not bitten. Scared. Holding a kitchen knife.",
+   "THE COOK",
+   9,
+   {
+    "set": "ship",
+    "act": "defend",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "He says there's a rescue boat in the stern. But only room for three.",
+   "ROOM FOR 3",
+   9,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You are four.",
+   "WE ARE 4",
+   9,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Lifeboats Were on the Zombie Deck (Part 2)",
+  "description": "Day 4–9: the balcony climb, the radio lady, and the crew's secret.\n\nA zombie outbreak on a cruise ship, three days from land. 30 days at sea. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "cruise ship",
+   "zombie outbreak",
+   "30 days",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey coat",
+ "ti": "What If Everyone on Earth Vanished Except You (Part 4)",
+ "b": [
+  [
+   "You keep driving. At the coordinates is a farm, with forty people living in tents.",
+   "40 PEOPLE",
+   15,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "tent",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The man from the radio is a scientist. He says they were testing something underground. Then the signal came, and people blinked out.",
+   "THE TEST",
+   16,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Everyone here was underground or deep in a cellar at that moment. Mines, basements, a submarine.",
+   "UNDERGROUND",
+   16,
+   {
+    "set": "cellar",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You were asleep in a basement flat. Noor was in the library archive. Below ground.",
+   "BELOW GROUND",
+   16,
+   {
+    "set": "cellar",
+    "act": "think",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The camp has one rule. Stay below ground at noon, every day. Nobody knows if it can happen again.",
+   "NOON RULE",
+   17,
+   {
+    "set": "cellar",
+    "act": "sit",
+    "props": [
+     "clock",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real fact: thick earth and concrete block most radio waves. A few meters of soil stops almost any signal.",
+   "EARTH BLOCKS",
+   18,
+   {
+    "set": "cellar",
+    "act": "point",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty. A new boy arrives. He laughs at the noon rule and stays outside.",
+   "HE LAUGHS",
+   20,
+   {
+    "set": "forest",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "At noon, from the cellar steps, you watch him.",
+   "NOON",
+   20,
+   {
+    "set": "cellar",
+    "act": "look",
+    "props": [
+     "clock"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Nothing happens. He's still there at one o'clock. And at two.",
+   "NOTHING",
+   20,
+   {
+    "set": "forest",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The scientist goes pale. He says if it's over, the signal must have moved somewhere else.",
+   "MOVED WHERE?",
+   21,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "That night the radio picks up a new looped message. In his voice. Recorded tomorrow.",
+   "RECORDED TOMORROW",
+   22,
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "radio"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "What If the Last Survivors Were Hiding Something? (Part 4)",
+  "description": "Day 14–22: the camp, the man with the radio, and the rule nobody broke.\n\nWhat if everyone on Earth vanished except you? Played out step by step, with real survival rules.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "what if",
+   "empty world",
+   "mystery",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

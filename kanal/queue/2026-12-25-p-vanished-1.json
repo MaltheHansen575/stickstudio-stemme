@@ -1,0 +1,166 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey coat",
+ "ti": "What If Everyone on Earth Vanished Except You (Part 1)",
+ "b": [
+  [
+   "What if you woke up tomorrow, and every other person on Earth was just gone?",
+   "WHAT IF",
+   1,
+   {
+    "set": "city",
+    "act": "look",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "No bodies. No damage. Cars parked in the middle of the road with the engines still running.",
+   "ENGINES RUNNING",
+   1,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Your phone has signal. But nobody answers. Not your family. Not the police. Not anyone.",
+   "NOBODY ANSWERS",
+   1,
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "phone"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Hour six. The first cars run out of fuel. The city goes so quiet you can hear birds from blocks away.",
+   "SO QUIET",
+   1,
+   {
+    "set": "city",
+    "act": "stand",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real fact: power plants run themselves for a while. Without people, most grids fail within hours to a few days.",
+   "THE GRID",
+   1,
+   {
+    "set": "city",
+    "act": "point",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "So the first thing you do isn't food. It's water. Bathtub, pots, bottles. Before the pumps stop.",
+   "WATER FIRST",
+   1,
+   {
+    "set": "house",
+    "act": "carry",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day two. The power goes out. Every fridge in the city starts its countdown.",
+   "POWER OUT",
+   2,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day three. You see a light in a window across the river. A candle.",
+   "A CANDLE",
+   3,
+   {
+    "set": "city",
+    "act": "point",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Somebody else is still here.",
+   "SOMEONE ELSE",
+   3,
+   {
+    "set": "city",
+    "act": "look",
+    "props": [
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "But the bridge between you is blocked by a crashed bus.",
+   "THE BUS",
+   3,
+   {
+    "set": "street",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Comment A to cross the river tonight, or B to wait for morning.",
+   "A OR B?",
+   3,
+   {
+    "set": "street",
+    "act": "point",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "What If You Woke Up and Everyone on Earth Was Gone? (Part 1)",
+  "description": "Day 1–3: the empty city, the silent phone, and the first rule.\n\nWhat if everyone on Earth vanished except you? Played out step by step, with real survival rules.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "what if",
+   "empty world",
+   "mystery",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

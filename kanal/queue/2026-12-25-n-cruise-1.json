@@ -1,0 +1,182 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "white shirt",
+ "ti": "Zombie Outbreak: 30 Days Trapped on a Cruise Ship (Part 1)",
+ "b": [
+  [
+   "Two thousand people on a cruise ship, three days from land, and the captain just locked every door from the bridge.",
+   "DOORS LOCKED",
+   1,
+   {
+    "set": "ship",
+    "act": "panic",
+    "props": [
+     "door",
+     "alarm"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The announcement says: a sickness is spreading on deck five. Stay in your cabin. Do not open the door.",
+   "STAY INSIDE",
+   1,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "alarm",
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Through the peephole you see a waiter walking strangely. He bites the man in front of him.",
+   "DECK FIVE",
+   1,
+   {
+    "set": "room",
+    "act": "hide",
+    "props": [
+     "zombie",
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Your cabin has a minibar, a kettle, and a sink. The sink is the most important thing in the room.",
+   "THE SINK",
+   1,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Real fact: cruise ships make their own drinking water from seawater. If the power fails, the taps stop.",
+   "SHIP WATER",
+   1,
+   {
+    "set": "room",
+    "act": "point",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "So you fill the bathtub, the kettle, the ice bucket, and every bottle. Before anyone else thinks of it.",
+   "FILL IT ALL",
+   1,
+   {
+    "set": "room",
+    "act": "carry",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day two. The engines stop. The ship goes quiet and starts to drift.",
+   "ENGINES STOP",
+   2,
+   {
+    "set": "ship",
+    "act": "look",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Your balcony faces the sea. Nothing in any direction. Just blue.",
+   "NOTHING",
+   2,
+   {
+    "set": "ship",
+    "act": "stand",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day three. Someone on the next balcony waves at you. An old woman with a radio.",
+   "NEXT BALCONY",
+   3,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "She says the bridge is still alive. And the crew are taking survivors to the lifeboats tonight.",
+   "LIFEBOATS",
+   4,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "But the lifeboats are on deck five.",
+   "DECK FIVE",
+   4,
+   {
+    "set": "ship",
+    "act": "panic",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Zombies Can't Swim… So I Stayed on the Ship (Part 1)",
+  "description": "Day 1–4: the outbreak at sea, the locked cabin, and the water rule.\n\nA zombie outbreak on a cruise ship, three days from land. 30 days at sea. Would you survive?\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "zombie",
+   "cruise ship",
+   "zombie outbreak",
+   "30 days",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

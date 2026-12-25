@@ -1,0 +1,170 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey coat",
+ "ti": "What If Everyone on Earth Vanished Except You (Part 3)",
+ "b": [
+  [
+   "Recorded nine days ago. Before it happened. Someone knew.",
+   "SOMEONE KNEW",
+   8,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "radio"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You and Noor take a car from a parking lot. Keys on the board. Nobody to ask.",
+   "TAKE THE CAR",
+   9,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [
+     "person",
+     "dog"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real fact: abandoned petrol stations still hold fuel in underground tanks. Without power, the pumps won't work.",
+   "NO PUMPS",
+   10,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "So you siphon fuel from other cars. Noor finds a garden hose. You never start it with your mouth.",
+   "SIPHON SAFELY",
+   10,
+   {
+    "set": "street",
+    "act": "reach",
+    "props": [
+     "box",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day eleven. The highway is empty for two hundred kilometers. Not one moving thing.",
+   "EMPTY ROAD",
+   11,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "At night, Noor asks you if they're coming back. You don't know what to say.",
+   "COMING BACK?",
+   12,
+   {
+    "set": "car",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day thirteen. A sign on the road, painted by hand: SURVIVORS, 20 KM.",
+   "20 KM",
+   13,
+   {
+    "set": "street",
+    "act": "point",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Then another. SURVIVORS, 10 KM. Then another. TURN BACK.",
+   "TURN BACK",
+   14,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Same handwriting on all three.",
+   "SAME HAND",
+   14,
+   {
+    "set": "street",
+    "act": "think",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Noor's dog won't get back in the car. It just stares down the road and whines.",
+   "THE DOG KNOWS",
+   14,
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "dog"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Comment A to keep driving, or B to turn back. Part four follows most of you.",
+   "A OR B?",
+   14,
+   {
+    "set": "street",
+    "act": "point",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "What If Someone Knew It Was Going to Happen? (Part 3)",
+  "description": "Day 8–14: the recording, the road north, and the empty petrol stations.\n\nWhat if everyone on Earth vanished except you? Played out step by step, with real survival rules.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "what if",
+   "empty world",
+   "mystery",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

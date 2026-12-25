@@ -1,0 +1,178 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey coat",
+ "ti": "What If Everyone on Earth Vanished Except You (Part 5)",
+ "b": [
+  [
+   "A message in his own voice, dated tomorrow. It says: turn it off at the source.",
+   "THE SOURCE",
+   22,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "radio"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The source is the test site. A lab under a mountain, two hours away.",
+   "THE LAB",
+   23,
+   {
+    "set": "lab",
+    "act": "look",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You go with the scientist and Noor. The dog leads the way.",
+   "GO",
+   24,
+   {
+    "set": "forest",
+    "act": "walk",
+    "props": [
+     "dog",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Inside, every screen still runs. A countdown on the main screen reads: cycle two in 6 days.",
+   "CYCLE TWO",
+   25,
+   {
+    "set": "lab",
+    "act": "look",
+    "props": [
+     "clock"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Real rule: before you switch anything off in an emergency, find out what it controls. The scientist reads every label.",
+   "READ THE LABELS",
+   26,
+   {
+    "set": "lab",
+    "act": "reach",
+    "props": [
+     "box",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-eight. He finds it. Not a switch to stop the cycle. A switch to reverse it.",
+   "REVERSE",
+   28,
+   {
+    "set": "lab",
+    "act": "point",
+    "props": [
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Noor asks what happens to the forty people at the camp if it reverses. Nobody knows.",
+   "NOBODY KNOWS",
+   28,
+   {
+    "set": "lab",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Day thirty. Noon. You go above ground, all of you, together. And he flips it.",
+   "NOON",
+   30,
+   {
+    "set": "lab",
+    "act": "reach",
+    "props": [
+     "box",
+     "clock"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "For one second, nothing. Then, from the valley, car horns. Thousands of them. People.",
+   "PEOPLE",
+   30,
+   {
+    "set": "city",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Thirty days alone with a twelve year old, a dog, and a radio message from tomorrow.",
+   "30 DAYS",
+   30,
+   {
+    "set": "forest",
+    "act": "stand",
+    "props": [
+     "person",
+     "dog"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "What if it happened to you? Who's the first person you'd look for? Tell me in the comments.",
+   "WHAT WOULD YOU DO?",
+   30,
+   {
+    "set": "forest",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "What If You Could Bring Everyone Back? (Final Part)",
+  "description": "Day 22–30: the second message, the switch, and the noise of a city.\n\nWhat if everyone on Earth vanished except you? Played out step by step, with real survival rules.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "what if",
+   "empty world",
+   "mystery",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

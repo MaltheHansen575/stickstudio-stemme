@@ -1,0 +1,177 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "grey coat",
+ "ti": "What If Everyone on Earth Vanished Except You (Part 2)",
+ "b": [
+  [
+   "You wait for morning. Never cross unknown ground at night when you don't have to.",
+   "WAIT FOR LIGHT",
+   3,
+   {
+    "set": "street",
+    "act": "sit",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "At dawn you climb over the bus. The candle window is in an old library.",
+   "THE LIBRARY",
+   4,
+   {
+    "set": "city",
+    "act": "walk",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Inside is a girl, maybe twelve, with a dog, and a map of the city covered in red circles.",
+   "THE GIRL",
+   4,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "map",
+     "dog",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Her name is Noor. She's been circling every place she checked for people. Thirty-one circles. All empty.",
+   "31 CIRCLES",
+   4,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "map",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day six. You hear barking. Not one dog. Dozens. Every pet in the city, hungry and loose.",
+   "THE DOGS",
+   6,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "dog"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Real rule: if a dog pack approaches, don't run. Stand tall, face them, back away slowly. Running triggers a chase.",
+   "DON'T RUN",
+   6,
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "dog"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Noor's dog stands in front of you and growls back. The pack turns away.",
+   "GOOD DOG",
+   6,
+   {
+    "set": "street",
+    "act": "defend",
+    "props": [
+     "dog",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day seven. On the radio, one station plays a looped message. A man's voice, in English, giving coordinates.",
+   "THE MESSAGE",
+   7,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "He says: if you hear this, you're not alone. Come north.",
+   "COME NORTH",
+   7,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The coordinates are three hundred kilometers away.",
+   "300 KM",
+   8,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "And the message was recorded nine days ago. Before everyone vanished.",
+   "9 DAYS AGO",
+   8,
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "radio"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "What If There Was Only One Other Person Left Alive? (Part 2)",
+  "description": "Day 3–8: the river, the stranger, and the dogs.\n\nWhat if everyone on Earth vanished except you? Played out step by step, with real survival rules.\nFollow so you don't miss the next part.\n#survival #stickman #animation #shorts",
+  "tags": [
+   "what if",
+   "empty world",
+   "mystery",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}
