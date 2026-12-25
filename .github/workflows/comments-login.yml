@@ -5,7 +5,7 @@ name: Kommentar-login
 
 on:
   push:
-    branches: [main]
+    branches: [main, claude/project-thread-64shii]
     paths: ['comments-login.txt']
   workflow_dispatch:
     inputs:
