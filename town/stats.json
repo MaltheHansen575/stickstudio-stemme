@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T16:14:08.027Z",
+ "updated": "2026-12-25T16:23:21.927Z",
  "videos": [
+  {
+   "id": "oQHrghd7zo4",
+   "title": "In This Town, Every Lie Makes You Smaller… Dad Came Home Tiny 📏",
+   "published": "2026-12-25T19:00:00Z",
+   "privacy": "private",
+   "duration": "PT51S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-25-04-dad-shrinks.json"
+  },
   {
    "id": "EzR6AjU6F-g",
    "title": "In This Town, Money Grows in Every Garden Except Mine 💵",
@@ -18,7 +29,7 @@
    "published": "2026-12-25T16:00:34Z",
    "privacy": "public",
    "duration": "PT49S",
-   "views": 50,
+   "views": 95,
    "likes": 2,
    "comments": 0,
    "script": "done/2026-12-25-02-midnight-freeze.json"
@@ -29,8 +40,8 @@
    "published": "2026-12-25T15:06:23Z",
    "privacy": "public",
    "duration": "PT1M13S",
-   "views": 656,
-   "likes": 13,
+   "views": 743,
+   "likes": 17,
    "comments": 0,
    "script": "done/2026-12-22-h-invisible.json"
   },
@@ -40,7 +51,7 @@
    "published": "2026-12-25T13:52:16Z",
    "privacy": "public",
    "duration": "PT1M11S",
-   "views": 950,
+   "views": 962,
    "likes": 22,
    "comments": 2,
    "script": "done/2026-12-22-g-float.json"

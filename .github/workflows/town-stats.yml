@@ -24,8 +24,10 @@ jobs:
           if [ -z "$YT_REFRESH_TOKEN" ] && [ -f town/login.enc ]; then export YT_REFRESH_TOKEN=$(openssl enc -d -aes-256-cbc -pbkdf2 -pass env:YT_CLIENT_SECRET -in town/login.enc); echo "::add-mask::$YT_REFRESH_TOKEN"; fi
           if [ -z "$YT_REFRESH_TOKEN" ]; then echo "Login til kanal 2 mangler endnu"; exit 0; fi
           node auto/stats.cjs town
+          node auto/niche.cjs town || echo "::warning::Andre kanaler ikke hentet"
       - name: Gem
         run: |
           git add town/stats.json || exit 0
+          git add town/niche.tsv 2>/dev/null || true
           git -c user.name="town-bot" -c user.email="town-bot@users.noreply.github.com" commit -m "Tal fra In This Town $(date -u +%F)" || exit 0
           for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" pull --rebase -q || true; done; exit 1
