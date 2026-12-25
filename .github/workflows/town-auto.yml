@@ -63,6 +63,7 @@ jobs:
           node auto/mix.cjs ../tmp/raw.mp4 "../${{ steps.next.outputs.file }}" ../video.mp4 town
 
       - name: Tjek videoen (lyd, format, sort eller frosset billede)
+        id: check
         if: steps.next.outputs.file
         run: node site/auto/check.cjs video.mp4 short
 
@@ -74,6 +75,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT2_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
           YT2_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
           MUSIC_CREDIT: ${{ steps.make.outputs.music }}
+          PUBLISH_AT: ${{ steps.next.outputs.publishAt }}
         run: |
           export YT_REFRESH_TOKEN="$YT2_REFRESH_TOKEN"
           if [ -z "$YT_REFRESH_TOKEN" ]; then export YT_REFRESH_TOKEN=$(openssl enc -d -aes-256-cbc -pbkdf2 -pass env:YT_CLIENT_SECRET -in site/town/login.enc); echo "::add-mask::$YT_REFRESH_TOKEN"; fi
@@ -82,14 +84,24 @@ jobs:
       - name: Flyt manus til done
         if: steps.up.outputs.id
         run: |
-          cd site/town
+          cd site
           git pull --rebase -q || true
-          mkdir -p done
-          git mv "queue/${{ steps.next.outputs.name }}" "done/${{ steps.next.outputs.name }}"
-          node -e "const fs=require('fs');const f='state.json';const s=fs.existsSync(f)?JSON.parse(fs.readFileSync(f)):{};s.lastUpload=new Date().toISOString();s.uploads=(s.uploads||[]).concat({file:process.argv[1],id:process.argv[2],at:s.lastUpload}).slice(-200);fs.writeFileSync(f,JSON.stringify(s,null,1))" "${{ steps.next.outputs.name }}" "${{ steps.up.outputs.id }}"
-          git add -A .
+          node auto/done.cjs town "${{ steps.next.outputs.sub }}" "${{ steps.next.outputs.name }}" "${{ steps.up.outputs.id }}" "${{ steps.next.outputs.kind }}" "${{ steps.next.outputs.slot }}" "${{ steps.next.outputs.publishAt }}"
+          git add -A town
           git -c user.name="town-bot" -c user.email="town-bot@users.noreply.github.com" commit -m "Lagt op: ${{ steps.next.outputs.name }} -> ${{ steps.up.outputs.id }}"
-          git push
+          for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git pull --rebase -q; done; exit 1
+
+      # Et manus, der ikke kan blive til en god video, må ikke stoppe hele køen. Højst 3, så en fejl i motoren ikke tømmer køen.
+      - name: Læg et manus med fejl til side
+        if: failure() && !inputs.dryrun && (steps.make.outcome == 'failure' || steps.check.outcome == 'failure')
+        run: |
+          cd site
+          git pull --rebase -q || true
+          mkdir -p town/failed
+          [ "$(ls town/failed | wc -l)" -lt 3 ] || { echo "::error::3 manus er allerede lagt til side, se på motoren"; exit 1; }
+          git mv "town/${{ steps.next.outputs.sub }}/${{ steps.next.outputs.name }}" town/failed/
+          git -c user.name="town-bot" -c user.email="town-bot@users.noreply.github.com" commit -m "Lagt til side med fejl: ${{ steps.next.outputs.name }}"
+          for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git pull --rebase -q; done; exit 1
 
       - name: Gem videoen i 7 dage (til kontrol)
         if: always() && steps.next.outputs.file
@@ -102,12 +114,9 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
-      # GitHub kører de planlagte tjek sjældnere end hvert 20. minut, så efter en upload venter vi
-      # ca. 50 min og starter selv næste runde (ca. 18 videoer i døgnet). Planlagte tjek er stadig reserve.
-      - name: Start næste runde om ca. 50 min
+      # Laver næste video med det samme, hvis der er et tidspunkt mere inden for leadHours. Planlagte kørsler er reserve.
+      - name: Start næste video
         if: steps.up.outputs.id
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          sleep 3000
-          gh workflow run town-auto.yml -R "${{ github.repository }}" --ref main
+        run: gh workflow run town-auto.yml -R "${{ github.repository }}" --ref main
