@@ -1,0 +1,324 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Money Grows in Every Garden Except Mine",
+ "hook": "MONEY GROWS IN|EVERY GARDEN|except mine",
+ "b": [
+  [
+   "In this town, money grows in every garden. Except mine. Huss, huss, huss.",
+   "GROWS MONEY",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=-.9",
+     "linda:cheer+at=.6"
+    ],
+    "shot": "medium",
+    "props": [
+     "moneytree@1.9,-1",
+     "dimes@.8,.4"
+    ],
+    "weather": "bills"
+   }
+  ],
+  [
+   "You see, dimes come up like daisies in spring, and the kids mow lawns with their wallets open.",
+   "DIME DAISIES",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "kid:walk+hold=moneybasket+at=-2.2",
+     "kevin:cheer+at=.9"
+    ],
+    "shot": "medium",
+    "props": [
+     "dimes"
+    ]
+   }
+  ],
+  [
+   "The mayor has a hundred-bill tree, and the city council rakes it every Friday.",
+   "HUNDRED-BILL TREE",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mayor:talk+at=-.7"
+    ],
+    "shot": "medium",
+    "props": [
+     "moneytree"
+    ],
+    "weather": "bills"
+   }
+  ],
+  [
+   "Grandma's penny bush hums when the bees get into it. Even the dog buries fives and digs up tens.",
+   "DOG'S FIVES",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:look",
+     "dog:walk+at=1.5,.4+say=I_buried_a_ten!"
+    ],
+    "shot": "medium",
+    "props": [
+     "moneybush"
+    ]
+   }
+  ],
+  [
+   "My best friend Kevin rakes his yard twice a day and buys a new bike every Tuesday.",
+   "NEW BIKE TUESDAY",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer+hold=rake"
+    ],
+    "shot": "medium",
+    "props": [
+     "bike@-1.5,.5",
+     "moneytree@1.6,-1"
+    ],
+    "weather": "bills"
+   }
+  ],
+  [
+   "My neighbor Linda clips her money hedge with nail scissors, so the twenties dry flat.",
+   "FLAT TWENTIES",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "linda:reach+hold=scissors"
+    ],
+    "shot": "medium",
+    "props": [
+     "moneybush"
+    ]
+   }
+  ],
+  [
+   "But not me. I planted my last coin, watered it every morning, and grew nothing. Not even weeds.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+hold=can"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I dug where money wouldn't, and planted tomatoes, beans and potatoes.",
+   "TOMATOES",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=rake"
+    ],
+    "shot": "medium",
+    "props": [
+     "vegplot"
+    ]
+   }
+  ],
+  [
+   "Then came the Harvest Festival. The whole town brought baskets of bills and laughed at the kid with vegetables.",
+   "HARVEST FESTIVAL",
+   "",
+   {
+    "set": "city",
+    "act": "carry",
+    "mood": "calm",
+    "cast": [
+     "hero:carry+hold=basket+at=0",
+     "adult:laugh+at=-1.6,-.5",
+     "kid:laugh+at=1.6,-.5"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 8,
+     "act": "laugh",
+     "mods": "hold=moneybasket"
+    },
+    "props": [
+     "bunting"
+    ]
+   }
+  ],
+  [
+   "Then the blight came. Grey mold on every leaf of money, from the mayor's tree to the last dime daisy.",
+   "THE BLIGHT",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "tense",
+    "cast": [
+     "mayor:sad+at=-.7"
+    ],
+    "shot": "medium",
+    "props": [
+     "deadtree"
+    ],
+    "sky": "grey"
+   }
+  ],
+  [
+   "Paper money does not keep through winter. By Monday the town had moldy bills and empty cupboards.",
+   "EMPTY CUPBOARDS",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "mayor:panic",
+     "adult:panic"
+    ],
+    "shot": "wide",
+    "props": [
+     "deadtree@-2,-1"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "panic"
+    },
+    "sky": "grey"
+   }
+  ],
+  [
+   "I carried my basket to the square. Tomatoes. Beans. Potatoes. Real food, from dirt that grew no money.",
+   "REAL FOOD",
+   "",
+   {
+    "set": "city",
+    "act": "carry",
+    "mood": "tense",
+    "cast": [
+     "hero:carry+hold=basket"
+    ],
+    "shot": "medium",
+    "props": [
+     "crates"
+    ],
+    "sky": "grey"
+   }
+  ],
+  [
+   "Three hundred tomatoes. A hundred pounds of beans. All by myself. The mayor's hands shook when he took the first one.",
+   "THREE HUNDRED",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "tense",
+    "cast": [
+     "hero:cheer",
+     "mayor:reach+hold=basket"
+    ],
+    "shot": "medium",
+    "props": [
+     "crates"
+    ],
+    "count": 300
+   }
+  ],
+  [
+   "For once, nobody counted anything. The whole square was quiet, except for one bite.",
+   "ONE BITE",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "hero:stand",
+     "grandma:stand+hold=basket"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 8,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Linda asked how I grew food in a money town. I said, while you were picking paper, I was learning the dirt.",
+   "LEARNING THE DIRT",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "linda:talk",
+     "hero:talk+hold=basket"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Now every garden in town has one row of vegetables, and the kids sell tomatoes to the mayor. In this town, everybody's garden still grows money. But they eat from mine. Huss, huss, huss.",
+   "THEY EAT FROM MINE",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer",
+     "mayor:cheer+hold=basket",
+     "kid:cheer"
+    ],
+    "shot": "wide",
+    "props": [
+     "vegplot"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "cheer",
+     "mods": "hold=basket"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Money Grows in Every Garden Except Mine 💵",
+  "description": "In this town, money grows in every garden. Except mine. So I grew tomatoes. Then the blight came.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "huss"
+  ]
+ }
+}

@@ -2,7 +2,7 @@
 // kamera der aldrig står stille, bløde overtoninger hvert 2-3 sekund, små undertekster i en mørk pille,
 // gyldne titelkort, lysende nøgleord, dagtæller og kalender. Bygger oven på stick.js (sæt, rekvisitter, stillinger).
 const CINE_TH={mode:'cine',ink:'#1a1b20',head:'#16171b',wall:['#cdbfa6','#a8977c'],floor:'#6f6252',sky:['#8ea3b8','#d9d4c8'],skyN:['#0e1522','#26283a'],lw:6,acc:'#e0442a'};
-const CINE_XF=.5;            // overtoning mellem indstillinger (sek.)
+const CINE_XF=()=>CINE_LAND?.5:.12; // overtoning mellem indstillinger (sek.): lange film blødt, Shorts skarpe klip uden dobbeltbillede
 const CINE_GOLD='#f4c96a', CINE_RED='#ff5a44';
 
 // ---------- bredformat (16:9) ----------
@@ -91,7 +91,7 @@ function cineMan(c,x,y,act,t,o){
   // kantlys
   c.strokeStyle=o.zombie?'rgba(170,220,150,.35)':'rgba(255,226,180,.5)';c.lineWidth=3;c.beginPath();c.arc(hx,hy,R-1.5,-2.5,-1.1);c.stroke();
   // øjne
-  const blink=act==='sleep'||((t+(o.seed||0))%4.1)<.12;
+  const blink=act==='sleep'||((t+.5+(o.seed||0))%4.1)<.12;
   c.fillStyle=o.zombie?'#ff6a4a':'#fff';
   if(!blink){c.beginPath();c.arc(hx+14,hy-3,4.6,0,7);c.arc(hx+1,hy-3,4.6,0,7);c.fill()}
   else{c.strokeStyle='#fff';c.lineWidth=2.5;c.beginPath();c.moveTo(hx+9,hy-2);c.lineTo(hx+19,hy-2);c.moveTo(hx-4,hy-2);c.lineTo(hx+6,hy-2);c.stroke()}
@@ -149,7 +149,7 @@ function cineScene(c,sc,t,o){
 const CINE_PAT=['wide','medium','close','medium','wide','close','medium'];
 function cineShotType(b,i,sub){
   const a=b&&b.scene&&b.scene.act,mood=b&&b.scene&&b.scene.mood;
-  if(i===0&&sub===0)return'wide';
+  if(i===0&&sub===0)return CINE_LAND?'wide':'medium'; // Shorts: figuren skal fylde i første billede
   let t=CINE_PAT[(i*2+sub)%CINE_PAT.length];
   if((a==='walk'||a==='run'||a==='carry')&&t==='close')t='medium';
   if(mood==='danger'&&t==='wide'&&sub)t='close';
@@ -172,7 +172,7 @@ function cineCam(type,m,e,dir){
 function cineSubs(T){const n=T.dur>6.6?3:T.dur>3.6?2:1;return{n,len:T.dur/n}}
 function cineShot(c,beats,tl,i,sub,time,o){
   const b=beats[i]||{},T=tl[i]||{start:0,dur:1},S=cineSubs(T),s0=T.start+sub*S.len,lt=time-T.start;
-  const e=ease(Math.max(0,Math.min(1,(time-s0+CINE_XF)/(S.len+CINE_XF*2)))),sc=sceneOf(b),dir=(i+sub)%2?1:-1;
+  const e=ease(Math.max(0,Math.min(1,(time-s0+CINE_XF())/(S.len+CINE_XF()*2)))),sc=sceneOf(b),dir=(i+sub)%2?1:-1;
   let m=manX(sc,time);
   const pv=i>0&&beats[i-1]?sceneOf(beats[i-1]):null,k=easeOut(lt/.6),prev=pv&&(pv.set||'')===(sc.set||'')&&k<1?{act:pv.act,k}:null;
   if(prev){const a=manX(pv,time);m={x:a.x+(m.x-a.x)*k,dir:k<.5?a.dir:m.dir}}
@@ -225,7 +225,7 @@ function cineOverlay(c,beats,tl,time,o,f,head){
     let wi=W.findIndex(x=>lt+.05<x.s);wi=wi<0?W.length-1:Math.max(0,wi-1);
     if(!CINE_LAND){ // store ord-for-ord-undertekster (2-3 ord), det aktive ord i guld
       const gs=[];let cu=[];for(let k=0;k<W.length;k++){cu.push(k);if(cu.length>=3||/[.!?,;:…]$/.test(W[k].w)||(cu.length>=2&&W[k].w.length>7)){gs.push(cu);cu=[]}}if(cu.length)gs.push(cu);
-      const g=gs.find(x=>x.includes(wi))||gs[0],since=lt-W[g[0]].s,pop=since<.1?1.18-since/.1*.18:1;
+      const g=gs.find(x=>x.includes(wi))||gs[0],since=Math.max(0,lt-W[g[0]].s),pop=since<.1?1.18-since/.1*.18:1;
       c.save();c.translate(VW()/2,1010);c.scale(pop,pop);c.textAlign='center';c.textBaseline='middle';let fs=86;c.font='900 '+fs+'px '+CFONT;cineSpaced(c,1);
       const full=g.map(k=>W[k].w.toUpperCase()).join(' ');while(c.measureText(full).width>540&&fs>44){fs-=4;c.font='900 '+fs+'px '+CFONT}
       let x=-c.measureText(full).width/2;c.textAlign='left';c.lineJoin='round';
@@ -271,10 +271,10 @@ function cinePaint(c,beats,tl,time,o){
   const t=Math.max(0,Math.min(time,f.total-.001)),w=cineWhere(tl,t);
   let head=cineShot(c,beats,tl,w.i,w.sub,t,o);
   const into=t-w.t0;
-  if(into<CINE_XF){const p=cinePrevShot(tl,w);if(p){c.save();c.globalAlpha=1-ease(into/CINE_XF);cineShot(c,beats,tl,p.i,p.sub,t,o);c.restore()}}
+  if(into<CINE_XF()){const p=cinePrevShot(tl,w);if(p){c.save();c.globalAlpha=1-ease(into/CINE_XF());cineShot(c,beats,tl,p.i,p.sub,t,o);c.restore()}}
   cineFinish(c,t);
-  // første billede toner kun kort frem (Shorts: første sekund skal fange)
-  if(t<.45){c.save();c.globalAlpha=.55*(1-ease(t/.45));c.fillStyle=lg(c,0,VH(),'#c9d2db','#8e99a6');c.fillRect(0,0,VW(),VH());c.restore()}
+  // lange film toner kort frem; Shorts starter med fuldt billede, for første billede afgør om folk bliver
+  if(CINE_LAND&&t<.45){c.save();c.globalAlpha=.55*(1-ease(t/.45));c.fillStyle=lg(c,0,VH(),'#c9d2db','#8e99a6');c.fillRect(0,0,VW(),VH());c.restore()}
   cineOverlay(c,beats,tl,t,o,f,head);
   // ingen sort udtoning til sidst: Shorts looper, så slutningen glider direkte over i starten
   c.restore();

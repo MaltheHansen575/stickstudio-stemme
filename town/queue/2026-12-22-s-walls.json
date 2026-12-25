@@ -1,0 +1,277 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Everybody Walks on the Walls",
+ "hook": "EVERYBODY WALKS|ON THE WALLS|except me",
+ "rule": "wall=L3",
+ "b": [
+  [
+   "In this town, everybody walks on the walls. Except me. I walk on the floor, like a weirdo. Huss, huss, huss.",
+   "ON THE FLOOR",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look",
+     "adult:walk+wall=L2.8",
+     "linda:walk+wall=R4.2"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "You see, the mailman delivers his letters upside down, and the stamps are always right side up.",
+   "UPSIDE DOWN",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "mailman:walk+wall=L2+hold=letter"
+    ],
+    "shot": "medium",
+    "weather": "papers"
+   }
+  ],
+  [
+   "The barber cuts hair with his client glued to the wall, and nobody has fallen since Tuesday.",
+   "SINCE TUESDAY",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "dad:talk+wall=L2.2+hold=scissors",
+     "grandpa:laugh+wall=R2.2"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And grandpa does his shopping on the bakery wall, hanging by his umbrella, backwards.",
+   "UMBRELLA",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "grandpa:walk+wall=R2.4+hold=umbrella",
+     "kid:laugh+free"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Kevin walks the school wall so fast the chalk can't keep up with him.",
+   "CHALK",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "kevin:run+wall=L.9"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Linda waters her roses from her kitchen wall, and the roses grew straight sideways.",
+   "SIDEWAYS",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "linda:reach+wall=R2.2+hold=can"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "But not me. My shoes slid off the walls, every single time. Gravity picked me.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "street",
+    "act": "fall",
+    "mood": "calm",
+    "cast": [
+     "hero:fall"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I filled my backpack with stones and walked every staircase in town.",
+   "HEAVY BAG",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "hero:run+pack"
+    ],
+    "shot": "medium",
+    "rule": ""
+   }
+  ],
+  [
+   "Then came the wall fair on the square, and the whole town hung around to watch the race up the tower.",
+   "WALL FAIR",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer+wall=L2.2",
+     "grandma:cheer+wall=R2.8",
+     "adult:cheer+wall=L4"
+    ],
+    "shot": "wide"
+   }
+  ],
+  [
+   "They laughed at the boy who had to race on the floor. \"He can't even start,\" they said.",
+   "CAN'T START",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "tense",
+    "cast": [
+     "hero:sad",
+     "kid:laugh+wall=L2.3",
+     "adult:laugh+wall=R2.6"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then a little girl slipped off the wall, four meters up, head first for the stone tiles.",
+   "FOUR METERS",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "kid:panic+free+float=2.6+upside+at=0",
+     "adult:panic+wall=L3"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "I ran. I caught her before the wall walkers even let go. Silence over the square.",
+   "CAUGHT HER",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "tense",
+    "cast": [
+     "hero:cheer",
+     "kid:cheer+free+at=1.2,-.2",
+     "dad:cheer+wall=L3.6",
+     "linda:cheer+wall=R4"
+    ],
+    "shot": "wide"
+   }
+  ],
+  [
+   "Linda asked how I got so fast. I said, while you were upside down, I was running every morning.",
+   "EVERY MORNING",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "linda:talk+wall=R3.3",
+     "hero:talk+at=-.6"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "The town built benches on the walls that day, and the mayor gave the first Ground Day in the town's history.",
+   "GROUND DAY",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "mayor:cheer+free"
+    ],
+    "shot": "medium",
+    "props": [
+     "podium",
+     "bunting"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "cheer",
+     "mods": ""
+    }
+   }
+  ],
+  [
+   "Now every Sunday, the whole town walks on the floor with me. Slowly. Holding hands with gravity.",
+   "SLOW SUNDAY",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk",
+     "grandpa:walk+free",
+     "kid:walk+free"
+    ],
+    "shot": "wide",
+    "rule": ""
+   }
+  ],
+  [
+   "In this town, everybody walks on the walls. Except on Sundays. That's my day. Huss, huss, huss.",
+   "MY DAY",
+   "",
+   {
+    "set": "street",
+    "act": "point",
+    "mood": "calm",
+    "cast": [
+     "hero:point",
+     "adult:walk+wall=L2.5",
+     "kevin:cheer+wall=R2.6"
+    ],
+    "shot": "medium"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everybody Walks on the Walls 🧗",
+  "description": "In this town, everybody walks on the walls. Except me. Then a little girl slipped, four meters up.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "huss"
+  ]
+ }
+}

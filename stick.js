@@ -179,14 +179,14 @@ function drawProps(c,sc,th,t,man){
 
 // ---------- figurer ----------
 function pose(act,t){
-  const s=Math.sin,p={lean:0,hy:0,rot:0,th:[0,0],sh:[0,0],ua:[.15,-.15],fa:[.2,-.1],bob:0,shake:0};
+  const s=Math.sin,p={lean:0,hy:0,rot:0,th:[.11,-.11],sh:[.05,-.05],ua:[.15,-.15],fa:[.2,-.1],bob:0,shake:0};
   switch(act){
   case'walk':case'carry':{const ph=t*2*Math.PI*1.4;p.th=[.42*s(ph),-.42*s(ph)];p.sh=[p.th[0]-Math.max(0,s(ph))*.6,p.th[1]-Math.max(0,-s(ph))*.6];p.ua=[-.4*s(ph),.4*s(ph)];p.fa=[p.ua[0]+.3,p.ua[1]+.3];p.bob=Math.abs(s(ph))*6;
     if(act==='carry'){p.ua=[1.2,1.1];p.fa=[1.6,1.5]}break}
   case'run':{const ph=t*2*Math.PI*2.4;p.lean=.28;p.th=[.8*s(ph),-.8*s(ph)];p.sh=[p.th[0]-Math.max(0,s(ph))*1.4,p.th[1]-Math.max(0,-s(ph))*1.4];p.ua=[-.9*s(ph),.9*s(ph)];p.fa=[p.ua[0]+1.3,p.ua[1]+1.3];p.bob=Math.abs(s(ph))*14;break}
   case'sit':p.hy=56;p.th=[1.5,1.4];p.sh=[.25,.1];p.ua=[.5,.3];p.fa=[1.2,1.0];p.lean=-.05+.02*s(t*2);break;
   case'sleep':p.rot=-Math.PI/2;p.ua=[.2,.1];p.fa=[.3,.1];p.th=[.05,-.05];p.sh=[.05,-.05];break;
-  case'eat':case'drink':{const k=.5+.5*s(t*4);p.ua=[2.3,.1];p.fa=[3.6+.3*k,.2];break}
+  case'eat':case'drink':{const k=.5+.5*s(t*4);p.ua=[1.35,.1];p.fa=[3.15+.15*k,.2];break} // hånden ved munden, ikke foran øjnene
   case'look':p.ua=[2.5,.1];p.fa=[4.1,.2];p.lean=.04*s(t*1.3);break;
   case'point':case'count':p.ua=[1.85+.05*s(t*3),.1];p.fa=[1.85+.05*s(t*3),.2];break;
   case'panic':{const k=s(t*26);p.ua=[2.7+.25*k,-2.7-.25*k];p.fa=[3.1+.3*k,-3.1-.3*k];p.bob=Math.abs(s(t*8))*16;p.shake=k*3;p.th=[.18,-.18];p.sh=[.18,-.18];break}

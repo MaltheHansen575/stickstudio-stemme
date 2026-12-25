@@ -3,6 +3,8 @@
 const { chromium } = require('playwright'); const fs = require('fs'), zlib = require('zlib');
 const [,, file, out, max] = process.argv; const d = JSON.parse(fs.readFileSync(file, 'utf8'));
 if (max) d.b = d.b.slice(0, +max);
+// Byens regel og skiltet i første billede følger med scenerne videre til town3d
+d.b.forEach((x, i) => { x[3] = { ...(d.rule ? { rule: d.rule } : {}), ...(i === 0 && d.hook ? { hook: d.hook } : {}), ...(x[3] || {}) } });
 const rate = Math.max(.5, Math.min(2, +d.rate || 1));
 const CH = 18;
 async function chunk(browser, bb) {

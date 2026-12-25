@@ -1,0 +1,321 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Your Birthday Lasts All Year",
+ "hook": "BIRTHDAYS LAST ALL YEAR|except mine",
+ "b": [
+  [
+   "In this town, everybody's birthday lasts all year. Except mine. Mine is just one Tuesday. Huss, huss, huss.",
+   "ONE TUESDAY",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad",
+     "kevin:cheer+hold=cake+at=-1.6,-.2",
+     "linda:cheer+hold=presents+at=1.6,-.2"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    },
+    "props": [
+     "bunting"
+    ],
+    "weather": "confetti"
+   }
+  ],
+  [
+   "You see, the baker eats cake for breakfast, lunch and dinner, and his candles never run out.",
+   "NEVER RUN OUT",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "baker:cheer+hold=cake"
+    ],
+    "shot": "medium",
+    "props": [
+     "cake"
+    ]
+   }
+  ],
+  [
+   "The teacher unwraps a present before every class, so the classes are very, very short.",
+   "SHORT CLASSES",
+   "",
+   {
+    "set": "school",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "teacher:cheer+hold=present",
+     "kid:cheer"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And the mayor's party has lasted so long that the band only remembers the birthday song.",
+   "THE BAND",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "mayor:cheer"
+    ],
+    "shot": "low",
+    "props": [
+     "bunting",
+     "podium"
+    ],
+    "crowd": {
+     "n": 10,
+     "act": "cheer"
+    },
+    "weather": "confetti"
+   }
+  ],
+  [
+   "Kevin gets a new bike every Monday and never rides the same one twice.",
+   "NEW BIKE",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer"
+    ],
+    "shot": "medium",
+    "props": [
+     "bike"
+    ]
+   }
+  ],
+  [
+   "Linda has blown out so many birthday candles that her house is dark by six o'clock.",
+   "DARK BY SIX",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "linda:look"
+    ],
+    "shot": "medium",
+    "night": true,
+    "props": [
+     "cake"
+    ]
+   }
+  ],
+  [
+   "But not me. One day a year, that was all I got. So I decided to make it count.",
+   "MAKE IT COUNT",
+   "",
+   {
+    "set": "house",
+    "act": "think",
+    "mood": "calm",
+    "cast": [
+     "hero:think+hold=candle"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I built presents in my room. One for every single person in town.",
+   "ONE BY ONE",
+   "",
+   {
+    "set": "room",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=present"
+    ],
+    "shot": "medium",
+    "props": [
+     "presents"
+    ]
+   }
+  ],
+  [
+   "Then my Tuesday came. The town gathered to laugh at the kid with only one birthday.",
+   "MY TUESDAY",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "tense",
+    "cast": [
+     "hero:sad",
+     "adult:laugh",
+     "kid:laugh"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 8,
+     "act": "laugh"
+    }
+   }
+  ],
+  [
+   "I walked to the square with my sled full of presents. It took three trips.",
+   "THREE TRIPS",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+hold=presents"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Three hundred and sixty-five presents, wrapped by hand. All by myself.",
+   "365 PRESENTS",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+at=0,.7"
+    ],
+    "shot": "medium",
+    "props": [
+     "presents"
+    ],
+    "count": 365,
+    "crowd": {
+     "n": 6,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Silence. The first silence all year. Then the whole town sang, and for once, nobody wanted presents.",
+   "FIRST SILENCE",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand",
+     "kevin:cheer+hold=present",
+     "grandma:cheer+hold=present"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 10,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "The baker asked how one day could beat three hundred. I said, while you were unwrapping, I was wrapping.",
+   "WRAPPING",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "baker:talk",
+     "hero:talk+hold=present"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "That winter the town voted. One honest birthday each, with cake and one candle.",
+   "ONE CANDLE",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mayor:talk"
+    ],
+    "shot": "medium",
+    "props": [
+     "podium",
+     "cake"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "Now every birthday in town is one day long, loud, and worth the wait. Especially mine.",
+   "WORTH THE WAIT",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kid:cheer+hold=cake",
+     "linda:cheer"
+    ],
+    "shot": "medium",
+    "weather": "confetti",
+    "props": [
+     "bunting"
+    ]
+   }
+  ],
+  [
+   "In this town, everybody's birthday lasts one day now. Except mine. Mine lasts all year, if you count the wrapping. Huss, huss, huss.",
+   "MY WHOLE YEAR",
+   "",
+   {
+    "set": "street",
+    "act": "point",
+    "mood": "calm",
+    "cast": [
+     "hero:point"
+    ],
+    "shot": "medium",
+    "props": [
+     "presents"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Your Birthday Lasts All Year 🎂",
+  "description": "In this town, everybody's birthday lasts all year. Except mine. Mine is just one Tuesday. So I made it count.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "huss"
+  ]
+ }
+}

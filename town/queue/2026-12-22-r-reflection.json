@@ -1,0 +1,277 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Your Reflection Lives Its Own Life",
+ "hook": "REFLECTIONS LIVE|THEIR OWN LIFE|except mine",
+ "b": [
+  [
+   "In this town, everybody's reflection lives its own life. Except mine. Mine just copies me. Huss, huss, huss.",
+   "COPYCAT",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "linda:stand+mirror=laugh+at=.2",
+     "hero:look+at=-1.2,.2"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "You see, the bus driver's reflection drives the mirror bus the wrong way every single morning.",
+   "WRONG WAY",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "calm",
+    "cast": [
+     "driver:panic+mirror=run"
+    ],
+    "shot": "medium",
+    "props": [
+     "drivecar"
+    ]
+   }
+  ],
+  [
+   "The teacher's reflection writes the answers before the test even starts.",
+   "THE ANSWERS",
+   "",
+   {
+    "set": "school",
+    "act": "think",
+    "mood": "calm",
+    "cast": [
+     "teacher:think+mirror=point"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And grandpa's reflection waves back two seconds late. Nobody knows why. Not even grandpa.",
+   "TWO SECONDS",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "grandpa:stand+mirror=cheer"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Kevin's reflection beats him at basketball every day. Kevin has never won once. Not once.",
+   "NEVER ONCE",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "kevin:sad+hold=ball+mirror=cheer"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Linda's reflection locks her out of her own house every Tuesday.",
+   "LOCKED OUT",
+   "",
+   {
+    "set": "street",
+    "act": "panic",
+    "mood": "tense",
+    "cast": [
+     "linda:panic+mirror=laugh"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "But not me. My reflection did exactly what I did, when I did it. Nothing more.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "street",
+    "act": "point",
+    "mood": "calm",
+    "cast": [
+     "hero:point+mirror"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I trained at the fountain, and my copy trained with me, like a shadow that blinks.",
+   "DAY BY DAY",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+mirror"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then came the mirror fair, and the whole town came to watch their reflections perform tricks.",
+   "MIRROR FAIR",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer+mirror=laugh"
+    ],
+    "shot": "medium",
+    "props": [
+     "bunting"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "They laughed at the boy whose reflection only copied. \"He got the lazy one,\" they said.",
+   "THE LAZY ONE",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "tense",
+    "cast": [
+     "hero:sad+mirror",
+     "adult:laugh+at=-1.5,-.4"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 8,
+     "act": "laugh"
+    }
+   }
+  ],
+  [
+   "But copying is learning. My reflection and I did forty-two jumping jacks on the same beat. Zero mistakes.",
+   "FORTY-TWO",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+mirror"
+    ],
+    "shot": "medium",
+    "count": 42
+   }
+  ],
+  [
+   "The other reflections got tired and stopped. Silence. Mine kept going. It never gets tired, because I never do.",
+   "SILENCE",
+   "",
+   {
+    "set": "city",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "hero:run+mirror"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 8,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Linda asked how I kept my copy so loyal. I said, while you were fighting yours, I was training with mine.",
+   "TRAINING",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "linda:talk+at=-1.4",
+     "hero:talk+mirror+at=0"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then it happened. Every reflection in town started copying its person, right there in the fountain water.",
+   "EVERY ONE",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "linda:cheer+mirror"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 8,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Now the bus driver waves back on time, and Kevin finally beat his copy. On his own feet.",
+   "ON HIS OWN",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer+hold=ball+mirror"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "In this town, everybody trains with their reflection now. Except me. Me and mine, we just nod. Huss, huss, huss.",
+   "WE JUST NOD",
+   "",
+   {
+    "set": "street",
+    "act": "point",
+    "mood": "calm",
+    "cast": [
+     "hero:point+mirror"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Your Reflection Lives Its Own Life 🪞",
+  "description": "In this town, everybody's reflection lives its own life. Except mine. Mine just copies me. Then came the mirror fair.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss part two.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "huss"
+  ]
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Your Hair Color Shows Your Mood… Except Mine",
+ "hook": "HAIR SHOWS YOUR MOOD|except mine",
+ "rule": "hair=mood",
+ "b": [
+  [
+   "In this town, everybody's hair color shows their mood. Except me. Mine stayed grey as a rainy sky. Huss, huss, huss.",
+   "GREY HAIR",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand+hair=#8d9299",
+     "linda:cheer+at=-1.5,-.4",
+     "kevin:laugh+at=1.5,-.4"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "You see, the baker's hair turns the color of warm bread when he's happy.",
+   "WARM BREAD",
+   "",
+   {
+    "set": "house",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "baker:cheer+hair=#ff9f2e+hold=bread"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "The teacher's hair goes green the second she gets jealous of another class.",
+   "GREEN",
+   "",
+   {
+    "set": "school",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "teacher:sad+hair=#2ecc40"
+    ],
+    "shot": "medium",
+    "face": "neutral"
+   }
+  ],
+  [
+   "And grandma's hair does a full rainbow. All day. Even when she sleeps.",
+   "RAINBOW",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "grandma:cheer+hair=rainbow"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "My best friend Kevin's hair flashes gold every time he shoots a basketball.",
+   "KEVIN",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer+hair=gold+hold=ball"
+    ],
+    "shot": "medium",
+    "props": [
+     "hoop"
+    ]
+   }
+  ],
+  [
+   "My neighbor Linda's goes fire red when kids step on her flowers.",
+   "LINDA",
+   "",
+   {
+    "set": "street",
+    "act": "panic",
+    "mood": "calm",
+    "cast": [
+     "linda:panic+hair=#ff2a1a+emo=bang"
+    ],
+    "shot": "medium",
+    "face": "neutral"
+   }
+  ],
+  [
+   "But not me. Grey in the morning, grey at night, grey on my birthday.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+hair=#8d9299"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I said my feelings out loud instead.",
+   "OUT LOUD",
+   "",
+   {
+    "set": "house",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+hair=#8d9299"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "No color ever spoke for me. I had to learn a smile the honest way.",
+   "THE HONEST WAY",
+   "",
+   {
+    "set": "room",
+    "act": "think",
+    "mood": "calm",
+    "cast": [
+     "hero:think+hair=#8d9299"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "Then came the Mood Fair, where the whole town votes for the truest feeling.",
+   "THE MOOD FAIR",
+   "",
+   {
+    "set": "city",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "adult:walk",
+     "kid:walk",
+     "mayor:walk"
+    ],
+    "shot": "medium",
+    "props": [
+     "bunting"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "They laughed at the grey kid. Grey means nothing, they said.",
+   "THEY LAUGHED",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+hair=#8d9299",
+     "kid:laugh",
+     "mayor:laugh"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 8,
+     "act": "laugh"
+    }
+   }
+  ],
+  [
+   "So I told a story about my dad's old cap. One by one, a hundred heads turned blue.",
+   "BLUE",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "tense",
+    "cast": [
+     "hero:talk+hair=#8d9299+hold=letter",
+     "linda:sad+hair=turnblue+emo=none",
+     "kevin:sad+hair=turnblue+emo=none"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 10,
+     "act": "sad",
+     "mods": "hair=turnblue"
+    }
+   }
+  ],
+  [
+   "A hundred heads. All by myself. The square went so quiet you could hear a cap drop. Silence.",
+   "SILENCE",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand+hair=#8d9299"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 12,
+     "act": "stand",
+     "mods": "hair=#2f7bff"
+    },
+    "count": 100
+   }
+  ],
+  [
+   "Linda asked how a grey kid could do that. I said, while your hair was talking, I learned the words.",
+   "THE WORDS",
+   "",
+   {
+    "set": "city",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "linda:look+hair=#2f7bff",
+     "hero:talk+hair=#8d9299"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Now the town trusts faces more than colors. Grey is the new honest.",
+   "GREY IS HONEST",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+hair=#8d9299",
+     "grandma:cheer+hair=#8d9299",
+     "kid:cheer+hair=#8d9299"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 8,
+     "act": "cheer",
+     "mods": "hair=#8d9299"
+    }
+   }
+  ],
+  [
+   "In this town, nobody reads hair anymore. Except me. I never stopped telling the truth. Huss, huss, huss.",
+   "EXCEPT ME",
+   "",
+   {
+    "set": "street",
+    "act": "point",
+    "mood": "calm",
+    "cast": [
+     "hero:point+hair=#8d9299"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "cheer",
+     "mods": "hair=#8d9299"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Your Hair Color Shows Your Mood… Except Mine 🎨",
+  "description": "In this town, everybody's hair shows their mood. Except mine. Then came the Mood Fair.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "huss"
+  ]
+ }
+}

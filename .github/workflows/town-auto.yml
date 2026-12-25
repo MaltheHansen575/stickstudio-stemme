@@ -62,6 +62,10 @@ jobs:
           node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../tmp/raw.mp4
           node auto/mix.cjs ../tmp/raw.mp4 "../${{ steps.next.outputs.file }}" ../video.mp4 town
 
+      - name: Tjek videoen (lyd, format, sort eller frosset billede)
+        if: steps.next.outputs.file
+        run: node site/auto/check.cjs video.mp4 short
+
       - name: Upload til YouTube
         id: up
         if: steps.next.outputs.file && !inputs.dryrun
@@ -88,11 +92,14 @@ jobs:
           git push
 
       - name: Gem videoen i 7 dage (til kontrol)
-        if: steps.next.outputs.file
+        if: always() && steps.next.outputs.file
         uses: actions/upload-artifact@v4
         with:
           name: town-video
-          path: video.mp4
+          path: |
+            video.mp4
+            video.check.jpg
+          if-no-files-found: ignore
           retention-days: 7
 
       # GitHub kører de planlagte tjek sjældnere end hvert 20. minut, så efter en upload venter vi

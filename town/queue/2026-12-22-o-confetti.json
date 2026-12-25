@@ -1,0 +1,308 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Everybody Sneezes Confetti… Except Me",
+ "hook": "EVERYBODY|SNEEZES CONFETTI|except me",
+ "b": [
+  [
+   "In this town, everybody sneezes confetti. Except me. My sneezes were just wet. Huss, huss, huss.",
+   "CONFETTI",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look",
+     "linda:sneeze+sneeze+at=-1.5,-.2",
+     "kevin:sneeze+sneeze+at=1.5,-.2"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "You see, the baker sneezes little stars over every birthday cake.",
+   "LITTLE STARS",
+   "",
+   {
+    "set": "house",
+    "act": "sneeze",
+    "mood": "calm",
+    "cast": [
+     "baker:sneeze+sneeze=stars"
+    ],
+    "shot": "medium",
+    "props": [
+     "cake"
+    ]
+   }
+  ],
+  [
+   "The teacher sneezes right before tests, and the whole classroom gets decorated.",
+   "DECORATED",
+   "",
+   {
+    "set": "school",
+    "act": "sneeze",
+    "mood": "calm",
+    "cast": [
+     "teacher:sneeze+sneeze",
+     "kid:cheer"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And the mayor sneezes glitter that never washes off. He has been shiny for three years.",
+   "NEVER WASHES OFF",
+   "",
+   {
+    "set": "city",
+    "act": "sneeze",
+    "mood": "calm",
+    "cast": [
+     "mayor:sneeze+sneeze=glitter"
+    ],
+    "shot": "medium",
+    "props": [
+     "podium"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "My best friend Kevin sneezes basketball confetti. Twice a game.",
+   "KEVIN",
+   "",
+   {
+    "set": "street",
+    "act": "sneeze",
+    "mood": "calm",
+    "cast": [
+     "kevin:sneeze+sneeze=ball+hold=ball"
+    ],
+    "shot": "medium",
+    "props": [
+     "hoop"
+    ]
+   }
+  ],
+  [
+   "My neighbor Linda's confetti matches her dress. Every single time.",
+   "LINDA",
+   "",
+   {
+    "set": "street",
+    "act": "sneeze",
+    "mood": "calm",
+    "cast": [
+     "linda:sneeze+sneeze=pink"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Grandma sneezes tiny snowflakes, even in the middle of July.",
+   "JULY SNOW",
+   "",
+   {
+    "set": "street",
+    "act": "sneeze",
+    "mood": "calm",
+    "cast": [
+     "grandma:sneeze+sneeze=snow"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "But not me. I blew my nose and got nothing but noise.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "room",
+    "act": "sneeze",
+    "mood": "calm",
+    "cast": [
+     "hero:sneeze+sneeze=wet"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I cut confetti with my own two hands.",
+   "MY OWN HANDS",
+   "",
+   {
+    "set": "room",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=scissors"
+    ],
+    "shot": "medium",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "Ten pieces a night became a hundred. Paper cuts and all.",
+   "PAPER CUTS",
+   "",
+   {
+    "set": "house",
+    "act": "carry",
+    "mood": "calm",
+    "cast": [
+     "hero:carry+hold=bag"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then came the Confetti Festival, the one day the square must be full.",
+   "THE FESTIVAL",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "mayor:cheer",
+     "kevin:sneeze+sneeze",
+     "grandma:sneeze+sneeze"
+    ],
+    "shot": "wide",
+    "props": [
+     "bunting"
+    ],
+    "crowd": {
+     "n": 10,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "They laughed at the kid with the empty nose.",
+   "EMPTY NOSE",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad",
+     "kid:laugh",
+     "adult:laugh"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "laugh"
+    }
+   }
+  ],
+  [
+   "Then the rain came, and every sneeze turned to mush. Mine was cut from old candy wrappers. Waterproof.",
+   "WATERPROOF",
+   "",
+   {
+    "set": "city",
+    "act": "carry",
+    "mood": "tense",
+    "cast": [
+     "hero:carry+hold=bag",
+     "adult:panic"
+    ],
+    "shot": "medium",
+    "weather": "rain",
+    "sky": "grey",
+    "props": [
+     "puddle"
+    ]
+   }
+  ],
+  [
+   "Ten thousand pieces, still shining. All by myself. The square went quiet. Silence.",
+   "SILENCE",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer",
+     "kid:cheer",
+     "adult:cheer"
+    ],
+    "shot": "wide",
+    "weather": "confetti",
+    "snowAmt": 0.7,
+    "crowd": {
+     "n": 10,
+     "act": "look"
+    },
+    "count": 10000
+   }
+  ],
+  [
+   "Grandma asked how a dry nose won the wet festival. I said, while your noses were partying, my hands were cutting.",
+   "MY HANDS",
+   "",
+   {
+    "set": "city",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:look",
+     "hero:talk+hold=scissors"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "In this town, nobody waits for a sneeze anymore. Except me. I never did. Huss, huss, huss.",
+   "EXCEPT ME",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer",
+     "linda:cheer+hold=scissors",
+     "kevin:cheer+hold=scissors"
+    ],
+    "shot": "wide",
+    "weather": "confetti",
+    "crowd": {
+     "n": 10,
+     "act": "cheer"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everybody Sneezes Confetti… Except Me 🎉",
+  "description": "In this town, everybody sneezes confetti. Except me. Then it rained on the Confetti Festival.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "huss"
+  ]
+ }
+}

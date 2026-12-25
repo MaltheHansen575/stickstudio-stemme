@@ -18,7 +18,7 @@ Research: `youtube.com/watch?v=xKDHbRca_gk` (mr miro), `youtube.com/watch?v=mq-l
 - YPP: 500 subs + 3 uploads/90 dage + 3.000 timer eller 3M Shorts-views giver tidligt trin. Fra 1. feb. 2027 fordobles kravet til 8.000 timer / 20M Shorts-views på nye kanaler; lange videoer har ingen 10M-linje.
 
 ## Eksperimenter (én ting ad gangen)
-- (ingen endnu)
+- 25. dec: **billeder der viser reglen** (`rule`, `hook`, ting, publikum). Før stod en figur bare på gaden, uanset hvad der blev fortalt. De 10 manus fra `g-float` til `t-year-birthday` er de første. Sammenlign `avgViewPct` med de 14 gamle (43-85 %) efter 5 uploads, og skift ikke andet imens.
 
 ## Log
 - 20. dec 2026: start med 8 manus. Ingen tal endnu.

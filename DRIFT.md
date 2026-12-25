@@ -1,0 +1,39 @@
+# Drift: ét projekt styrer alle kanaler
+
+Den daglige opgave følger denne fil. Ret her, ikke i opgavens egen tekst, så alle kanaler altid får samme forbedringer.
+
+| Kanal | Mappe | Status | Format |
+|---|---|---|---|
+| In This Town (YouTube) | `town/` | kører | 9:16, 3D (`town3d/`), ny byregel hver gang |
+| Stickmind (YouTube) | `kanal/` | kører | 9:16 Shorts og 16:9 lange film, stickman (`cine.js`) |
+| Facebook (Stickmind689) | `kanal-fb/` | senere (på pause) | 16:9, ca. 20 min. Har aldrig lagt en video op: optagelsen når ikke at blive færdig på de 200 minutter, den har |
+| Instagram | ingen endnu | senere | Præcis de samme videoer som In This Town, på samme tid (Malthes valg 22. dec 2026) |
+
+Kun kanaler med status "kører" får nye manus.
+
+## Den daglige runde (én runde for alle kanaler)
+Brug så lidt forbrug som muligt: ingen underagenter, og læs kun de filer, der er nævnt.
+
+1. **Hent** `origin/main`. Tæl manus i køen for hver kanal, der kører, og se antal uploads pr. dag i `config.json`.
+2. **Skriv** først til den kanal, der løber tør først. Mål: 2 døgns Shorts pr. kanal (ca. 6 om dagen, altså 12). Skriv højst én lang film til Stickmind pr. runde, og kun når begge køer er fyldt. Kan du ikke nå det hele, så stop efter en hel serie eller historie. Følg `LÆSMIG.md` og `laering.md` i kanalens mappe og tabellen over skills i `CLAUDE.md`.
+3. **Tjek** alle nye manus med `node auto/manus.cjs <filer>`. Ingen fejl, og ret advarsler om, at billedet ikke viser det, der siges.
+4. **Commit og push** kun manus til `main`, så de er i sikkerhed før analysen. En pauset kanal må gerne få manus, men slå den aldrig til.
+5. **Lær**: læs `stats.json` for hver kanal. Skriv 1-3 linjer i kanalens `laering.md`. Højst ét eksperiment ad gangen pr. kanal.
+6. **Del det, der virker**: gælder en læring hooks, tempo, lyd eller titler, så skriv den under "Fælles læring" herunder, så den anden kanal også bruger den.
+7. **Fejl**: se de seneste kørsler på GitHub. Skriv til Malthe, hvis noget fejler. Ellers én kort besked om dagen på enkelt dansk.
+
+Ændringer i videomotoren, workflows og `config.json` kræver Malthes ja.
+
+## Fælles læring
+- Ideen og det genkendelige format betyder mest, ikke antal uploads eller tidspunkt.
+- Første billede skal vise det mærkeligste øjeblik, også uden lyd.
+- Billedet skal vise det, der bliver sagt. Nævnes en hund, skal man se en hund.
+- Tal 25. dec 2026 for korte videoer: In This Town har 203 visninger på en typisk video, Stickmind 36. Stickminds bedste emner er zombier og byer i krise.
+
+## Når en ny kanal skal på
+1. Lav en mappe med `config.json` (`"paused": true` fra start), `queue/`, `done/`, `state.json`, `LÆSMIG.md` og `laering.md`.
+2. Genbrug en af de to motorer, `auto/mix.cjs` og `auto/check.cjs`. Lav kun en ny upload-fil.
+3. Nøgler ligger som hemmeligheder i GitHub, aldrig i filerne. Malthe logger selv ind.
+4. Lav en prøvevideo uden upload, vis Malthe den, og slå først kanalen til efter et ja. Sæt den så til "kører" i tabellen øverst.
+
+Instagram kræver en professionel konto, der er koblet til Facebook-siden, før videoer kan lægges op automatisk.

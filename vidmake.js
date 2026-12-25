@@ -13,6 +13,37 @@ const VM = {
     const pad = Math.round(sr * .03);
     return a.subarray(Math.max(0, s - pad), Math.min(a.length, e + pad));
   },
+  // pauser i stemmen (sek.): mindst 80 ms under 4 % af toppen
+  pauses(a, sr) {
+    let pk = 0; for (let i = 0; i < a.length; i++) pk = Math.max(pk, Math.abs(a[i]));
+    const win = Math.round(sr * .01), out = []; let st = -1;
+    for (let j = 0; j * win < a.length; j++) {
+      let m = 0; for (let k = j * win; k < Math.min(a.length, (j + 1) * win); k++) m = Math.max(m, Math.abs(a[k]));
+      if (m < pk * .04) { if (st < 0) st = j } else { if (st > 0 && j - st >= 8) out.push([st * .01, j * .01]); st = -1 }
+    }
+    return out;
+  },
+  // ordtider: skønnet fra wordTimes låses til de rigtige pauser ved komma og punktum,
+  // så underteksten ikke løber fra stemmen. Uden brugbare pauser bruges skønnet uændret.
+  words(say, a, sr) {
+    const est = wordTimes(say, 0, a.length / sr), P = VM.pauses(a, sr);
+    const B = est.map((w, i) => ({ i, t: w.e, end: /[.!?…]["”'’)]*$/.test(w.w) })).filter(x => x.i < est.length - 1 && /[,;:.!?…]["”'’)]*$/.test(est[x.i].w));
+    if (!P.length || !B.length) return est;
+    // bedste parring i rækkefølge: afstand koster, uparret pause .5, uparret punktum .3
+    const D = Array.from({ length: P.length + 1 }, () => []);
+    for (let p = 0; p <= P.length; p++) for (let b = 0; b <= B.length; b++) {
+      let best = p || b ? { c: 1e9 } : { c: 0, m: [] };
+      if (p && D[p - 1][b].c + .5 < best.c) best = { c: D[p - 1][b].c + .5, m: D[p - 1][b].m };
+      if (b && D[p][b - 1].c + (B[b - 1].end ? .3 : 0) < best.c) best = { c: D[p][b - 1].c + (B[b - 1].end ? .3 : 0), m: D[p][b - 1].m };
+      if (p && b) { const d = Math.abs(P[p - 1][0] - B[b - 1].t); if (d < .8 && D[p - 1][b - 1].c + d < best.c) best = { c: D[p - 1][b - 1].c + d, m: D[p - 1][b - 1].m.concat([[p - 1, b - 1]]) } }
+      D[p][b] = best;
+    }
+    const out = []; let from = 0, t = 0;
+    const add = (to, end) => out.push(...wordTimes(est.slice(from, to).map(w => w.w).join(' '), t, end));
+    for (const [p, b] of D[P.length][B.length].m) { add(B[b].i + 1, P[p][0]); from = B[b].i + 1; t = P[p][1] }
+    add(est.length, a.length / sr);
+    return out;
+  },
   // byg stemmesporet og en tidslinje hvor hvert ord har sin egen tid
   voiceTrack(res, beats) {
     const sr = res[0].sr, lead = .3, clips = [], tl = [];
@@ -28,7 +59,8 @@ const VM = {
     tl.forEach((x, i) => {
       const end = i < tl.length - 1 ? tl[i + 1].start : total;
       x.dur = end - x.start;
-      x.words = wordTimes(beats[i].say, x.voiceAt - x.start, x.voiceAt - x.start + x.sp);
+      const at = x.voiceAt - x.start;
+      x.words = VM.words(beats[i].say, clips[i].a, sr).map(w => ({ w: w.w, s: w.s + at, e: w.e + at }));
     });
     const pcm = new Float32Array(Math.ceil(total * sr));
     clips.forEach(c => pcm.set(c.a.subarray(0, Math.max(0, Math.min(c.a.length, pcm.length - Math.round(c.at * sr)))), Math.round(c.at * sr)));

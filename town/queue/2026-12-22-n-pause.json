@@ -1,0 +1,305 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Everyone Can Pause Time for Five Seconds… Except Me",
+ "hook": "EVERYBODY CAN|PAUSE TIME|except me",
+ "b": [
+  [
+   "In this town, everybody can pause time for five seconds. Except me. Huss, huss, huss.",
+   "FIVE SECONDS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look",
+     "kevin:run+frozen=.3+at=-2.2,-.3",
+     "linda:cheer+frozen=.3+at=1.5,-.3"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "cheer",
+     "mods": "frozen=.3"
+    }
+   }
+  ],
+  [
+   "You see, the baker pauses to catch his bread mid-air. Nobody ever sees it fall.",
+   "MID-AIR",
+   "",
+   {
+    "set": "house",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "baker:reach+frozen=.5"
+    ],
+    "shot": "medium",
+    "props": [
+     "breadair"
+    ]
+   }
+  ],
+  [
+   "Kids pause during tag, and the game takes three days.",
+   "TAG",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "kid:run+frozen=.5+at=-.8",
+     "kevin:run+frozen=.5+at=1"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And the old man pauses over his soup so it never gets cold. He has been eating the same bowl for years.",
+   "HOT SOUP",
+   "",
+   {
+    "set": "house",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "grandpa:stand+hold=soup+frozen=.4"
+    ],
+    "shot": "medium",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "My best friend Kevin pauses at the finish line and lets the tape hit him.",
+   "KEVIN",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer+frozen=.4+scale=1.2"
+    ],
+    "shot": "medium",
+    "props": [
+     "finish"
+    ]
+   }
+  ],
+  [
+   "My neighbor Linda pauses to grab the last donut before anyone can see.",
+   "LINDA",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "linda:reach+hold=donut",
+     "adult:panic+frozen=.1+at=1.5,-.6"
+    ],
+    "shot": "medium",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "But not me. My five seconds never came.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "room",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I ran while the world stood still.",
+   "DAY BY DAY",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "hero:run",
+     "adult:walk+frozen=.1+at=-1.4,-1",
+     "kid:cheer+frozen=.1+at=1.4,-1"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "No pause. No shortcuts. Just sore legs and a clock that never blinked.",
+   "NO SHORTCUTS",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "hero:run"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then came the town race, and everyone planned their little pauses.",
+   "THE RACE",
+   "",
+   {
+    "set": "city",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look",
+     "kevin:cheer",
+     "mayor:cheer"
+    ],
+    "shot": "wide",
+    "props": [
+     "finish"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "They laughed at the boy who could not stop a single second.",
+   "THEY LAUGHED",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad",
+     "kid:laugh",
+     "adult:laugh"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "laugh"
+    }
+   }
+  ],
+  [
+   "But five seconds is short. I passed them one by one while they were frozen in the turn.",
+   "ONE BY ONE",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "tense",
+    "cast": [
+     "hero:run",
+     "kid:run+frozen=.1+at=-1.5,-1",
+     "adult:run+frozen=.1+at=1.5,-1"
+    ],
+    "shot": "medium",
+    "count": 5
+   }
+  ],
+  [
+   "Forty laps around the square. All by myself. Nobody clapped. Silence.",
+   "SILENCE",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+at=0"
+    ],
+    "shot": "wide",
+    "props": [
+     "finish"
+    ],
+    "count": 40,
+    "crowd": {
+     "n": 8,
+     "act": "stand"
+    }
+   }
+  ],
+  [
+   "Kevin asked how I could run without a pause. I said, while you were pausing time, I kept running.",
+   "I KEPT RUNNING",
+   "",
+   {
+    "set": "city",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "kevin:look",
+     "hero:talk"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Now the whole town trains without pausing. The mayor calls it the honest way.",
+   "THE HONEST WAY",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "grandpa:run+at=-1.6",
+     "linda:run+at=0,-.4",
+     "kevin:run+at=1.6"
+    ],
+    "shot": "wide"
+   }
+  ],
+  [
+   "In this town, nobody needs five seconds anymore. Except me. I never needed them. Huss, huss, huss.",
+   "EXCEPT ME",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer",
+     "mayor:laugh"
+    ],
+    "shot": "medium",
+    "weather": "confetti",
+    "crowd": {
+     "n": 8,
+     "act": "cheer"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everyone Can Pause Time for Five Seconds… Except Me ⏸️",
+  "description": "In this town, everybody can pause time for five seconds. Except me. So I entered the town race.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "huss"
+  ]
+ }
+}

@@ -67,6 +67,10 @@ jobs:
           # baggrundsmusik (duckes under stemmen) + lyd i starten; falder tilbage til den rå lyd hvis noget går galt
           node auto/mix.cjs raw.mp4 "../${{ steps.next.outputs.file }}" ../video.mp4 stick || ffmpeg -v error -y -i raw.mp4 -c:v copy -c:a aac -b:a 192k -movflags +faststart ../video.mp4
 
+      - name: Tjek videoen (lyd, format, sort eller frosset billede)
+        if: steps.next.outputs.file
+        run: node site/auto/check.cjs video.mp4 ${{ steps.next.outputs.kind }}
+
       - name: Upload til YouTube
         id: up
         if: steps.next.outputs.file && !inputs.dryrun
@@ -90,9 +94,12 @@ jobs:
           git push
 
       - name: Gem videoen i 7 dage (til kontrol)
-        if: steps.next.outputs.file
+        if: always() && steps.next.outputs.file
         uses: actions/upload-artifact@v4
         with:
           name: video
-          path: video.mp4
+          path: |
+            video.mp4
+            video.check.jpg
+          if-no-files-found: ignore
           retention-days: 7

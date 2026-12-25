@@ -61,13 +61,44 @@ const cutsF = video.replace(/\.[a-z0-9]+$/i, '') + '.cuts.json';
 const cuts = fs.existsSync(cutsF) ? JSON.parse(fs.readFileSync(cutsF, 'utf8')) : [];
 boom(.05, kind === 'town' ? .3 : .45);
 cuts.forEach(c => whoosh(c, kind === 'town' ? .09 : .07));
+// lyde til det, der sker i billedet (tal, nys, vind, pause), skrevet af render3d.cjs
+const tone = (at, L, f) => { const s = Math.round(at * SR); for (let i = 0; i < L * SR && s + i < N; i++) if (s + i >= 0) outA[s + i] += f(i / SR) };
+const S = x => Math.sin(2 * Math.PI * x), sfxF = cutsF.replace('.cuts.json', '.sfx.json');
+(fs.existsSync(sfxF) ? JSON.parse(fs.readFileSync(sfxF, 'utf8')) : []).forEach(({ t, k, d }) => {
+  if (k === 'ding') tone(t, .9, x => (S(1319 * x) + .6 * S(1976 * x) + .3 * S(2637 * x)) * Math.exp(-x * 5) * .11);
+  if (k === 'pop') tone(t, .12, x => S((300 + 2600 * x) * x) * Math.exp(-x * 30) * .22);
+  if (k === 'stop') tone(t, .35, x => S((520 - 900 * x) * x) * Math.exp(-x * 9) * .16);
+  if (k === 'wind') { let lp = 0; tone(t, d, x => { const a = .02 + .015 * Math.sin(x * 3); lp += (noise() - lp) * a; return lp * .55 * Math.min(1, x / .3, (d - x) / .3) }) }
+});
+
+// ---------- lydstyrke: -14 LUFS (YouTubes niveau), toppe under -1 dBTP ----------
+// YouTube skruer ned for høj lyd, men aldrig op for lav, så en for lav video bare lyder svagere end naboerne.
+const LUFS = -14, TP = -1;
+function measure(f, af = '') {
+  const r = spawnSync('ffmpeg', ['-hide_banner', '-nostats', '-i', f, '-af', af + 'loudnorm=I=-14:TP=-1:LRA=11:print_format=json', '-f', 'null', '-'], { encoding: 'utf8', maxBuffer: 1 << 26 });
+  const j = r.status === 0 && r.stderr.match(/\{[^{}]*"input_i"[^{}]*\}/); if (!j) throw new Error('kunne ikke måle lydstyrken: ' + r.stderr.slice(-300));
+  const m = JSON.parse(j[0]); return { i: +m.input_i, tp: +m.input_tp };
+}
+// fast forstærkning + blød limiter (4x oversampling fanger toppe mellem samples); måles og efterjusteres
+function loudFilter(f) {
+  let gain = 0, af = '', m = measure(f);
+  if (!isFinite(m.i)) throw new Error('videoen har ingen hørbar lyd');
+  console.log(`lyd før: ${m.i} LUFS, top ${m.tp} dBTP`);
+  for (let k = 0; k < 4 && (!k || Math.abs(LUFS - m.i) > .3); k++) {
+    gain += LUFS - m.i;
+    af = `aresample=192000,volume=${gain.toFixed(2)}dB,alimiter=limit=${(10 ** ((TP - .7) / 20)).toFixed(4)}:attack=4:release=80:level=false,aresample=${SR}`;
+    m = measure(f, af + ',');
+  }
+  console.log(`lyd efter: ${m.i} LUFS, top ${m.tp} dBTP`);
+  return af;
+}
 
 // ---------- skriv ----------
 let pk = 0; for (let i = 0; i < N; i++) pk = Math.max(pk, Math.abs(outA[i])); const k = pk > .98 ? .98 / pk : 1;
 const pcm = Buffer.alloc(N * 2); for (let i = 0; i < N; i++) pcm.writeInt16LE(Math.round(Math.max(-1, Math.min(1, outA[i] * k)) * 32767), i * 2);
 const h = Buffer.alloc(44); h.write('RIFF', 0); h.writeUInt32LE(36 + pcm.length, 4); h.write('WAVEfmt ', 8); h.writeUInt32LE(16, 16); h.writeUInt16LE(1, 20); h.writeUInt16LE(1, 22); h.writeUInt32LE(SR, 24); h.writeUInt32LE(SR * 2, 28); h.writeUInt16LE(2, 32); h.writeUInt16LE(16, 34); h.write('data', 36); h.writeUInt32LE(pcm.length, 40);
 const wav = out + '.mix.wav'; fs.writeFileSync(wav, Buffer.concat([h, pcm]));
-const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', video, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: 'inherit' });
+const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', video, '-i', wav, '-map', '0:v', '-map', '1:a', '-af', loudFilter(wav), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: 'inherit' });
 fs.unlinkSync(wav); if (r.status) process.exit(1);
 fs.writeFileSync(out + '.credit.txt', credit);
 if (process.env.GITHUB_OUTPUT && credit) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'music=' + credit + '\n');

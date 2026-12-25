@@ -2,6 +2,7 @@
 //  - timer i "longHours": en lang film fra kanal/long/ (16:9, 8-10 min)
 //  - timer i "skipHours": ingenting (pause)
 //  - alle andre timer: en Short fra kanal/queue/
+//  - "longFallback": false = lav ikke en Short, når der mangler en lang film
 // Hver time bruges højst én gang (state.lastSlot), så en lang film, der tager over en time
 // at lave, ikke får den næste time til at blive sprunget over.
 // Skriver file=, name=, kind= (short/long) og slot= til GITHUB_OUTPUT, eller ingenting.
@@ -22,7 +23,7 @@ const want = process.env.KIND || ((cfg.longHours || []).includes(hour) ? 'long' 
 if (want === 'skip') { console.log('Pausetime kl. ' + hour); process.exit(0) }
 const list = sub => fs.existsSync(path.join(dir, sub)) ? fs.readdirSync(path.join(dir, sub)).filter(f => f.endsWith('.json')).sort() : [];
 let kind = want, sub = kind === 'long' ? 'long' : 'queue', files = list(sub);
-if (!files.length && kind === 'long') { console.log('Ingen lange film i kø, laver en Short i stedet'); kind = 'short'; sub = 'queue'; files = list(sub) }
+if (!files.length && kind === 'long' && cfg.longFallback !== false) { console.log('Ingen lange film i kø, laver en Short i stedet'); kind = 'short'; sub = 'queue'; files = list(sub) }
 if (!files.length) { console.log('::warning::Køen er tom i ' + dir + '/' + sub + ' - ingen video kan laves'); process.exit(0) }
 out('file=' + path.join(dir, sub, files[0]));
 out('name=' + files[0]);

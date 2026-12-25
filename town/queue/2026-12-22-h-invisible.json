@@ -1,0 +1,301 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Everybody Is Invisible",
+ "hook": "EVERYBODY IS INVISIBLE|except me",
+ "rule": "glass",
+ "b": [
+  [
+   "In this town, everybody is invisible. You can only see their clothes. Except me. My face is right there. Huss, huss, huss.",
+   "ONLY CLOTHES",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand",
+     "linda:talk+at=-1.5,-.4",
+     "kevin:cheer+at=1.5,-.4"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "You see, the teacher writes with chalk that hangs in the air next to a floating cardigan.",
+   "FLOATING CHALK",
+   "",
+   {
+    "set": "school",
+    "act": "point",
+    "mood": "calm",
+    "cast": [
+     "teacher:point+hold=chalk"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "The mayor gives his speeches from an empty suit on a stick.",
+   "EMPTY SUIT",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mayor:talk"
+    ],
+    "shot": "low",
+    "props": [
+     "podium"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "Even the dog wears a little coat, so people know where he is. Nobody has been found in hide and seek since 1974.",
+   "FOUND SINCE 1974",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "dog:walk+glass",
+     "kid:laugh"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "My best friend Kevin is a red t-shirt on the swings. He says faces are overrated. He has never seen his own.",
+   "RED T-SHIRT",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer"
+    ],
+    "shot": "medium",
+    "props": [
+     "swing"
+    ]
+   }
+  ],
+  [
+   "My neighbor Linda picks her outfits for weeks, because that is all anybody ever sees of her.",
+   "ALL THEY SEE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "linda:look"
+    ],
+    "shot": "medium",
+    "props": [
+     "laundry"
+    ]
+   }
+  ],
+  [
+   "But not me. The whole town looks away when my face walks past.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad"
+    ],
+    "shot": "close",
+    "crowd": {
+     "n": 8,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I learned to read faces. Mine was the only one left to read.",
+   "READ FACES",
+   "",
+   {
+    "set": "room",
+    "act": "think",
+    "mood": "calm",
+    "cast": [
+     "hero:think"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then came the Clothing Parade, the one day the whole town shows off suits and laughs at the only kid with a face.",
+   "CLOTHING PARADE",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad",
+     "adult:laugh",
+     "kid:laugh"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 10,
+     "act": "laugh"
+    },
+    "props": [
+     "bunting"
+    ]
+   }
+  ],
+  [
+   "Halfway down Main Street, a wind took the mayor's empty suit clean off the stick and rolled it under a truck.",
+   "GONE",
+   "",
+   {
+    "set": "street",
+    "act": "panic",
+    "mood": "tense",
+    "cast": [
+     "mayor:panic"
+    ],
+    "shot": "medium",
+    "wind": true,
+    "props": [
+     "suitstick@1.4,-.2"
+    ]
+   }
+  ],
+  [
+   "Without his suit, the mayor was nothing. A voice in the road, shouting about collars.",
+   "A VOICE IN THE ROAD",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "mayor:panic"
+    ],
+    "shot": "wide",
+    "wind": true
+   }
+  ],
+  [
+   "I ran against the wind, picked up the suit, and looked straight at where his face should be.",
+   "AGAINST THE WIND",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "danger",
+    "cast": [
+     "hero:run+hold=suit"
+    ],
+    "shot": "medium",
+    "wind": true
+   }
+  ],
+  [
+   "The mayor put his suit back on. Then I found the lost parade kids, his speech notes and three dropped gloves. Eleven lost things. All by myself.",
+   "ELEVEN THINGS",
+   "",
+   {
+    "set": "city",
+    "act": "reach",
+    "mood": "tense",
+    "cast": [
+     "hero:reach+hold=suit",
+     "kid:stand"
+    ],
+    "shot": "medium",
+    "count": 11
+   }
+  ],
+  [
+   "The parade went quiet. A thousand sleeves stood still, all pointed at my face.",
+   "QUIET",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "hero:stand"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 12,
+     "act": "point"
+    }
+   }
+  ],
+  [
+   "Linda asked how I found anything. I said, while you were hiding behind your clothes, I learned to look at people.",
+   "LOOK AT PEOPLE",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "linda:talk",
+     "hero:talk"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Now the tailor paints a little face on every suit, and kids line up after school so I can teach them faces. In this town, everybody is still invisible. But everybody knows my name. Huss, huss, huss.",
+   "MY FACE",
+   "",
+   {
+    "set": "city",
+    "act": "point",
+    "mood": "calm",
+    "cast": [
+     "hero:point",
+     "adult:cheer",
+     "kid:cheer"
+    ],
+    "shot": "wide",
+    "weather": "confetti",
+    "crowd": {
+     "n": 10,
+     "act": "cheer"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everybody Is Invisible 👕",
+  "description": "In this town, everybody is invisible. You can only see their clothes. Except me. Then the wind took the mayor's suit.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "huss"
+  ]
+ }
+}

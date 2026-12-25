@@ -1,0 +1,317 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Everybody Floats One Meter Off the Ground",
+ "hook": "EVERYBODY FLOATS|except me",
+ "rule": "float=1.1",
+ "b": [
+  [
+   "In this town, everybody floats one meter off the ground. Except me. My feet sit flat in the dirt. Huss, huss, huss.",
+   "ONE METER",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand",
+     "linda:cheer+at=-1.4,-.4",
+     "kevin:cheer+float=1.7+at=1.4,-.4"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "You see, the mailman floats the letters up to second floor windows without a ladder.",
+   "NO LADDER",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "mailman:reach+float=2.3+hold=letter"
+    ],
+    "shot": "medium",
+    "weather": "papers"
+   }
+  ],
+  [
+   "The mayor gives his speeches from the air, and his notes fall on our heads like leaves.",
+   "NOTES FALLING",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mayor:talk+float=1.9"
+    ],
+    "shot": "low",
+    "weather": "papers",
+    "snowAmt": 0.08,
+    "crowd": {
+     "n": 8,
+     "act": "look",
+     "mods": "float=.5"
+    }
+   }
+  ],
+  [
+   "Even the crossing guard floats over traffic, and the cars just drive under him while he eats lunch.",
+   "UNDER HIM",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "guard:stand+float=2.3+hold=bread"
+    ],
+    "shot": "medium",
+    "props": [
+     "drivecar"
+    ]
+   }
+  ],
+  [
+   "My best friend Kevin floats so high that his mom ties him to the fence like a birthday balloon.",
+   "BIRTHDAY BALLOON",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer+float=2.6+tether",
+     "mom:look+free"
+    ],
+    "shot": "medium",
+    "props": [
+     "fence"
+    ]
+   }
+  ],
+  [
+   "My neighbor Linda dusts her ceiling every morning, upside down, without a chair.",
+   "UPSIDE DOWN",
+   "",
+   {
+    "set": "house",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "linda:stand+float=1.6+upside+hold=duster"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "But not me. My sneakers sit flat on the ground, and the whole town pretends not to see me down there.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad"
+    ],
+    "shot": "close",
+    "crowd": {
+     "n": 8,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I ran every road in town while everybody else just drifted.",
+   "DAY BY DAY",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "hero:run",
+     "kid:stand+at=-1.4,-1",
+     "adult:stand+at=1.5,-1.2"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then came the Float Parade, the one day the whole town lines the streets and laughs at me.",
+   "FLOAT PARADE",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad",
+     "linda:laugh",
+     "kevin:laugh"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 10,
+     "act": "laugh"
+    },
+    "props": [
+     "bunting"
+    ]
+   }
+  ],
+  [
+   "Halfway through the parade, the north wind came off the hills like a hand.",
+   "NORTH WIND",
+   "",
+   {
+    "set": "city",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mayor:look+blow=.2",
+     "linda:panic+blow=.3"
+    ],
+    "shot": "medium",
+    "wind": true,
+    "props": [
+     "bunting"
+    ]
+   }
+  ],
+  [
+   "A thousand floaters grabbed porches and lamp posts, and old Mr. Green sailed over the rooftops.",
+   "OVER THE ROOFTOPS",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "grandpa:panic+float=4+blow=.8",
+     "adult:panic+float=2+blow=.5"
+    ],
+    "shot": "wide",
+    "wind": true,
+    "props": [
+     "chimney"
+    ]
+   }
+  ],
+  [
+   "I ran the only direction nobody else could go. Down. Along the ground, under the flying laundry.",
+   "DOWN",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "danger",
+    "cast": [
+     "hero:run"
+    ],
+    "shot": "medium",
+    "wind": true,
+    "props": [
+     "laundry"
+    ]
+   }
+  ],
+  [
+   "Rope from Linda's fence to the old chimney. Mr. Green first, then Mrs. Bell, then eleven more. Fourteen people. All by myself.",
+   "FOURTEEN PEOPLE",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "tense",
+    "cast": [
+     "hero:reach",
+     "grandpa:panic+float=2+tether+at=1.5,-.4"
+    ],
+    "shot": "medium",
+    "wind": true,
+    "count": 14,
+    "props": [
+     "fence"
+    ]
+   }
+  ],
+  [
+   "Then the wind stopped, and the whole town hung there in the quiet, looking down at me.",
+   "SILENCE",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "hero:stand"
+    ],
+    "shot": "wide",
+    "crowd": {
+     "n": 10,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Linda asked how I stayed on the ground. I said, while you were floating, I was learning to walk.",
+   "LEARNING TO WALK",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "linda:talk",
+     "hero:talk"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Now there is Walking School on Saturdays, and the whole town practices touching dirt. In this town, everybody still floats one meter off the ground. Except me, and everybody who follows me on Saturdays. Huss, huss, huss.",
+   "EXCEPT ME",
+   "",
+   {
+    "set": "city",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer",
+     "kid:walk+free+at=-1.6,-.6",
+     "linda:stand+float=.35+at=1.6,-.5"
+    ],
+    "shot": "medium",
+    "weather": "confetti",
+    "crowd": {
+     "n": 8,
+     "act": "cheer",
+     "mods": "float=.4"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everybody Floats One Meter Off the Ground 🎈",
+  "description": "In this town, everybody floats one meter off the ground. Except me. Then the north wind came to the Float Parade.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "huss"
+  ]
+ }
+}

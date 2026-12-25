@@ -2,7 +2,7 @@
 
 Fungerer præcis som `kanal/`, men uploader til den anden YouTube-kanal.
 - `queue/`, `done/`, `config.json`, `state.json`, `stats.json`, `laering.md` – samme betydning som i `kanal/`.
-- Workflow: `.github/workflows/town-auto.yml` (tjekker hvert 20. minut; en ny video starter, når der er gået `everyHours` - 0,25 time siden sidste upload: everyHours 1 giver ca. 18 om dagen) og `town-stats.yml` (tal hver nat).
+- Workflow: `.github/workflows/town-auto.yml` (tjekker hvert 20. minut; en ny video starter, når der er gået `everyHours` - 0,25 time siden sidste upload: everyHours 4 giver ca. 6 om dagen) og `town-stats.yml` (tal hver nat).
 - Login til kanal 2 ligger som GitHub-hemmeligheder: YT2_CLIENT_ID, YT2_CLIENT_SECRET, YT2_REFRESH_TOKEN.
   Mangler YT2_REFRESH_TOKEN, springer workflowet bare over (ingen fejl).
 
@@ -17,6 +17,21 @@ Ekstra felter i scene-objektet (alle valgfri):
 - `shot2`: anden indstilling i lange beats (over 2,8 sek. klippes der automatisk midtvejs), `oneShot`: true for ét langt skud.
 - Baggrunden har af sig selv biler, skyer og forbipasserende.
 
+## Vis reglen (nyt 25. dec 2026)
+Det vigtigste i hver video: billedet skal vise det, der bliver fortalt. Svæver alle i byen, skal de svæve på skærmen. Listerne over alt, der findes, står øverst i `town3d/rules.js`. Tjek altid med `node auto/manus.cjs town/queue/*.json`.
+
+Øverst i manus:
+- `rule`: effekt på alle undtagen hovedpersonen, fx `"float=1.1"`, `"glass"`, `"hair=mood"`, `"wall=L3"`.
+- `hook`: skiltet i første billede, `|` giver ny linje, sidste linje bliver rød: `"EVERYBODY FLOATS|except me"`.
+
+En figur skrives `type:handling+effekt=værdi+effekt`, fx `"kevin:cheer+float=2.6+tether"`:
+- Faste personer, der altid ser ens ud: kevin, linda, grandma, grandpa, teacher, baker, mailman, guard, driver.
+- Effekter: `float=højde`, `upside`, `wall=L2.6` (venstre væg i 2,6 m, `R` er højre), `glass` (usynlig, kun tøj), `hair=farve|mood|rainbow|gold|turnblue`, `frozen=sekunder` (fryser efter så lang tid), `mirror=handling` (spejlbillede, `mirror` alene kopierer), `sneeze=stars|glitter|snow|wet` (sammen med handlingen `sneeze`), `hold=ting`, `say=Tekst_med_understreg` (taleboble), `tether` (snor), `blow` (blæser væk), `pack` (rygsæk med sten).
+- Styring: `at=x,z` (plads), `free` (reglen gælder ikke), `face=`, `scale=`, `turn=`, `emo=none`.
+
+I scenen: `props` (ting som `moneytree`, `podium`, `finish`; plads med `podium@1,0`), `crowd: {n, act, mods}` (publikum), `count: 14` (stort tal, der tæller op med et pling), `wind: true`, `weather` har også `bills` og `papers`.
+Kameraet finder selv afstanden, så alle kommer med. Hovedpersonen skal stå ved siden af mindst én, der følger reglen, i beat 1.
+
 ## Musik og lyd
 `auto/mix.cjs` bruger **altid** `"In This Town Classic"` (`music/In_This_Town_Classic.wav`) på alle videoer med `kind = town`, både Shorts og samlevideoer. Det er en original, licensfri (CC0) 40-sek. loop i samme mørke, drømmende stemning som "Numbers"/TEMPOREX, som de største In This Town-videoer bruger – dog uden ophavsret, så kanalen kan monetariseres.
 Musikken ligger ca. 9 dB under stemmen, duckes ved tale, falder ud i stilhedsmomentet og krediteres automatisk i beskrivelsen. `whoosh` ved hvert klip.
@@ -25,3 +40,6 @@ Sæt `"rate": 1.32` i manus for den hurtige, lidt højere fortællerstemme (`aut
 
 ## Lange samlevideoer (4 om dagen)
 `.github/workflows/long-kanal2.yml` kører kl. ca. 08.41, 12.41, 16.41 og 20.41 dansk tid. `auto/long.cjs town` samler 8 historier (helst nogle der allerede er lagt op som Shorts) til én "In This Town Stories Compilation #N" i 16:9 (1280×720, ca. 9-10 min), som laves i 3D og lægges op som almindelig video. Brugte historier huskes i `town/long.json`.
+
+## Fast lydstyrke og tjek før upload
+`auto/mix.cjs` løfter alle videoer til -14 LUFS (YouTubes niveau) med toppe under -1 dBTP. `auto/check.cjs` tjekker den færdige video og stopper upload ved manglende lyd, forkert format, sort eller frosset billede. Kontrolbillederne ligger sammen med videoen under GitHub Actions i 7 dage.

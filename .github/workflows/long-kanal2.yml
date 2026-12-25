@@ -44,6 +44,9 @@ jobs:
           node auto/tts.cjs ../long.json ../tmp
           W=1280 H=720 node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../tmp/raw.mp4
           node auto/mix.cjs ../tmp/raw.mp4 ../long.json ../video.mp4 town
+      - name: Tjek videoen (lyd, format, sort eller frosset billede)
+        if: steps.next.outputs.file
+        run: node site/auto/check.cjs video.mp4 long
       - name: Upload til YouTube
         id: up
         if: steps.next.outputs.file && !inputs.dryrun

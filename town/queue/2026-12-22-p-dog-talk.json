@@ -1,0 +1,291 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.32,
+ "ti": "In This Town, Everyone Understands What Dogs Say… Except Me",
+ "hook": "EVERYBODY SPEAKS DOG|except me",
+ "b": [
+  [
+   "In this town, everybody understands what dogs say. Except me. Huss, huss, huss.",
+   "DOG TALK",
+   "",
+   {
+    "set": "street",
+    "act": "think",
+    "mood": "calm",
+    "cast": [
+     "hero:think",
+     "dog:stand+say=Nice_hat,_kid.+at=1.3,.5"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 6,
+     "act": "laugh"
+    }
+   }
+  ],
+  [
+   "You see, the baker's dog orders his own bread. Two bones, no mustard.",
+   "TWO BONES",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "dog:stand+say=Two_bones._No_mustard.+at=.9,.6",
+     "baker:reach+hold=bread+at=-.7"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "At school, the kids' dogs trade snacks under the desks and argue about homework.",
+   "SNACK TRADE",
+   "",
+   {
+    "set": "school",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "kid:look+at=-1.2",
+     "dog:stand+say=That_is_wrong.+at=.4,.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And the mayor's dog wrote the town anthem. Nobody dares to say it's just howling.",
+   "THE ANTHEM",
+   "",
+   {
+    "set": "city",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "mayor:sad+at=-.9+emo=none",
+     "dog:stand+say=Awoooo!+at=.9,.6"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 8,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "My best friend Kevin's dog counts his pushups and barks at cheating.",
+   "KEVIN",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "kevin:run+at=-1",
+     "dog:run+say=That_was_only_nine.+at=.8,.6"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "My neighbor Linda's dog gives honest notes on her cooking. Brutally honest.",
+   "LINDA",
+   "",
+   {
+    "set": "house",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "linda:sad+hold=soup+at=-.8",
+     "dog:stand+say=Too_much_salt.+at=.9,.6"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Grandma's dog tells stories from her puppy years. Twice, if you ask nicely.",
+   "GRANDMA",
+   "",
+   {
+    "set": "house",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "grandma:stand+at=-.8",
+     "dog:stand+say=Back_in_my_day...+at=.9,.6"
+    ],
+    "shot": "medium",
+    "props": [
+     "bench@-.8,-.8"
+    ]
+   }
+  ],
+  [
+   "But not me. Dogs barked, and I heard barking.",
+   "BUT NOT ME",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=-.8",
+     "dog:stand+say=???+at=.9,.6"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Huss, huss, huss. Day by day, I learned the slow way. Fetch. Treats. Time.",
+   "FETCH. TREATS. TIME.",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=ball+at=-.8",
+     "dog:walk+at=.9,.6"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "No translation. Just a tail, a look, and me showing up every single morning.",
+   "EVERY MORNING",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk",
+     "dog:walk+at=-3.4,.4"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then the storm night came, and the mayor's little dog ran off into the rain.",
+   "LOST DOG",
+   "",
+   {
+    "set": "city",
+    "act": "panic",
+    "mood": "danger",
+    "cast": [
+     "mayor:panic",
+     "adult:panic"
+    ],
+    "shot": "wide",
+    "night": true,
+    "weather": "rain"
+   }
+  ],
+  [
+   "Everyone asked the dogs where she went. Every dog said a different park.",
+   "DIFFERENT PARKS",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "dog:stand+say=North_park!+at=-1.1,.6",
+     "dog:stand+say=South_park!+at=1.2,.2"
+    ],
+    "shot": "medium",
+    "night": true,
+    "weather": "rain"
+   }
+  ],
+  [
+   "I didn't ask. I checked under the porches, the one place scared dogs really go.",
+   "UNDER THE PORCH",
+   "",
+   {
+    "set": "street",
+    "act": "hide",
+    "mood": "tense",
+    "cast": [
+     "hero:hide+at=-1,1",
+     "dog:stand+scale=.6+at=.6,0"
+    ],
+    "shot": "medium",
+    "night": true,
+    "props": [
+     "porch"
+    ],
+    "weather": "rain"
+   }
+  ],
+  [
+   "Twelve streets, one wet ball of fur. All by myself. The whole town went quiet. Silence.",
+   "TWELVE STREETS",
+   "",
+   {
+    "set": "street",
+    "act": "carry",
+    "mood": "calm",
+    "cast": [
+     "hero:carry+hold=puppy",
+     "mayor:cheer"
+    ],
+    "shot": "medium",
+    "count": 12,
+    "sky": "day"
+   }
+  ],
+  [
+   "Kevin asked how I found her without a single word. I said, while you were listening, I was watching. Dogs talk with their tails.",
+   "TALK WITH TAILS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "kevin:look",
+     "hero:talk"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "In this town, I still can't hear a single dog word. But every dog in town talks to me anyway. Huss, huss, huss.",
+   "EXCEPT ME",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+at=0",
+     "dog:walk+at=-1.3,.7",
+     "dog:walk+at=1.3,.7"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 8,
+     "act": "cheer"
+    },
+    "weather": "confetti"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Everyone Understands What Dogs Say… Except Me 🐶",
+  "description": "In this town, everybody understands dogs. Except me. Then the mayor's dog ran off in the storm.\n\nEvery town has a strange rule. New story every few hours. Follow so you don't miss the next one.\n#inthistown #huss #animation #story #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "funny",
+   "shorts",
+   "huss"
+  ]
+ }
+}

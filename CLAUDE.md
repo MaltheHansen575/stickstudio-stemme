@@ -1,0 +1,36 @@
+# Stickstudio: AI-Shorts til Malthes to YouTube-kanaler
+
+- Dette ene projekt styrer alle Malthes kanaler. `DRIFT.md` er planen for den daglige runde, fælles læring og nye kanaler (Facebook og Instagram). Opret ikke en opgave pr. kanal.
+- `kanal/` = Stickmind (stickman, `cine.js`), `town/` = In This Town (3D, `town3d/`). Læs `LÆSMIG.md` og `laering.md` i mappen, før du ændrer noget.
+- GitHub Actions laver og uploader videoerne fra `main`. Alt på `main` bliver derfor offentligt af sig selv: læg kun manus i `queue/` på `main`, og ret kun `config.json` (pause), når Malthe har sagt ja.
+
+## Skills: vælg dem selv
+Malthe vil ikke slå skills til og fra. Vælg den, der passer til opgaven, og brug den uden at spørge. Brug kun dem, opgaven har brug for, for Malthe vil spare på sit forbrug. Mangler en skill (de ligger på Mac'en, ikke i skyen), så følg reglerne her i filen.
+
+| Opgave | Skill |
+|---|---|
+| Finde idéer til nye videoer | `yt-ideas` |
+| Skrive et manus | `yt-hook` til beat 1, `yt-script` til resten, `yt-human` før det gemmes |
+| Titel, beskrivelse, tags | `yt-title`, `yt-seo` |
+| Se tal, og hvor folk falder fra | `yt-stats`, `yt-retention` (først `stats.json`, den er gratis) |
+| Svare på kommentarer | `yt-reply` (send først, når Malthe har sagt ja) |
+| Klippe, måle lyd, tjekke en videofil | `ffmpeg-skill` |
+| Ændre animation, klip eller tekst på skærmen | reglerne i `remotion-motion-graphics` (motoren er stadig Three.js og canvas) |
+| En helt ny videotype, der ikke er town3d eller stickman | `hyperframes` |
+| Fejl | `systematic-debugging` |
+| Ændre kode | `ponytail` (den erstatter `karpathy-guidelines`, brug ikke begge), og `verification-before-completion` før du siger, det virker |
+
+## Sådan laves en In This Town-video
+1. Skriv manus efter `town/LÆSMIG.md`. **Hvert beat skal vise det, der bliver sagt.** Sæt `rule` og `hook`.
+2. `node auto/manus.cjs town/queue/*.json` skal være uden fejl.
+3. Ved ændringer i `town3d/`: lav stillbilleder med `auto/render3d.cjs ... --stills=`, og se på dem.
+4. `auto/check.cjs` på den færdige video.
+
+## Sådan laves en Stickmind-video
+1. Skriv manus efter `kanal/LÆSMIG.md` og `kanal/laering.md`. Samme regel som ovenfor: **nævnes en ting, skal den ses** (`set`, `act`, `props`), og billedet skal skifte.
+2. `node auto/manus.cjs kanal/queue/*.json kanal/long/*.json` skal være uden fejl.
+3. Ved ændringer i `cine.js` eller `stick.js`: lav en prøvevideo med `auto/render.cjs`, og se på den.
+4. `auto/check.cjs` på den færdige video.
+
+## Når du skriver til Malthe
+Enkelt dansk uden fagord. Start med det, Malthe skal vide eller gøre. Højst ét spørgsmål ad gangen, med din anbefaling.
