@@ -13,8 +13,9 @@ function pickMusic(d) {
   const idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'music/index.json'), 'utf8'));
   const have = idx.filter(m => fs.existsSync(path.join(ROOT, 'music', m.file)));
   if (!have.length) return null;
-  if (kind === 'town') return have.find(x => x.title === 'In This Town Theme') || have[0];
   if (d.music) { const m = have.find(x => x.title === d.music || x.file === d.music); if (m) return m }
+  // In This Town skifter mellem egne melodier: næste melodi, hver gang en video er lagt op
+  if (kind === 'town') { const own = have.filter(x => x.original), done = path.join(ROOT, 'town/done'); if (own.length) return own[(fs.existsSync(done) ? fs.readdirSync(done).length : 0) % own.length] }
   const sc = (d.b || []).map(b => (b[3] || {}).mood || 'calm');
   const danger = sc.filter(m => m === 'danger').length / Math.max(1, sc.length), tense = sc.filter(m => m === 'tense').length / Math.max(1, sc.length);
   let mood = kind === 'town' ? (danger > .35 ? 'mystery' : 'funny') : (danger > .3 ? 'action' : tense > .4 ? 'tense' : 'adventure');

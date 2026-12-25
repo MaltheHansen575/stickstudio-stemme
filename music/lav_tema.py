@@ -1,7 +1,9 @@
 # Laver music/In_This_Town_Theme: egen melodi (CC0), rolig og drømmende. 24 takter, går op i sig selv.
 # Spilles ind i 92 slag/min og sænkes så til 75 ("slowed"), som lyden i de store In This Town-videoer. Kun tempo og klang ligner, ikke melodien.
-# Brug: python3 music/lav_tema.py  (skriver tema.wav), derefter: ffmpeg -i tema.wav music/In_This_Town_Theme.flac
-import numpy as np, wave
+# Tre melodier: 1 = Theme (drømmende), 2 = Night (trist), 3 = Morning (varm). Videoerne skifter mellem dem.
+# Brug: python3 music/lav_tema.py 1  (skriver tema.wav), derefter: ffmpeg -i tema.wav music/In_This_Town_Theme.flac
+import numpy as np, wave, sys
+V=int(sys.argv[1]) if len(sys.argv)>1 else 1
 SR=48000; BPM=92; b=60/BPM; bars=24; N=int(round(bars*4*b*SR)); rng=np.random.default_rng(7)
 bus={k:np.zeros(N) for k in('gtr','keys','lead','bass','drum')}
 hz=lambda n:440*2**((n-69)/12)
@@ -33,10 +35,16 @@ def lead(notes):                            # fløjtende synth, der glider melle
 # akkorder pr. takt (rod til bas, stemme til guitar/klaver)
 A=[(41,(57,60,64,67)),(38,(57,60,65,69)),(46,(58,62,65,69)),(43,(58,62,65,69)),(41,(57,60,64,67)),(45,(55,60,64,67)),(46,(58,62,65,69)),(48,(58,62,64,67))]
 B=[(46,(58,62,65,69)),(45,(57,60,64,67)),(43,(58,62,65,70)),(41,(57,60,65,69)),(46,(58,62,65,69)),(45,(57,60,64,69)),(43,(58,62,65,67)),(48,(58,62,65,67))]
-form=A+A+B
+if V==2:
+    A=[(45,(55,60,64,69)),(41,(57,60,64,67)),(48,(55,60,64,67)),(43,(55,59,62,67)),(38,(57,60,62,65)),(45,(55,60,64,69)),(41,(57,60,64,69)),(40,(56,59,62,64))]
+    B=[(41,(57,60,64,67)),(43,(55,59,62,67)),(45,(57,60,64,67)),(45,(55,60,64,69)),(41,(57,60,64,67)),(43,(55,59,62,67)),(40,(55,59,62,64)),(40,(56,59,62,64))]
+if V==3:
+    A=[(43,(55,59,62,66)),(40,(55,59,62,64)),(48,(55,59,60,64)),(38,(57,62,66,69)),(47,(57,59,62,66)),(40,(55,59,62,64)),(45,(55,60,64,67)),(38,(57,60,62,66))]
+    B=[(48,(55,59,60,64)),(38,(57,62,66,69)),(47,(57,59,62,66)),(40,(55,59,62,64)),(48,(55,59,60,64)),(38,(57,62,66,69)),(43,(55,59,62,66)),(38,(57,60,62,66))]
+form=A+A+B; arp={1:(0,1,2,3,2,1,3,2),2:(0,2,3,2,1,2,3,1),3:(0,2,1,3,0,2,3,1)}[V]
 for i,(r,ch) in enumerate(form):
     t0=i*4*b
-    for k,(st,s) in enumerate(zip((0,1,2,3,2,1,3,2),(0,.5,1,1.5,2,2.5,3,3.5))):
+    for k,(st,s) in enumerate(zip(arp,(0,.5,1,1.5,2,2.5,3,3.5))):
         n=ch[st]+12;sw=.035 if k%2 else 0;add('gtr',t0+s*b+sw,pluck(n,1.5),.55 if k%4 else .75)
     for st,n in enumerate(ch):add('keys',t0+.012*st,ep(n,2.5*b),.2);add('keys',t0+2.5*b+.012*st,ep(n,1.4*b),.13)
     for s,d,o in((0,1.4,0),(1.5,.9,0),(2.5,.45,7),(3,.9,0)):
@@ -56,6 +64,15 @@ for i,(r,ch) in enumerate(form):
 m1=[(72,1.5),(69,.5),(67,1),(0,1),(65,1),(67,.5),(69,1.5),(0,1), (74,1.5),(72,.5),(69,1),(0,1),(70,.5),(69,.5),(67,2),(0,1)]
 m2=[(72,1),(76,1),(74,.5),(72,.5),(0,1),(67,1),(69,.5),(72,1.5),(0,1), (74,1),(77,1),(74,1),(72,1),(70,.5),(69,.5),(67,2),(0,1)]
 m3=[(77,1.5),(76,.5),(74,2),(76,1.5),(74,.5),(72,2),(74,1),(72,.5),(70,1.5),(0,1),(72,3),(0,1)]
+if V==2:
+    m1=[(76,2),(74,.5),(72,.5),(69,1),(72,1.5),(74,.5),(72,1),(0,1),(67,2),(72,1),(74,1),(71,2.5),(0,1.5)]
+    m2=[(77,1.5),(76,.5),(74,1),(69,1),(76,2),(72,1),(0,1),(69,1),(72,1),(76,1),(74,1),(71,1.5),(68,1.5),(0,1)]
+    m3=[(69,1),(72,1),(76,2),(74,1.5),(71,.5),(67,2),(76,2),(79,1),(76,1),(76,2.5),(0,1.5)]
+if V==3:
+    m1=[(74,1),(71,1),(67,1),(0,1),(71,1.5),(69,.5),(67,1),(0,1),(76,1),(74,1),(72,.5),(71,1.5),(69,3),(0,1)]
+    m2=[(78,1.5),(76,.5),(74,2),(71,1),(74,1),(76,1),(0,1),(72,1),(71,1),(69,1),(67,1),(66,1.5),(69,1.5),(0,1)]
+    m3=[(76,2),(79,1),(76,1),(74,1.5),(72,.5),(69,2),(74,2),(71,1),(74,1),(74,2),(0,2)]
+assert all(sum(d for _,d in m)==16 for m in(m1,m2,m3))
 add('lead',0,lead(m1),.30);add('lead',16*b,lead(m2),.30);add('lead',32*b,lead(m1),.30);add('lead',48*b,lead(m2),.30);add('lead',64*b,lead(m3),.30);add('lead',80*b,lead(m3),.27)
 ix=np.arange(N)
 def chorus(x,depth=.0022,rate=.6,mix=.55):
@@ -73,7 +90,7 @@ for k,(g,lo,hi,c,v) in dict(gtr=(.100,170,5200,1,.45),keys=(.085,200,3000,1,.4),
     x=filt(bus[k],lo,hi);x=chorus(x) if c else x;x=verb(x,v) if v else x;mix=mix+x/rms(x)*g
 # båndoptager: langsom tone-vaklen og blød mætning
 q=ix+.0009*SR*np.sin(2*np.pi*round(.55*N/SR)*ix/N)+.00012*SR*np.sin(2*np.pi*round(6*N/SR)*ix/N);f=np.floor(q).astype(int);w=q-f;mix=mix[f%N]*(1-w)+mix[(f+1)%N]*w
-SLOW=75/92; M=int(round(N/SLOW)); q=np.arange(M)*N/M; f=np.floor(q).astype(int); w=q-f; mix=mix[f%N]*(1-w)+mix[(f+1)%N]*w; N=M
+SLOW={1:75,2:70,3:82}[V]/92; M=int(round(N/SLOW)); q=np.arange(M)*N/M; f=np.floor(q).astype(int); w=q-f; mix=mix[f%N]*(1-w)+mix[(f+1)%N]*w; N=M
 mix=filt(mix,170,1500)                       # dæmpet og varm: ingen dyb bas og ingen skarpe toner
 mix=mix/rms(mix)*.17; mix=np.tanh(mix*1.8);mix*=.8/np.abs(mix).max()
 wv=wave.open('tema.wav','wb');wv.setnchannels(1);wv.setsampwidth(2);wv.setframerate(SR);wv.writeframes((mix*32767).astype('<i2').tobytes());wv.close()
