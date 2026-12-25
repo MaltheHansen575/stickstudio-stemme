@@ -7,7 +7,7 @@ Den daglige opgave følger denne fil. Ret her, ikke i opgavens egen tekst, så a
 | In This Town (YouTube) | `town/` | kører | 9:16, 3D (`town3d/`), ny byregel hver gang |
 | Stickmind (YouTube) | `kanal/` | kører | 9:16 Shorts og 16:9 lange film, stickman (`cine.js`) |
 | Facebook (Stickmind689) | `kanal-fb/` | senere (på pause) | 16:9, ca. 20 min. Har aldrig lagt en video op: optagelsen når ikke at blive færdig på de 200 minutter, den har |
-| Instagram | ingen endnu | senere | Præcis de samme videoer som In This Town, på samme tid (Malthes valg 22. dec 2026) |
+| Instagram (In This Town) | ingen egne manus (`town/`) | klar, venter på `IG_TOKEN` | Præcis de samme videoer og tider som In This Town på YouTube (`auto/instagram.cjs`) |
 
 Kun kanaler med status "kører" får nye manus.
 
@@ -47,4 +47,4 @@ En del af den daglige runde, for hver kanal der kører. Følg `.claude/skills/yt
 3. Nøgler ligger som hemmeligheder i GitHub, aldrig i filerne. Malthe logger selv ind.
 4. Lav en prøvevideo uden upload, vis Malthe den, og slå først kanalen til efter et ja. Sæt den så til "kører" i tabellen øverst.
 
-Instagram kræver en professionel konto, der er koblet til Facebook-siden, før videoer kan lægges op automatisk.
+Instagram kræver en professionel konto og en nøgle fra Metas "API setup with Instagram login" (ingen Facebook-side). Nøglen ligger i GitHub som `IG_TOKEN`.
