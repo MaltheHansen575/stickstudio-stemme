@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:08:16.926Z",
+ "updated": "2026-12-25T16:07:11.700Z",
  "videos": [
   {
    "id": "8vIFWWlcMo4",
@@ -15,8 +15,8 @@
   {
    "id": "soDzKChlQQs",
    "title": "What If You Had to Choose: Share Your Water or Keep It? (Part 2)",
-   "published": "2026-12-25T16:00:00Z",
-   "privacy": "private",
+   "published": "2026-12-25T16:00:19Z",
+   "privacy": "public",
    "duration": "PT57S",
    "views": 0,
    "likes": 0,
@@ -62,7 +62,7 @@
    "published": "2026-12-25T10:52:08Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-k-subway-4.json"
@@ -584,9 +584,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "6381",
+  "viewCount": "6391",
   "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "40"
+  "videoCount": "41"
  }
 }
