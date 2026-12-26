@@ -1,3 +1,4 @@
+@font-face{font-family:Quicksand;font-weight:700;src:url(fonte/quicksand-700.woff2) format("woff2")}
 
 :root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f4efec);--mute:light-dark(#5b5552,#b3aaa5);--acc:#ff4a1c;--card:light-dark(#f5f3f2,#1f1815);--line:light-dark(#e2dedc,#342a26)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}

@@ -6,6 +6,8 @@ const fs = require('fs'), path = require('path');
   // rules.js er et ES-modul; læses som tekst, så det virker i alle Node-versioner
   const src = fs.readFileSync(path.join(__dirname, '../town3d/rules.js'), 'utf8');
   const R = await import('data:text/javascript;base64,' + Buffer.from(src).toString('base64'));
+  const ws = fs.readFileSync(path.join(__dirname, '../town3d/worlds.js'), 'utf8'), wn = k => ws.match(new RegExp(`const ${k} = \\[(.*?)\\]`))[1].match(/\w+/g), WORLDS = wn('WORLDS'), MARKS = wn('LANDMARKS');
+  const ENV = fs.readFileSync(path.join(__dirname, '../town3d/town3d.js'), 'utf8').match(/const ENV = \[(.*?)\]/)[1].match(/\w+/g), SHOTS = [...ENV, 'wide', 'medium', 'close', 'low', 'over', 'react'];
   const stick = fs.readFileSync(path.join(__dirname, '../stick.js'), 'utf8'), names = k => stick.match(new RegExp(`const ${k}=\\[(.*?)\\]`))[1].match(/\w+/g);
   const SETS = names('SETS'), ACTS = names('ACTS'), PROPS = names('PROPS'), LOOKS = fs.readFileSync(path.join(__dirname, '../cine.js'), 'utf8').match(/const CINE_LOOKS=\[(.*?)\]/)[1].match(/\w+/g);
   let bad = 0; const seen = {};
@@ -14,8 +16,9 @@ const fs = require('fs'), path = require('path');
     const b = d.b || [], mods = (m, n) => Object.entries(m).forEach(([k, v]) => { if (!R.MODS.includes(k)) err.push(`beat ${n}: ukendt effekt "${k}"`); if (k === 'hold' && !R.HOLDS.includes(v)) err.push(`beat ${n}: ukendt ting i hånden "${v}"`) });
     const same = String(d.ti).toLowerCase(), done = () => { if (seen[same]) err.push('samme titel som ' + seen[same]); seen[same] = f; console.log(`${err.length ? 'FEJL' : 'ok  '} ${path.basename(f)}`); err.forEach(e => console.log('   FEJL ' + e)); warn.forEach(w => console.log('   obs  ' + w)); bad += err.length ? 1 : 0 };
     if (!path.resolve(f).split(path.sep).includes('town')) { stickman(d, b, err, warn); done(); continue }
-    if (b.length < 12 || b.length > 20) warn.push(`${b.length} beats (mål 16-18)`);
-    if (!d.hook) warn.push('mangler "hook" (skiltet i første billede)');
+    if (b.length < 12 || b.length > 20) warn.push(`${b.length} beats (mål 16-20)`);
+    if (!d.world) warn.push('mangler "world" (videoens egen by)');
+    [d, ...b.map(x => x[3] || {})].forEach((q, i) => { const w = i ? 'beat ' + i : 'manus'; if (q.world && !WORLDS.includes(q.world)) err.push(`${w}: ukendt verden "${q.world}"`); if (q.landmark && !MARKS.includes(q.landmark)) err.push(`${w}: ukendt vartegn "${q.landmark}"`); (q.shots || []).forEach(k => { if (!SHOTS.includes(k)) err.push(`${w}: ukendt billede "${k}"`) }) });
     if (!(d.yt && d.yt.title && d.yt.description)) err.push('mangler yt.title eller yt.description');
     if (d.yt && d.yt.title.length > 100) err.push('titlen er over 100 tegn');
     if (d.rule) mods(R.parseMods(d.rule), 'rule');
@@ -27,7 +30,7 @@ const fs = require('fs'), path = require('path');
       (s.props || []).forEach(p => { if (!R.PROPS.includes(p.split('@')[0])) err.push(`beat ${n}: ukendt rekvisit "${p}"`) });
       if (s.weather && !R.WEATHER.includes(s.weather)) err.push(`beat ${n}: ukendt vejr "${s.weather}"`);
       if (s.crowd && !R.ACTS.includes(s.crowd.act || 'cheer')) err.push(`beat ${n}: ukendt handling i crowd`);
-      const shows = c.some(a => Object.keys(a.mods).some(k => !['at', 'face', 'turn', 'free', 'emo', 'scale'].includes(k)) || (d.rule && a.kind !== 'hero' && !a.mods.free)) || (s.props || []).length || s.weather || s.crowd || s.count || s.wind;
+      const shows = c.some(a => Object.keys(a.mods).some(k => !['at', 'face', 'turn', 'free', 'emo', 'scale'].includes(k)) || (d.rule && a.kind !== 'hero' && !a.mods.free)) || (s.props || []).length || s.weather || s.crowd || s.count || s.wind || s.world || (s.shots || []).some(k => ENV.includes(k));
       if (!shows) { plain++; if (i < 6) warn.push(`beat ${n}: billedet viser kun en figur, ikke det der fortælles`) }
       if (i === 0 && c.length < 2) warn.push('beat 1: vis reglen med mindst én anden figur ved siden af hovedpersonen') });
     if (plain > 5) warn.push(`${plain} beats uden noget særligt i billedet (højst 5)`);

@@ -1,0 +1,477 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, the Ocean Leaves Every Night at Midnight",
+ "world": "harbor",
+ "landmark": "lighthouse",
+ "b": [
+  [
+   "In this town, the ocean leaves every single night at midnight. All of it. And nobody has ever asked where it goes.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand"
+    ],
+    "shots": [
+     "aerial",
+     "sea",
+     "back"
+    ],
+    "stage": [
+     0,
+     -2.4
+    ],
+    "night": false
+   }
+  ],
+  [
+   "At exactly twelve o'clock, the lighthouse rings once, and the water just walks away.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:look"
+    ],
+    "shots": [
+     "aerial",
+     "mark"
+    ],
+    "stage": [
+     0,
+     -2.4
+    ],
+    "night": true
+   }
+  ],
+  [
+   "What's left behind is the biggest free supermarket in the world.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer",
+     "kevin:cheer",
+     "linda:point"
+    ],
+    "shots": [
+     "back",
+     "medium"
+    ],
+    "stage": [
+     4,
+     -2.4
+    ],
+    "world": "seabed",
+    "landmark": "ship"
+   }
+  ],
+  [
+   "My neighbor Linda does all her shopping down there. She hasn't paid for dinner since 2009.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "linda:walk+hold=basket",
+     "mailman:look"
+    ],
+    "shots": [
+     "medium",
+     "close"
+    ],
+    "stage": [
+     -14,
+     -2.4
+    ],
+    "world": "seabed",
+    "landmark": "ship"
+   }
+  ],
+  [
+   "Grandpa once found a whole pirate ship. He uses it to dry his socks.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "grandpa:laugh",
+     "hero:laugh+at=-1.5"
+    ],
+    "shots": [
+     "skyline",
+     "medium"
+    ],
+    "stage": [
+     4,
+     -2.4
+    ],
+    "world": "seabed",
+    "landmark": "ship"
+   }
+  ],
+  [
+   "The mayor even built a school at the bottom. Night classes only. Obviously.",
+   "",
+   "",
+   {
+    "set": "school",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "teacher:point",
+     "kid:sit+at=-1.5",
+     "hero:look+at=1.5"
+    ],
+    "shots": [
+     "medium",
+     "close"
+    ],
+    "stage": [
+     0,
+     -2.4
+    ]
+   }
+  ],
+  [
+   "But there is one rule, and it's painted on every single door.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:look",
+     "mayor:point+at=1.5"
+    ],
+    "shots": [
+     "street",
+     "medium"
+    ],
+    "stage": [
+     20,
+     -2.4
+    ]
+   }
+  ],
+  [
+   "When the lighthouse rings the second time, you run. You have four minutes before the ocean comes home.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "hero:run"
+    ],
+    "shots": [
+     "mark",
+     "medium"
+    ],
+    "stage": [
+     -20,
+     -2.4
+    ],
+    "night": true
+   }
+  ],
+  [
+   "In a hundred years, the water has never been late. Not once.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "mayor:talk",
+     "guard:stand+at=1.5"
+    ],
+    "shots": [
+     "skyline",
+     "medium"
+    ],
+    "stage": [
+     30,
+     -2.4
+    ]
+   }
+  ],
+  [
+   "My best friend Kevin is not good at rules. Last night he ran further out than anybody ever had.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "kevin:run",
+     "hero:panic+at=-2.2"
+    ],
+    "shots": [
+     "medium",
+     "back"
+    ],
+    "stage": [
+     -8,
+     -2.4
+    ],
+    "world": "seabed",
+    "landmark": "ship"
+   }
+  ],
+  [
+   "So I went after him, past the ship, past the coral, to where the maps just stop.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "hero:walk"
+    ],
+    "shots": [
+     "skyline",
+     "medium",
+     "back"
+    ],
+    "stage": [
+     16,
+     -2.4
+    ],
+    "world": "seabed",
+    "landmark": "ship"
+   }
+  ],
+  [
+   "And that's when I saw where the ocean goes.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "hero:stand"
+    ],
+    "shots": [
+     "close"
+    ],
+    "stage": [
+     0,
+     -2.4
+    ],
+    "world": "seabed",
+    "landmark": "ship"
+   }
+  ],
+  [
+   "It doesn't go anywhere. It was standing right there. A wall of water, taller than the lighthouse, holding perfectly still.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "hero:stand",
+     "kevin:stand"
+    ],
+    "shots": [
+     "mark",
+     "back",
+     "mark"
+    ],
+    "stage": [
+     0,
+     -2.4
+    ],
+    "world": "seabed",
+    "landmark": "wave"
+   }
+  ],
+  [
+   "Kevin whispered, why isn't it moving?",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "kevin:look",
+     "hero:look+at=-1.6"
+    ],
+    "shots": [
+     "close"
+    ],
+    "stage": [
+     0,
+     -2.4
+    ],
+    "world": "seabed",
+    "landmark": "wave",
+    "face": "shock"
+   }
+  ],
+  [
+   "Then the lighthouse rang the second time. We waited for the water to fall. It didn't.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "hero:look",
+     "kevin:look"
+    ],
+    "shots": [
+     "medium",
+     "back"
+    ],
+    "stage": [
+     0,
+     -2.4
+    ],
+    "world": "seabed",
+    "landmark": "wave",
+    "near": true
+   }
+  ],
+  [
+   "Instead, all the sand under our shoes started sliding toward it. Slowly. Then all at once.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "hero:panic",
+     "kevin:panic"
+    ],
+    "shots": [
+     "medium",
+     "ground"
+    ],
+    "stage": [
+     0,
+     -2.4
+    ],
+    "world": "seabed",
+    "landmark": "wave",
+    "near": true
+   }
+  ],
+  [
+   "And I finally understood. The ocean was never leaving. Every night, for a hundred years, it was breathing in.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "hero:stand"
+    ],
+    "shots": [
+     "close",
+     "back",
+     "aerial"
+    ],
+    "stage": [
+     0,
+     -2.4
+    ],
+    "world": "seabed",
+    "landmark": "wave",
+    "near": true,
+    "face": "shock"
+   }
+  ],
+  [
+   "Tonight, it opened its eyes.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "hero:stand",
+     "kevin:stand"
+    ],
+    "shots": [
+     "mark"
+    ],
+    "stage": [
+     0,
+     -2.4
+    ],
+    "world": "seabed",
+    "landmark": "wave",
+    "near": true,
+    "eyes": true
+   }
+  ],
+  [
+   "And in this town, nobody has ever asked what happens when it breathes out.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "hero:stand",
+     "kevin:stand"
+    ],
+    "shots": [
+     "back",
+     "mark"
+    ],
+    "stage": [
+     0,
+     -2.4
+    ],
+    "world": "seabed",
+    "landmark": "wave",
+    "near": true,
+    "eyes": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, the Ocean Leaves Every Night 🌊",
+  "description": "Every night at midnight, the ocean walks away from our town. Last night I followed it.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "ocean",
+   "mystery"
+  ]
+ }
+}

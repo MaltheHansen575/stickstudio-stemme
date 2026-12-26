@@ -17,12 +17,18 @@ Musikken vælges ud fra stemningen (action/tense/adventure). Sæt `"music": "Hit
 ## Fast lydstyrke og tjek før upload
 `auto/mix.cjs` løfter alle videoer til -14 LUFS (YouTubes niveau) med toppe under -1 dBTP. `auto/check.cjs` tjekker den færdige video og stopper upload ved manglende lyd, forkert format, sort eller frosset billede. Kontrolbillederne ligger sammen med videoen under GitHub Actions i 7 dage.
 
-## Billeder (nyt 25. dec 2026)
-- Ting, der bliver nævnt, dukker op som et stort klistermærke på selve ordet, helt af sig selv. Ordene og tegningerne står i `ting.js` (fx bathtub, key, helicopter, candle, bridge). Brug konkrete ting i teksten, så billedet skifter. `"things": false` i scenen slår det fra.
+## Billeder (ny stil 26. dec 2026, efter Malthes forbilleder)
+Malthe har sendt to lange overlevelsesfilm fra Facebook (Karry Foru og Ek Dk): **sådan skal Stickmind se ud**. Lav egne historier og figurer, aldrig en kopi.
+- Figurerne har hvidt hoved, tyk sort streg, hår og tøj (`figur.js`). `sg` med "hat" eller "cap" giver en strikhue.
+- Stederne er tegnet med streg i dæmpede farver og blå nætter. Brug `night: true` tit.
+- Teksten er små hvide sætninger. Kun nøgleordet i beat 1 vises, stort og gult: hold det på 1-2 ord (`"1 YEAR"`). De andre nøgleord vises ikke.
+- Nævnes en mindre ting (reb, dåse, vand, nøgle ...), klippes der selv til et nærbillede af den. Ordene står i `ting.js`. `"things": false` i scenen slår det fra.
+- `look: "firetower"` (brandtårn udefra med flokken om benene, `empty: true` uden flok) og `look: "horde"` (flokken forfra) viser stedet uden hovedperson. Brug et af dem mindst hver 4. beat, når historien har zombier.
+- Historien: "du" bor et umuligt sted i et år (`"1 Year Living in ..."`), faste regler, dage der går, og en slutning med et valg.
+- Se på et manus uden at lave video: `node auto/stills.cjs manus.json udmappe`. Forbilledet er `kanal/prove-taarn.json`.
 - `look` i scenen giver et særligt sted oven på `set`: `cabin` (kahyt), `tower` (brandtårn), `control` (maskinrum), `rubble` (murbrokker), `lifeboat` (redningsbåd), `field` (mark med gård), `barn`, `bridge`, `river`, `library`, `incar` (inde i bilen, med `"snowy": true` for sne). Brug det altid, når det passer.
 - Siger teksten crowd, people, families, students eller lignende, og er `person` med i `props`, kommer der flere mennesker. Zombier kommer i flok ved `"mood": "danger"`.
 - `mood` styrer ansigt og farver: calm smiler, tense er bekymret, danger er bange og rød. Skift mellem dem.
-- Nøgleordet i beat 1 er det store skilt i første billede. Det skal være selve chokket (`"2,000 PEOPLE. LOCKED IN."`), ikke `"WHAT IF"`.
 - Skriv ikke "Real fact:" foran fakta. Brug højst ét "Real rule:" eller "Real trick:" pr. video.
 
 ## Vis det, der bliver sagt
