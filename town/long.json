@@ -20,7 +20,15 @@
   "2026-12-25-03-money-garden.json",
   "2026-12-25-04-dad-shrinks.json",
   "2026-12-25-06-nobody-says-your-name.json",
-  "2026-12-25-07-pause.json"
+  "2026-12-25-07-pause.json",
+  "2026-12-25-05-hair.json",
+  "2026-12-25-08-float-away.json",
+  "2026-12-25-09-confetti.json",
+  "2026-12-25-10-cry-money.json",
+  "2026-12-25-11-dog-talk.json",
+  "2026-12-25-12-dog-bus-stop.json",
+  "2026-12-25-13-reflection.json",
+  "2026-12-25-14-empty-letter.json"
  ],
  "uploads": [
   {
@@ -60,6 +68,20 @@
     "2026-12-25-04-dad-shrinks.json",
     "2026-12-25-06-nobody-says-your-name.json",
     "2026-12-25-07-pause.json"
+   ]
+  },
+  {
+   "id": "AQRo00pIE7w",
+   "at": "2026-12-26T22:14:58.390Z",
+   "from": [
+    "2026-12-25-05-hair.json",
+    "2026-12-25-08-float-away.json",
+    "2026-12-25-09-confetti.json",
+    "2026-12-25-10-cry-money.json",
+    "2026-12-25-11-dog-talk.json",
+    "2026-12-25-12-dog-bus-stop.json",
+    "2026-12-25-13-reflection.json",
+    "2026-12-25-14-empty-letter.json"
    ]
   }
  ]
