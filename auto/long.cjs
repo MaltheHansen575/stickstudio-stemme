@@ -4,7 +4,7 @@
 //   town:  8 historier fra town/ som "In This Town Stories Compilation".
 // town tager kun manus, der allerede er lagt op (done/). stick tager helst dem, ellers fra køen. Husker brugte i <mappe>/long.json.
 // Skriver name=<nøgle> til GITHUB_OUTPUT.
-const fs = require('fs'), path = require('path');
+const fs = require('fs'), path = require('path'), worldOf = require('./world.cjs');
 const [,, kind, out] = process.argv;
 const dir = path.join(__dirname, '..', kind === 'town' ? 'town' : 'kanal');
 const stF = path.join(dir, 'long.json'), st = fs.existsSync(stF) ? JSON.parse(fs.readFileSync(stF, 'utf8')) : { used: [], uploads: [] };
@@ -38,7 +38,7 @@ if (kind !== 'town') {
   const free = list('done').filter(x => !st.used.includes(x.f) && !soon.has(x.f)); // kun historier, der allerede er ude som Shorts
   if (free.length < 6) { console.log('For få historier at samle'); process.exit(0) }
   const pick = free.slice(0, 8), ds = pick.map(x => read(x.p)), b = [];
-  ds.forEach(d => d.b.forEach((x, j) => { const y = JSON.parse(JSON.stringify(x)); y[3] = Object.assign({}, y[3]); if (d.rule) y[3].rule = y[3].rule ?? d.rule; if (j === 0) { if (d.hook) y[3].hook = d.hook; y[3].shot = y[3].shot || 'medium'; y[3].storyStart = true } b.push(y) }));
+  ds.forEach(d => d.b.forEach((x, j) => { const y = JSON.parse(JSON.stringify(x)); y[3] = Object.assign({}, y[3]); if (d.rule) y[3].rule = y[3].rule ?? d.rule; y[3].world = worldOf(d, x); if (d.landmark) y[3].landmark ??= d.landmark; if (j === 0) { if (d.hook) y[3].hook = d.hook; y[3].shot = y[3].shot || 'medium'; y[3].storyStart = true } b.push(y) }));
   const n = (st.uploads || []).length + 1;
   const rules = ds.map(d => String((d.yt && d.yt.title) || d.ti).replace(/\s*[#].*$/, '').trim());
   const title = `In This Town Stories Compilation #${n} | ${ds.length} Strange Town Rules`.slice(0, 100);

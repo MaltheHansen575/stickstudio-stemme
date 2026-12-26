@@ -2,6 +2,10 @@
 
 Den natlige opgave læser `stats.json`, sammenligner videoerne og skriver her, hvad der virker. Næste manus bygger på det.
 
+## Malthes forbilleder (26. dec 2026, målt på to lange film på Facebook)
+- "1 Year Living In A House That Can Never Stop Moving" og "I Built a Secret Bunker Inside a TV Tower for 365 Days": hvide runde hoveder med tyk streg, dæmpede tegnede steder, små hvide sætninger, nærbilleder af ting og "DAY X" nederst til venstre.
+- Ét umuligt sted at bo i et år, faste regler, dage der går. Reglerne for billeder står i `LÆSMIG.md`.
+
 ## Regler lige nu
 - Hook i første sekund: første sætning er en konkret katastrofe eller et chokerende faktum, der sker lige nu ("The plane hits the ice..."). Nøgleordet står på skærmen fra 0,05 s.
 - 2. person nutid, ét sted, et ur der tikker.

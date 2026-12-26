@@ -250,7 +250,7 @@ function cineShot(c,beats,tl,i,sub,time,o){
   if(!CINE_LAND){cam.z*=1+.07*(1-easeOut((time-s0)/.28));if(i===0&&sub===0){cam.z*=1+.12*(1-easeOut(time/.5));cam.cy-=26}cam=cineClampCam(cam)}
   if(CINE_TOMT.has(sc.look)){const k=(time-T.start)/T.dur;cam=cineClampCam(sc.look==='horde'?{z:1.04+.1*k,cx:SW/2,cy:SH/2+90}:{z:1.02+.14*k,cx:SW/2,cy:SH/2-70*k})}
   // er der to i billedet, skal begge kunne ses
-  const sub2=!CINE_LAND&&!CINE_TOMT.has(sc.look)&&cineSubject(sc,m);if(sub2&&cam.z<1.75){cam.z=Math.min(cam.z,1.3);cam.cx=(m.x+sub2)/2;cam=cineClampCam(cam)}
+  const sub2=!CINE_LAND&&!CINE_TOMT.has(sc.look)&&cineSubject(sc,m);if(sub2&&cam.z<1.75){cam.z=Math.min(cam.z,1.3,SW/(Math.abs(sub2-m.x)+330));cam.cx=(m.x+sub2)/2;cam=cineClampCam(cam)}
   const mood=sc.mood;if(mood==='danger'||mood==='tense'){const a=(mood==='danger'?5:1.6)/cam.z;cam.cx+=(Math.sin(time*13.1)*.6+Math.sin(time*21.7)*.4)*a;cam.cy+=(Math.sin(time*11.3)*.6+Math.cos(time*19.9)*.4)*a}
   return cineScene(c,sc,time,Object.assign({},o,{cam,man:m,prev}));
 }

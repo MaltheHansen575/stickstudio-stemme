@@ -4,10 +4,9 @@ const { chromium } = require('playwright'); const fs = require('fs'), zlib = req
 const [,, file, out, max] = process.argv; const d = JSON.parse(fs.readFileSync(file, 'utf8'));
 if (max) d.b = d.b.slice(0, +max);
 // Byens regel og skiltet i første billede følger med scenerne videre til town3d
-// Hver video har sin egen verden: "world" i manus, ellers vælges den ud fra titlen
-const WORLDS = ['town', 'spring', 'harbor', 'autumn', 'desert', 'candy']; let h = 0; for (const c of String(d.ti)) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-const world = d.world || WORLDS[h % WORLDS.length];
-d.b.forEach((x, i) => { x[3] = { ...((x[3] || {}).snowy || (x[3] || {}).set === 'snow' ? { world: 'snow' } : { world }), ...(d.landmark ? { landmark: d.landmark } : {}), ...(d.rule ? { rule: d.rule } : {}), ...(i === 0 && d.hook ? { hook: d.hook } : {}), ...(x[3] || {}) } });
+// Hver video har sin egen verden (world.cjs)
+const worldOf = require('./world.cjs'), worlds = d.b.map(x => worldOf(d, x));
+d.b.forEach((x, i) => { x[3] = { world: worlds[i], ...(d.landmark ? { landmark: d.landmark } : {}), ...(d.rule ? { rule: d.rule } : {}), ...(i === 0 && d.hook ? { hook: d.hook } : {}), ...(x[3] || {}) } });
 const rate = Math.max(.5, Math.min(2, +d.rate || 1));
 const CH = 18;
 async function chunk(browser, bb) {
