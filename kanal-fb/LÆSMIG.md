@@ -2,9 +2,9 @@
 
 - Stickmind-film på 8-10 min (16:9, 1280x720) til Facebook-siden Stickmind689 (Malthes valg 26. dec 2026).
 - `queue/` er køen, tages i alfabetisk rækkefølge. `done/` er dem der er lagt op. `kladde/` bliver aldrig lagt op. `state.json` husker tidspunkter og video-id.
-- `config.json`: `hours` = faste tidspunkter i dansk tid (nu kl. 18), `paused: true` = pause.
+- `config.json`: `hours` = faste tidspunkter i dansk tid (nu kl. 9, 13, 18 og 21, Malthes valg 26. dec 2026), `paused: true` = pause.
 - Workflowet `.github/workflows/facebook-auto.yml` kigger hver time, laver videoen op til ca. 2 timer før, lægger musik på, tjekker den og lægger den op til tiden.
-- Nøglen til Facebook ligger som hemmeligheden FB_PAGE_TOKEN i GitHub (udløber 18. feb 2027), aldrig i filerne. Side-id står i config.json som pageId.
+- Nøglen er den samme som til Instagram: hemmeligheden IG_TOKEN i GitHub (systembrugeren "Stickmind uploder", udløber ikke), aldrig i filerne. Systembrugeren skal have adgang til siden i Business Suite. Side-id står i config.json som pageId.
 
 Manus-format som Stickmind (`kanal/LÆSMIG.md`, også reglerne for billeder), plus `"a": "16:9"` og `fb: {title, description, tags}`. **1.550-1.900 ord, 80-100 beats.** Hver film er en hel historie med slutning. Byg den gerne på en Shorts-serie fra `kanal/`, der klarede sig godt.
 Navngivning: `ÅÅÅÅ-MM-DD-N-emne-full.json`. Eksempel: `2026-12-26-1-a-supermarket-full.json`.

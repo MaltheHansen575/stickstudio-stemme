@@ -6,8 +6,8 @@ Den daglige opgave følger denne fil. Ret her, ikke i opgavens egen tekst, så a
 |---|---|---|---|
 | In This Town (YouTube) | `town/` | kører | 9:16, 3D (`town3d/`), ny byregel hver gang |
 | Stickmind (YouTube) | `kanal/` | kører | 9:16 Shorts og 16:9 lange film, stickman (`cine.js`) |
-| Facebook (Stickmind689) | `kanal-fb/` | kører | Stickmind-film på 8-10 min, 16:9, én om dagen kl. 18 (Malthes valg 26. dec 2026) |
-| Instagram (@stickmind693) | ingen, bruger `town/` | starter, når hemmeligheden `IG_TOKEN` er sat | Præcis de samme korte videoer som In This Town, på samme tid (Malthes valg 22. dec 2026). `instagram.yml` + `auto/upload-ig.cjs`. Skal ikke have egne manus |
+| Facebook (Stickmind689) | `kanal-fb/` | kører | Stickmind-film på 8-10 min, 16:9, 4 om dagen kl. 9, 13, 18 og 21 (Malthes valg 26. dec 2026) |
+| Instagram (@stickmind693) | ingen, bruger `town/` | kører | Præcis de samme korte videoer som In This Town, på samme tid (Malthes valg 22. dec 2026). `instagram.yml` + `auto/upload-ig.cjs`. Skal ikke have egne manus |
 
 Kun kanaler med status "kører" får nye manus.
 
@@ -15,7 +15,7 @@ Kun kanaler med status "kører" får nye manus.
 Brug så lidt forbrug som muligt: ingen underagenter, og læs kun de filer, der er nævnt.
 
 1. **Hent** `origin/main`. Tæl manus i køen for hver kanal, der kører, og se tiderne i `config.json` (In This Town 12 Shorts om dagen, Stickmind 10, fordi YouTubes døgngrænse stopper der; Malthe bad om flere 25. dec 2026). Ligger der manus i en `failed/`-mappe, så ret dem og læg dem tilbage i køen.
-2. **Skriv** først til den kanal, der løber tør først. Mål: 2 døgns Shorts pr. kanal (24 til In This Town, 20 til Stickmind). Skriv hver dag mindst et døgns manus (12 og 10) til hver kanal, der har under målet i køen. Er der ikke tid til 10 gode, så skriv færre og skriv det til Malthe. Skriv også én film til Facebook pr. runde efter `kanal-fb/LÆSMIG.md`, når der ligger under 2 i `kanal-fb/queue`. Den må ikke springes over, fordi Shorts-køerne er fulde. Skriv ingen lange film til YouTube. Kan du ikke nå det hele, så stop efter en hel serie eller historie. Følg `LÆSMIG.md` og `laering.md` i kanalens mappe. **Skillene er faste trin, ikke et valg.** Hent `yt-hook`, `yt-title`, `yt-seo`, `yt-script` og `yt-human` én gang pr. runde, før du skriver (reglerne står i `CLAUDE.md`). For hvert manus:
+2. **Skriv** først til den kanal, der løber tør først. Mål: 2 døgns Shorts pr. kanal (24 til In This Town, 20 til Stickmind). Skriv hver dag mindst et døgns manus (12 og 10) til hver kanal, der har under målet i køen. Er der ikke tid til 10 gode, så skriv færre og skriv det til Malthe. Skriv også 4 film til Facebook pr. runde efter `kanal-fb/LÆSMIG.md`, når der ligger under 8 i `kanal-fb/queue`: fire forskellige emner, hver film committes og pushes, når den er færdig. Kan du ikke nå 4 gode, så skriv færre og sig det til Malthe. Den må ikke springes over, fordi Shorts-køerne er fulde. Skriv ingen lange film til YouTube. Kan du ikke nå det hele, så stop efter en hel serie eller historie. Følg `LÆSMIG.md` og `laering.md` i kanalens mappe. **Skillene er faste trin, ikke et valg.** Hent `yt-hook`, `yt-title`, `yt-seo`, `yt-script` og `yt-human` én gang pr. runde, før du skriver (reglerne står i `CLAUDE.md`). For hvert manus:
    - `yt-hook`: skriv 3 åbninger (resultat, problem, øjeblik), og brug den, der bedst passer til titlen.
    - `yt-title`: skriv mindst 5 titler med forskellige vinkler, og tag den bedste på højst 60 tegn. Kanalens titelform vinder over skillens formler.
    - `yt-seo`: de første to linjer i beskrivelsen siger, hvad folk vil søge på.

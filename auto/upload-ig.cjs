@@ -1,5 +1,7 @@
 // Lægger en video op på Instagram som reel (Graph API), præcis kl. PUBLISH_AT.
-// Brug: node auto/upload-ig.cjs video.mp4 manus.json   Uden filer: tjekker kun nøglen og lægger intet op.
+// Brug: node auto/upload-ig.cjs https://.../video.mp4 manus.json
+// Instagram henter selv filen fra adressen. Den direkte upload (rupload) svarede fejl på 13 af 13 prøver 26. dec 2026, adressen virkede 5 af 5.
+// Uden filer: tjekker kun nøglen og lægger intet op.
 // Kræver hemmeligheden IG_TOKEN (sættes i GitHub, aldrig i koden) og IG_USER_ID.
 const fs = require('fs'), V = 'v25.0';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -9,7 +11,7 @@ const caption = (d, credit) => [d.yt?.title || d.ti, d.yt?.description, credit].
 async function call(url, opt = {}) {
   const r = await fetch(url, { ...opt, headers: { Authorization: 'OAuth ' + process.env.IG_TOKEN, ...opt.headers } });
   const j = await r.json().catch(() => ({}));
-  if (!r.ok || j.error || j.success === false) throw new Error(`Instagram sagde nej (${r.status}): ` + JSON.stringify(j.error || j));
+  if (!r.ok || j.error) throw new Error(`Instagram sagde nej (${r.status}): ` + JSON.stringify(j.error || j));
   return j;
 }
 const api = (p, body) => call(`https://graph.facebook.com/${V}/${p}`, body && { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
@@ -20,10 +22,9 @@ async function main(video, file, wait = sleep) {
   const me = await api(ME + '?fields=username'), q = await api(ME + '/content_publishing_limit?fields=quota_usage,config');
   console.log(`Nøglen virker: @${me.username}, brugt i dag: ${JSON.stringify(q.data)}`);
   if (!video) return;
-  const buf = fs.readFileSync(video), d = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const d = JSON.parse(fs.readFileSync(file, 'utf8'));
   // stemmen er lavet med AI, og det siger vi til Instagram
-  const { id } = await api(ME + '/media', { media_type: 'REELS', upload_type: 'resumable', share_to_feed: true, is_ai_generated: true, caption: caption(d, process.env.MUSIC_CREDIT) });
-  await call(`https://rupload.facebook.com/ig-api-upload/${V}/${id}`, { method: 'POST', headers: { offset: '0', file_size: String(buf.length) }, body: buf });
+  const { id } = await api(ME + '/media', { media_type: 'REELS', video_url: video, share_to_feed: true, is_ai_generated: true, caption: caption(d, process.env.MUSIC_CREDIT) });
   const status = async () => (await api(id + '?fields=status_code,status'));
   let s;
   for (let i = 0; i < 60; i++) {

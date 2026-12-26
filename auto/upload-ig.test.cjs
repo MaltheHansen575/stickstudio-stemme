@@ -1,8 +1,8 @@
 // node auto/upload-ig.test.cjs
 const assert = require('assert'), fs = require('fs'), os = require('os'), path = require('path');
 const { main, caption } = require('./upload-ig.cjs');
-const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ig-')), v = path.join(dir, 'v.mp4'), m = path.join(dir, 'm.json');
-fs.writeFileSync(v, 'video'); fs.writeFileSync(m, JSON.stringify({ ti: 'T', yt: { title: 'Titel', description: 'Tekst' } }));
+const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ig-')), v = 'https://x/v.mp4', m = path.join(dir, 'm.json');
+fs.writeFileSync(m, JSON.stringify({ ti: 'T', yt: { title: 'Titel', description: 'Tekst' } }));
 Object.assign(process.env, { IG_TOKEN: 'x', IG_USER_ID: '1' });
 async function run({ states, publishFails, at, files = [v, m] }) {
   const calls = [], waits = [];
@@ -10,7 +10,7 @@ async function run({ states, publishFails, at, files = [v, m] }) {
   global.fetch = async (u, o = {}) => {
     calls.push((o.method || 'GET') + ' ' + new URL(u).pathname);
     const bad = publishFails && u.endsWith('media_publish');
-    const j = u.includes('status_code') ? { status_code: states.shift() } : bad ? { error: { message: 'nej' } } : u.includes('rupload') ? { success: true } : { id: '9', data: [] };
+    const j = u.includes('status_code') ? { status_code: states.shift() } : bad ? { error: { message: 'nej' } } : { id: '9', data: [] };
     return { ok: !bad, status: bad ? 500 : 200, json: async () => j };
   };
   let err; await main(...files, async ms => waits.push(ms)).catch(e => { err = e });

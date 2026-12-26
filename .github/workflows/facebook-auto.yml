@@ -35,10 +35,16 @@ jobs:
         id: next
         env:
           FORCE: ${{ inputs.force }}
-          HAS_TOKEN: ${{ secrets.FB_PAGE_TOKEN != '' }}
+          HAS_TOKEN: ${{ secrets.IG_TOKEN != '' }}
         run: |
-          if [ "$HAS_TOKEN" != "true" ]; then echo "Mangler hemmeligheden FB_PAGE_TOKEN - venter med at starte"; exit 0; fi
+          if [ "$HAS_TOKEN" != "true" ]; then echo "Mangler hemmeligheden IG_TOKEN - venter med at starte"; exit 0; fi
           node site/auto/next-fb.cjs site/kanal-fb
+
+      - name: Tjek nøglen, før filmen laves
+        if: steps.next.outputs.file
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: node site/auto/upload-fb.cjs
 
       - name: Installer Chromium
         if: steps.next.outputs.file
@@ -74,7 +80,7 @@ jobs:
         if: steps.next.outputs.file
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_TOKEN: ${{ secrets.IG_TOKEN }}
           MUSIC_CREDIT: ${{ steps.make.outputs.music }}
         run: node site/auto/upload-fb.cjs video.mp4 "${{ steps.next.outputs.file }}"
 

@@ -10,7 +10,7 @@ on:
       publishAt: { description: 'Tidspunkt (tom = nu)', default: '' }
       music: { description: 'Musikkens kreditering', default: '' }
 permissions:
-  contents: read
+  contents: write
   actions: read
 jobs:
   instagram:
@@ -32,4 +32,8 @@ jobs:
           if [ -z "$IG_TOKEN" ]; then echo "::warning::Hemmeligheden IG_TOKEN mangler, så intet lægges op på Instagram"; exit 0; fi
           if [ -z "$RUN" ]; then node auto/upload-ig.cjs; exit; fi
           gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n town-video -D ig
-          node auto/upload-ig.cjs ig/video.mp4 "town/done/$NAME"
+          # Instagram henter selv filen fra en offentlig adresse, så den ligger kort som en midlertidig fil her på GitHub
+          gh release create "ig-$GITHUB_RUN_ID" ig/video.mp4 --prerelease --title "Midlertidig fil til Instagram" --notes "Slettes af sig selv" -R "$GITHUB_REPOSITORY"
+          node auto/upload-ig.cjs "https://github.com/$GITHUB_REPOSITORY/releases/download/ig-$GITHUB_RUN_ID/video.mp4" "town/done/$NAME"
+      - if: always() && inputs.run
+        run: gh release delete "ig-$GITHUB_RUN_ID" --cleanup-tag -y -R "$GITHUB_REPOSITORY" || true
