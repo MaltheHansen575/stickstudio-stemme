@@ -45,3 +45,4 @@ Kilder: vidIQ-tal for @guyheadlamp (lange overlevelsesfilm 1,9 mio. og 804.000),
 - 20. dec 2026: start. Ingen tal endnu.
 - 25. dec 2026: første analyse. 26 uploads siden 20. dec, så tom kø i ca. 2 døgn. 15 nye Shorts (zombie i undergrundsbane, "What if"-blackout, skovbrand) og 1 lang film (supermarked Full Story) lagt i kø.
 - 25. dec 2026 (morgen): 30 nye Shorts (krydstogtskib, skole, "What if" alle forsvandt, jordskælv, bondegård, snestorm) og 1 lang film (oversvømmet by). Kø: 44 Shorts og 2 lange film. Ingen nye tal siden i nat.
+- 26. dec: Shorts lagt op 25. dec har kun 1-14 visninger (før: typisk 36, supermarkedet 1.200). Kl. 20, 22 og 24 blev afvist af YouTubes døgngrænse. Gæt: for mange uploads for en ny kanal. Gentag: zombie i et kendt sted (supermarkedet). Stop: nye "What if"-emner, til der er tal på dem.

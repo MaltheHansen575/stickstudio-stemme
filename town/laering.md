@@ -34,3 +34,4 @@ Kilder: vidIQ-tal for @inthistown-q5v (16.900 følgere, 7,8 mio. visninger), mak
 - 20. dec 2026: start med 8 manus. Ingen tal endnu.
 - 25. dec (kommentar): en seer så, at Kevins mor stod på jorden, selvom alle svæver (`mom:look+free`). Brug kun `free`, når manus selv siger, at personen er undtaget.
 - 25. dec (yt-retention, kurver for 8 videoer i gammelt format, median): 124 % ser stadig efter ca. 3 sek. (folk ser starten igen), 115 % ved 5 sek., men kun 79 % ved 11 sek. og 51 % halvvejs. Det største tab er lige efter hooket, altså i eksempel-remsen. Næste manus: beat 2-3 skal allerede handle om problemet for den, jeg holder af.
+- 26. dec: de 10 nye billed-manus får mest 900-1.400 visninger. Bedst: "Everybody floats" og "Dad came home tiny" (forandringen ses med det samme). Dårligst: "Money grows everywhere except mine" (266): ingen, man holder af. Gentag: en nær person ændrer sig synligt i beat 1. Stop: "alle har X undtagen mig". Ingen seertal (avgViewPct) endnu.
