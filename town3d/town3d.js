@@ -386,11 +386,12 @@ function shotsFor(b) {
 const ENV = ['aerial', 'skyline', 'top', 'mark', 'markup', 'back', 'sea', 'street', 'ground'];
 const MARKY = { clocktower: 28, lighthouse: 13, volcano: 24, bigtree: 24, ferris: 15, castle: 15, ship: 8, wave: 22 };
 function envCam(b, e, t) {
-  const lead = cast[0] && cast[0].ch.root.position, x = ['back', 'sea'].includes(b.shot) && lead ? lead.x : b.P.x, sc = b.scene, mk = WORLD.mark, mp = mk ? mk.pos : new THREE.Vector3(x, 0, -40), my = MARKY[sc.landmark || theme(worldOf(sc)).mark] || 14; let cp, look;
+  const lead = cast[0] && cast[0].ch.root.position, x = ['back', 'sea'].includes(b.shot) && lead ? lead.x : b.P.x, sc = b.scene, mk = WORLD.mark, mp = mk ? mk.pos : new THREE.Vector3(x, 0, -40), my = MARKY[sc.landmark || theme(worldOf(sc)).mark] || 14; const wide = (sc.landmark || theme(worldOf(sc)).mark) === 'castle' ? 34 : 0; // borgen er 26 bred
+  let cp, look;
   switch (b.shot) {
     case 'aerial': cp = [x - lerp(17, 11, e), lerp(35, 30, e), lerp(58, 51, e)]; look = [x + 1, 3, -8]; break;
     case 'top': cp = [x + lerp(-4, 4, e), 62, lerp(4, 0, e)]; look = [x + lerp(-2, 3, e), 0, -8]; break;
-    case 'mark': case 'markup': if (sc.landmark === 'wave') { cp = [x - lerp(3, 1, e), 2.2, 9]; look = [x, sc.near ? 14 : 12, mp.z]; break } if (b.shot === 'markup') { const d = my * .55 + 9; cp = [mp.x - lerp(5, 3, e), mp.y + my * .32 + 3, mp.z + d]; look = [mp.x, mp.y + my, mp.z]; break } { const d = my * .8 + 13, q = mp.z > 0 ? -1 : 1; cp = [mp.x - lerp(9, 5, e), Math.max(3, mp.y + my * lerp(.75, .85, e)), mp.z + d * lerp(1.1, .95, e) * (q < 0 ? 1.1 : 1)]; look = [mp.x, mp.y + my * .85, mp.z]; break }
+    case 'mark': case 'markup': if (sc.landmark === 'wave') { cp = [x - lerp(3, 1, e), 2.2, 9]; look = [x, sc.near ? 14 : 12, mp.z]; break } if (b.shot === 'markup') { const d = my * .55 + 9 + wide; cp = [mp.x - lerp(5, 3, e), mp.y + my * .32 + 3, mp.z + d]; look = [mp.x, mp.y + my, mp.z]; break } { const d = my * .8 + 13 + wide, q = mp.z > 0 ? -1 : 1; cp = [mp.x - lerp(9, 5, e), Math.max(3, mp.y + my * lerp(.75, .85, e)), mp.z + d * lerp(1.1, .95, e) * (q < 0 ? 1.1 : 1)]; look = [mp.x, mp.y + my * .85, mp.z]; break }
     case 'back': cp = [x - lerp(.8, .5, e), 1.9, b.P.z + lerp(6.4, 5.2, e)]; look = [x + (mp.x - x) * .12, sc.landmark === 'wave' ? 6.2 : 3.1, -14]; break;
     case 'sea': cp = [x - lerp(.9, .6, e), 2.3, b.P.z - lerp(5.4, 4.6, e)]; look = [x + 1, 2.6, 20]; break;
     case 'street': cp = [x - lerp(9, 6.5, e), 2.2, 3.6]; look = [x + 9, 2.7, -7]; break;
