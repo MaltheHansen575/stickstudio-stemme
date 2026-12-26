@@ -222,9 +222,9 @@ function cineCam(type,m,e,dir,sc){
     return cineClampCam(cam);
   }
   const sx=cineSubject(sc,m),mid=sx==null?m.x+m.dir*30:(m.x+sx)/2,fit=sx==null?1.55:Math.min(1.55,SW/(Math.abs(sx-m.x)+230));
-  if(type==='wide')cam={z:1.24+.08*drift,cx:mid+dir*(e-.5)*40,cy:FLOOR-245};
+  if(type==='wide')cam={z:1.0+.06*drift,cx:mid+dir*(e-.5)*40,cy:FLOOR-245};
   else if(type==='medium')cam={z:fit+.09*drift,cx:mid+dir*(e-.5)*26,cy:FLOOR-255+(1.5-fit)*60};
-  else cam={z:1.95+.14*drift,cx:m.x+m.dir*30+dir*(e-.5)*16,cy:FLOOR-308};
+  else cam={z:1.5+.12*drift,cx:m.x+m.dir*30+dir*(e-.5)*16,cy:FLOOR-308};
   if(sc.look==='incar')cam.cy+=95;else if(sc.look==='lifeboat')cam.cy+=50;
   return cineClampCam(cam);
 }
