@@ -27,9 +27,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
-          gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n town-video -D ig; mv ig/video.mp4 a.mp4
-          ffprobe -v error -show_entries stream=codec_name,profile,level,pix_fmt,color_range,width,height,r_frame_rate,bit_rate,sample_rate,channels,start_time,duration,has_b_frames:format=duration,bit_rate -of compact a.mp4
-          ffmpeg -v error -y -i a.mp4 -c copy -movflags +faststart -use_editlist 0 b.mp4
-          ffmpeg -v error -y -i a.mp4 -vf scale=out_range=tv,format=yuv420p -color_range tv -c:v libx264 -preset fast -crf 21 -maxrate 12M -bufsize 24M -profile:v high -level 4.1 -g 60 -flags +cgop -c:a aac -b:a 128k -ar 48000 -movflags +faststart c.mp4
-          ls -l *.mp4; node auto/ig-proeve.cjs
+          for c in 17872905180677865 17872905327677865 17872905555677865 17872905630677865 17872905927677865; do echo "STATUS $c $(curl -s -H "Authorization: OAuth $IG_TOKEN" "https://graph.facebook.com/v25.0/$c?fields=status_code,status")"; done
+          echo "SIDER $(curl -s -H "Authorization: OAuth $IG_TOKEN" "https://graph.facebook.com/v25.0/me/accounts?fields=id,name,tasks")"
+          echo "RETTIGHEDER $(curl -s -H "Authorization: OAuth $IG_TOKEN" "https://graph.facebook.com/v25.0/me/permissions")"
