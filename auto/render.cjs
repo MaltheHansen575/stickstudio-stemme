@@ -18,7 +18,11 @@ const hash = zlib.deflateRawSync(Buffer.from(JSON.stringify(data)), { level: 9 }
   await p.selectOption('#aiSpeed', String(d.speed || 1.1));
   const dl = p.waitForEvent('download', { timeout: (+process.env.RENDER_MIN || 40) * 60e3 });
   await p.click('#make');
-  const iv = setInterval(async () => { try { console.log(((Date.now() - t0) / 1000 | 0) + 's', await p.textContent('#state')) } catch (e) {} }, 30000);
+  const iv = setInterval(async () => {
+    let s = ''; try { s = await p.textContent('#state'); console.log(((Date.now() - t0) / 1000 | 0) + 's', s) } catch (e) {}
+    // stemmen kom ikke i gang: stop nu, ellers venter vi flere timer på ingenting
+    if (/could not start/.test(s)) { console.error('::error::AI-stemmen ' + d.v + ' kunne ikke starte'); process.exit(1) }
+  }, 30000);
   const f = await dl; await f.saveAs(out); clearInterval(iv);
   console.log('færdig på', ((Date.now() - t0) / 1000 | 0), 'sek.'); await b.close();
 })().catch(e => { console.error(e); process.exit(1) });

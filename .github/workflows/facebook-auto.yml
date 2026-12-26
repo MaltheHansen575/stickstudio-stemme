@@ -1,7 +1,6 @@
-# Laver og lægger lange vandrette videoer (16:9) op på Facebook-siden helt af sig selv.
+# Laver og lægger lange vandrette videoer (16:9, 8-10 min) op på Facebook-siden helt af sig selv.
 # Manus ligger i kanal-fb/queue/. Tidspunkterne (dansk tid) står i kanal-fb/config.json:
-# kl. 06, 09, 12, 15 (serie A) og 18, 21, 00, 03 (serie B). Robotten kigger hver time,
-# begynder at lave videoen op til ca. 2 timer før, og venter til det rigtige tidspunkt med at lægge den op.
+# Robotten kigger hver time, begynder at lave videoen op til ca. 2 timer før, og venter til det rigtige tidspunkt med at lægge den op.
 # Sæt "paused": true i kanal-fb/config.json for at holde pause.
 name: Facebook automatisk
 
@@ -49,6 +48,7 @@ jobs:
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
 
       - name: Lav videoen
+        id: make
         if: steps.next.outputs.file
         env:
           RENDER_MIN: '200'
@@ -57,8 +57,11 @@ jobs:
           python3 -m http.server 8765 >/dev/null 2>&1 &
           sleep 2
           node auto/render.cjs "../${{ steps.next.outputs.file }}" raw.mp4
-          ffmpeg -v error -y -i raw.mp4 -c:v copy -c:a aac -b:a 160k -movflags +faststart ../video.mp4
-          ls -la ../video.mp4
+          node auto/mix.cjs raw.mp4 "../${{ steps.next.outputs.file }}" ../video.mp4 stick || ffmpeg -v error -y -i raw.mp4 -c:v copy -c:a aac -b:a 192k -movflags +faststart ../video.mp4
+
+      - name: Tjek videoen (lyd, format, sort eller frosset billede)
+        if: steps.next.outputs.file
+        run: node site/auto/check.cjs video.mp4 long
 
       - name: Vent til tidspunktet
         if: steps.next.outputs.file && inputs.force != true
@@ -72,6 +75,7 @@ jobs:
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          MUSIC_CREDIT: ${{ steps.make.outputs.music }}
         run: node site/auto/upload-fb.cjs video.mp4 "${{ steps.next.outputs.file }}"
 
       - name: Flyt manus til done
@@ -91,6 +95,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: fb-video
-          path: video.mp4
+          path: |
+            video.mp4
+            video.check.jpg
           retention-days: 1
           if-no-files-found: ignore

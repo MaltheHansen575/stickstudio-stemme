@@ -1,0 +1,1324 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "a": "16:9",
+ "sg": "red bandana",
+ "ti": "30 Days Locked in a Supermarket (Full Story)",
+ "b": [
+  [
+   "The doors lock behind you, and three hundred people outside start screaming.",
+   "DAY 1",
+   1,
+   {
+    "set": "supermarket",
+    "act": "panic",
+    "props": [
+     "door",
+     "shelf"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You came in for milk. Now the automatic doors won't open, and the man in the security vest is running the other way with the keys.",
+   "THE KEYS",
+   1,
+   {
+    "set": "supermarket",
+    "act": "look",
+    "props": [
+     "door",
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You're trapped in a supermarket. Zombie outbreak. Thirty days until the army says it's safe.",
+   "30 DAYS",
+   1,
+   {
+    "set": "supermarket",
+    "act": "stand",
+    "props": [
+     "shelf",
+     "cans",
+     "clock",
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Outside, a woman bangs on the glass. Behind her, a man walks strangely, too slowly, like his legs forgot how. Then he bites the person next to him.",
+   "WHAT WAS THAT?",
+   1,
+   {
+    "set": "supermarket",
+    "act": "panic",
+    "props": [
+     "zombie",
+     "door"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The phone networks crash within an hour. The last message you get is from the government: stay inside, stay quiet, wait thirty days.",
+   "STAY INSIDE",
+   1,
+   {
+    "set": "supermarket",
+    "act": "look",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "First mistake everyone makes: grabbing chips. You grab water. Every bottle you can carry.",
+   "WATER FIRST",
+   1,
+   {
+    "set": "supermarket",
+    "act": "carry",
+    "props": [
+     "water",
+     "shelf"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real rule: a person can last weeks without food, but only about three days without water. Food can wait. Water can't.",
+   "3 DAYS",
+   1,
+   {
+    "set": "supermarket",
+    "act": "point",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Then you block the glass doors with shopping carts and the heaviest shelf you can push.",
+   "BARRICADE",
+   1,
+   {
+    "set": "supermarket",
+    "act": "defend",
+    "props": [
+     "door",
+     "shelf",
+     "box"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You stack the carts in a zigzag, not a straight line. A straight barricade gets pushed. A zigzag jams against itself.",
+   "ZIGZAG",
+   1,
+   {
+    "set": "supermarket",
+    "act": "carry",
+    "props": [
+     "shelf",
+     "door"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Night one. The power cuts out. The freezers go silent.",
+   "POWER OUT",
+   1,
+   {
+    "set": "supermarket",
+    "act": "look",
+    "props": [
+     "lamp",
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "In the dark, you hear every sound in the store. The hum of nothing. A drip somewhere. Your own heartbeat.",
+   "EVERY SOUND",
+   1,
+   {
+    "set": "supermarket",
+    "act": "hide",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You sleep behind the bakery counter with a broom handle and a flashlight. You don't really sleep.",
+   "NO SLEEP",
+   1,
+   {
+    "set": "supermarket",
+    "act": "sleep",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "That means the fresh food rots in three days. You eat the meat and bread first. Cans last.",
+   "EAT FRESH FIRST",
+   2,
+   {
+    "set": "supermarket",
+    "act": "eat",
+    "props": [
+     "cans",
+     "shelf"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Frozen food stays cold longer if you keep the freezer doors shut and pack it close together. You tape every freezer closed.",
+   "TAPE THEM",
+   2,
+   {
+    "set": "supermarket",
+    "act": "reach",
+    "props": [
+     "shelf"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day two. You hear knocking. Not from the front doors. From the loading bay in the back.",
+   "KNOCK KNOCK",
+   2,
+   {
+    "set": "supermarket",
+    "act": "knock",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You check it with a flashlight. It's not a zombie. It's a girl with a cut on her arm.",
+   "A SURVIVOR?",
+   3,
+   {
+    "set": "supermarket",
+    "act": "look",
+    "props": [
+     "door",
+     "flashlight",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "She's maybe nineteen. Soaked from the rain. She says the whole bus she was on just stopped in the street and everyone ran.",
+   "THE BUS",
+   3,
+   {
+    "set": "supermarket",
+    "act": "talk",
+    "props": [
+     "person",
+     "door"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Rule one of an outbreak: never open the door for a bite you can't see.",
+   "NEVER OPEN",
+   3,
+   {
+    "set": "supermarket",
+    "act": "think",
+    "props": [
+     "door",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "So you make her show you the cut through the glass. It's from a fence. Not teeth.",
+   "CHECK THE WOUND",
+   3,
+   {
+    "set": "supermarket",
+    "act": "point",
+    "props": [
+     "window",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Her name is Mia. She's a nursing student. That turns out to be the luckiest thing that happens to you all month.",
+   "MIA",
+   3,
+   {
+    "set": "supermarket",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day four. Two people, thirty days of food for one. You start counting cans.",
+   "DAY 4",
+   4,
+   {
+    "set": "supermarket",
+    "act": "count",
+    "props": [
+     "cans",
+     "tally"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You make a rule: one can per person per meal, and everything gets written on the back of a receipt roll.",
+   "WRITE IT DOWN",
+   4,
+   {
+    "set": "supermarket",
+    "act": "count",
+    "props": [
+     "cans",
+     "tally"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "And that's when she asks why the pharmacy shelf is already empty. You didn't empty it.",
+   "WHO TOOK IT?",
+   4,
+   {
+    "set": "supermarket",
+    "act": "panic",
+    "props": [
+     "shelf",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You and the girl, Mia, search every aisle. Nothing. But the staff room door is locked from the inside.",
+   "LOCKED",
+   5,
+   {
+    "set": "supermarket",
+    "act": "knock",
+    "props": [
+     "door",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You knock. A voice answers: stay out, I have a knife.",
+   "STAY OUT",
+   5,
+   {
+    "set": "room",
+    "act": "defend",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Here's the trick: you don't force the door. You slide a bottle of water under it.",
+   "TRADE, DON'T FIGHT",
+   6,
+   {
+    "set": "supermarket",
+    "act": "reach",
+    "props": [
+     "door",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Ten minutes later it opens. An old man. The store manager. He has the keys, the medicine, and a radio.",
+   "THE MANAGER",
+   6,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "radio",
+     "box",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "His name tag says Henrik. He's been sitting in the dark for six days, eating chocolate and listening to the radio on low.",
+   "HENRIK",
+   6,
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Three people now. You split the store into jobs. Water, food, watch.",
+   "3 SURVIVORS",
+   6,
+   {
+    "set": "supermarket",
+    "act": "point",
+    "props": [
+     "shelf",
+     "water",
+     "cans",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Watch shifts are four hours. Real fact: after about four hours, people on watch start missing things. Short shifts keep you sharp.",
+   "4 HOUR WATCH",
+   6,
+   {
+    "set": "supermarket",
+    "act": "stand",
+    "props": [
+     "clock"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day seven. The radio crackles. An evacuation point. Ten kilometres north. Day thirty.",
+   "RADIO",
+   7,
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "radio",
+     "map"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Ten kilometers is two hours of walking on a normal day. Through a city full of them, it might as well be the moon.",
+   "10 KM",
+   7,
+   {
+    "set": "supermarket",
+    "act": "think",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "That's good news. Until you look out the window.",
+   "BUT...",
+   7,
+   {
+    "set": "supermarket",
+    "act": "look",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The crowd outside has doubled. They're not wandering anymore. They're pressing against the glass.",
+   "THEY KNOW",
+   8,
+   {
+    "set": "supermarket",
+    "act": "panic",
+    "props": [
+     "window",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Something is drawing them here. Sound. Light. Smell. You have to find it fast.",
+   "FIND THE CAUSE",
+   8,
+   {
+    "set": "supermarket",
+    "act": "think",
+    "props": [
+     "window",
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Then you see it. A tiny red light blinking on the roof sign. The store alarm battery. Still beeping.",
+   "THE ALARM",
+   8,
+   {
+    "set": "roof",
+    "act": "point",
+    "props": [
+     "alarm"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The alarm doesn't make a sound you can hear inside. But outside, on the roof, it beeps every ten seconds. Day and night.",
+   "EVERY 10 SECONDS",
+   8,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "alarm"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Someone has to climb up there tonight and rip it out. And the manager says it has to be you.",
+   "TONIGHT",
+   8,
+   {
+    "set": "roof",
+    "act": "stand",
+    "props": [
+     "alarm",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You go up through the ceiling hatch above the storeroom. Henrik holds the ladder. Mia holds the flashlight, pointed at the floor.",
+   "THE HATCH",
+   9,
+   {
+    "set": "roof",
+    "act": "reach",
+    "props": [
+     "flashlight",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Rule: never run on a roof at night. One loud step and every head turns. You crawl.",
+   "DON'T RUN",
+   9,
+   {
+    "set": "roof",
+    "act": "hide",
+    "props": [
+     "alarm"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You rip out the battery. The beeping stops. And for the first time in nine days, it's silent.",
+   "SILENCE",
+   9,
+   {
+    "set": "roof",
+    "act": "reach",
+    "props": [
+     "alarm"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "On the way back you look over the edge. The whole street is full. Hundreds of them, swaying, all facing the store.",
+   "HUNDREDS",
+   9,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "By morning the crowd has thinned. Half of them have wandered off. It worked.",
+   "IT WORKED",
+   10,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "zombie"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "But now there's a new problem. The water. Three people drink six litres a day. You have forty left.",
+   "40 LITRES",
+   11,
+   {
+    "set": "supermarket",
+    "act": "count",
+    "props": [
+     "water",
+     "tally"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real rule: you need about two liters a day just to drink. Cooking and washing take more. Three people burn through it fast.",
+   "2 LITERS",
+   11,
+   {
+    "set": "supermarket",
+    "act": "count",
+    "props": [
+     "water",
+     "tally"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Mia has an idea. The roof collects rain. You put every bucket and bin you can find up there.",
+   "CATCH THE RAIN",
+   11,
+   {
+    "set": "roof",
+    "act": "carry",
+    "props": [
+     "box",
+     "rain"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day twelve. It rains all night. You catch eighty litres. You boil it on a camping stove from aisle nine.",
+   "+80 LITRES",
+   12,
+   {
+    "set": "supermarket",
+    "act": "drink",
+    "props": [
+     "water",
+     "fire",
+     "rain"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: rainwater off a roof should be boiled before you drink it. Roofs collect bird droppings, dust and worse.",
+   "BOIL IT",
+   12,
+   {
+    "set": "supermarket",
+    "act": "sit",
+    "props": [
+     "fire",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "For two days, it actually feels okay. You play cards. The manager tells bad jokes.",
+   "ALMOST NORMAL",
+   13,
+   {
+    "set": "supermarket",
+    "act": "sit",
+    "props": [
+     "lamp",
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Mia teaches you how to check a pulse. Henrik teaches you how the store works. Which aisle has what, and where the spare keys are.",
+   "LEARNING",
+   13,
+   {
+    "set": "supermarket",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You start a tally on the wall. Thirteen lines. Seventeen to go.",
+   "13 LINES",
+   13,
+   {
+    "set": "supermarket",
+    "act": "reach",
+    "props": [
+     "tally"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Then on day fourteen, Mia stops laughing at the jokes. She's sweating. Shaking.",
+   "DAY 14",
+   14,
+   {
+    "set": "supermarket",
+    "act": "look",
+    "props": [
+     "person",
+     "bed"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You check her arm. The cut from the fence. It's red. Swollen. Hot.",
+   "THE CUT",
+   14,
+   {
+    "set": "supermarket",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The manager grabs a mop handle and steps back. He says what you're both thinking.",
+   "SHE'S TURNING?",
+   14,
+   {
+    "set": "supermarket",
+    "act": "defend",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The store goes very quiet. Even the crowd outside seems to stop moving.",
+   "QUIET",
+   14,
+   {
+    "set": "supermarket",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "But you remember something. Zombie bites go grey, not red. Is this an infection, or is it the virus?",
+   "GREY OR RED?",
+   14,
+   {
+    "set": "supermarket",
+    "act": "think",
+    "props": [
+     "person",
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Zombie bites turn grey within hours. Her cut is red and two weeks old. That's a normal infection.",
+   "RED = INFECTION",
+   15,
+   {
+    "set": "supermarket",
+    "act": "point",
+    "props": [
+     "person",
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Normal infections need antibiotics. And the manager took everything from the pharmacy shelf.",
+   "THE MEDICINE",
+   15,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "box",
+     "shelf"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Henrik admits it. He took the medicine on day one because he was scared. He's sorry. He kept all of it.",
+   "HE KEPT IT",
+   15,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "box",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "He hands over the box. Inside, one strip of antibiotics. Seven days of pills. Just enough.",
+   "7 DAYS",
+   16,
+   {
+    "set": "room",
+    "act": "carry",
+    "props": [
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You clean the wound with boiled water every morning. Day seventeen, the fever breaks.",
+   "FEVER BREAKS",
+   17,
+   {
+    "set": "supermarket",
+    "act": "sit",
+    "props": [
+     "water",
+     "bed",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Real rule: always finish the whole course of antibiotics, even when you feel better. Stopping early lets the infection come back.",
+   "FINISH THE COURSE",
+   16,
+   {
+    "set": "supermarket",
+    "act": "reach",
+    "props": [
+     "box",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day nineteen. Mia is walking again. Day twenty, she's back on watch duty.",
+   "SHE'S BACK",
+   20,
+   {
+    "set": "supermarket",
+    "act": "walk",
+    "props": [
+     "window",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Now you plan the escape. Ten kilometres north. You'll need a route, food, and a way past the crowd.",
+   "THE PLAN",
+   21,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "map",
+     "backpack"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You study the crowd for two days. They move toward sound. They don't see well in the dark. And they don't like rain.",
+   "STUDY THEM",
+   21,
+   {
+    "set": "supermarket",
+    "act": "look",
+    "props": [
+     "zombie",
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The manager draws it on the back of a price sign. Alley, canal path, bridge, evacuation point.",
+   "THE ROUTE",
+   21,
+   {
+    "set": "room",
+    "act": "point",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: plan a second route before you need it. Every escape plan breaks somewhere. Yours has a backup through the parking garage.",
+   "PLAN B",
+   21,
+   {
+    "set": "supermarket",
+    "act": "point",
+    "props": [
+     "map"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You pack three backpacks. Water, cans, flashlights, and the radio. Nothing that rattles.",
+   "PACK SILENT",
+   22,
+   {
+    "set": "supermarket",
+    "act": "carry",
+    "props": [
+     "backpack",
+     "cans",
+     "water",
+     "radio",
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You wrap the cans in socks so they don't clink. You tape the flashlights so only a thin line of light comes out.",
+   "NO RATTLE",
+   22,
+   {
+    "set": "supermarket",
+    "act": "carry",
+    "props": [
+     "backpack",
+     "cans",
+     "flashlight"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-two. The radio crackles again. But it's not the army this time.",
+   "THE RADIO",
+   22,
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "It's a man's voice. Calm. He says: I can see your flashlights in the supermarket. Open the back door.",
+   "HE SEES YOU",
+   22,
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "radio",
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The manager goes pale. He knows that voice. It's the man who locked these doors on day one.",
+   "WHO IS HE?",
+   22,
+   {
+    "set": "supermarket",
+    "act": "look",
+    "props": [
+     "door",
+     "radio"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The manager explains. He was security. He locked the doors to save himself. Then he got shut out.",
+   "THE GUARD",
+   23,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "person",
+     "door"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "He says he has a car with fuel. Let him in, and he drives you all north. Don't, and he leaves you here.",
+   "THE DEAL",
+   24,
+   {
+    "set": "street",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Rule: trust what people do, not what they say. So you make him slide the car keys under the door first.",
+   "KEYS FIRST",
+   24,
+   {
+    "set": "supermarket",
+    "act": "reach",
+    "props": [
+     "door"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "He does. You open the door. He's not bitten. He's just hungry, cold, and sorry.",
+   "HE'S CLEAN",
+   24,
+   {
+    "set": "supermarket",
+    "act": "look",
+    "props": [
+     "door",
+     "person",
+     "flashlight"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "His name is Daniel. He's been sleeping in his car for three weeks, driving out only when it rains.",
+   "DANIEL",
+   24,
+   {
+    "set": "supermarket",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Four people now. And a car. You wait for the next big rain to cover the noise of the engine.",
+   "WAIT FOR RAIN",
+   27,
+   {
+    "set": "supermarket",
+    "act": "sit",
+    "props": [
+     "window",
+     "rain",
+     "backpack"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You fill the car with what you can't leave behind: water, the medicine, the radio, and the receipt roll with every can counted.",
+   "LOAD UP",
+   27,
+   {
+    "set": "car",
+    "act": "carry",
+    "props": [
+     "box",
+     "water",
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Three days of waiting. Every cloud looks like rain. None of them are.",
+   "WAITING",
+   28,
+   {
+    "set": "supermarket",
+    "act": "look",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty-nine. Thunder. Now. You run to the car through the loading bay.",
+   "DAY 29",
+   29,
+   {
+    "set": "street",
+    "act": "run",
+    "props": [
+     "rain",
+     "backpack",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The engine starts on the second try. The crowd turns. You don't look back.",
+   "GO GO GO",
+   29,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [
+     "rain",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Daniel drives with the lights off. Mia reads the map out loud by the glow of the radio.",
+   "LIGHTS OFF",
+   29,
+   {
+    "set": "car",
+    "act": "sit",
+    "props": [
+     "map",
+     "person",
+     "radio"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Canal path. Bridge. Your flashlight catches a sign. Evacuation point. Two hundred metres.",
+   "ALMOST",
+   29,
+   {
+    "set": "car",
+    "act": "point",
+    "props": [
+     "flashlight",
+     "rain"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day thirty. A soldier waves you through the gate. Four survivors. All of them alive.",
+   "DAY 30",
+   30,
+   {
+    "set": "city",
+    "act": "cheer",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You survived thirty days with water first, silence second, and trust last.",
+   "THE RULES",
+   30,
+   {
+    "set": "city",
+    "act": "stand",
+    "props": [
+     "person",
+     "backpack"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "So tell me. On day twenty-four, would you have opened the back door for the man who locked you in? Comment yes or no.",
+   "YES OR NO?",
+   30,
+   {
+    "set": "supermarket",
+    "act": "point",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Zombie Outbreak: 30 Days Locked Inside a Supermarket (Full Story)",
+  "description": "The doors lock behind you, and the outbreak starts outside the glass. Thirty days until the army says it's safe.\n\nThe full story in one film, with the real survival rules: why water comes before food, how to barricade a door, how to tell an infection from something worse, and why you always finish your antibiotics.\n\nWould you have opened the back door? Tell me in the comments.\n#survival #stickman #animation #zombie #survivalstory",
+  "tags": [
+   "zombie",
+   "supermarket",
+   "survival",
+   "stickman",
+   "animation",
+   "survival story",
+   "30 days",
+   "full story"
+  ]
+ },
+ "fb": {
+  "title": "Zombie Outbreak: 30 Days Locked Inside a Supermarket (Full Story)",
+  "description": "The doors lock behind you, and the outbreak starts outside the glass. Thirty days until the army says it's safe.\n\nThe full story in one film, with the real survival rules: why water comes before food, how to barricade a door, how to tell an infection from something worse, and why you always finish your antibiotics.\n\nWould you have opened the back door? Tell me in the comments.",
+  "tags": [
+   "survival",
+   "stickman",
+   "animation",
+   "survivalstory",
+   "fullstory"
+  ]
+ }
+}

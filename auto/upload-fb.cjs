@@ -10,7 +10,7 @@ let cfgPage = ''; try { cfgPage = JSON.parse(fs.readFileSync(require('path').joi
 const PAGE = process.env.FB_PAGE_ID || cfgPage || env('FB_PAGE_ID'), V = 'v25.0';
 let TOKEN = env('FB_PAGE_TOKEN');
 const title = String(f.title || d.ti || 'Stickmind').slice(0, 250);
-const description = String(f.description || '') + (f.tags && f.tags.length ? '\n\n' + f.tags.map(t => '#' + String(t).replace(/[^\p{L}\p{N}]+/gu, '')).join(' ') : '');
+const description = String(f.description || '') + (process.env.MUSIC_CREDIT ? '\n\n' + process.env.MUSIC_CREDIT : '') + (f.tags && f.tags.length ? '\n\n' + f.tags.map(t => '#' + String(t).replace(/[^\p{L}\p{N}]+/gu, '')).join(' ') : '');
 const buf = fs.readFileSync(video), size = buf.length;
 
 async function post(host, form) {
