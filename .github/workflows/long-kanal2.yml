@@ -15,9 +15,12 @@ concurrency:
 permissions:
   contents: write
 jobs:
-  video:
+  klar:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 60
+    outputs:
+      file: ${{ steps.next.outputs.file }}
+      name: ${{ steps.next.outputs.name }}
     steps:
       - name: Hent siden
         uses: actions/checkout@v4
@@ -34,22 +37,102 @@ jobs:
           cd site && npm i --no-save --no-package-lock playwright@1 >/dev/null
           npx playwright install --with-deps chromium
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
-      - name: Lav videoen
-        id: make
+
+      - name: Lav stemmen
         if: steps.next.outputs.file
         run: |
           cd site
           python3 -m http.server 8765 >/dev/null 2>&1 &
           sleep 2
-          node auto/tts.cjs ../long.json ../tmp
-          W=1280 H=720 node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../tmp/raw.mp4
-          node auto/mix.cjs ../tmp/raw.mp4 ../long.json ../video.mp4 town
-      - name: Tjek videoen (lyd, format, sort eller frosset billede)
+          node auto/tts.cjs "../long.json" ../tmp
+
+      - name: Gem stemmen
         if: steps.next.outputs.file
+        uses: actions/upload-artifact@v4
+        with:
+          name: stemme
+          path: |
+            tmp
+            long.json
+          retention-days: 1
+
+  # Optagelsen er langsom, så 10 maskiner tager hver sin del af billederne på samme tid
+  optag:
+    needs: klar
+    if: needs.klar.outputs.file
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      matrix:
+        del: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    steps:
+      - name: Hent siden
+        uses: actions/checkout@v4
+        with:
+          path: site
+      - name: Hent stemmen
+        uses: actions/download-artifact@v4
+        with:
+          name: stemme
+          path: .
+      - name: Installer Chromium
+        run: |
+          cd site && npm i --no-save --no-package-lock playwright@1 >/dev/null
+          npx playwright install --with-deps chromium
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+      - name: Optag del ${{ matrix.del }} af 10
+        run: |
+          cd site
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 2
+          W=1280 H=720 PART=${{ matrix.del }}/10 node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../tmp/raw.del${{ matrix.del }}.mp4
+      - name: Gem delen
+        uses: actions/upload-artifact@v4
+        with:
+          name: del-${{ matrix.del }}
+          path: tmp/raw.del*
+          retention-days: 1
+
+  video:
+    needs: [klar, optag]
+    if: always() && needs.klar.outputs.file
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Hent siden
+        uses: actions/checkout@v4
+        with:
+          path: site
+      - name: Hent stemmen
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: stemme
+          path: .
+      - name: Hent delene
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: del-*
+          merge-multiple: true
+          path: tmp
+
+      - name: Lav videoen (sæt delene sammen, og læg musik på)
+        id: make
+        run: |
+          [ "${{ needs.optag.result }}" = success ] || { echo "::error::Optagelsen fejlede"; exit 1; }
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          cd site
+          npm i --no-save --no-package-lock playwright@1 >/dev/null
+          SAML=10 node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../tmp/raw.mp4
+          node auto/mix.cjs ../tmp/raw.mp4 "../long.json" ../video.mp4 town
+
+      - name: Tjek videoen (lyd, format, sort eller frosset billede)
+        if: needs.klar.outputs.file
         run: node site/auto/check.cjs video.mp4 long
       - name: Upload til YouTube
         id: up
-        if: steps.next.outputs.file && !inputs.dryrun
+        if: needs.klar.outputs.file && !inputs.dryrun
         env:
           YT_CLIENT_ID: ${{ secrets.YT2_CLIENT_ID || secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT2_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
@@ -61,7 +144,7 @@ jobs:
       - name: Husk hvad der er brugt
         if: steps.up.outputs.id
         env:
-          NAMES: ${{ steps.next.outputs.name }}
+          NAMES: ${{ needs.klar.outputs.name }}
           VID: ${{ steps.up.outputs.id }}
         run: |
           cd site
@@ -71,7 +154,7 @@ jobs:
           git -c user.name="long-bot" -c user.email="long-bot@users.noreply.github.com" commit -m "Lang video lagt op: $VID"
           git push
       - name: Gem videoen i 7 dage (til kontrol)
-        if: steps.next.outputs.file
+        if: needs.klar.outputs.file
         uses: actions/upload-artifact@v4
         with:
           name: long-video
