@@ -7,7 +7,7 @@ Den daglige opgave følger denne fil. Ret her, ikke i opgavens egen tekst, så a
 | In This Town (YouTube) | `town/` | kører | 9:16, 3D (`town3d/`), ny byregel hver gang |
 | Stickmind (YouTube) | `kanal/` | kører | 9:16 Shorts og 16:9 lange film, stickman (`cine.js`) |
 | Facebook (Stickmind689) | `kanal-fb/` | senere (på pause) | 16:9, ca. 20 min. Har aldrig lagt en video op: optagelsen når ikke at blive færdig på de 200 minutter, den har |
-| Instagram | ingen endnu | senere | Præcis de samme videoer som In This Town, på samme tid (Malthes valg 22. dec 2026) |
+| Instagram (@stickmind693) | ingen, bruger `town/` | starter, når hemmeligheden `IG_TOKEN` er sat | Præcis de samme korte videoer som In This Town, på samme tid (Malthes valg 22. dec 2026). `instagram.yml` + `auto/upload-ig.cjs`. Skal ikke have egne manus |
 
 Kun kanaler med status "kører" får nye manus.
 

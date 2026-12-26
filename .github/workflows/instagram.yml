@@ -1,0 +1,35 @@
+# Lægger præcis den samme In This Town-video op på Instagram (@stickmind693), på samme tid som på YouTube.
+# town-auto.yml starter den, når en video er lagt op på YouTube. Startes den i hånden uden felter, tjekker den kun nøglen.
+# Slå fra: slet hemmeligheden IG_TOKEN.
+name: Instagram
+on:
+  workflow_dispatch:
+    inputs:
+      run: { description: 'Kørslen med den færdige video (tom = tjek kun nøglen)', default: '' }
+      name: { description: 'Manus i town/done', default: '' }
+      publishAt: { description: 'Tidspunkt (tom = nu)', default: '' }
+      music: { description: 'Musikkens kreditering', default: '' }
+permissions:
+  contents: read
+  actions: read
+jobs:
+  instagram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_USER_ID: '17841480335922133'
+      RUN: ${{ inputs.run }}
+      NAME: ${{ inputs.name }}
+      PUBLISH_AT: ${{ inputs.publishAt }}
+      MUSIC_CREDIT: ${{ inputs.music }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          if [ -z "$IG_TOKEN" ]; then echo "::warning::Hemmeligheden IG_TOKEN mangler, så intet lægges op på Instagram"; exit 0; fi
+          if [ -z "$RUN" ]; then node auto/upload-ig.cjs; exit; fi
+          gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n town-video -D ig
+          node auto/upload-ig.cjs ig/video.mp4 "town/done/$NAME"

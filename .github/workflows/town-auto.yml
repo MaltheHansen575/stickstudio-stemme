@@ -198,6 +198,17 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
+      # Samme video på Instagram på samme tid. En fejl her må ikke stoppe YouTube.
+      - name: Send videoen videre til Instagram
+        if: steps.up.outputs.id
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NAME: ${{ needs.klar.outputs.name }}
+          AT: ${{ needs.klar.outputs.publishAt }}
+          MUSIC: ${{ steps.make.outputs.music }}
+        run: gh workflow run instagram.yml -R "$GITHUB_REPOSITORY" --ref main -f run="$GITHUB_RUN_ID" -f name="$NAME" -f publishAt="$AT" -f music="$MUSIC"
+
       # Laver næste video med det samme, hvis der er et tidspunkt mere inden for leadHours. Planlagte kørsler er reserve.
       - name: Start næste video
         if: steps.up.outputs.id
