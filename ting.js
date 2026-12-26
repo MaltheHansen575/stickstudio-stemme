@@ -1,5 +1,5 @@
 // Ting der dukker op, når stemmen nævner dem (Stickmind). Hver ting er tegnet i et felt på ca. 200x200 omkring (0,0)
-// og får en lys kant som et klistermærke. Ny ting: tilføj den i TING og dens ord i TING_ORD.
+// og vises som et kort nærbillede (cineInsert i cine.js). Ny ting: tilføj den i TING og dens ord i TING_ORD.
 const TI='#15161a';
 const TING=(()=>{
   const F=(c,f,w=7)=>{if(f){c.fillStyle=f;c.fill()}if(w){c.strokeStyle=TI;c.lineWidth=w;c.stroke()}};
@@ -11,7 +11,7 @@ const TING=(()=>{
   const wheel=(c,x,y,r)=>{O(c,x,y,r,'#2b2f38');O(c,x,y,r*.4,'#cfd6dd',0)};
   const drop=(c,x,y,s,f)=>{c.beginPath();c.moveTo(x,y-s);c.bezierCurveTo(x+s*1.1,y+s*.2,x+s*.7,y+s,x,y+s);c.bezierCurveTo(x-s*.7,y+s,x-s*1.1,y+s*.2,x,y-s);F(c,f||'#4db5ff')};
   const flame=(c,x,y,s)=>{for(const[k,f]of[[1,'#ff5a1f'],[.62,'#ffb01f'],[.32,'#fff0a0']]){c.beginPath();c.moveTo(x,y-s*1.25*k);c.bezierCurveTo(x+s*1.1*k,y-s*.2*k,x+s*.8*k,y+s*.7,x,y+s*.7);c.bezierCurveTo(x-s*.8*k,y+s*.7,x-s*1.1*k,y-s*.2*k,x,y-s*1.25*k);F(c,f,k===1?7:0)}};
-  const person=(c,x,y,s,f)=>{c.beginPath();c.moveTo(x-s*.7,y+s*1.5);c.quadraticCurveTo(x-s*.7,y+s*.35,x,y+s*.35);c.quadraticCurveTo(x+s*.7,y+s*.35,x+s*.7,y+s*1.5);c.closePath();F(c,f);O(c,x,y,s*.52,TI,0);c.fillStyle='#fff';c.beginPath();c.arc(x-s*.12,y,s*.09,0,7);c.arc(x+s*.2,y,s*.09,0,7);c.fill()};
+  const person=(c,x,y,s,f)=>{c.beginPath();c.moveTo(x-s*.7,y+s*1.5);c.quadraticCurveTo(x-s*.7,y+s*.35,x,y+s*.35);c.quadraticCurveTo(x+s*.7,y+s*.35,x+s*.7,y+s*1.5);c.closePath();F(c,f);O(c,x,y,s*.52,'#fbfaf4',4);c.fillStyle=TI;c.beginPath();c.arc(x-s*.12,y,s*.09,0,7);c.arc(x+s*.2,y,s*.09,0,7);c.fill()};
   const car=(c,f)=>{P(c,[[-60,-10],[-36,-52],[40,-52],[66,-10]],'#bfe6ff');R(c,-96,-12,192,50,14,f);wheel(c,-52,40,22);wheel(c,52,40,22);R(c,80,0,16,14,4,'#ffe27a',5)};
   return{
     bad(c){for(const[x,y,r]of[[-50,-32,18],[-14,-46,24],[28,-36,20]])O(c,x,y,r,'#fff',6);c.beginPath();c.moveTo(-90,-18);c.lineTo(90,-18);c.quadraticCurveTo(84,56,44,56);c.lineTo(-44,56);c.quadraticCurveTo(-84,56,-90,-18);F(c,'#eaf4fb');L(c,[[-50,58],[-56,76]],TI,12);L(c,[[50,58],[56,76]],TI,12);L(c,[[74,-20],[74,-66],[50,-66]],'#8b98a5',12)},
@@ -19,7 +19,7 @@ const TING=(()=>{
     vand(c){R(c,-22,-96,44,26,6,'#2f6fd6');c.beginPath();c.moveTo(-22,-68);c.quadraticCurveTo(-52,-50,-52,-20);c.lineTo(-52,76);c.quadraticCurveTo(-52,92,-36,92);c.lineTo(36,92);c.quadraticCurveTo(52,92,52,76);c.lineTo(52,-20);c.quadraticCurveTo(52,-50,22,-68);c.closePath();F(c,'#7cc8ff');R(c,-50,-4,100,44,2,'#fff',5);drop(c,0,18,14)},
     koel(c){R(c,-58,-96,116,192,12,'#dff0f7');L(c,[[-58,-26],[58,-26]]);L(c,[[36,-72],[36,-46]],TI,10);L(c,[[36,-4],[36,34]],TI,10);for(const a of[0,1,2]){c.save();c.translate(-14,38);c.rotate(a*Math.PI/3);L(c,[[-26,0],[26,0]],'#3fa9f5',7);c.restore()}},
     is(c){P(c,[[-38,8],[38,8],[0,96]],'#e0a458');O(c,-22,-14,34,'#ff9ec2');O(c,24,-14,34,'#fff3d6');O(c,2,-50,34,'#8b5a3c');O(c,6,-90,11,'#e0342b',5)},
-    baby(c){c.beginPath();c.ellipse(0,32,58,60,0,0,7);F(c,'#8fd3ff');O(c,0,-38,42,TI,0);c.fillStyle='#fff';c.beginPath();c.arc(-13,-40,7,0,7);c.arc(15,-40,7,0,7);c.fill();O(c,2,-18,11,'#ff9ec2',4);L(c,[[-46,20],[46,46]],'#fff',9)},
+    baby(c){c.beginPath();c.ellipse(0,32,58,60,0,0,7);F(c,'#8fd3ff');O(c,0,-38,42,'#fbfaf4');c.fillStyle=TI;c.beginPath();c.arc(-13,-40,7,0,7);c.arc(15,-40,7,0,7);c.fill();O(c,2,-18,11,'#ff9ec2',4);L(c,[[-46,20],[46,46]],'#fff',9)},
     radio(c){L(c,[[56,-48],[82,-104]],TI,7);O(c,82,-104,7,'#e0342b',4);R(c,-90,-50,180,116,16,'#d9583b');O(c,-38,10,36,'#2b2f38');O(c,-38,10,14,'#8b98a5',4);R(c,14,-28,58,26,4,'#ffe9a8',5);L(c,[[40,-28],[40,-2]],'#e0342b',5);O(c,28,30,10,'#fff',5);O(c,58,30,10,'#fff',5)},
     noegle(c){c.save();c.rotate(-.6);O(c,-52,0,40,'#ffc93c');O(c,-52,0,15,'#fff',6);R(c,-16,-11,112,22,4,'#ffc93c');R(c,54,8,14,26,2,'#ffc93c');R(c,78,8,14,34,2,'#ffc93c');c.restore()},
     brev(c){c.save();c.rotate(-.06);R(c,-66,-86,132,172,6,'#fffaf0');for(let i=0;i<5;i++)L(c,[[-44,-54+i*28],[i===4?6:44,-54+i*28]],'#7b8794',7);c.restore()},
@@ -128,18 +128,4 @@ function tingIBeat(b,words,dur){
   if(!out.length){const q={map:'kort',clock:'ur',radio:'radio',phone:'mobil',water:'vand',cans:'daase'},k=q[[...P].find(p=>q[p])];if(k)out.push({k,s:Math.min(.7,dur*.25)})}
   out.forEach((x,i)=>{x.e=Math.min(out[i+1]?out[i+1].s:dur,x.s+2.8)});
   return out;
-}
-const _ting={};
-function tingBillede(k){ // tegnes én gang med lys kant
-  if(_ting[k])return _ting[k];
-  const S=2,n=260*S,mk=()=>{const x=document.createElement('canvas');x.width=x.height=n;return x},a=mk(),x=a.getContext('2d');
-  x.translate(n/2,n/2);x.scale(S,S);x.lineCap=x.lineJoin='round';TING[k](x);
-  const m=mk(),y=m.getContext('2d');for(let i=0;i<20;i++){const q=i*Math.PI/10;y.drawImage(a,Math.cos(q)*8*S,Math.sin(q)*8*S)}
-  y.globalCompositeOperation='source-in';y.fillStyle='#fffdf6';y.fillRect(0,0,n,n);y.globalCompositeOperation='source-over';y.drawImage(a,0,0);
-  return _ting[k]=m;
-}
-function tegnTing(c,k,x,y,size,lt,left){
-  const inn=backOut(lt/.26),out=Math.min(1,Math.max(0,left/.14)),s=size/200*(.3+.7*inn)*(.6+.4*out);
-  c.save();c.globalAlpha=Math.min(1,lt/.07)*out;c.translate(x,y+(1-inn)*40+Math.sin(lt*2.6)*5);c.rotate((1-inn)*-.35+Math.sin(lt*1.9)*.035);c.scale(s,s);
-  c.shadowColor='rgba(0,0,0,.45)';c.shadowBlur=22;c.shadowOffsetY=9;c.drawImage(tingBillede(k),-130,-130,260,260);c.restore();
 }

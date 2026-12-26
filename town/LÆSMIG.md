@@ -6,6 +6,15 @@ Fungerer præcis som `kanal/`, men uploader til den anden YouTube-kanal.
 - Login til kanal 2 ligger som GitHub-hemmeligheder: YT2_CLIENT_ID, YT2_CLIENT_SECRET, YT2_REFRESH_TOKEN.
   Mangler YT2_REFRESH_TOKEN, springer workflowet bare over (ingen fejl).
 
+## Verdener (nyt 26. dec 2026, efter Malthes forbilleder)
+Malthe har sendt tre videoer fra @jexarioo på Instagram: **sådan skal In This Town se ud**. Lav egne historier, figurer og verdener, aldrig en kopi.
+- Hver video har sin egen by. Sæt øverst i manus: `world` = town, spring, autumn, snow, harbor (hav, strand og både), seabed (havbund om natten), desert, candy eller magic, og `landmark` = clocktower, lighthouse, volcano, bigtree, ferris, castle, ship, wave eller none. Begge kan også stå i en enkelt scene, når historien skifter sted. Mangler `world`, vælges en ud fra titlen.
+- `shots` i scenen er en liste med ét billede pr. klip, ca. ét pr. 1,7 sek.: `aerial` (byen fra luften), `skyline`, `street`, `top`, `ground`, `mark` og `markup` (vartegnet), `back` (hovedpersonen bagfra mod byen), `sea` (bagfra mod havet) og figurbillederne `medium`, `close`, `wide`, `low`, `react`. Bland dem: ca. halvdelen skal vise verdenen. Start med `aerial`.
+- Kun til `wave`: `near: true` (tæt på) og `eyes: true` (øjne i bølgen).
+- Opbygning: 1) hvad er mærkeligt ved byen, og hvad må man ikke, 2) 4-5 sjove eksempler på hverdagen dér, 3) hovedpersonen opdager noget, 4) går hen til det forbudte, 5) en slutning, der vender det hele. Forbillederne er 110 sek., men hold jer til højst 221 ord (under 60 sek.), så længe musikken kan få et krav på YouTube: Shorts over ét minut bliver så blokeret.
+- Teksten er ét lille gulgrønt ord ad gangen. `hook`-skiltet og tegn over hovedet bruges ikke mere (`emo=` kan stadig slå et tegn til).
+- Forbilledet er `town/prove-havet.json`.
+
 ## 3D-stil (blokkede figurer)
 Kanal 2 laves i 3D med `town3d/` (Three.js) i stedet for stickman: `auto/tts.cjs` laver stemme og ord-tider, `auto/render3d.cjs` filmer siden `town3d/town3d.html` billede for billede.
 Ekstra felter i scene-objektet (alle valgfri):
@@ -13,7 +22,7 @@ Ekstra felter i scene-objektet (alle valgfri):
 - `shot`: aerial, wide, medium, close, low, over (første beat er aerial som standard).
 - `weather`: snow, rain, confetti (fest) eller coins (guldmønter der falder), `snowAmt` 0-1, `snowRamp` 0-1 (sneen tager til fra det sted i beatet), `snowy`: true (sne på jorden), `sky`: day/grey/party/night, `face`: smile/laugh/sad/shock/neutral for hovedfiguren.
 - Inde-sæt: room, house (seng), school (tavle og borde); alt andet er byen.
-- `emo`: tegn over hovedet på en figur (bang, q, z, drop, heart). Sættes ellers automatisk ud fra handlingen (panic → !, think → ?, sleep → Z, sad → dråbe).
+- `emo`: tegn over hovedet på en figur (bang, q, z, drop, heart).
 - `shot2`: anden indstilling i lange beats (over 2,8 sek. klippes der automatisk midtvejs), `oneShot`: true for ét langt skud.
 - Baggrunden har af sig selv biler, skyer og forbipasserende.
 
@@ -22,7 +31,6 @@ Det vigtigste i hver video: billedet skal vise det, der bliver fortalt. Svæver 
 
 Øverst i manus:
 - `rule`: effekt på alle undtagen hovedpersonen, fx `"float=1.1"`, `"glass"`, `"hair=mood"`, `"wall=L3"`.
-- `hook`: skiltet i første billede, `|` giver ny linje, sidste linje bliver rød: `"EVERYBODY FLOATS|except me"`.
 
 En figur skrives `type:handling+effekt=værdi+effekt`, fx `"kevin:cheer+float=2.6+tether"`:
 - Faste personer, der altid ser ens ud: kevin, linda, grandma, grandpa, teacher, baker, mailman, guard, driver.
@@ -36,7 +44,7 @@ Kameraet finder selv afstanden, så alle kommer med. Hovedpersonen skal stå ved
 `auto/mix.cjs` bruger én fast melodi på alle videoer med `kind = town`, korte og lange: den, der står i `TOWN` (nu `"In This Town Roblox"`). Det er Malthes egen fil `roblox-in-this-town.mp3`, valgt 25. dec 2026. **Malthe oplyser, at han har bekræftelse på, at han må bruge lyden.** Skift den ikke uden hans ja. Stemmen i filen er fjernet, lydstyrken er jævnet, og den gentages uden hak (10,2 sek.). Melder YouTube en ophavsretssag på en video, så skriv det straks til Malthe, og foreslå at sætte `TOWN` tilbage til `"In This Town Slowed 1"`, som er vores egen melodi (`music/lav_tema.py`, CC0). Vælg en anden til én video med `"music"` i manus. Brug ikke anden lyd fra TikTok eller Myinstants uden Malthes ja: teksten "free to use" dér giver ingen rettigheder.
 `auto/mix.cjs` lægger selv musikken 16 dB under stemmen (målt over 250 Hz, så den kan høres på en telefon), falder ud i stilhedsmomentet og krediteres automatisk i beskrivelsen. Højst ét `whoosh` hvert 4. sekund.
 Sæt `"rate": 1.2` i manus: stemmen bliver lidt lysere, men taler ca. 3,5 ord i sekundet (1.32 gav 4,3 og var for hurtigt at følge med i).
-`town3d/town3d.js` klipper ca. hvert 1,3. sekund, bruger ét stort hvidt ord med tyk sort kant ad gangen og starter på et tæt skud, ikke en aerial.
+`town3d/town3d.js` klipper ca. hvert 1,7. sekund og bruger ét lille gulgrønt ord ad gangen.
 
 ## Lange samlevideoer (4 om dagen)
 `.github/workflows/long-kanal2.yml` kører kl. ca. 08.41, 12.41, 16.41 og 20.41 dansk tid. `auto/long.cjs town` samler 8 historier (kun dem, der allerede er lagt op som Shorts; der skal være mindst 6 ubrugte) til én "In This Town Stories Compilation #N" i 16:9 (1280×720, ca. 9-10 min), som laves i 3D og lægges op som almindelig video. Brugte historier huskes i `town/long.json`.

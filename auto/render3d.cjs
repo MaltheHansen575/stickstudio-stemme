@@ -7,8 +7,10 @@ const [,, tlf, wav, out, opt] = process.argv; const d = JSON.parse(fs.readFileSy
   await p.goto((process.env.BASE || 'http://localhost:8765') + '/town3d/town3d.html' + (process.env.W ? `?w=${process.env.W}&h=${process.env.H}` : '')); await p.waitForFunction(() => window.SETUP && window.READY); await p.evaluate(() => window.READY);
   const { frames } = await p.evaluate(d => SETUP(d), d);
   if (opt && opt.startsWith('--stills=')) { for (const s of opt.slice(9).split(',')) { const u = await p.evaluate(f => FRAME(f), Math.round(+s * 30)); fs.writeFileSync(out.replace('.mp4', '') + '_' + s + '.jpg', Buffer.from(u.split(',')[1], 'base64')) } await b.close(); return }
+  // PART=1/3: tag kun første tredjedel af billederne, så flere kan køre samtidig. Uden PART tages alt.
+  const [pi, pn] = (process.env.PART || '1/1').split('/').map(Number), f0 = Math.floor(frames * (pi - 1) / pn), f1 = Math.floor(frames * pi / pn);
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
   const t0 = Date.now();
-  for (let f = 0; f < frames; f++) { const u = await p.evaluate(f => FRAME(f), f); if (!ff.stdin.write(Buffer.from(u.split(',')[1], 'base64'))) await new Promise(r => ff.stdin.once('drain', r)); if (f % 60 === 0) console.log(f + '/' + frames, ((Date.now() - t0) / 1000 | 0) + 's') }
+  for (let f = f0; f < f1; f++) { const u = await p.evaluate(f => FRAME(f), f); if (!ff.stdin.write(Buffer.from(u.split(',')[1], 'base64'))) await new Promise(r => ff.stdin.once('drain', r)); if (f % 60 === 0) console.log(f + '/' + frames, ((Date.now() - t0) / 1000 | 0) + 's') }
   ff.stdin.end(); await new Promise(r => ff.on('close', r)); fs.writeFileSync(out.replace(/\.[a-z0-9]+$/i, '') + '.cuts.json', JSON.stringify(await p.evaluate(() => CUTS()))); fs.writeFileSync(out.replace(/\.[a-z0-9]+$/i, '') + '.sfx.json', JSON.stringify(await p.evaluate(() => SFX()))); console.log('færdig', ((Date.now() - t0) / 1000 | 0), 's'); await b.close();
 })().catch(e => { console.error(e); process.exit(1) });

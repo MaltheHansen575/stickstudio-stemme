@@ -1,0 +1,231 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "red hat",
+ "ti": "1 Year Living in a Fire Tower Above the Zombies",
+ "b": [
+  [
+   "You live one hundred feet above two thousand zombies.",
+   "1 YEAR",
+   1,
+   {
+    "set": "forest",
+    "look": "firetower",
+    "act": "look",
+    "mood": "danger",
+    "night": true,
+    "props": []
+   }
+  ],
+  [
+   "And the only way down is a ladder.",
+   "",
+   1,
+   {
+    "set": "forest",
+    "look": "tower",
+    "act": "look",
+    "mood": "danger",
+    "night": true,
+    "props": []
+   }
+  ],
+  [
+   "It started on a normal Tuesday. You drove past your own street, and nobody was standing right.",
+   "",
+   1,
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "tense",
+    "night": true,
+    "props": [
+     "zombie"
+    ]
+   }
+  ],
+  [
+   "So you ran for the forest, to the old fire tower. You kicked the ladder's last six steps off behind you.",
+   "",
+   1,
+   {
+    "set": "forest",
+    "act": "run",
+    "mood": "danger",
+    "night": true,
+    "props": [
+     "zombie"
+    ]
+   }
+  ],
+  [
+   "Zombies don't climb. They just stand there and look up.",
+   "",
+   1,
+   {
+    "set": "forest",
+    "look": "horde",
+    "act": "look",
+    "mood": "tense",
+    "night": true,
+    "props": []
+   }
+  ],
+  [
+   "Rule one. Count everything. You have nine cans, one radio, and forty liters of water.",
+   "",
+   2,
+   {
+    "set": "room",
+    "act": "count",
+    "mood": "calm",
+    "props": [
+     "box",
+     "radio"
+    ]
+   }
+  ],
+  [
+   "So you eat one can every second day. By day thirty, your hands won't stop shaking.",
+   "",
+   30,
+   {
+    "set": "room",
+    "act": "sit",
+    "mood": "tense",
+    "night": true,
+    "props": [
+     "lamp"
+    ]
+   }
+  ],
+  [
+   "Then you notice something. They follow sound, but they forget it after four minutes.",
+   "",
+   31,
+   {
+    "set": "forest",
+    "look": "tower",
+    "act": "think",
+    "mood": "tense",
+    "props": []
+   }
+  ],
+  [
+   "So you tie a bell to a rope, and ring it on the north side. Then you climb down on the south side.",
+   "",
+   32,
+   {
+    "set": "forest",
+    "act": "walk",
+    "mood": "tense",
+    "props": []
+   }
+  ],
+  [
+   "Four minutes to town. You take the food, and you take the seeds.",
+   "",
+   32,
+   {
+    "set": "city",
+    "act": "carry",
+    "mood": "tense",
+    "night": true,
+    "props": []
+   }
+  ],
+  [
+   "By spring, you have tomatoes growing in the sky. You talk to them. They're good listeners.",
+   "",
+   140,
+   {
+    "set": "forest",
+    "look": "tower",
+    "act": "cheer",
+    "mood": "calm",
+    "props": [
+     "water"
+    ]
+   }
+  ],
+  [
+   "On day two hundred, the radio finally answers. A woman says, I can see your light. Turn it off.",
+   "",
+   200,
+   {
+    "set": "room",
+    "act": "hide",
+    "mood": "danger",
+    "night": true,
+    "props": [
+     "radio"
+    ]
+   }
+  ],
+  [
+   "You ask her why. She says, because they learned how to climb.",
+   "",
+   200,
+   {
+    "set": "forest",
+    "look": "tower",
+    "act": "panic",
+    "mood": "danger",
+    "night": true,
+    "props": []
+   }
+  ],
+  [
+   "They're just waiting for you to sleep.",
+   "",
+   200,
+   {
+    "set": "forest",
+    "look": "horde",
+    "act": "look",
+    "mood": "danger",
+    "night": true,
+    "props": []
+   }
+  ],
+  [
+   "You look down. For the first time in a year, there's nobody under the tower.",
+   "",
+   365,
+   {
+    "set": "forest",
+    "look": "firetower",
+    "act": "look",
+    "mood": "danger",
+    "night": true,
+    "props": [],
+    "empty": true
+   }
+  ],
+  [
+   "And then the ladder creaks. Do you ring the bell, or cut the rope? Tell me what you'd do.",
+   "",
+   365,
+   {
+    "set": "forest",
+    "look": "tower",
+    "act": "hide",
+    "mood": "danger",
+    "night": true,
+    "props": []
+   }
+  ]
+ ],
+ "yt": {
+  "title": "1 Year Living Above 2,000 Zombies 🧟",
+  "description": "You live one hundred feet above two thousand zombies. The only way down is a ladder.\n\nWhat would you do? Tell me in the comments.\n#zombie #survival #stickman",
+  "tags": [
+   "zombie",
+   "survival",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}
