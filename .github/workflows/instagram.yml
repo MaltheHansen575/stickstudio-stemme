@@ -10,7 +10,7 @@ on:
       publishAt: { description: 'Tidspunkt (tom = nu)', default: '' }
       music: { description: 'Musikkens kreditering', default: '' }
 permissions:
-  contents: read
+  contents: write
   actions: read
 jobs:
   instagram:
@@ -31,5 +31,5 @@ jobs:
           gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n town-video -D ig; mv ig/video.mp4 a.mp4
           ffprobe -v error -show_entries stream=codec_name,profile,level,pix_fmt,color_range,width,height,r_frame_rate,bit_rate,sample_rate,channels,start_time,duration,has_b_frames:format=duration,bit_rate -of compact a.mp4
           ffmpeg -v error -y -i a.mp4 -vf scale=out_range=tv,format=yuv420p -color_range tv -c:v libx264 -preset fast -crf 24 -maxrate 5M -bufsize 10M -profile:v high -level 4.1 -g 60 -flags +cgop -c:a aac -b:a 128k -ar 48000 -ac 2 -movflags +faststart d.mp4
-          ffmpeg -v error -y -i a.mp4 -vf scale=out_range=tv,format=yuv420p -color_range tv -c:v libx264 -preset fast -crf 21 -maxrate 12M -bufsize 24M -profile:v high -level 4.1 -g 60 -flags +cgop -c:a aac -b:a 128k -ar 48000 -movflags +faststart c.mp4
-          ls -l *.mp4; node auto/ig-proeve.cjs
+          ls -l *.mp4; gh release create ig-midlertidig a.mp4 d.mp4 --prerelease --title 'Midlertidig' --notes 'Slettes af sig selv' -R "$GITHUB_REPOSITORY"
+          node auto/ig-proeve.cjs; gh release delete ig-midlertidig --cleanup-tag -y -R "$GITHUB_REPOSITORY"
