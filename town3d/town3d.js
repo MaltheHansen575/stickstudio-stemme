@@ -380,15 +380,32 @@ function shotsFor(b) {
   const c1 = cast[1], third = c1 && canClose(c1) ? 'react' : 'low';
   const s = []; for (let j = 0; j < n; j++) s.push([b.shot, second, third, b.shot][j % 4]);
   // hvert andet beat udenfor starter med byen, så verdenen fylder lige så meget som figurerne
-  const i = beats.indexOf(b); if (!inside && i > 0 && i % 2 && n > 1) s[0] = ['skyline', 'aerial', 'mark'][(i >> 1) % 3]; return s;
+  const i = beats.indexOf(b); if (!inside && i > 0 && i % 2 && n > 1) s[0] = ['skyline', 'aerial', 'mark'][(i >> 1) % 3];
+  // videoen starter langt væk og slutter med, at kameraet trækker sig væk igen
+  if (!inside && i === 0) s[0] = 'far'; if (!inside && i === beats.length - 1 && i && n > 1) s[n - 1] = 'pull'; return s;
 }
 // Billeder af selve verdenen. 'back' og 'sea' har hovedpersonen med bagfra; 'crowd' viser folk på gaden.
-const ENV = ['aerial', 'skyline', 'top', 'mark', 'markup', 'back', 'sea', 'street', 'ground'];
-const MARKY = { clocktower: 28, lighthouse: 13, volcano: 24, bigtree: 24, ferris: 15, castle: 15, ship: 8, wave: 22 };
+// 'far' = hele byen fra meget langt væk, 'dive' = én lang flyvetur ned bag hovedpersonen, 'high' = lille figur set oppefra,
+// 'pov' = set med hovedpersonens egne øjne, 'pull' = kameraet trækker sig væk til sidst
+const ENV = ['far', 'dive', 'high', 'pov', 'pull', 'aerial', 'skyline', 'top', 'mark', 'markup', 'back', 'sea', 'street', 'ground'];
+const WEIGHT = { far: 1.7, dive: 2.4, pull: 1.8 }; // de lange kamerature får mere tid end de andre klip
+const FOLKFRI = ['far', 'skyline', 'street', 'mark', 'markup', 'ground', 'aerial', 'top'], FAR = PORTRAIT ? [-14, 60, 106] : [-9, 34, 62]; // i det brede format ses byens kant, hvis kameraet er længere væk
+// hænderne i 'pov' hænger på kameraet
+// 'blink' i scenen: et lys, der blinker tre gange i toppen af vartegnet
+const blinker = new THREE.Sprite(new THREE.SpriteMaterial({ map: (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d'), r = g.createRadialGradient(32, 32, 0, 32, 32, 32); r.addColorStop(0, '#ffffff'); r.addColorStop(.2, 'rgba(255,240,170,.95)'); r.addColorStop(1, 'rgba(255,200,80,0)'); g.fillStyle = r; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c) })(), blending: THREE.AdditiveBlending, depthWrite: false, fog: false })); blinker.scale.setScalar(14); blinker.visible = false; scene.add(blinker);
+const hands = new THREE.Group(); [-1, 1].forEach(q => { const g = new THREE.Group(); g.add(at(box(.17, .17, .62, LOOKS.hero.shirt, .03), 0, 0, 0), at(box(.18, .18, .07, '#ffffff', .02), 0, 0, -.33), at(box(.16, .16, .2, LOOKS.hero.skin, .04), 0, 0, -.45)); g.position.set(q * .27, -.56, -.9); g.rotation.set(.34, q * .16, 0); g.userData.q = q; hands.add(g) }); hands.visible = false; camera.add(hands); scene.add(camera);
+const MARKY = { clocktower: 28, lighthouse: 13, volcano: 24, bigtree: 24, ferris: 27, castle: 15, ship: 8, wave: 22 };
 function envCam(b, e, t) {
-  const lead = cast[0] && cast[0].ch.root.position, x = ['back', 'sea'].includes(b.shot) && lead ? lead.x : b.P.x, sc = b.scene, mk = WORLD.mark, mp = mk ? mk.pos : new THREE.Vector3(x, 0, -40), my = MARKY[sc.landmark || theme(worldOf(sc)).mark] || 14; const wide = (sc.landmark || theme(worldOf(sc)).mark) === 'castle' ? 34 : 0; // borgen er 26 bred
+  const lead = cast[0] && cast[0].ch.root.position, x = ['back', 'sea', 'dive', 'high', 'pov', 'pull'].includes(b.shot) && lead ? lead.x : b.P.x, sc = b.scene, mk = WORLD.mark, mp = mk ? mk.pos : new THREE.Vector3(x, 0, -40), my = MARKY[sc.landmark || theme(worldOf(sc)).mark] || 14; const wideOf = sc.landmark || theme(worldOf(sc)).mark; const wide = { castle: 34, ferris: 26 }[wideOf] || 0; // borgen er 26 bred, pariserhjulet 45
   let cp, look;
+  const back0 = [x - .5, 2, b.P.z + 5.2], look0 = [x + (mp.x - x) * .12, 3.1, -14];
   switch (b.shot) {
+    case 'far': cp = [x + lerp(FAR[0], FAR[0] * .55, e), lerp(FAR[1], FAR[1] * .78, e), lerp(FAR[2], FAR[2] * .79, e)]; look = [x + 2, 14, -40]; break;
+    case 'dive': case 'pull': { const u = b.shot === 'dive' ? e : 1 - e; cp = [x + lerp(FAR[0], back0[0] - x, u), lerp(FAR[1], back0[1], u), lerp(FAR[2], back0[2], u)]; look = [lerp(x + 2, look0[0], u), lerp(14, look0[1], u), lerp(-40, look0[2], u)]; break }
+    case 'high': cp = [x + lerp(3.5, 2, e), lerp(15, 12.5, e), b.P.z + lerp(11, 9, e)]; look = [x, .6, b.P.z]; break;
+    case 'pov': { const to = cast[1], bob = lead && ['walk', 'run'].includes(cast[0].act) ? Math.sin(t * 11) * .05 : 0, h = sc.high || 0, y = 1.5 + h, z0 = h ? mp.z + 3 : b.P.z + .4, x0 = h ? mp.x : x; cp = [x0, y + bob, z0 - (bob ? (e * 1.2) : 0)];
+      look = sc.gaze === 'moon' ? [-34, lerp(40, 70, e), -150] : h ? [x0 - lerp(6, 2, e), h * .25, z0 + 42] : sc.gaze === 'up' ? [x + .5, y + lerp(3, 9, e), z0 - 9] : to ? [lerp(x, to.ch.root.position.x, .8), 1.45, to.ch.root.position.z] : [mp.x * .4 + x * .6, 3.4, z0 - 14];
+      if (to && !h && !sc.gaze) cp[2] = to.ch.root.position.z + 3.1; break }
     case 'aerial': cp = [x - lerp(17, 11, e), lerp(35, 30, e), lerp(58, 51, e)]; look = [x + 1, 3, -8]; break;
     case 'top': cp = [x + lerp(-4, 4, e), 62, lerp(4, 0, e)]; look = [x + lerp(-2, 3, e), 0, -8]; break;
     case 'mark': case 'markup': if (sc.landmark === 'wave') { cp = [x - lerp(3, 1, e), 2.2, 9]; look = [x, sc.near ? 14 : 12, mp.z]; break } if (b.shot === 'markup') { const d = my * .55 + 9 + wide; cp = [mp.x - lerp(5, 3, e), mp.y + my * .32 + 3, mp.z + d]; look = [mp.x, mp.y + my, mp.z]; break } { const d = my * .8 + 13 + wide, q = mp.z > 0 ? -1 : 1; cp = [mp.x - lerp(9, 5, e), Math.max(3, mp.y + my * lerp(.75, .85, e)), mp.z + d * lerp(1.1, .95, e) * (q < 0 ? 1.1 : 1)]; look = [mp.x, mp.y + my * .85, mp.z]; break }
@@ -398,11 +415,14 @@ function envCam(b, e, t) {
     case 'ground': cp = [x + lerp(-1.5, -.8, e), .55, 5.6]; look = [x + .6, 1.7, -8]; break;
     default: cp = [x - lerp(6, 3, e), lerp(2.6, 3.4, e), 8.2]; look = [x + 2.5, 7.2, -24];
   }
-  camera.position.set(...cp); camera.lookAt(...look); b.head = new THREE.Vector3(x, 1.6, b.P.z); cast.forEach(c => { c.ch.root.visible = !['skyline', 'street', 'mark', 'markup', 'ground'].includes(b.shot) });
-  if (b.shot === 'back') cast.forEach(c => { c.ch.root.rotation.y += Math.PI });
+  if (['far', 'dive', 'pull'].includes(b.shot)) { const a = Math.max(0, (cp[1] - 4) / 56); scene.fog.near = b.fog[0] + 70 * a; scene.fog.far = b.fog[1] + 160 * a } // klart udsyn langt væk fra
+  camera.position.set(...cp); camera.lookAt(...look); b.head = new THREE.Vector3(x, 1.6, b.P.z); cast.forEach(c => { c.ch.root.visible = !['skyline', 'street', 'mark', 'markup', 'ground'].includes(b.shot) && !(b.shot === 'pov' && c === cast[0]) });
+  hands.visible = b.shot === 'pov'; hands.children.forEach(h => { h.position.y = -.56 + Math.sin(t * 2.2 + h.userData.q) * .015 + (cast[0] && cast[0].act === 'run' ? Math.sin(t * 11 + h.userData.q * 1.57) * .06 : 0) });
+  if (b.shot === 'back' || b.shot === 'dive' || b.shot === 'pull') cast.forEach(c => { c.ch.root.rotation.y += Math.PI });
 }
 function camFor(b, k, t) {
-  const n = b.shots.length, si = Math.min(n - 1, Math.floor(k * n)); b.shot = b.shots[si]; k = k * n - si;
+  const W1 = b.shots.map(q => WEIGHT[q] || 1), sum = W1.reduce((a, q) => a + q, 0); let si = 0, u = k * sum; while (si < W1.length - 1 && u >= W1[si]) u -= W1[si++]; b.shot = b.shots[si]; k = u / W1[si]; hands.visible = false;
+  if (scene.fog) { b.fog ||= [scene.fog.near, scene.fog.far]; [scene.fog.near, scene.fog.far] = b.fog }
   if (ENV.includes(b.shot)) return envCam(b, ease(k), t);
   const react = b.shot === 'react'; if (react) b.shot = 'close';
   const e = ease(k), lead = cast[react ? 1 : 0], hp = new THREE.Vector3();
@@ -471,7 +491,8 @@ window.FRAME = (f, q = .9) => {
   propObjs.forEach(o => o.userData.flame && o.userData.flame.forEach((f, j) => { f.scale.set(1 + Math.sin(t * 20 + j) * .12, 1 + Math.sin(t * 13 + j * 2) * .2, 1) }));
   if ((sc.props || []).includes('fire')) { spot.intensity = 25 + Math.sin(t * 17) * 6; spot.color.set(0xff9a3a) } else spot.color.set(b.dark ? 0xffa850 : 0xffd59a);
   camFor(b, k, t); camera.updateMatrixWorld();
-  if (!b.inside) WORLD.frame(t, b.P.x, ['aerial', 'top', 'skyline', 'street', 'mark', 'markup', 'ground'].includes(b.shot) ? null : b.P.x, sc.landmark === 'wave' || sc.alone);
+  blinker.visible = !!sc.blink && !b.inside && !!WORLD.mark && ((t - b.start) % 2.4) < 1.5 && ((t - b.start) % .5) < .28; if (blinker.visible) blinker.position.copy(WORLD.mark.pos).add(new THREE.Vector3(0, (MARKY[sc.landmark || theme(worldOf(sc)).mark] || 14) * ((sc.landmark || theme(worldOf(sc)).mark) === 'ferris' ? 1.8 : 1.15), 2));
+  if (!b.inside) WORLD.frame(t, b.P.x, FOLKFRI.includes(b.shot) ? null : b.P.x, sc.landmark === 'wave' || sc.alone, sc.still === true ? 0 : sc.still ? Math.min(t, b.start + sc.still * b.dur) : t);
   const wx = sc.weather || (sc.set === 'snow' && (sc.props || []).length ? 'snow' : (sc.props || []).includes('rain') ? ((sc.set === 'snow' || sc.snowy) ? 'snow' : 'rain') : null);
   let amt = wx ? (sc.snowAmt ?? .45) : 0; if (sc.snowRamp) amt = k < sc.snowRamp ? .08 : Math.min(1, .08 + (k - sc.snowRamp) * 3);
   if (wx === 'confetti' || wx === 'coins') amt = sc.snowAmt ?? (wx === 'coins' ? .12 : .35);
@@ -486,7 +507,7 @@ window.FRAME = (f, q = .9) => {
   signs(b, t); caption(t);
   return out.toDataURL('image/jpeg', q);
 };
-window.CUTS = () => { const c = []; beats.forEach(b => { c.push(b.start); const s = shotsFor(b); for (let j = 1; j < s.length; j++) c.push(b.start + b.dur * j / s.length) }); return c.slice(1) };
+window.CUTS = () => { const c = []; beats.forEach(b => { c.push(b.start); const w = shotsFor(b).map(q => WEIGHT[q] || 1), sum = w.reduce((a, q) => a + q, 0); let u = 0; for (let j = 0; j < w.length - 1; j++) c.push(b.start + b.dur * (u += w[j]) / sum) }); return c.slice(1) };
 window.SFX = () => beats.flatMap(b => { const sc = b.scene, r = []; if (sc.count) r.push({ t: countAt(b) + .9, k: 'ding' }); if (sc.wind) r.push({ t: b.start, k: 'wind', d: b.dur });
   const l = parseCast(sc, 0); if (l.some(c => c.act === 'sneeze')) for (let x = Math.ceil((b.start - .1) / SNEEZE) * SNEEZE + SNEEZE * .28; x < b.start + b.dur; x += SNEEZE) r.push({ t: x, k: 'pop' }); if (l.some(c => c.mods.say)) r.push({ t: b.start + .08, k: 'pop' }); if (l.some(c => c.mods.frozen)) r.push({ t: b.start + .45, k: 'stop' }); return r });
 window.READY = document.fonts.load('800 100px Cap').then(() => true);

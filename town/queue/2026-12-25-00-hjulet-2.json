@@ -1,0 +1,456 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, There's Another Town in the Sky (Part 2)",
+ "world": "town",
+ "landmark": "ferris",
+ "b": [
+  [
+   "In this town, I stopped the Ferris wheel, and the night never ended.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:look"
+    ],
+    "shots": [
+     "far",
+     "markup"
+    ],
+    "night": true,
+    "still": true
+   }
+  ],
+  [
+   "Now a ladder was hanging out of the sky. So I climbed it.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:reach"
+    ],
+    "shots": [
+     "back",
+     "pov"
+    ],
+    "night": true,
+    "still": true,
+    "props": [
+     "ladder@.9,-1.6"
+    ],
+    "gaze": "up",
+    "alone": true
+   }
+  ],
+  [
+   "Past the roofs. Past the clouds. Until my hands touched grass.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:reach"
+    ],
+    "shots": [
+     "top",
+     "high"
+    ],
+    "night": true,
+    "still": true
+   }
+  ],
+  [
+   "There was another town up there. With its own wheel. And its own problem.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:look"
+    ],
+    "shots": [
+     "far",
+     "dive"
+    ],
+    "still": true,
+    "world": "magic"
+   }
+  ],
+  [
+   "A girl named Juno ran up to me. Are you the one who stopped it?",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:stand",
+     "girl:run"
+    ],
+    "shots": [
+     "pov",
+     "medium"
+    ],
+    "still": true,
+    "world": "magic"
+   }
+  ],
+  [
+   "She said our wheels are connected. When ours turns, theirs turns.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "girl:point",
+     "hero:look"
+    ],
+    "shots": [
+     "mark",
+     "close"
+    ],
+    "still": true,
+    "world": "magic"
+   }
+  ],
+  [
+   "But a hundred years ago, something got stuck. Up here, the sun never went down.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "girl:talk",
+     "hero:look"
+    ],
+    "shots": [
+     "skyline",
+     "medium"
+    ],
+    "still": true,
+    "world": "magic"
+   }
+  ],
+  [
+   "Nobody in her town had ever seen a star.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "girl:think",
+     "kid:look"
+    ],
+    "shots": [
+     "street",
+     "react"
+    ],
+    "still": true,
+    "world": "magic"
+   }
+  ],
+  [
+   "They sleep with soup pots on their heads. It's the only dark place they have.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "old:sad+hold=soup",
+     "girl:look"
+    ],
+    "shots": [
+     "medium",
+     "close"
+    ],
+    "still": true,
+    "world": "magic"
+   }
+  ],
+  [
+   "So every year, they blinked a light at us. Three times. And nobody ever looked up.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "girl:sad",
+     "hero:sad"
+    ],
+    "shots": [
+     "markup",
+     "close"
+    ],
+    "still": true,
+    "world": "magic"
+   }
+  ],
+  [
+   "Except one person. Juno pointed at an old lady on a bench.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:look",
+     "grandma:sit"
+    ],
+    "shots": [
+     "pov",
+     "medium"
+    ],
+    "still": true,
+    "props": [
+     "bench"
+    ],
+    "world": "magic"
+   }
+  ],
+  [
+   "She had climbed up here when she was ten, and the ladder broke behind her.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "grandma:sad",
+     "hero:look"
+    ],
+    "shots": [
+     "back",
+     "close"
+    ],
+    "still": true,
+    "world": "magic"
+   }
+  ],
+  [
+   "She held my face and said, you look exactly like my little brother.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:stand",
+     "grandma:reach"
+    ],
+    "shots": [
+     "pov",
+     "react"
+    ],
+    "still": true,
+    "world": "magic"
+   }
+  ],
+  [
+   "Then she asked me, does he still oil the wheel every morning?",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "grandma:talk",
+     "hero:panic"
+    ],
+    "shots": [
+     "close",
+     "medium"
+    ],
+    "still": true,
+    "world": "magic"
+   }
+  ],
+  [
+   "Grandpa. She was talking about Grandpa.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:panic"
+    ],
+    "shots": [
+     "close"
+    ],
+    "still": true,
+    "world": "magic"
+   }
+  ],
+  [
+   "But before I could say a word, the ground started to shake.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "danger",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:panic",
+     "girl:panic"
+    ],
+    "shots": [
+     "low",
+     "far"
+    ],
+    "world": "magic"
+   }
+  ],
+  [
+   "Somebody had put the lever back. The wheel was moving. And the ladder was coming loose.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "danger",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:panic",
+     "grandma:panic"
+    ],
+    "shots": [
+     "markup",
+     "back"
+    ],
+    "props": [
+     "ladder@1.8,-1.6"
+    ],
+    "world": "magic"
+   }
+  ],
+  [
+   "Follow for part three.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "danger",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:run"
+    ],
+    "shots": [
+     "pull"
+    ],
+    "world": "magic"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, There's Another Town in the Sky 🎡 (Part 2)",
+  "description": "I climbed a ladder out of the sky and found a town that has never seen a star.\n\nPart 2 of 3. Follow so you don't miss the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "ferris wheel",
+   "part 2"
+  ]
+ }
+}

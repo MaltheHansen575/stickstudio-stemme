@@ -1,0 +1,455 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Two Skies Share One Wheel (Part 3)",
+ "world": "town",
+ "landmark": "ferris",
+ "b": [
+  [
+   "In this town, the Ferris wheel was moving again, and I was stuck in the sky.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:panic"
+    ],
+    "shots": [
+     "far",
+     "dive"
+    ],
+    "world": "magic"
+   }
+  ],
+  [
+   "The ladder swung like a rope. I grabbed the old lady's hand.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "danger",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:reach",
+     "grandma:reach"
+    ],
+    "shots": [
+     "pov",
+     "medium"
+    ],
+    "props": [
+     "ladder@2,-1.4"
+    ],
+    "world": "magic"
+   }
+  ],
+  [
+   "Jump, said Juno. I'll hold it from up here. So we jumped.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "girl:reach",
+     "hero:cheer",
+     "grandma:cheer"
+    ],
+    "shots": [
+     "medium",
+     "high"
+    ],
+    "props": [
+     "ladder@2.4,-1.4"
+    ],
+    "world": "magic"
+   }
+  ],
+  [
+   "We landed in the top seat, high above my own town.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:panic"
+    ],
+    "shots": [
+     "pov",
+     "top"
+    ],
+    "high": 30,
+    "night": true
+   }
+  ],
+  [
+   "And down at the lever stood the mayor.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "mayor:stand",
+     "hero:look"
+    ],
+    "shots": [
+     "high",
+     "medium"
+    ],
+    "night": true,
+    "props": [
+     "lever@1.4,.6"
+    ]
+   }
+  ],
+  [
+   "He had known the whole time. So had his father.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:stand",
+     "mayor:sad"
+    ],
+    "shots": [
+     "pov",
+     "close"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "They were scared that if people knew about the other town, everyone would leave.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "mayor:talk",
+     "hero:think"
+    ],
+    "shots": [
+     "aerial",
+     "medium"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "Then Grandpa came around the corner with his oil can.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "grandpa:walk",
+     "hero:look"
+    ],
+    "shots": [
+     "back",
+     "medium"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "He saw her. And the oil can hit the ground.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "grandpa:panic",
+     "grandma:look"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "You're late for dinner, he said. She said, only by sixty years.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "grandpa:talk",
+     "grandma:laugh"
+    ],
+    "shots": [
+     "medium",
+     "close"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "Then I looked at the sky, and I had an idea.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:think"
+    ],
+    "shots": [
+     "pov",
+     "close"
+    ],
+    "night": true,
+    "gaze": "up"
+   }
+  ],
+  [
+   "We blinked our light three times. And up there, Juno blinked back.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:cheer"
+    ],
+    "shots": [
+     "markup",
+     "far"
+    ],
+    "night": true,
+    "blink": true
+   }
+  ],
+  [
+   "Both towns pulled at the same time.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:reach",
+     "grandpa:reach",
+     "grandma:reach"
+    ],
+    "shots": [
+     "medium",
+     "markup"
+    ],
+    "night": true,
+    "props": [
+     "lever@2.6,.6"
+    ]
+   }
+  ],
+  [
+   "Something cracked. And after a hundred years, the wheel finally turned the right way.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:cheer"
+    ],
+    "shots": [
+     "mark",
+     "aerial"
+    ]
+   }
+  ],
+  [
+   "Our sun came up. And over their town, for the first time ever, it got dark.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:cheer"
+    ],
+    "shots": [
+     "far",
+     "street"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "Juno says nobody slept that night. They were all outside, counting stars.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "girl:look",
+     "kid:look"
+    ],
+    "shots": [
+     "far",
+     "high"
+    ],
+    "night": true,
+    "world": "magic"
+   }
+  ],
+  [
+   "The wheel still turns. But every evening, it stops for one minute.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:look"
+    ],
+    "shots": [
+     "markup",
+     "back"
+    ],
+    "still": true,
+    "sky": "party"
+   }
+  ],
+  [
+   "That's when the ladder comes down. So if a sunset ever feels a little too long, look up.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:look"
+    ],
+    "shots": [
+     "pov",
+     "pull"
+    ],
+    "gaze": "up",
+    "still": true,
+    "props": [
+     "ladder@.9,-1.6"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Two Skies Share One Wheel 🎡 (Part 3)",
+  "description": "The wheel is moving again, and I'm on the wrong side of the sky.\n\nPart 3 of 3. Follow so you don't miss the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "ferris wheel",
+   "part 3"
+  ]
+ }
+}
