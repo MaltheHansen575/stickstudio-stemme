@@ -1,4 +1,4 @@
-# Lægger præcis den samme In This Town-video op på Instagram (@stickmind693), på samme tid som på YouTube.
+# Lægger præcis den samme In This Town-video op på Instagram (@inthistownredcap), på samme tid som på YouTube.
 # town-auto.yml starter den, når en video er lagt op på YouTube. Startes den i hånden uden felter, tjekker den kun nøglen.
 # Slå fra: slet hemmeligheden IG_TOKEN.
 name: Instagram
