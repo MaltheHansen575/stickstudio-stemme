@@ -10,7 +10,7 @@ on:
         type: boolean
         default: false
 concurrency:
-  group: long-town
+  group: long-town${{ inputs.dryrun && '-proeve' || '' }}
   cancel-in-progress: false
 permissions:
   contents: write
