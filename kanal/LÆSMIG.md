@@ -33,3 +33,9 @@ Malthe har sendt to lange overlevelsesfilm fra Facebook (Karry Foru og Ek Dk): *
 
 ## Vis det, der bliver sagt
 Tjek altid nye manus med `node auto/manus.cjs kanal/queue/*.json kanal/long/*.json`. Ukendte steder, handlinger og rekvisitter er fejl, for dem tegner motoren ikke. Den advarer også, når en ting nævnes uden at blive vist, og når samme billede kommer tre gange i træk. Listerne står øverst i `stick.js`.
+
+## Detaljer i billedet (27. dec 2026, efter sammenligningen med forbillederne)
+- **Nyt sted eller ny ting hvert 2.-3. sekund.** Skift `set` eller `look` i hvert beat, og brug `props` til en ting, der nævnes. Den samme stue eller skov må ikke gå igen i flere beats i træk.
+- **Hovedpersonen mindre i de brede billeder**: brug `look` eller et bredt skud, så stedet ses omkring ham. Nærbilleder kun, hvor en ting skal ses tæt.
+- **Små detaljer i baggrunden**: vinduer, skilte, hylder, billeder på væggen.
+- Bevar det faste: hovedpersonens udseende (`sg`), én lille hvid tekst nederst og "DAY X" af og til.

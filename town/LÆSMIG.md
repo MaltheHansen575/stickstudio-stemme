@@ -56,3 +56,9 @@ Sæt `"rate": 1.2` i manus: stemmen bliver lidt lysere, men taler ca. 3,5 ord i 
 
 ## Fast lydstyrke og tjek før upload
 `auto/mix.cjs` løfter alle videoer til -14 LUFS (YouTubes niveau) med toppe under -1 dBTP. `auto/check.cjs` tjekker den færdige video og stopper upload ved manglende lyd, forkert format, sort eller frosset billede. Kontrolbillederne ligger sammen med videoen under GitHub Actions i 7 dage.
+
+## Detaljer i billedet (27. dec 2026, efter sammenligningen med forbillederne)
+- **Nyt sted eller ny ting hvert 2.-3. sekund.** Sæt `world` pr. beat (`town`, `harbor`, `desert`, `autumn`, `candy`, `spring`, `snow`), så stedet skifter, også når historien er den samme. Hjulet eller vartegnet må højst være med i hver fjerde beat.
+- **Små ting i billedet**: skilte, en kalender, en lanterne, en dåse, et ur. Nævn dem i teksten, hvis det passer.
+- **Hovedpersonen tættere på og filmet opad fra gaden** i mindst hver tredje beat. Hun skal ikke fylde hele billedet hele tiden.
+- **Historien skal passe til stederne**: skriv om det, man ser. En historie om hjulet må ikke vise ørkener og sne uden forklaring.
