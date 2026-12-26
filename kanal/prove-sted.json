@@ -1,0 +1,241 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "red hat",
+ "ti": "1 Year Living in a Fire Tower (new places)",
+ "b": [
+  [
+   "You live one hundred feet above the zombies.",
+   "1 YEAR",
+   1,
+   {
+    "set": "forest",
+    "act": "look",
+    "mood": "danger",
+    "night": true,
+    "props": [],
+    "look": "firetower"
+   }
+  ],
+  [
+   "The ladder is the only way down.",
+   "",
+   1,
+   {
+    "set": "forest",
+    "act": "look",
+    "mood": "danger",
+    "night": true,
+    "props": [],
+    "look": "tower"
+   }
+  ],
+  [
+   "Day one, you check the radio.",
+   "",
+   1,
+   {
+    "set": "room",
+    "act": "count",
+    "mood": "calm",
+    "night": true,
+    "props": [
+     "radio"
+    ]
+   }
+  ],
+  [
+   "Your cans sit on a shelf in the cabin.",
+   "",
+   1,
+   {
+    "set": "room",
+    "act": "count",
+    "mood": "calm",
+    "night": true,
+    "props": [
+     "box"
+    ],
+    "look": "cabin"
+   }
+  ],
+  [
+   "Out the window, the street is empty.",
+   "",
+   1,
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "night": true,
+    "props": [
+     "zombie"
+    ]
+   }
+  ],
+  [
+   "Then a car comes past the lake.",
+   "",
+   2,
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "night": true,
+    "props": [],
+    "look": "lifeboat"
+   }
+  ],
+  [
+   "The river is cold, so you stay on the bridge.",
+   "",
+   2,
+   {
+    "set": "river",
+    "act": "walk",
+    "mood": "tense",
+    "night": true,
+    "props": [],
+    "look": "bridge"
+   }
+  ],
+  [
+   "On day thirty, the snow stops.",
+   "DAY 30",
+   30,
+   {
+    "set": "field",
+    "act": "stand",
+    "mood": "calm",
+    "night": false,
+    "props": [],
+    "look": "barn"
+   }
+  ],
+  [
+   "You find a library with the power still on.",
+   "",
+   30,
+   {
+    "set": "room",
+    "act": "look",
+    "mood": "calm",
+    "night": true,
+    "props": [
+     "radio"
+    ],
+    "look": "library"
+   }
+  ],
+  [
+   "A notebook lies open on the table.",
+   "",
+   31,
+   {
+    "set": "room",
+    "act": "look",
+    "mood": "calm",
+    "night": true,
+    "props": [
+     "box"
+    ],
+    "look": "library"
+   }
+  ],
+  [
+   "The field behind the barn is full of cans.",
+   "",
+   31,
+   {
+    "set": "field",
+    "act": "look",
+    "mood": "calm",
+    "night": false,
+    "props": [
+     "box"
+    ],
+    "look": "barn"
+   }
+  ],
+  [
+   "Under the bridge, the water is black.",
+   "",
+   32,
+   {
+    "set": "river",
+    "act": "look",
+    "mood": "tense",
+    "night": true,
+    "props": [],
+    "look": "bridge"
+   }
+  ],
+  [
+   "In the control room, the lamp still blinks.",
+   "",
+   40,
+   {
+    "set": "room",
+    "act": "look",
+    "mood": "tense",
+    "night": true,
+    "props": [
+     "radio"
+    ],
+    "look": "control"
+   }
+  ],
+  [
+   "Something rings in the rubble of the tower.",
+   "",
+   45,
+   {
+    "set": "forest",
+    "act": "look",
+    "mood": "danger",
+    "night": true,
+    "props": [],
+    "look": "rubble"
+   }
+  ],
+  [
+   "You turn the bell off.",
+   "",
+   50,
+   {
+    "set": "forest",
+    "act": "stand",
+    "mood": "danger",
+    "night": true,
+    "props": [
+     "bell"
+    ],
+    "look": "tower"
+   }
+  ],
+  [
+   "Day 365. You look through the window.",
+   "DAY 365",
+   365,
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "night": false,
+    "props": [],
+    "look": "firetower"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "1 Year, A New Place Every Few Seconds",
+  "description": "Sample.",
+  "tags": [
+   "zombie",
+   "survival",
+   "stickman",
+   "shorts"
+  ]
+ }
+}
