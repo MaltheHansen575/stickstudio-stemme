@@ -17,7 +17,7 @@ on:
         default: false
 
 concurrency:
-  group: town-auto
+  group: town-auto${{ inputs.dryrun && '-proeve' || '' }}
   cancel-in-progress: false
 
 permissions:
@@ -25,9 +25,16 @@ permissions:
   actions: write
 
 jobs:
-  video:
+  klar:
     runs-on: ubuntu-latest
-    timeout-minutes: 140
+    timeout-minutes: 60
+    outputs:
+      file: ${{ steps.next.outputs.file }}
+      name: ${{ steps.next.outputs.name }}
+      sub: ${{ steps.next.outputs.sub }}
+      kind: ${{ steps.next.outputs.kind }}
+      slot: ${{ steps.next.outputs.slot }}
+      publishAt: ${{ steps.next.outputs.publishAt }}
     steps:
       - name: Hent siden
         uses: actions/checkout@v4
@@ -51,44 +58,121 @@ jobs:
           npx playwright install --with-deps chromium
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
 
-      - name: Lav videoen (3D)
-        id: make
+      - name: Lav stemmen
         if: steps.next.outputs.file
         run: |
           cd site
           python3 -m http.server 8765 >/dev/null 2>&1 &
           sleep 2
           node auto/tts.cjs "../${{ steps.next.outputs.file }}" ../tmp
-          node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../tmp/raw.mp4
-          node auto/mix.cjs ../tmp/raw.mp4 "../${{ steps.next.outputs.file }}" ../video.mp4 town
+
+      - name: Gem stemmen
+        if: steps.next.outputs.file
+        uses: actions/upload-artifact@v4
+        with:
+          name: stemme
+          path: |
+            tmp
+          retention-days: 1
+
+  # Optagelsen er langsom, så 5 maskiner tager hver sin del af billederne på samme tid
+  optag:
+    needs: klar
+    if: needs.klar.outputs.file
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      matrix:
+        del: [1, 2, 3, 4, 5]
+    steps:
+      - name: Hent siden
+        uses: actions/checkout@v4
+        with:
+          path: site
+      - name: Hent stemmen
+        uses: actions/download-artifact@v4
+        with:
+          name: stemme
+          path: tmp
+      - name: Installer Chromium
+        run: |
+          cd site && npm i --no-save --no-package-lock playwright@1 >/dev/null
+          npx playwright install --with-deps chromium
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+      - name: Optag del ${{ matrix.del }} af 5
+        run: |
+          cd site
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 2
+          PART=${{ matrix.del }}/5 node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../tmp/raw.del${{ matrix.del }}.mp4
+      - name: Gem delen
+        uses: actions/upload-artifact@v4
+        with:
+          name: del-${{ matrix.del }}
+          path: tmp/raw.del*
+          retention-days: 1
+
+  video:
+    needs: [klar, optag]
+    if: always() && needs.klar.outputs.file
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Hent siden
+        uses: actions/checkout@v4
+        with:
+          path: site
+      - name: Hent stemmen
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: stemme
+          path: tmp
+      - name: Hent delene
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: del-*
+          merge-multiple: true
+          path: tmp
+
+      - name: Lav videoen (sæt delene sammen, og læg musik på)
+        id: make
+        run: |
+          [ "${{ needs.optag.result }}" = success ] || { echo "::error::Optagelsen fejlede"; exit 1; }
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          cd site
+          npm i --no-save --no-package-lock playwright@1 >/dev/null
+          SAML=5 node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../tmp/raw.mp4
+          node auto/mix.cjs ../tmp/raw.mp4 "../${{ needs.klar.outputs.file }}" ../video.mp4 town
 
       - name: Tjek videoen (lyd, format, sort eller frosset billede)
         id: check
-        if: steps.next.outputs.file
+        if: needs.klar.outputs.file
         run: node site/auto/check.cjs video.mp4 short
 
       - name: Upload til YouTube
         id: up
-        if: steps.next.outputs.file && !inputs.dryrun
+        if: needs.klar.outputs.file && !inputs.dryrun
         env:
           YT_CLIENT_ID: ${{ secrets.YT2_CLIENT_ID || secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT2_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
           YT2_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
           MUSIC_CREDIT: ${{ steps.make.outputs.music }}
-          PUBLISH_AT: ${{ steps.next.outputs.publishAt }}
+          PUBLISH_AT: ${{ needs.klar.outputs.publishAt }}
         run: |
           export YT_REFRESH_TOKEN="$YT2_REFRESH_TOKEN"
           if [ -z "$YT_REFRESH_TOKEN" ]; then export YT_REFRESH_TOKEN=$(openssl enc -d -aes-256-cbc -pbkdf2 -pass env:YT_CLIENT_SECRET -in site/town/login.enc); echo "::add-mask::$YT_REFRESH_TOKEN"; fi
-          node site/auto/upload.cjs video.mp4 "${{ steps.next.outputs.file }}"
+          node site/auto/upload.cjs video.mp4 "${{ needs.klar.outputs.file }}"
 
       - name: Flyt manus til done
         if: steps.up.outputs.id
         run: |
           cd site
           git pull --rebase -q || true
-          node auto/done.cjs town "${{ steps.next.outputs.sub }}" "${{ steps.next.outputs.name }}" "${{ steps.up.outputs.id }}" "${{ steps.next.outputs.kind }}" "${{ steps.next.outputs.slot }}" "${{ steps.next.outputs.publishAt }}"
+          node auto/done.cjs town "${{ needs.klar.outputs.sub }}" "${{ needs.klar.outputs.name }}" "${{ steps.up.outputs.id }}" "${{ needs.klar.outputs.kind }}" "${{ needs.klar.outputs.slot }}" "${{ needs.klar.outputs.publishAt }}"
           git add -A town
-          git -c user.name="town-bot" -c user.email="town-bot@users.noreply.github.com" commit -m "Lagt op: ${{ steps.next.outputs.name }} -> ${{ steps.up.outputs.id }}"
+          git -c user.name="town-bot" -c user.email="town-bot@users.noreply.github.com" commit -m "Lagt op: ${{ needs.klar.outputs.name }} -> ${{ steps.up.outputs.id }}"
           for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" pull --rebase -q || true; done; exit 1
 
       # Et manus, der ikke kan blive til en god video, må ikke stoppe hele køen. Højst 3, så en fejl i motoren ikke tømmer køen.
@@ -99,12 +183,12 @@ jobs:
           git pull --rebase -q || true
           mkdir -p town/failed
           [ "$(ls town/failed | wc -l)" -lt 3 ] || { echo "::error::3 manus er allerede lagt til side, se på motoren"; exit 1; }
-          git mv "town/${{ steps.next.outputs.sub }}/${{ steps.next.outputs.name }}" town/failed/
-          git -c user.name="town-bot" -c user.email="town-bot@users.noreply.github.com" commit -m "Lagt til side med fejl: ${{ steps.next.outputs.name }}"
+          git mv "town/${{ needs.klar.outputs.sub }}/${{ needs.klar.outputs.name }}" town/failed/
+          git -c user.name="town-bot" -c user.email="town-bot@users.noreply.github.com" commit -m "Lagt til side med fejl: ${{ needs.klar.outputs.name }}"
           for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" pull --rebase -q || true; done; exit 1
 
       - name: Gem videoen i 7 dage (til kontrol)
-        if: always() && steps.next.outputs.file
+        if: always() && needs.klar.outputs.file
         uses: actions/upload-artifact@v4
         with:
           name: town-video

@@ -9,11 +9,16 @@ Fungerer præcis som `kanal/`, men uploader til den anden YouTube-kanal.
 ## Verdener (nyt 26. dec 2026, efter Malthes forbilleder)
 Malthe har sendt tre videoer fra @jexarioo på Instagram: **sådan skal In This Town se ud**. Lav egne historier, figurer og verdener, aldrig en kopi.
 - Hver video har sin egen by. Sæt øverst i manus: `world` = town, spring, autumn, snow, harbor (hav, strand og både), seabed (havbund om natten), desert, candy eller magic, og `landmark` = clocktower, lighthouse, volcano, bigtree, ferris, castle, ship, wave eller none. Begge kan også stå i en enkelt scene, når historien skifter sted. Mangler `world`, vælges en ud fra titlen.
-- `shots` i scenen er en liste med ét billede pr. klip, ca. ét pr. 1,7 sek.: `aerial` (byen fra luften), `skyline`, `street`, `top`, `ground`, `mark` og `markup` (vartegnet), `back` (hovedpersonen bagfra mod byen), `sea` (bagfra mod havet) og figurbillederne `medium`, `close`, `wide`, `low`, `react`. Bland dem: ca. halvdelen skal vise verdenen. Start med `aerial`.
+- `shots` i scenen er en liste med ét billede pr. klip, ca. ét pr. 1,7 sek.: `aerial` (byen fra luften), `skyline`, `street`, `top`, `ground`, `mark` og `markup` (vartegnet), `back` (hovedpersonen bagfra mod byen), `sea` (bagfra mod havet) og figurbillederne `medium`, `close`, `wide`, `low`, `react`. Bland dem: ca. halvdelen skal vise verdenen.
+- **Kameraet starter langt væk** (Malthes ønske 26. dec 2026: "Især med at kameraet starter langt væk og hele den måde POV fungerer"). Beat 1 begynder altid med `far` (hele byen helt ude fra), gerne fulgt af `dive` (én lang flyvetur ned bag hovedpersonen). Andre billeder: `high` (lille figur set oppefra), `pov` (set med hovedpersonens egne øjne, hænderne kan ses) og `pull` (kameraet trækker sig væk, godt som det sidste billede). Brug `pov` 3-5 gange, når hovedpersonen ser, møder eller rører noget. Hovedpersonen skal stå først i `cast`, og den, man ser på, som nummer to.
+- Til `pov`: `gaze: "up"` (ser op), `gaze: "moon"` (ser mod månen), `high: 30` (ser ned fra toppen af vartegnet).
+- `still: true` stopper vartegnet og skyerne (`still: 0.6` = midt i scenen), og `blink: true` giver et lys, der blinker tre gange i toppen. Nye ting: `lever` (rødt håndtag) og `ladder` (stige op i himlen).
 - Kun til `wave`: `near: true` (tæt på) og `eyes: true` (øjne i bølgen).
 - Opbygning: 1) hvad er mærkeligt ved byen, og hvad må man ikke, 2) 4-5 sjove eksempler på hverdagen dér, 3) hovedpersonen opdager noget, 4) går hen til det forbudte, 5) en slutning, der vender det hele. Forbillederne er 110 sek., men hold jer til højst 221 ord (under 60 sek.), så længe musikken kan få et krav på YouTube: Shorts over ét minut bliver så blokeret.
 - Teksten er ét lille gulgrønt ord ad gangen. `hook`-skiltet og tegn over hovedet bruges ikke mere (`emo=` kan stadig slå et tegn til).
-- Forbilledet er `town/prove-havet.json`.
+- **Historier i flere dele:** 2-3 dele, der hænger sammen. Hver del starter forfra med stedet i én sætning, så den også kan ses alene, og slutter med et spørgsmål, man vil have svar på, plus "Follow for part two." Skriv `(Part 1)` i titlen, og læg delene lige efter hinanden i køen (samme navn med `-1`, `-2`, `-3`). Sidste del giver et rigtigt svar og en rolig, rørende slutning.
+- Fortællingen er i jeg-form og datid: reglen, "but one night I broke that rule", opdagelsen, et nyt sted med 3-4 sjove detaljer, sandheden bag reglen. Nyt spørgsmål ca. hver 10. sekund.
+- Forbilledet er `2026-12-25-00-hjulet-1.json` til `-3.json` (i `queue/` eller `done/`).
 
 ## 3D-stil (blokkede figurer)
 Kanal 2 laves i 3D med `town3d/` (Three.js) i stedet for stickman: `auto/tts.cjs` laver stemme og ord-tider, `auto/render3d.cjs` filmer siden `town3d/town3d.html` billede for billede.

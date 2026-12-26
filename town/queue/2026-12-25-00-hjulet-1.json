@@ -1,0 +1,486 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, the Ferris Wheel Never Stops (Part 1)",
+ "world": "town",
+ "landmark": "ferris",
+ "b": [
+  [
+   "In this town, the Ferris wheel never stops. Not at night. Not in storms. Not once in a hundred years.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:look"
+    ],
+    "shots": [
+     "far",
+     "dive",
+     "markup"
+    ]
+   }
+  ],
+  [
+   "And there's only one rule. Nobody touches the red lever.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:reach",
+     "guard:stand"
+    ],
+    "shots": [
+     "pov",
+     "medium"
+    ],
+    "props": [
+     "lever@.2,.9"
+    ]
+   }
+  ],
+  [
+   "Grandpa has oiled that wheel since he was nine.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "grandpa:reach",
+     "hero:look"
+    ],
+    "shots": [
+     "mark",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "He told me it doesn't just move the seats. It moves something much bigger.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:look",
+     "grandpa:talk"
+    ],
+    "shots": [
+     "pov",
+     "close"
+    ]
+   }
+  ],
+  [
+   "Then he looked at the sky and stopped talking.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:look",
+     "grandpa:think"
+    ],
+    "shots": [
+     "react",
+     "markup"
+    ]
+   }
+  ],
+  [
+   "So at midnight, I snuck out.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:walk"
+    ],
+    "shots": [
+     "far",
+     "high"
+    ],
+    "night": true,
+    "alone": true
+   }
+  ],
+  [
+   "The guard was fast asleep. The lever was right there.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:walk+at=.9",
+     "guard:sit+at=-1.2+face=blink"
+    ],
+    "shots": [
+     "medium",
+     "pov"
+    ],
+    "night": true,
+    "props": [
+     "lever@2.2,.5"
+    ],
+    "alone": true
+   }
+  ],
+  [
+   "And I pulled it.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:reach"
+    ],
+    "shots": [
+     "back"
+    ],
+    "night": true,
+    "props": [
+     "lever@.7,-.5"
+    ],
+    "alone": true
+   }
+  ],
+  [
+   "The wheel groaned. It got slower. And slower. And then it stopped.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:look"
+    ],
+    "shots": [
+     "markup",
+     "mark"
+    ],
+    "night": true,
+    "still": 0.6
+   }
+  ],
+  [
+   "Nothing happened. I almost laughed.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:laugh"
+    ],
+    "shots": [
+     "close"
+    ],
+    "night": true,
+    "still": true,
+    "alone": true
+   }
+  ],
+  [
+   "Then I looked up. The moon had stopped too.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:look"
+    ],
+    "shots": [
+     "pov",
+     "far"
+    ],
+    "night": true,
+    "still": true,
+    "gaze": "moon",
+    "alone": true
+   }
+  ],
+  [
+   "Breakfast time came, and it was still midnight. Lunch came. Still midnight.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "linda:look",
+     "mailman:think",
+     "hero:hide"
+    ],
+    "shots": [
+     "aerial",
+     "medium"
+    ],
+    "night": true,
+    "still": true
+   }
+  ],
+  [
+   "The whole town ran into the street, screaming at the sky.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "danger",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "kevin:panic",
+     "linda:panic",
+     "baker:panic"
+    ],
+    "shots": [
+     "street",
+     "low"
+    ],
+    "night": true,
+    "still": true,
+    "crowd": {
+     "n": 8,
+     "act": "panic"
+    }
+   }
+  ],
+  [
+   "I ran back to fix it. But the lever was gone. Somebody had taken it.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:run"
+    ],
+    "shots": [
+     "back",
+     "close"
+    ],
+    "night": true,
+    "still": true,
+    "alone": true
+   }
+  ],
+  [
+   "And then, at the very top of the wheel, a light blinked. Three times.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:panic"
+    ],
+    "shots": [
+     "markup",
+     "close"
+    ],
+    "night": true,
+    "still": true,
+    "blink": true,
+    "alone": true
+   }
+  ],
+  [
+   "So I climbed. Higher than any house in town.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:reach"
+    ],
+    "shots": [
+     "pov",
+     "top"
+    ],
+    "night": true,
+    "still": true,
+    "high": 30,
+    "alone": true
+   }
+  ],
+  [
+   "The last seat was empty. But a ladder was hanging out of the sky.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:look"
+    ],
+    "shots": [
+     "back",
+     "pov"
+    ],
+    "night": true,
+    "still": true,
+    "props": [
+     "ladder@.9,-1.6"
+    ],
+    "gaze": "up",
+    "alone": true
+   }
+  ],
+  [
+   "And a voice said, finally. We've been waiting a hundred years for someone to stop it.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "tense",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:panic"
+    ],
+    "shots": [
+     "close",
+     "pull"
+    ],
+    "night": true,
+    "still": true,
+    "alone": true
+   }
+  ],
+  [
+   "Follow for part two.",
+   "",
+   "",
+   {
+    "set": "city",
+    "act": "stand",
+    "mood": "calm",
+    "stage": [
+     4,
+     -2.4
+    ],
+    "cast": [
+     "hero:look"
+    ],
+    "shots": [
+     "far"
+    ],
+    "night": true,
+    "still": true,
+    "blink": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, the Ferris Wheel Never Stops 🎡 (Part 1)",
+  "description": "The wheel hasn't stopped in a hundred years. Then I pulled the red lever.\n\nPart 1 of 3. Follow so you don't miss the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "ferris wheel",
+   "part 1"
+  ]
+ }
+}

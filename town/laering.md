@@ -21,6 +21,8 @@ Research: `youtube.com/watch?v=xKDHbRca_gk` (mr miro), `youtube.com/watch?v=mq-l
 - Hver video har sin egen by med ét stort vartegn, tætte huse og mange mennesker. 56-71 klip på 110-115 sek., mange af dem fra luften. Ét lille gulgrønt ord ad gangen, ingen skilte og ingen tegn over hovedet.
 - Historien viser først byen og reglen, så hverdagen, så en, der går hen til det forbudte, og slutter uhyggeligt med et twist. Felterne `world`, `landmark` og `shots` står i `LÆSMIG.md`. **De vinder over de ældre råd her om at undgå billeder fra luften.**
 
+- To mere fra samme kanal (haj-byen og ørkenbyen, begge "Part 2", 110 og 96 sek., ca. 300 ord, et klip pr. 1,9 sek.): første billede er hele byen helt ude fra i 3 sek., så en lille figur bagfra, så tættere på. Historien er én lang opdagelse, hvor hver sætning åbner noget nyt, og den slutter varmt.
+
 ## Hvad de største videoer i nichen gør (undersøgt 25. dec 2026)
 Kilder: vidIQ-tal for @inthistown-q5v (16.900 følgere, 7,8 mio. visninger), makeviral.ai og songseek.com om originalen (110 mio.).
 - **Reglen rammer én, jeg holder af**, og første linje har et hul ("My dad came home tiny"). "You forget everything when you turn 12" fik 2,6 mio.; en regel uden indsats får ca. 37.000. Undgå "everybody does X except me" som eneste idé: den er slidt.
