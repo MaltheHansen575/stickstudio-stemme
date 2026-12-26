@@ -1,0 +1,221 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Bread Repeats What You Said",
+ "hook": "THE BREAD|REPEATS YOU|linda can't face hers",
+ "b": [
+  [
+   "In this town, bread repeats what you said while you baked it. My neighbor Linda can't cut hers. Huss, huss, huss.",
+   "SHE CAN'T CUT IT",
+   "",
+   {
+    "set": "house",
+    "act": "sad",
+    "mood": "tense",
+    "cast": [
+     "linda:sad+at=-.6",
+     "hero:look+at=1"
+    ],
+    "shot": "medium",
+    "props": [
+     "table",
+     "breadair@.4,.3"
+    ]
+   }
+  ],
+  [
+   "The baker sings while he works, so his rolls hum all morning.",
+   "HUMMING ROLLS",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "baker:cheer+hold=bread"
+    ],
+    "shot": "medium",
+    "props": [
+     "breadair"
+    ]
+   }
+  ],
+  [
+   "Kevin's loaf just says, I want a dog. Every single slice.",
+   "I WANT A DOG",
+   "",
+   {
+    "set": "house",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "kevin:sad+hold=bread+say=I_want_a_dog."
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "But Linda's loaf says one thing. Fine, then go. Fine, then go.",
+   "FINE, THEN GO",
+   "",
+   {
+    "set": "house",
+    "act": "panic",
+    "mood": "tense",
+    "cast": [
+     "linda:panic+say=Fine,_then_go!"
+    ],
+    "shot": "close",
+    "night": true
+   }
+  ],
+  [
+   "She said it to her sister. Her sister did go, and that was a year ago. Every loaf came out saying the same thing.",
+   "A YEAR AGO",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "linda:sad+at=-.8",
+     "adult:walk+at=1.4,-.4"
+    ],
+    "shot": "medium",
+    "sky": "grey"
+   }
+  ],
+  [
+   "Linda stopped eating. She got thin, and the bread never got old.",
+   "IT NEVER GOT OLD",
+   "",
+   {
+    "set": "room",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "linda:sit"
+    ],
+    "shot": "medium",
+    "night": true,
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "I said, bake a new one. She said, I don't know what to say in it.",
+   "WHAT DO I SAY",
+   "",
+   {
+    "set": "house",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+at=-.8",
+     "linda:think+at=.8"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "So we practiced. Sorry was too small. I miss you made her cry in the dough.",
+   "TOO SMALL",
+   "",
+   {
+    "set": "house",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "linda:sad+at=.6",
+     "hero:reach+hold=bread+at=-.7"
+    ],
+    "shot": "medium",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "We carried it warm across town. It was still talking in the basket. People turned to look at us.",
+   "ACROSS TOWN",
+   "",
+   {
+    "set": "street",
+    "act": "carry",
+    "mood": "calm",
+    "cast": [
+     "linda:walk+hold=bread+at=.5",
+     "hero:walk+at=-.8"
+    ],
+    "shot": "medium",
+    "sky": "day"
+   }
+  ],
+  [
+   "Her sister opened the door and almost shut it. Then the bread spoke.",
+   "THE BREAD SPOKE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "adult:look+at=1",
+     "linda:stand+hold=bread+say=I_miss_you.+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Her sister held it for a long time. Then she went and got the butter.",
+   "THE BUTTER",
+   "",
+   {
+    "set": "house",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "adult:sit+at=.8",
+     "linda:sit+at=-.8"
+    ],
+    "shot": "medium",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "In this town, bread repeats what you said. So say the good one while the oven's on. Huss, huss, huss.",
+   "SAY THE GOOD ONE",
+   "",
+   {
+    "set": "house",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "linda:laugh+at=-.9",
+     "adult:laugh+at=.9",
+     "hero:cheer+hold=bread+at=0,.8"
+    ],
+    "shot": "medium",
+    "weather": "confetti"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Bread Repeats What You Said 🍞",
+  "description": "In this town, bread says back the last thing you said while baking it. My neighbor Linda stopped eating.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "bread",
+   "neighbor"
+  ]
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Fear Freezes You. Dad Never Moved",
+ "hook": "FEAR FREEZES|PEOPLE|dad is still there",
+ "b": [
+  [
+   "In this town, fear freezes you solid. My dad has been standing at the bus stop for nine days. Huss, huss, huss.",
+   "NINE DAYS",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "dad:stand+frozen=0+face=shock+at=.8",
+     "hero:sad+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Most people thaw in a minute. A spider, a loud dog, then they blink and laugh. Mom called it in.",
+   "ONE MINUTE",
+   "",
+   {
+    "set": "street",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "linda:laugh",
+     "dog:stand+say=Woof!+at=1.4,.6"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "But dad didn't blink. Mom hung a scarf on him when it got cold.",
+   "HE DIDN'T BLINK",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "mom:reach+at=-.6",
+     "dad:stand+frozen=0+at=.8"
+    ],
+    "shot": "medium",
+    "weather": "snow",
+    "snowy": true
+   }
+  ],
+  [
+   "The doctor knocked on his head and said, this is a big fear. Wait. He brought a tiny hammer too.",
+   "A BIG FEAR",
+   "",
+   {
+    "set": "street",
+    "act": "think",
+    "mood": "tense",
+    "cast": [
+     "doctor:think+at=-.8",
+     "dad:stand+frozen=0+at=.7"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "So we waited. Mom brought soup at noon and took it home cold at six.",
+   "SOUP AT NOON",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "mom:sad+hold=soup+at=-.6",
+     "dad:stand+frozen=0+at=.9"
+    ],
+    "shot": "medium",
+    "sky": "grey"
+   }
+  ],
+  [
+   "I tried everything. I yelled. I tickled him. I put a frog on his shoe.",
+   "I TRIED EVERYTHING",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:point+at=-.8",
+     "dad:stand+frozen=0+at=.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Then at night I found a paper in his frozen hand.",
+   "A PAPER",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:look+hold=letter+at=-.6",
+     "dad:stand+frozen=0+at=.8"
+    ],
+    "shot": "close",
+    "night": true
+   }
+  ],
+  [
+   "It was from the factory. His job was gone. He had been too scared to come home and tell us.",
+   "TOO SCARED TO COME HOME",
+   "",
+   {
+    "set": "room",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+hold=letter"
+    ],
+    "shot": "close",
+    "night": true
+   }
+  ],
+  [
+   "So I sat down next to him, and I didn't try to wake him.",
+   "I JUST SAT",
+   "",
+   {
+    "set": "street",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "hero:sit+at=-.4,.3",
+     "dad:stand+frozen=0+at=.7"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "I said, we don't need the job. We can eat soup. We like soup.",
+   "WE LIKE SOUP",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+say=We_like_soup.+at=-.7",
+     "dad:stand+frozen=0+at=.8"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "First his finger moved. Then his eyes. Then he picked me up so fast my cap fell off.",
+   "HE MOVED",
+   "",
+   {
+    "set": "street",
+    "act": "carry",
+    "mood": "calm",
+    "cast": [
+     "dad:carry+at=.2",
+     "mom:cheer+at=1.6,-.3"
+    ],
+    "shot": "medium",
+    "sky": "day",
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "In this town, fear freezes you solid. But not for long, if somebody sits with you. Huss, huss, huss.",
+   "SIT WITH THEM",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+at=-.6",
+     "dad:cheer+at=.6",
+     "mom:cheer+at=1.7,-.3"
+    ],
+    "shot": "medium",
+    "weather": "confetti"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Fear Freezes You. Dad Never Moved 🧊",
+  "description": "In this town, fear freezes you solid. My dad froze at the bus stop, and nobody could wake him.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "freeze",
+   "dad"
+  ]
+ }
+}

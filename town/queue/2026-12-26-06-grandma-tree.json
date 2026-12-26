@@ -1,0 +1,236 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Grandma's Tree Is Losing Its Leaves",
+ "hook": "EVERYONE HAS|A TREE|grandma's is dying",
+ "b": [
+  [
+   "In this town, everybody has a tree. Grandma's started dropping leaves on Monday, and it's June. Huss, huss, huss.",
+   "IT'S JUNE",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "tense",
+    "cast": [
+     "hero:sad+at=-.8",
+     "grandma:look+at=.8"
+    ],
+    "shot": "medium",
+    "props": [
+     "deadtree@0,-1.2"
+    ]
+   }
+  ],
+  [
+   "Linda's tree is huge. Kevin's is small and full of gum.",
+   "EVERYBODY HAS ONE",
+   "",
+   {
+    "set": "street",
+    "act": "point",
+    "mood": "calm",
+    "cast": [
+     "linda:point+at=-.9",
+     "kevin:laugh+at=.9"
+    ],
+    "shot": "medium",
+    "props": [
+     "tree@0,-1.2"
+    ]
+   }
+  ],
+  [
+   "Grandma said, trees get tired. Then she needed a chair just to look at it.",
+   "TREES GET TIRED",
+   "",
+   {
+    "set": "street",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "grandma:sit+say=Trees_get_tired."
+    ],
+    "shot": "medium",
+    "props": [
+     "deadtree@1,-.8"
+    ]
+   }
+  ],
+  [
+   "I watered it. Twelve cans before breakfast. A leaf fell on my cap.",
+   "TWELVE CANS",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=can"
+    ],
+    "shot": "medium",
+    "props": [
+     "deadtree@1,0"
+    ],
+    "count": 12
+   }
+  ],
+  [
+   "I tried to glue them back on. The doctor said, that's not how it works.",
+   "GLUE",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "doctor:talk+at=.9",
+     "hero:sad+at=-.8"
+    ],
+    "shot": "medium",
+    "props": [
+     "deadtree@0,-1.2"
+    ],
+    "sky": "grey"
+   }
+  ],
+  [
+   "By Friday there were three leaves left, and grandma stayed in bed.",
+   "THREE LEAVES",
+   "",
+   {
+    "set": "house",
+    "act": "sleep",
+    "mood": "tense",
+    "cast": [
+     "grandma:sleep"
+    ],
+    "shot": "medium",
+    "night": true,
+    "count": 3
+   }
+  ],
+  [
+   "She asked for one thing. Sit with me, and tell me what you see out there.",
+   "SIT WITH ME",
+   "",
+   {
+    "set": "house",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "grandma:sleep+at=.8",
+     "hero:sit+at=-.7"
+    ],
+    "shot": "close",
+    "night": true
+   }
+  ],
+  [
+   "I saw the swing on her tree. She pushed my mom on it. Then me.",
+   "THE SWING",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+at=-.8",
+     "hero:laugh+at=.6"
+    ],
+    "shot": "medium",
+    "props": [
+     "swing@.6,-.4",
+     "tree@-1.4,-1"
+    ],
+    "sky": "day"
+   }
+  ],
+  [
+   "I told her everything I remembered, until the last leaf came down.",
+   "THE LAST LEAF",
+   "",
+   {
+    "set": "house",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=-.6",
+     "grandma:sleep+at=.8"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "In the morning the big tree was bare. Grandma was very still.",
+   "BARE",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "calm",
+    "cast": [
+     "hero:stand+emo=none"
+    ],
+    "shot": "wide",
+    "props": [
+     "deadtree@.8,-.4"
+    ],
+    "sky": "grey"
+   }
+  ],
+  [
+   "And right under it, where I had spilled all that water, something green was coming up. It had my name.",
+   "IT HAD MY NAME",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look"
+    ],
+    "shot": "close",
+    "props": [
+     "tree@.9,.4"
+    ],
+    "sky": "day"
+   }
+  ],
+  [
+   "In this town, everybody has a tree. Mine grows next to hers, so I never climb alone. Huss, huss, huss.",
+   "NEXT TO HERS",
+   "",
+   {
+    "set": "street",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "hero:sit+at=0,.3"
+    ],
+    "shot": "medium",
+    "props": [
+     "tree@-1.2,-.6",
+     "swing@1.2,-.4"
+    ],
+    "sky": "day"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Grandma's Tree Is Losing Its Leaves 🍂",
+  "description": "In this town, everyone has a tree with their name on it. When grandma's dropped its last leaves, I went looking for help.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "tree",
+   "grandma"
+  ]
+ }
+}

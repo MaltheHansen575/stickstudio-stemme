@@ -1,0 +1,207 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Happy People Sneeze Glitter",
+ "hook": "HAPPY PEOPLE|SNEEZE GLITTER|mom stopped",
+ "b": [
+  [
+   "In this town, happy people sneeze glitter. My mom hasn't sneezed a single speck since spring. Huss, huss, huss.",
+   "NOT ONE SPECK",
+   "",
+   {
+    "set": "house",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "mom:sad+at=.8",
+     "hero:sneeze+sneeze=glitter+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "You see, the mailman sneezes so much that all our letters sparkle.",
+   "SPARKLY MAIL",
+   "",
+   {
+    "set": "street",
+    "act": "sneeze",
+    "mood": "calm",
+    "cast": [
+     "mailman:sneeze+sneeze=glitter",
+     "hero:laugh+at=1.3"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Mom says it's just a cold. But with a cold, you sneeze wet. She said it twice, very fast.",
+   "JUST A COLD",
+   "",
+   {
+    "set": "house",
+    "act": "sneeze",
+    "mood": "calm",
+    "cast": [
+     "mom:sneeze+sneeze=wet",
+     "hero:look+at=-1.2"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "So I did my best jokes. The duck one. The other duck one.",
+   "THE DUCK ONE",
+   "",
+   {
+    "set": "house",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+say=So_a_duck...+at=-.7",
+     "mom:sit+at=.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "She smiled with her mouth. Nothing came out of her nose.",
+   "ONLY HER MOUTH",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mom:look+face=smile"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "I made pancakes. I burned them. I cleaned the whole kitchen with a feather duster.",
+   "PANCAKES",
+   "",
+   {
+    "set": "house",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=duster"
+    ],
+    "shot": "medium",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "At night I heard her. She was talking to an old photo of her band.",
+   "HER OLD BAND",
+   "",
+   {
+    "set": "room",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "mom:sit+hold=book"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "She used to sing. Then she had me, and she sold the drums to buy my bed. She touched the drummer in the picture, which was her.",
+   "SHE SOLD THE DRUMS",
+   "",
+   {
+    "set": "room",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "mom:sad+at=.6",
+     "hero:hide+at=-1.4,.8"
+    ],
+    "shot": "wide",
+    "night": true
+   }
+  ],
+  [
+   "So I emptied my jar. Three coins and a button.",
+   "THREE COINS",
+   "",
+   {
+    "set": "room",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=coin"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "Drums cost too much. But an old soup pot and two spoons were free.",
+   "A SOUP POT",
+   "",
+   {
+    "set": "house",
+    "act": "carry",
+    "mood": "calm",
+    "cast": [
+     "hero:carry+hold=soup"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "She stared at them a long time. Then she hit the pot, and kept going.",
+   "SHE KEPT GOING",
+   "",
+   {
+    "set": "house",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "mom:cheer+at=.7",
+     "hero:laugh+at=-.8"
+    ],
+    "shot": "medium",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "In this town, happy people sneeze glitter. We're still sweeping it up. Huss, huss, huss.",
+   "STILL SWEEPING",
+   "",
+   {
+    "set": "house",
+    "act": "sneeze",
+    "mood": "calm",
+    "cast": [
+     "mom:sneeze+sneeze=glitter+at=.7",
+     "hero:sneeze+sneeze=glitter+at=-.7"
+    ],
+    "shot": "medium",
+    "weather": "confetti"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Happy People Sneeze Glitter 🎊",
+  "description": "In this town, happy people sneeze glitter. My mom hasn't sneezed glitter since spring.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "glitter",
+   "mom"
+  ]
+ }
+}

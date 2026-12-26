@@ -1,0 +1,218 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Tomorrow Sends You a Letter",
+ "hook": "TOMORROW SENDS|A LETTER|mom's stopped coming",
+ "b": [
+  [
+   "In this town, tomorrow sends you a letter every morning. Today, mom didn't get one. Huss, huss, huss.",
+   "NO LETTER",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "tense",
+    "cast": [
+     "mom:sad+at=.8",
+     "mailman:stand+hold=bag+at=-.9",
+     "hero:look+at=1.8,.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Everybody else reads theirs. Take an umbrella. Don't eat the fish.",
+   "DON'T EAT THE FISH",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "linda:talk+hold=letter+at=-.8",
+     "baker:laugh+hold=letter+at=.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Mom said it's probably lost. But the mailman has never lost anything. He has been doing this for thirty years.",
+   "PROBABLY LOST",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mom:talk+say=It's_just_late.+at=.8",
+     "mailman:sad+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Grandma whispered, if tomorrow has nothing to say, you're not in it.",
+   "YOU'RE NOT IN IT",
+   "",
+   {
+    "set": "house",
+    "act": "talk",
+    "mood": "danger",
+    "cast": [
+     "grandma:talk+at=.7",
+     "hero:panic+at=-.8"
+    ],
+    "shot": "close",
+    "night": true
+   }
+  ],
+  [
+   "So I didn't let mom out of my sight. No ladders. No stairs. No fish.",
+   "NO LADDERS",
+   "",
+   {
+    "set": "house",
+    "act": "point",
+    "mood": "tense",
+    "cast": [
+     "hero:point+at=-.8",
+     "mom:sit+at=.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "She laughed at first. Then she stopped, and made my favorite food.",
+   "MY FAVORITE",
+   "",
+   {
+    "set": "house",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "mom:reach+hold=soup+at=.6",
+     "hero:look+at=-.8"
+    ],
+    "shot": "medium",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "She taught me to tie my shoes, the whole way, twice. She said, just in case.",
+   "TWICE",
+   "",
+   {
+    "set": "room",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "mom:sit+at=.6",
+     "hero:sit+at=-.6"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "At midnight we sat by the mailbox in our blankets and waited. Neither of us said why.",
+   "MIDNIGHT",
+   "",
+   {
+    "set": "street",
+    "act": "sit",
+    "mood": "tense",
+    "cast": [
+     "mom:sit+at=.5,.3",
+     "hero:sit+at=-.5,.3"
+    ],
+    "shot": "wide",
+    "night": true
+   }
+  ],
+  [
+   "I fell asleep. When I woke up, she was still holding me.",
+   "STILL HERE",
+   "",
+   {
+    "set": "street",
+    "act": "sleep",
+    "mood": "calm",
+    "cast": [
+     "hero:sleep+at=-.4",
+     "mom:sit+at=.6"
+    ],
+    "shot": "close",
+    "sky": "day"
+   }
+  ],
+  [
+   "The mailman ran up the street, waving. One letter, very thick.",
+   "ONE THICK LETTER",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "mailman:run+hold=letter+at=-.6",
+     "mom:look+at=1"
+    ],
+    "shot": "medium",
+    "props": []
+   }
+  ],
+  [
+   "It said, sorry. There was so much this time, I needed an extra day.",
+   "SO MUCH",
+   "",
+   {
+    "set": "house",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "mom:cheer+hold=letter",
+     "hero:cheer+at=-1.3"
+    ],
+    "shot": "medium",
+    "weather": "papers"
+   }
+  ],
+  [
+   "In this town, tomorrow sends you a letter. Mom doesn't open hers anymore. We just go find out. Huss, huss, huss.",
+   "WE GO FIND OUT",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "mom:walk+at=.6",
+     "hero:walk+at=-.6"
+    ],
+    "shot": "medium",
+    "sky": "day",
+    "crowd": {
+     "n": 6,
+     "act": "look"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Tomorrow Sends You a Letter 💌",
+  "description": "In this town, you get a letter from tomorrow every morning. On Tuesday, my mom's mailbox was empty.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "letter",
+   "mom"
+  ]
+ }
+}

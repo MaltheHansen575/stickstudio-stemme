@@ -1,0 +1,221 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Sad People Get Their Own Rain",
+ "hook": "SAD PEOPLE|GET RAIN|grandpa is soaked",
+ "b": [
+  [
+   "In this town, it rains on you when you're sad. It hasn't stopped raining on grandpa since October. Huss, huss, huss.",
+   "SINCE OCTOBER",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sad+at=.6",
+     "hero:look+at=-1"
+    ],
+    "shot": "medium",
+    "weather": "rain",
+    "sky": "grey"
+   }
+  ],
+  [
+   "His slippers float. His newspaper is soup. He says he's fine.",
+   "HE SAYS HE'S FINE",
+   "",
+   {
+    "set": "house",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+say=I'm_fine."
+    ],
+    "shot": "medium",
+    "weather": "rain"
+   }
+  ],
+  [
+   "The neighbors bring buckets. Then they leave, because they get wet. Nobody stays long.",
+   "THEY LEAVE",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "linda:walk+hold=can+at=-1.3",
+     "grandpa:sit+at=.6"
+    ],
+    "shot": "medium",
+    "weather": "rain",
+    "sky": "grey"
+   }
+  ],
+  [
+   "I gave him an umbrella. He put it over grandma's chair instead.",
+   "HER CHAIR",
+   "",
+   {
+    "set": "house",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "grandpa:reach+hold=umbrella"
+    ],
+    "shot": "close",
+    "weather": "rain"
+   }
+  ],
+  [
+   "The mayor said a man this wet can't ride the bus. So he stopped going out.",
+   "NO BUS",
+   "",
+   {
+    "set": "city",
+    "act": "point",
+    "mood": "tense",
+    "cast": [
+     "mayor:point+at=-.9",
+     "grandpa:sad+at=.8"
+    ],
+    "shot": "medium",
+    "weather": "rain",
+    "sky": "grey"
+   }
+  ],
+  [
+   "Mom said leave him be. But the water was up to his knees.",
+   "UP TO HIS KNEES",
+   "",
+   {
+    "set": "house",
+    "act": "talk",
+    "mood": "tense",
+    "cast": [
+     "mom:talk+at=-.8",
+     "hero:panic+at=.8"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "So I put on my swim goggles and my boots, and I moved in.",
+   "I MOVED IN",
+   "",
+   {
+    "set": "house",
+    "act": "carry",
+    "mood": "calm",
+    "cast": [
+     "hero:carry+hold=bag",
+     "grandpa:sit+at=1.4,-.3"
+    ],
+    "shot": "medium",
+    "weather": "rain"
+   }
+  ],
+  [
+   "I didn't try to cheer him up. I asked what she was like. He thought about it for a long time.",
+   "WHAT WAS SHE LIKE",
+   "",
+   {
+    "set": "house",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "hero:sit+at=-.6",
+     "grandpa:sit+at=.7"
+    ],
+    "shot": "medium",
+    "weather": "rain",
+    "night": true
+   }
+  ],
+  [
+   "She burned every egg. She cheated at cards. She kicked him in her sleep.",
+   "SHE CHEATED",
+   "",
+   {
+    "set": "house",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "grandpa:talk+at=.5",
+     "hero:laugh+at=-.8"
+    ],
+    "shot": "close",
+    "weather": "rain"
+   }
+  ],
+  [
+   "He laughed so hard he cried. The rain got warm, then thin.",
+   "WARM RAIN",
+   "",
+   {
+    "set": "house",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "grandpa:laugh",
+     "hero:laugh+at=-1.3"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "It still comes back on Sundays. Just a drizzle. We sit in it.",
+   "ON SUNDAYS",
+   "",
+   {
+    "set": "street",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+at=.5",
+     "hero:sit+at=-.5"
+    ],
+    "shot": "medium",
+    "weather": "rain",
+    "sky": "day"
+   }
+  ],
+  [
+   "In this town, it rains on you when you're sad. Flowers grow where grandpa walks now. Huss, huss, huss.",
+   "FLOWERS GROW",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "grandpa:walk+at=.6",
+     "hero:walk+at=-.6"
+    ],
+    "shot": "medium",
+    "sky": "day",
+    "props": [
+     "vegplot@1.6,.4",
+     "tree@-1.6,-.8"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Sad People Get Their Own Rain ☔",
+  "description": "In this town, when you're sad, it rains on you. It has been raining on grandpa since grandma left.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "rain",
+   "grandpa"
+  ]
+ }
+}

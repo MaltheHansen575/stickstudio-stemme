@@ -1,0 +1,231 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Every Hour at Work Becomes a Coin",
+ "hook": "EVERY HOUR|BECOMES A COIN|dad's jar is empty",
+ "b": [
+  [
+   "In this town, every hour of work drops a coin in your jar. Dad works all night. His jar is empty. Huss, huss, huss.",
+   "EMPTY",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "dad:sad+at=.8",
+     "hero:look+hold=can+at=-.8"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "Linda's jar is so full she uses it as a doorstop.",
+   "A DOORSTOP",
+   "",
+   {
+    "set": "street",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "linda:laugh+hold=moneybasket"
+    ],
+    "shot": "medium",
+    "weather": "coins"
+   }
+  ],
+  [
+   "Dad comes home at seven with red eyes, shakes the jar, and goes to bed. He still says good morning.",
+   "NOT ONE COIN",
+   "",
+   {
+    "set": "house",
+    "act": "sleep",
+    "mood": "calm",
+    "cast": [
+     "dad:sleep"
+    ],
+    "shot": "medium",
+    "sky": "grey"
+   }
+  ],
+  [
+   "Mom counts the bread. She says she isn't hungry. She says it every night.",
+   "NOT HUNGRY",
+   "",
+   {
+    "set": "house",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "mom:sit+at=.7",
+     "hero:sit+at=-.7"
+    ],
+    "shot": "medium",
+    "props": [
+     "table"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "Is somebody stealing them? I put tape on the window and waited. I borrowed dad's old flashlight.",
+   "THIEF?",
+   "",
+   {
+    "set": "room",
+    "act": "hide",
+    "mood": "tense",
+    "cast": [
+     "hero:hide"
+    ],
+    "shot": "close",
+    "night": true
+   }
+  ],
+  [
+   "Nobody came. So I followed dad to the factory instead.",
+   "THE FACTORY",
+   "",
+   {
+    "set": "city",
+    "act": "walk",
+    "mood": "tense",
+    "cast": [
+     "dad:walk+at=.9",
+     "hero:hide+at=-1.3,1"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "His coins were falling. One every hour, clink, into his pocket.",
+   "CLINK",
+   "",
+   {
+    "set": "city",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "dad:reach+hold=coin"
+    ],
+    "shot": "close",
+    "night": true,
+    "weather": "coins"
+   }
+  ],
+  [
+   "On the way home he stopped at a window. And he paid. The man nodded like he knew him.",
+   "HE PAID",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "dad:reach+hold=coin+at=.6",
+     "driver:stand+at=-.9"
+    ],
+    "shot": "medium",
+    "sky": "grey"
+   }
+  ],
+  [
+   "For what? He hid it behind the shed and covered it with a sack.",
+   "BEHIND THE SHED",
+   "",
+   {
+    "set": "street",
+    "act": "hide",
+    "mood": "calm",
+    "cast": [
+     "dad:hide+at=.8",
+     "hero:hide+at=-1.2,.8"
+    ],
+    "shot": "medium",
+    "props": [
+     "box@.6,-.5",
+     "fence"
+    ]
+   }
+  ],
+  [
+   "On my birthday he pulled off the sack. A red bike. Eight months of nights.",
+   "EIGHT MONTHS",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "dad:point+at=1",
+     "hero:cheer+at=-1"
+    ],
+    "shot": "medium",
+    "props": [
+     "bike@0,.2"
+    ],
+    "sky": "day",
+    "count": 8
+   }
+  ],
+  [
+   "I said, you were so tired. He said, I wasn't tired. I was busy.",
+   "I WAS BUSY",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "dad:talk+say=I_was_busy.+at=.8",
+     "hero:look+at=-.8"
+    ],
+    "shot": "close",
+    "props": [
+     "bike@1.7,.4"
+    ]
+   }
+  ],
+  [
+   "In this town, every hour of work becomes a coin. Some of them turn into a bike. Huss, huss, huss.",
+   "A BIKE",
+   "",
+   {
+    "set": "street",
+    "act": "run",
+    "mood": "calm",
+    "cast": [
+     "hero:run+at=-.4",
+     "dad:run+at=.9"
+    ],
+    "shot": "medium",
+    "props": [
+     "bike@0,.5"
+    ],
+    "sky": "day",
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Every Hour at Work Becomes a Coin 🪙",
+  "description": "In this town, every hour you work drops a coin in your jar. My dad works all night, and his jar is empty.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "money",
+   "dad"
+  ]
+ }
+}

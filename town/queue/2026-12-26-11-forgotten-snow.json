@@ -1,0 +1,228 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, It Snows on Forgotten Houses",
+ "hook": "SNOW FALLS ON|FORGOTTEN HOUSES|one is our neighbor's",
+ "b": [
+  [
+   "In this town, it snows on forgotten houses. It's August, and it's snowing on the old man next door. Huss, huss, huss.",
+   "SNOW IN AUGUST",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:look+at=-.8",
+     "grandpa:sad+at=.9"
+    ],
+    "shot": "medium",
+    "weather": "snow",
+    "snowy": true
+   }
+  ],
+  [
+   "Everybody else is in shorts, eating ice cream, and not looking.",
+   "NOBODY LOOKS",
+   "",
+   {
+    "set": "street",
+    "act": "laugh",
+    "mood": "calm",
+    "cast": [
+     "linda:laugh+at=-.9",
+     "adult:talk+at=.9"
+    ],
+    "shot": "medium",
+    "sky": "day",
+    "crowd": {
+     "n": 6,
+     "act": "walk"
+    }
+   }
+  ],
+  [
+   "Mom said, we're busy. Dad said, somebody else probably visits.",
+   "SOMEBODY ELSE",
+   "",
+   {
+    "set": "house",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mom:talk+say=We're_busy.+at=-.8",
+     "dad:talk+at=.8"
+    ],
+    "shot": "medium",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "The snow reached his window. His lamp went on later every night. So it just kept falling.",
+   "UP TO HIS WINDOW",
+   "",
+   {
+    "set": "street",
+    "act": "stand",
+    "mood": "tense",
+    "cast": [
+     "grandpa:stand"
+    ],
+    "shot": "wide",
+    "weather": "snow",
+    "snowy": true,
+    "night": true
+   }
+  ],
+  [
+   "I was scared of him. He once yelled at my ball.",
+   "HE YELLED",
+   "",
+   {
+    "set": "street",
+    "act": "hide",
+    "mood": "calm",
+    "cast": [
+     "grandpa:point+say=Hey!+at=.8",
+     "hero:hide+hold=ball+at=-1.2"
+    ],
+    "shot": "medium",
+    "sky": "day"
+   }
+  ],
+  [
+   "But I took the rake and dug a path to his door.",
+   "I DUG A PATH",
+   "",
+   {
+    "set": "street",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=rake"
+    ],
+    "shot": "medium",
+    "weather": "snow",
+    "snowy": true
+   }
+  ],
+  [
+   "Go away, he said. So I came back the next day with soup.",
+   "GO AWAY",
+   "",
+   {
+    "set": "house",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "grandpa:point+say=Go_away.+at=.8",
+     "hero:stand+hold=soup+at=-.8"
+    ],
+    "shot": "medium",
+    "weather": "snow"
+   }
+  ],
+  [
+   "He ate it standing up. Then he said, sit. He hadn't said that in years.",
+   "SIT",
+   "",
+   {
+    "set": "house",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+hold=soup+at=.7",
+     "hero:sit+at=-.7"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "He showed me a picture. He used to bake for the whole street. There were so many people in it.",
+   "HE USED TO BAKE",
+   "",
+   {
+    "set": "room",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:think+hold=book"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "On Saturday I knocked on every door and said, he's making bread.",
+   "EVERY DOOR",
+   "",
+   {
+    "set": "street",
+    "act": "point",
+    "mood": "calm",
+    "cast": [
+     "hero:point+at=-.6",
+     "linda:look+at=1",
+     "kevin:look+at=1.9,.5"
+    ],
+    "shot": "medium",
+    "sky": "day"
+   }
+  ],
+  [
+   "They all came. The snow slid off his roof in one big lump.",
+   "THEY ALL CAME",
+   "",
+   {
+    "set": "street",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "grandpa:cheer+hold=bread"
+    ],
+    "shot": "medium",
+    "sky": "day",
+    "crowd": {
+     "n": 10,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "In this town, it snows on forgotten houses. So look up at the roofs on your street. Huss, huss, huss.",
+   "LOOK UP",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+at=-.6",
+     "grandpa:walk+hold=bread+at=.6"
+    ],
+    "shot": "medium",
+    "sky": "day",
+    "props": [
+     "tree@1.8,-.8"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, It Snows on Forgotten Houses ❄️",
+  "description": "In this town, it snows on houses that everyone has forgotten. In August, I saw snow on the old baker's roof.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "snow",
+   "neighbor"
+  ]
+ }
+}

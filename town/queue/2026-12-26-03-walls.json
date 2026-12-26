@@ -1,0 +1,213 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, A Fight Pulls You Apart. Literally",
+ "hook": "EVERY FIGHT|PULLS YOU APART|mom and dad are on the walls",
+ "b": [
+  [
+   "In this town, a fight pulls you to opposite walls. Mom and dad have been up there all week. Huss, huss, huss.",
+   "ALL WEEK",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mom:sit+wall=L2.2",
+     "dad:sit+wall=R2.2",
+     "hero:look"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Small fights only last an hour. The baker was stuck over cheese, once.",
+   "OVER CHEESE",
+   "",
+   {
+    "set": "street",
+    "act": "panic",
+    "mood": "calm",
+    "cast": [
+     "baker:panic+wall=L2.4",
+     "hero:laugh"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "But mom and dad can't remember what theirs was about. So they can't say sorry.",
+   "NOBODY REMEMBERS",
+   "",
+   {
+    "set": "house",
+    "act": "think",
+    "mood": "calm",
+    "cast": [
+     "mom:think+wall=L2.2",
+     "dad:think+wall=R2.2"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "I eat breakfast in the middle. One pancake for the left wall, one for the right.",
+   "IN THE MIDDLE",
+   "",
+   {
+    "set": "house",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=bread",
+     "mom:reach+wall=L1.8"
+    ],
+    "shot": "medium",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "On Monday they shouted. On Wednesday they stopped. The quiet was worse.",
+   "THE QUIET",
+   "",
+   {
+    "set": "house",
+    "act": "sad",
+    "mood": "tense",
+    "cast": [
+     "hero:sad"
+    ],
+    "shot": "close",
+    "night": true
+   }
+  ],
+  [
+   "Kevin said, mine stayed up there a whole year. Then there were two houses.",
+   "TWO HOUSES",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "tense",
+    "cast": [
+     "kevin:sad+at=.8",
+     "hero:look+at=-.8"
+    ],
+    "shot": "medium",
+    "sky": "grey"
+   }
+  ],
+  [
+   "I don't want two houses. So I searched the closet for something they forgot.",
+   "THE CLOSET",
+   "",
+   {
+    "set": "room",
+    "act": "reach",
+    "mood": "calm",
+    "cast": [
+     "hero:reach"
+    ],
+    "shot": "medium",
+    "props": [
+     "box"
+    ]
+   }
+  ],
+  [
+   "I found an old photo book. A beach, a red umbrella, and both of them laughing.",
+   "THE PHOTO BOOK",
+   "",
+   {
+    "set": "room",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+hold=book"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "I couldn't reach either wall. So I lay on the floor and read it out loud.",
+   "OUT LOUD",
+   "",
+   {
+    "set": "house",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "hero:sit+hold=book",
+     "mom:look+wall=L2.2",
+     "dad:look+wall=R2.2"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Here dad drops the ice cream. Here mom gives him hers.",
+   "HERE MOM GIVES HIM HERS",
+   "",
+   {
+    "set": "house",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "dad:laugh+wall=R1.6",
+     "mom:laugh+wall=L1.6"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "Mom came down an inch. Then dad. Then both of them at once.",
+   "ONE INCH",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mom:look+wall=L0.6",
+     "dad:look+wall=R0.6",
+     "hero:cheer"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "In this town, a fight pulls you to opposite walls. Ours met in the middle, on top of me. Huss, huss, huss.",
+   "IN THE MIDDLE",
+   "",
+   {
+    "set": "house",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "mom:cheer+at=-.8",
+     "hero:laugh",
+     "dad:cheer+at=.8"
+    ],
+    "shot": "medium",
+    "weather": "confetti"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, A Fight Pulls You Apart. Literally 🧲",
+  "description": "In this town, when two people fight, they get pulled to opposite walls. My parents have been up there for a week.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "fight"
+  ]
+ }
+}

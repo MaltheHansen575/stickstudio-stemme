@@ -1,0 +1,226 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, No Sleep Turns You Into a Zombie",
+ "hook": "NO SLEEP =|ZOMBIE|mom hasn't slept in a week",
+ "b": [
+  [
+   "In this town, no sleep turns you into a zombie. Linda next door hasn't slept since the baby came. Huss, huss, huss.",
+   "SINCE THE BABY",
+   "",
+   {
+    "set": "house",
+    "act": "panic",
+    "mood": "tense",
+    "cast": [
+     "zlinda:stand+at=.7",
+     "hero:panic+hold=ball+at=-.9"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "It starts small. She put her shoes in the fridge.",
+   "SHOES IN THE FRIDGE",
+   "",
+   {
+    "set": "house",
+    "act": "think",
+    "mood": "calm",
+    "cast": [
+     "linda:think"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "Then she went gray and walked into the fence, over and over. She didn't even say ouch.",
+   "GRAY",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "tense",
+    "cast": [
+     "zlinda:walk"
+    ],
+    "shot": "medium",
+    "props": [
+     "fence"
+    ],
+    "sky": "grey"
+   }
+  ],
+  [
+   "The mayor wanted her out of town. Rules are rules, he said.",
+   "OUT OF TOWN",
+   "",
+   {
+    "set": "city",
+    "act": "point",
+    "mood": "danger",
+    "cast": [
+     "mayor:point+say=Out!+at=-.9",
+     "zlinda:sad+at=.9"
+    ],
+    "shot": "medium",
+    "crowd": {
+     "n": 8,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Everybody locked their doors. But zombies don't cry, and she did. Nobody asked what she needed.",
+   "ZOMBIES DON'T CRY",
+   "",
+   {
+    "set": "street",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "zlinda:sad"
+    ],
+    "shot": "close",
+    "night": true
+   }
+  ],
+  [
+   "Through the wall I heard the baby, and her trying to sing.",
+   "TRYING TO SING",
+   "",
+   {
+    "set": "room",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "I'm a kid. I can't stay up. But I can walk a stroller after school.",
+   "AFTER SCHOOL",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+at=-.6",
+     "dog:walk+at=1,.5"
+    ],
+    "shot": "medium",
+    "sky": "day",
+    "props": [
+     "bike@1.8,-.4"
+    ]
+   }
+  ],
+  [
+   "I told mom. Mom told the baker. The baker takes mornings now.",
+   "THE BAKER",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "mom:talk+at=-.8",
+     "baker:look+hold=bread+at=.8"
+    ],
+    "shot": "medium",
+    "sky": "day"
+   }
+  ],
+  [
+   "The guard took nights. He sings terribly. The baby likes it. He only knows one song.",
+   "THE GUARD",
+   "",
+   {
+    "set": "house",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "guard:cheer"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "Linda slept for two whole days. We kept checking she was breathing.",
+   "TWO DAYS",
+   "",
+   {
+    "set": "house",
+    "act": "sleep",
+    "mood": "calm",
+    "cast": [
+     "linda:sleep+at=.6",
+     "hero:look+at=-.9"
+    ],
+    "shot": "medium",
+    "count": 2
+   }
+  ],
+  [
+   "She woke up pink, and asked who had washed all the bottles.",
+   "PINK AGAIN",
+   "",
+   {
+    "set": "house",
+    "act": "cheer",
+    "mood": "calm",
+    "cast": [
+     "linda:cheer+at=.7",
+     "hero:cheer+at=-.8"
+    ],
+    "shot": "medium",
+    "sky": "day",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "In this town, no sleep turns you into a zombie. So nobody on our street raises a baby alone. Huss, huss, huss.",
+   "NOBODY ALONE",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "linda:walk+at=0",
+     "baker:walk+at=-1.2",
+     "guard:walk+at=1.2"
+    ],
+    "shot": "medium",
+    "sky": "day",
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, No Sleep Turns You Into a Zombie 🧟",
+  "description": "In this town, if you skip too much sleep, you turn into a zombie. My neighbor Linda is turning, and she has a baby.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "zombie",
+   "sleep"
+  ]
+ }
+}

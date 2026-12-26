@@ -1,0 +1,229 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, You Only Get Ten Words a Day",
+ "hook": "ONLY TEN WORDS|A DAY|dad uses all his at work",
+ "b": [
+  [
+   "In this town, everybody gets ten words a day. My dad never has one left for me. Huss, huss, huss.",
+   "TEN WORDS",
+   "",
+   {
+    "set": "house",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "dad:sit+say=...+at=.8",
+     "hero:sad+at=-.8"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "He spends them at work. Yes sir. Right away sir. Sorry sir.",
+   "YES SIR",
+   "",
+   {
+    "set": "city",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "dad:talk+say=Yes_sir!+at=.8",
+     "mayor:point+at=-.9"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "By dinner his mouth opens, and nothing comes out at all. He just points at the salt.",
+   "NOTHING",
+   "",
+   {
+    "set": "house",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "dad:sad+say=...",
+     "mom:look+at=1.4,-.3"
+    ],
+    "shot": "close",
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "Linda next door saves hers for gossip. Kevin spends nine on his sandwich.",
+   "SAVING WORDS",
+   "",
+   {
+    "set": "street",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "linda:talk+say=Did_you_hear?+at=-.9",
+     "kevin:talk+hold=bread+at=.9"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "I save all ten of mine for bedtime, just in case.",
+   "JUST IN CASE",
+   "",
+   {
+    "set": "room",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "hero:sit"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "Day by day, I counted. Monday, zero. Tuesday, zero. Friday, zero.",
+   "ZERO",
+   "",
+   {
+    "set": "school",
+    "act": "sad",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+hold=chalk"
+    ],
+    "shot": "medium",
+    "count": 0
+   }
+  ],
+  [
+   "So on Saturday I woke up early and followed him. He walked past work. He checked his watch twice.",
+   "PAST WORK",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "tense",
+    "cast": [
+     "dad:walk+at=.9",
+     "hero:hide+at=-1.2,1"
+    ],
+    "shot": "medium",
+    "sky": "grey"
+   }
+  ],
+  [
+   "He went to the hospital, to grandpa, who doesn't remember anyone.",
+   "GRANDPA",
+   "",
+   {
+    "set": "house",
+    "act": "sit",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sleep+at=.8",
+     "dad:sit+at=-.7"
+    ],
+    "shot": "medium"
+   }
+  ],
+  [
+   "And there dad talked. All ten words. I am your son. I will come again tomorrow.",
+   "ALL TEN WORDS",
+   "",
+   {
+    "set": "house",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "dad:talk+say=I_am_your_son.+at=-.7",
+     "grandpa:look+at=.8"
+    ],
+    "shot": "close"
+   }
+  ],
+  [
+   "So that's where they went. Every night. I wasn't mad anymore.",
+   "EVERY NIGHT",
+   "",
+   {
+    "set": "street",
+    "act": "think",
+    "mood": "calm",
+    "cast": [
+     "hero:think"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "At bedtime I used mine. You talk to grandpa. I'll talk for both of us.",
+   "FOR BOTH OF US",
+   "",
+   {
+    "set": "room",
+    "act": "talk",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+say=I'll_talk_for_us.+at=-.7",
+     "dad:sit+at=.7"
+    ],
+    "shot": "medium",
+    "night": true
+   }
+  ],
+  [
+   "He couldn't answer. He just held my hand until I fell asleep.",
+   "HE HELD MY HAND",
+   "",
+   {
+    "set": "room",
+    "act": "sleep",
+    "mood": "calm",
+    "cast": [
+     "dad:sit+at=.7",
+     "hero:sleep+at=-.6"
+    ],
+    "shot": "close",
+    "night": true
+   }
+  ],
+  [
+   "In this town, everybody gets ten words a day. My dad doesn't need any for me. Huss, huss, huss.",
+   "NONE NEEDED",
+   "",
+   {
+    "set": "street",
+    "act": "walk",
+    "mood": "calm",
+    "cast": [
+     "dad:walk+at=.6",
+     "hero:walk+at=-.6"
+    ],
+    "shot": "medium",
+    "sky": "day",
+    "crowd": {
+     "n": 6,
+     "act": "talk"
+    }
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, You Only Get Ten Words a Day 🤐",
+  "description": "In this town, everybody gets ten words a day. My dad spends all of his before he gets home.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "words",
+   "dad"
+  ]
+ }
+}
