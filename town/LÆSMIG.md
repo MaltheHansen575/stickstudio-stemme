@@ -26,7 +26,7 @@ Kevin, mailman, baker, teacher og edna (gammel nabo) er biroller.
 3. **"But something was weird"** cirka en tredjedel inde.
 4. **Optrapning:** hver ting er vildere end den forrige.
 5. **Vendingen** forklarer figurens faste regel, gerne rørende.
-6. **Sidste linje er 1-4 ord** og vender noget fra starten om ("Nope." / "Needs salt."). Stop dér.
+6. **Sidste linje er 1-4 ord** og vender noget fra starten om ("Nope." / "Needs salt."), aldrig et spørgsmål. Stop dér.
 - 40-55 sek. og 150-210 ord. Længden er ikke hemmeligheden: 42 sekunder kan slå 2½ minut.
 - Titel: kort og i jeg-form om figuren, fx "My Grandpa CAN'T Be Moved!". Historien starter stadig med "In this town,".
 - Kommentar-opfordring står i beskrivelsen, ikke i talen.
