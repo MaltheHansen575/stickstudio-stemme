@@ -1,13 +1,24 @@
 {
- "updated": "2026-12-26T18:18:26.114Z",
+ "updated": "2026-12-27T02:13:25.965Z",
  "videos": [
+  {
+   "id": "oWgHsfAIVlk",
+   "title": "40 Kilometers on a Tractor With a Quarter Tank (Part 3)",
+   "published": "2026-12-26T23:00:32Z",
+   "privacy": "public",
+   "duration": "PT41S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-25-lb-farmhouse-3.json"
+  },
   {
    "id": "9F7G1xMPiYo",
    "title": "The Dog Saw Them Crossing the Field at Night (Part 2)",
-   "published": "2026-12-26T21:00:00Z",
-   "privacy": "private",
+   "published": "2026-12-26T21:00:14Z",
+   "privacy": "public",
    "duration": "PT44S",
-   "views": 0,
+   "views": 10,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lb-farmhouse-2.json"
@@ -15,10 +26,10 @@
   {
    "id": "cYkDTw9LVts",
    "title": "Zombies Hate Open Fields… So I Hid on a Farm (Part 1)",
-   "published": "2026-12-26T19:00:00Z",
-   "privacy": "private",
+   "published": "2026-12-26T19:00:26Z",
+   "privacy": "public",
    "duration": "PT54S",
-   "views": 0,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lb-farmhouse-1.json"
@@ -40,7 +51,7 @@
    "published": "2026-12-26T16:00:01Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-la-school-4.json"
@@ -51,7 +62,7 @@
    "published": "2026-12-26T15:00:25Z",
    "privacy": "public",
    "duration": "PT49S",
-   "views": 1,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-la-school-3.json"
@@ -73,8 +84,8 @@
    "published": "2026-12-26T11:00:11Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 22,
-   "likes": 0,
+   "views": 26,
+   "likes": 1,
    "comments": 0,
    "script": "done/2026-12-25-la-school-1.json"
   },
@@ -95,7 +106,7 @@
    "published": "2026-12-26T07:00:32Z",
    "privacy": "public",
    "duration": "PT51S",
-   "views": 7,
+   "views": 9,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-l-blackout-4.json"
@@ -208,6 +219,10 @@
    "views": 16,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 9,
+   "avgViewPct": 15.079999999999998,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-25-k-subway-1.json"
   },
   {
@@ -249,8 +264,8 @@
    "views": 8,
    "likes": 1,
    "comments": 0,
-   "avgViewSec": 12,
-   "avgViewPct": 22.21,
+   "avgViewSec": 11,
+   "avgViewPct": 20.89,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-22-j-rooftop-3.json"
@@ -2143,7 +2158,7 @@
    "likes": 2,
    "comments": 0,
    "avgViewSec": 19,
-   "avgViewPct": 32.37,
+   "avgViewPct": 32.11,
    "subsGained": 1,
    "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-4.json"
@@ -2154,7 +2169,7 @@
    "published": "2026-12-20T17:57:50Z",
    "privacy": "public",
    "duration": "PT1M3S",
-   "views": 99,
+   "views": 102,
    "likes": 3,
    "comments": 0,
    "avgViewSec": 35,
@@ -3707,9 +3722,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "6428",
+  "viewCount": "6486",
   "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "49"
+  "videoCount": "52"
  }
 }
