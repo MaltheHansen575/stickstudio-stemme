@@ -2,7 +2,7 @@
 
 Fungerer præcis som `kanal/`, men uploader til den anden YouTube-kanal.
 - `queue/`, `done/`, `config.json`, `state.json`, `stats.json`, `laering.md` – samme betydning som i `kanal/`.
-- Workflow: `.github/workflows/town-auto.yml` (10 Shorts om dagen på de faste tider i `shortHours` i `config.json`: kl. 8, 10, 12, 14, 16, 17, 18, 20, 22 og 24. Videoen laves op til `leadHours` timer før, og YouTube gør den selv offentlig til tiden) og `town-stats.yml` (tal hver nat).
+- Workflow: `.github/workflows/town-auto.yml` (9 Shorts om dagen på de faste tider i `shortHours` i `config.json`: kl. 8, 10, 12, 14, 16, 18, 19, 20 og 22. Videoen laves op til `leadHours` timer før, og YouTube gør den selv offentlig til tiden) og `town-stats.yml` (tal hver nat).
 - Login til kanal 2 ligger som GitHub-hemmeligheder: YT2_CLIENT_ID, YT2_CLIENT_SECRET, YT2_REFRESH_TOKEN.
   Mangler YT2_REFRESH_TOKEN, springer workflowet bare over (ingen fejl).
 
