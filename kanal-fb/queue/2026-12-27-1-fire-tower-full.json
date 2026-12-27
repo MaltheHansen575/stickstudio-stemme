@@ -1,0 +1,1347 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "a": "16:9",
+ "sg": "green hat",
+ "ti": "1 Year in a Fire Tower Above the Zombie Horde (Full Story)",
+ "b": [
+  [
+   "Three hundred zombies stand under your feet, and the only thing between you and them is a ladder.",
+   "1 YEAR",
+   1,
+   {
+    "set": "forest",
+    "act": "panic",
+    "props": [
+     "zombie",
+     "tree"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "horde"
+   }
+  ],
+  [
+   "You live in a fire tower now. A small wooden room on four steel legs, thirty meters above the trees.",
+   "YOU LIVE",
+   1,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "fire",
+     "tree",
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "firetower"
+   }
+  ],
+  [
+   "The rule is simple. The bottom stairs are gone, and nothing gets up unless you drop the ladder.",
+   "THE RULE",
+   1,
+   {
+    "set": "forest",
+    "act": "point",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "You have forty cans, two water barrels, a radio, a hand saw and one green hat that was your uncle's.",
+   "YOU HAVE",
+   1,
+   {
+    "set": "forest",
+    "act": "count",
+    "props": [
+     "cans",
+     "water",
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Rescue will not come before the thaw next year. So you have to make this room last for twelve months.",
+   "RESCUE WILL",
+   1,
+   {
+    "set": "forest",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Below you, they do not sleep. They just stand, with their faces turned up, waiting for a mistake.",
+   "BELOW YOU",
+   1,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "horde"
+   }
+  ],
+  [
+   "The woman who had this tower before you left a notebook. The last page says one thing. Do not let them hear you cry.",
+   "THE WOMAN",
+   1,
+   {
+    "set": "forest",
+    "act": "sit",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Day two. You line up every can on the floor and divide by three hundred and sixty five. The answer is bad.",
+   "DAY TWO",
+   2,
+   {
+    "set": "forest",
+    "act": "count",
+    "props": [
+     "cans"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Forty cans is nine days each, if you eat like a normal person. You are not going to eat like a normal person.",
+   "FORTY CANS",
+   2,
+   {
+    "set": "forest",
+    "act": "think",
+    "props": [
+     "cans"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Real trick: a clean tarp on a slanted roof turns one good storm into a full barrel of drinking water.",
+   "REAL TRICK",
+   2,
+   {
+    "set": "forest",
+    "act": "reach",
+    "props": [
+     "water",
+     "rain"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "You tie the tarp under the gutter and point the low corner straight into the barrel.",
+   "YOU TIE",
+   2,
+   {
+    "set": "forest",
+    "act": "carry",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "firetower"
+   }
+  ],
+  [
+   "That night it rains, and you sit in the dark listening to every drop like it is money.",
+   "THAT NIGHT",
+   2,
+   {
+    "set": "forest",
+    "act": "sit",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "You read the whole notebook by candle light. She counted rain, birds and walkers, and she lasted seven months.",
+   "YOU READ",
+   2,
+   {
+    "set": "forest",
+    "act": "count",
+    "props": [
+     "lamp",
+     "rain"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "It does not say where she went. The hatch was bolted from the inside, and one window was open.",
+   "IT DOES",
+   2,
+   {
+    "set": "forest",
+    "act": "think",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Day five. From the window you can see the whole valley. A road, a lake, and the roof of a ranger station.",
+   "DAY FIVE",
+   5,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "cans",
+     "window"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "At noon you try the radio. Channel by channel. Mostly hiss, and once a man counting numbers.",
+   "AT NOON",
+   5,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Then, on channel nine, a girl's voice. She says her name is Juno and she is on the other side of the lake.",
+   "THEN ON",
+   5,
+   {
+    "set": "forest",
+    "act": "sit",
+    "props": [
+     "person",
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "She is seventeen, alone, and locked in a water tower of her own. She can see your lamp at night.",
+   "SHE IS",
+   5,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [
+     "cans",
+     "water",
+     "lamp",
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "So you make a rule together. One flash at sunset means alive. Two flashes means I need to talk.",
+   "SO YOU",
+   5,
+   {
+    "set": "forest",
+    "act": "cheer",
+    "props": [
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "The lake between you is wide, cold and still. Neither of you has a boat.",
+   "THE LAKE",
+   5,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "water",
+     "tree"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "river"
+   }
+  ],
+  [
+   "Day twelve. You are hungry all the time, and you start looking at the birds differently.",
+   "DAY TWELVE",
+   12,
+   {
+    "set": "forest",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Pigeons land on the railing every morning. You tilt a box on a stick, pull a string, and wait.",
+   "PIGEONS LAND",
+   12,
+   {
+    "set": "forest",
+    "act": "reach",
+    "props": [
+     "box",
+     "window"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "The third morning, it works. You have never been so proud of a box.",
+   "THE THIRD",
+   12,
+   {
+    "set": "forest",
+    "act": "cheer",
+    "props": [
+     "box"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "firetower"
+   }
+  ],
+  [
+   "You cook it in a coffee pot over a tiny flame, and you make it last two days, bones and all.",
+   "YOU COOK",
+   12,
+   {
+    "set": "forest",
+    "act": "eat",
+    "props": [
+     "fire"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Real trick: a small fire in a metal can uses almost no fuel, but open a window or the fumes will put you to sleep.",
+   "REAL TRICK",
+   12,
+   {
+    "set": "forest",
+    "act": "think",
+    "props": [
+     "cans",
+     "window",
+     "fire"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Day twenty one. The first big storm. The whole tower sways like a boat, and the steel legs scream.",
+   "DAY TWENTY",
+   21,
+   {
+    "set": "forest",
+    "act": "panic",
+    "props": [
+     "rain",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "firetower"
+   }
+  ],
+  [
+   "You lie flat in the middle of the floor. Lightning hits a tree close by and the room turns white.",
+   "YOU LIE",
+   21,
+   {
+    "set": "forest",
+    "act": "hide",
+    "props": [
+     "tree",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "When it flashes again, you see something new below. One of them is holding the lowest beam.",
+   "WHEN IT",
+   21,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "zombie",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "horde"
+   }
+  ],
+  [
+   "It is not climbing. But it is trying to remember how.",
+   "IT IS",
+   21,
+   {
+    "set": "forest",
+    "act": "point",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "horde"
+   }
+  ],
+  [
+   "Next morning you take the hand saw down as far as you dare and cut away two more steps.",
+   "NEXT MORNING",
+   21,
+   {
+    "set": "forest",
+    "act": "knock",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "firetower"
+   }
+  ],
+  [
+   "Every step you cut is safety. It is also one more step you will need if you ever want to leave.",
+   "EVERY STEP",
+   21,
+   {
+    "set": "forest",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Day forty. You plant beans in coffee cans along the south window, with soil hauled up in your own hat.",
+   "DAY FORTY",
+   40,
+   {
+    "set": "forest",
+    "act": "count",
+    "props": [
+     "cans",
+     "window"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "The first green shoot is the best thing you have seen since the world ended.",
+   "THE FIRST",
+   40,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "window"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "You describe it to Juno for ten whole minutes. She asks what color it is, twice.",
+   "YOU DESCRIBE",
+   40,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "By day sixty you eat your first beans. There are nine of them, and you eat them one at a time.",
+   "BY DAY",
+   40,
+   {
+    "set": "forest",
+    "act": "eat",
+    "props": [],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "You even draw them on the wall, next to your count marks, so you remember the taste in winter.",
+   "YOU EVEN",
+   40,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "tally",
+     "window"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "She tells you about her father, who fixed boats, and said a person can stand anything with a routine.",
+   "SHE TELLS",
+   40,
+   {
+    "set": "forest",
+    "act": "sit",
+    "props": [
+     "cans",
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "So you build one. Stretch at dawn. Check water. Check stairs. Radio at noon. One flash at dusk.",
+   "SO YOU",
+   40,
+   {
+    "set": "forest",
+    "act": "stand",
+    "props": [
+     "water",
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Day seventy seven. Smoke on the ridge. Thick and brown, and the wind is pushing it your way.",
+   "DAY SEVENTY",
+   77,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "fire",
+     "window"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "This is what the tower was built to watch for. Only now there is nobody to call.",
+   "THIS IS",
+   77,
+   {
+    "set": "forest",
+    "act": "panic",
+    "props": [
+     "clock",
+     "fire"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "firetower"
+   }
+  ],
+  [
+   "You soak your blanket and stuff it against the floor hatch, and you pour water on the walls.",
+   "YOU SOAK",
+   77,
+   {
+    "set": "forest",
+    "act": "run",
+    "props": [
+     "water"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "The forest goes orange. Below you the dead do not run. They just stand in the smoke.",
+   "THE FOREST",
+   77,
+   {
+    "set": "forest",
+    "act": "hide",
+    "props": [
+     "fire",
+     "zombie",
+     "tree"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "rubble"
+   }
+  ],
+  [
+   "In the morning the trees are black sticks, and half the horde is simply gone.",
+   "IN THE",
+   77,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "zombie",
+     "tree",
+     "fire"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "firetower"
+   }
+  ],
+  [
+   "You could climb down right now. You could walk to the ranger station before lunch.",
+   "YOU COULD",
+   77,
+   {
+    "set": "forest",
+    "act": "think",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Then the ash on the ground moves, and the other half stands up.",
+   "THEN THE",
+   77,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "horde"
+   }
+  ],
+  [
+   "Day one hundred and ten. Juno's voice is thin. Her cans are almost gone and she has a fever.",
+   "DAY ONE",
+   110,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [
+     "cans",
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "You have medicine in the first aid box. She is two kilometers of black water away.",
+   "YOU HAVE",
+   110,
+   {
+    "set": "forest",
+    "act": "think",
+    "props": [
+     "water",
+     "box"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Then you remember the ranger station has a canoe on its wall. You saw it through your uncle's old binoculars.",
+   "THEN YOU",
+   110,
+   {
+    "set": "forest",
+    "act": "carry",
+    "props": [
+     "box"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "The station is four hundred meters from your tower. Four hundred meters with no roof and no walls.",
+   "THE STATION",
+   110,
+   {
+    "set": "forest",
+    "act": "think",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Real trick: walkers follow noise more than sight, so make the noise somewhere you are not.",
+   "REAL TRICK",
+   110,
+   {
+    "set": "forest",
+    "act": "sit",
+    "props": [
+     "clock"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "You wind your alarm clock, wrap it in cloth, and throw it into the gully behind the tower.",
+   "YOU WIND",
+   110,
+   {
+    "set": "forest",
+    "act": "reach",
+    "props": [
+     "clock",
+     "alarm"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "It rings. Every head turns. And the whole crowd walks away from your ladder.",
+   "IT RINGS",
+   110,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "person",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "horde"
+   }
+  ],
+  [
+   "You drop down and run through the ash, not looking back, counting your own steps to stay calm.",
+   "YOU DROP",
+   110,
+   {
+    "set": "forest",
+    "act": "run",
+    "props": [
+     "tree",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The canoe is there. So is a paddle, a bag of rice, and one dead ranger who sits up when you touch the door.",
+   "THE CANOE",
+   110,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "door",
+     "backpack"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "barn"
+   }
+  ],
+  [
+   "You slam the door on his arm, pull the canoe off the wall and drag it out the back.",
+   "YOU SLAM",
+   110,
+   {
+    "set": "house",
+    "act": "defend",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Ten minutes later you are floating, and nothing on the shore knows how to swim.",
+   "TEN MINUTES",
+   110,
+   {
+    "set": "forest",
+    "act": "walk",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "river"
+   }
+  ],
+  [
+   "The water is so quiet you can hear your own heart. You have not been this far from anyone in months.",
+   "THE WATER",
+   110,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "cans",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "river"
+   }
+  ],
+  [
+   "Her tower is round and rusty. You knock three times on the iron, and nobody answers.",
+   "HER TOWER",
+   111,
+   {
+    "set": "forest",
+    "act": "knock",
+    "props": [
+     "door"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "You press the radio and say, Juno, it is me, I am at the bottom. There is a long hiss.",
+   "YOU PRESS",
+   111,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Then a bolt slides back. She is smaller than you imagined, and she is crying and laughing at once.",
+   "THEN A",
+   111,
+   {
+    "set": "forest",
+    "act": "cheer",
+    "props": [
+     "door"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "You give her the medicine and boil the rice, and you sit up all night counting her breaths.",
+   "YOU GIVE",
+   111,
+   {
+    "set": "forest",
+    "act": "carry",
+    "props": [
+     "box"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Real trick: for a fever with no doctor, small sips every few minutes beat one big glass she cannot keep down.",
+   "REAL TRICK",
+   111,
+   {
+    "set": "forest",
+    "act": "sit",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "In her sleep she keeps saying, do not leave. You tell her you are not going anywhere, and you mean it.",
+   "IN HER",
+   111,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "On the fourth day her fever breaks. She asks for your beans, and you tell her the beans are at home.",
+   "ON THE",
+   115,
+   {
+    "set": "forest",
+    "act": "sit",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Home. You have never called it that before. She notices, and she does not laugh.",
+   "HOME YOU",
+   115,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "You paddle back together with her two bags, her radio and a cat you did not know about.",
+   "YOU PADDLE",
+   115,
+   {
+    "set": "forest",
+    "act": "carry",
+    "props": [
+     "radio",
+     "backpack",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "river"
+   }
+  ],
+  [
+   "The clock has stopped ringing. The crowd is back around your legs, and the ladder is on the far side.",
+   "THE CLOCK",
+   115,
+   {
+    "set": "forest",
+    "act": "run",
+    "props": [
+     "clock",
+     "person",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "horde"
+   }
+  ],
+  [
+   "Juno picks up a stone and throws it at the old bell on the ranger station. It rings like church.",
+   "JUNO PICKS",
+   115,
+   {
+    "set": "forest",
+    "act": "think",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "They turn. You run. She goes up first, then the cat in the bag, then you, with a hand on your boot.",
+   "THEY TURN",
+   115,
+   {
+    "set": "forest",
+    "act": "run",
+    "props": [
+     "backpack",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "firetower"
+   }
+  ],
+  [
+   "You kick once, twice, and the boot comes off. You keep climbing in one sock.",
+   "YOU KICK",
+   115,
+   {
+    "set": "forest",
+    "act": "defend",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "horde"
+   }
+  ],
+  [
+   "The hatch drops shut. You both lie on the floor until the stars come out.",
+   "THE HATCH",
+   115,
+   {
+    "set": "forest",
+    "act": "sit",
+    "props": [
+     "door"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Day two hundred. Two people eat more, but two people can also keep watch, so you finally sleep.",
+   "DAY TWO",
+   200,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [
+     "cans",
+     "clock",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "She builds a second rain catcher from a shower curtain. It works better than yours, and she tells you daily.",
+   "SHE BUILDS",
+   200,
+   {
+    "set": "forest",
+    "act": "reach",
+    "props": [
+     "rain"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Winter comes. The crowd below freezes stiff in the snow, still looking up, like fence posts.",
+   "WINTER COMES",
+   200,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "person",
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "firetower"
+   }
+  ],
+  [
+   "You could walk right past them now. You could also be wrong about how long they stay frozen.",
+   "YOU COULD",
+   200,
+   {
+    "set": "snow",
+    "act": "think",
+    "props": [
+     "zombie",
+     "tree"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real trick: in bitter cold, sleep in dry layers and put tomorrow's socks inside your shirt.",
+   "REAL TRICK",
+   200,
+   {
+    "set": "forest",
+    "act": "sit",
+    "props": [
+     "fire"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "On the longest night she asks what you miss. You say stairs that go all the way down.",
+   "ON THE",
+   200,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Day three hundred and sixty five. The snow is gone, and there is an engine sound in the valley.",
+   "DAY THREE",
+   365,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "window"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Two green trucks on the road. People in the back, real ones, waving at your tarp.",
+   "TWO GREEN",
+   365,
+   {
+    "set": "forest",
+    "act": "point",
+    "props": [
+     "person",
+     "tree"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "They have room, and a town with a fence, and they leave in one hour.",
+   "THEY HAVE",
+   365,
+   {
+    "set": "forest",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "Juno looks at the beans, then at the cat, then at you. She does not say anything.",
+   "JUNO LOOKS",
+   365,
+   {
+    "set": "forest",
+    "act": "sit",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "You ask what she wants. She says she wants whatever has you in it, and that is the worst possible answer.",
+   "YOU ASK",
+   365,
+   {
+    "set": "forest",
+    "act": "talk",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "The driver honks once. Far below, a few of the old walkers turn their heads toward the road.",
+   "THE DRIVER",
+   365,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "You look down at the ground you were afraid of for a year, and it is just ground.",
+   "YOU LOOK",
+   365,
+   {
+    "set": "forest",
+    "act": "look",
+    "props": [
+     "zombie"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "firetower"
+   }
+  ],
+  [
+   "So would you climb down and go, or stay and keep the lamp burning for the next voice on channel nine?",
+   "SO WOULD",
+   365,
+   {
+    "set": "forest",
+    "act": "stand",
+    "props": [
+     "lamp",
+     "window"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ],
+  [
+   "You left the radio on. That evening, across the valley, someone new flashed twice.",
+   "YOU LEFT",
+   365,
+   {
+    "set": "forest",
+    "act": "cheer",
+    "props": [
+     "radio",
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "tower"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "1 Year in a Fire Tower Above the Zombie Horde (Full Story)",
+  "description": "You live in a fire tower thirty meters up, and hundreds of zombies stand around its legs. One stair, one ladder, one year.\\n\\nA full zombie survival story with real tricks for water, food, cold and staying sane when you cannot come down.\\n\\nWould you have opened the hatch? Tell me in the comments.",
+  "tags": [
+   "zombie survival",
+   "fire tower",
+   "stickman",
+   "survival story",
+   "full story"
+  ]
+ },
+ "fb": {
+  "title": "1 Year in a Fire Tower Above the Zombie Horde (Full Story)",
+  "description": "You live in a fire tower thirty meters up, and hundreds of zombies stand around its legs. One stair, one ladder, one year.\\n\\nA full zombie survival story with real tricks for water, food, cold and staying sane when you cannot come down.\\n\\nWould you have opened the hatch? Tell me in the comments.",
+  "tags": [
+   "zombie survival",
+   "fire tower",
+   "stickman",
+   "survival story",
+   "full story"
+  ]
+ }
+}
