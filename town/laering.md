@@ -37,6 +37,7 @@ Kilder: vidIQ-tal for @inthistown-q5v (16.900 følgere, 7,8 mio. visninger), mak
 - 25. dec: **billeder der viser reglen** (`rule`, `hook`, ting, publikum). Før stod en figur bare på gaden, uanset hvad der blev fortalt. De 10 manus fra `g-float` til `t-year-birthday` er de første, og de 12 fra 26. dec (`a-upside-down` til `l-candle`) følger samme regel, men har friere slutninger. Sammenlign `avgViewPct` med de 14 gamle (43-85 %) efter 5 uploads, og skift ikke andet imens.
 
 ## Log
+- 27. dec: første billede er nu det mærkelige tæt på og så langt væk, og der lægges 9 Shorts op om dagen. Vurder efter 10 uploads.
 - 20. dec 2026: start med 8 manus. Ingen tal endnu.
 - 25. dec (kommentar): en seer så, at Kevins mor stod på jorden, selvom alle svæver (`mom:look+free`). Brug kun `free`, når manus selv siger, at personen er undtaget.
 - 25. dec (yt-retention, kurver for 8 videoer i gammelt format, median): 124 % ser stadig efter ca. 3 sek. (folk ser starten igen), 115 % ved 5 sek., men kun 79 % ved 11 sek. og 51 % halvvejs. Det største tab er lige efter hooket, altså i eksempel-remsen. Næste manus: beat 2-3 skal allerede handle om problemet for den, jeg holder af.

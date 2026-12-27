@@ -3,7 +3,7 @@
 - `queue/` er køen: hvert manus (JSON) bliver til én video. De tages i alfabetisk rækkefølge.
 - `done/` er dem der er lagt op. `state.json` husker hvornår og hvilket video-id.
 - `stats.json`: tal fra YouTube (hentes hver nat). `laering.md`: hvad der virker, og hvad der prøves af.
-- `config.json`: `shortHours` = klokkeslæt (dansk tid, kl. 24 = 0) med en Short, `longHours` = klokkeslæt med en lang film (springes over, når `long/` er tom), `leadHours` = hvor mange timer før videoen må laves, `paused: true` = pause. Malthe valgte 25. dec 2026 10 Shorts om dagen: kl. 8, 10, 12, 14, 16, 17, 18, 20, 22 og 24.
+- `config.json`: `shortHours` = klokkeslæt (dansk tid, kl. 24 = 0) med en Short, `longHours` = klokkeslæt med en lang film (springes over, når `long/` er tom), `leadHours` = hvor mange timer før videoen må laves, `paused: true` = pause. Malthe valgte 27. dec 2026 6 Shorts om dagen: kl. 10, 12, 15, 17, 18 og 20.
 - Selve arbejdet laves af GitHub Actions (`.github/workflows/youtube-auto.yml`). Videoen laves i forvejen, og YouTube gør den selv offentlig præcis til tiden.
 - `failed/`: manus, der ikke bestod tjekket. Find fejlen, ret dem, og læg dem tilbage i `queue/`.
 - Login til YouTube ligger som hemmeligheder i GitHub (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN), aldrig i filerne.
@@ -30,6 +30,9 @@ Malthe har sendt to lange overlevelsesfilm fra Facebook (Karry Foru og Ek Dk): *
 - Siger teksten crowd, people, families, students eller lignende, og er `person` med i `props`, kommer der flere mennesker. Zombier kommer i flok ved `"mood": "danger"`.
 - `mood` styrer ansigt og farver: calm smiler, tense er bekymret, danger er bange og rød. Skift mellem dem.
 - Skriv ikke "Real fact:" foran fakta. Brug højst ét "Real rule:" eller "Real trick:" pr. video.
+
+## Første billede (27. dec 2026)
+Se første billede med lyden fra: kan man se faren uden en eneste lyd? Vis faren stort, ikke en figur der står og ser bange ud. Zombier: `look: "horde"`. Brand: `look: "blaze"` (ildmuren, uden hovedperson). Ellers et nærbillede af det mærkelige.
 
 ## Vis det, der bliver sagt
 Tjek altid nye manus med `node auto/manus.cjs kanal/queue/*.json kanal/long/*.json`. Ukendte steder, handlinger og rekvisitter er fejl, for dem tegner motoren ikke. Den advarer også, når en ting nævnes uden at blive vist, og når samme billede kommer tre gange i træk. Listerne står øverst i `stick.js`.

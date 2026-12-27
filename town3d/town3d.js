@@ -381,8 +381,8 @@ function shotsFor(b) {
   const s = []; for (let j = 0; j < n; j++) s.push([b.shot, second, third, b.shot][j % 4]);
   // hvert andet beat udenfor starter med byen, så verdenen fylder lige så meget som figurerne
   const i = beats.indexOf(b); if (!inside && i > 0 && i % 2 && n > 1) s[0] = ['skyline', 'aerial', 'mark'][(i >> 1) % 3];
-  // videoen starter langt væk og slutter med, at kameraet trækker sig væk igen
-  if (!inside && i === 0) s[0] = 'far'; if (!inside && i === beats.length - 1 && i && n > 1) s[n - 1] = 'pull'; return s;
+  // første billede viser det mærkelige tæt på, så langt væk; videoen slutter med, at kameraet trækker sig væk igen
+  if (!inside && i === 0) { s[0] = 'medium'; if (n > 1) s[1] = 'far'; } if (!inside && i === beats.length - 1 && i && n > 1) s[n - 1] = 'pull'; return s;
 }
 // Billeder af selve verdenen. 'back' og 'sea' har hovedpersonen med bagfra; 'crowd' viser folk på gaden.
 // 'far' = hele byen fra meget langt væk, 'dive' = én lang flyvetur ned bag hovedpersonen, 'high' = lille figur set oppefra,

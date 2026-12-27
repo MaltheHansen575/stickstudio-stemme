@@ -2,7 +2,7 @@
 
 Fungerer præcis som `kanal/`, men uploader til den anden YouTube-kanal.
 - `queue/`, `done/`, `config.json`, `state.json`, `stats.json`, `laering.md` – samme betydning som i `kanal/`.
-- Workflow: `.github/workflows/town-auto.yml` (10 Shorts om dagen på de faste tider i `shortHours` i `config.json`: kl. 8, 10, 12, 14, 16, 17, 18, 20, 22 og 24. Videoen laves op til `leadHours` timer før, og YouTube gør den selv offentlig til tiden) og `town-stats.yml` (tal hver nat).
+- Workflow: `.github/workflows/town-auto.yml` (9 Shorts om dagen på de faste tider i `shortHours` i `config.json`: kl. 8, 10, 12, 14, 16, 18, 19, 20 og 22. Videoen laves op til `leadHours` timer før, og YouTube gør den selv offentlig til tiden) og `town-stats.yml` (tal hver nat).
 - Login til kanal 2 ligger som GitHub-hemmeligheder: YT2_CLIENT_ID, YT2_CLIENT_SECRET, YT2_REFRESH_TOKEN.
   Mangler YT2_REFRESH_TOKEN, springer workflowet bare over (ingen fejl).
 
@@ -10,7 +10,8 @@ Fungerer præcis som `kanal/`, men uploader til den anden YouTube-kanal.
 Malthe har sendt tre videoer fra @jexarioo på Instagram: **sådan skal In This Town se ud**. Lav egne historier, figurer og verdener, aldrig en kopi.
 - Hver video har sin egen by. Sæt øverst i manus: `world` = town, spring, autumn, snow, harbor (hav, strand og både), seabed (havbund om natten), desert, candy eller magic, og `landmark` = clocktower, lighthouse, volcano, bigtree, ferris, castle, ship, wave eller none. Begge kan også stå i en enkelt scene, når historien skifter sted. Mangler `world`, vælges en ud fra titlen.
 - `shots` i scenen er en liste med ét billede pr. klip, ca. ét pr. 1,7 sek.: `aerial` (byen fra luften), `skyline`, `street`, `top`, `ground`, `mark` og `markup` (vartegnet), `back` (hovedpersonen bagfra mod byen), `sea` (bagfra mod havet) og figurbillederne `medium`, `close`, `wide`, `low`, `react`. Bland dem: ca. halvdelen skal vise verdenen.
-- **Kameraet starter langt væk** (Malthes ønske 26. dec 2026: "Især med at kameraet starter langt væk og hele den måde POV fungerer"). Beat 1 begynder altid med `far` (hele byen helt ude fra), gerne fulgt af `dive` (én lang flyvetur ned bag hovedpersonen). Andre billeder: `high` (lille figur set oppefra), `pov` (set med hovedpersonens egne øjne, hænderne kan ses) og `pull` (kameraet trækker sig væk, godt som det sidste billede). Brug `pov` 3-5 gange, når hovedpersonen ser, møder eller rører noget. Hovedpersonen skal stå først i `cast`, og den, man ser på, som nummer to.
+- **Første billede viser det mærkelige tæt på** (27. dec 2026): cirka 1 sekund på reglen, så langt væk. Sæt `shots` i beat 1 til `medium`, `far`, `dive`; uden `shots` sker det af sig selv. Er der `rule`, skal den ses i det første billede.
+- **Kameraet starter langt væk** (Malthes ønske 26. dec 2026: "Især med at kameraet starter langt væk og hele den måde POV fungerer"). Lige efter kommer `far` (hele byen helt ude fra), gerne fulgt af `dive` (én lang flyvetur ned bag hovedpersonen). Andre billeder: `high` (lille figur set oppefra), `pov` (set med hovedpersonens egne øjne, hænderne kan ses) og `pull` (kameraet trækker sig væk, godt som det sidste billede). Brug `pov` 3-5 gange, når hovedpersonen ser, møder eller rører noget. Hovedpersonen skal stå først i `cast`, og den, man ser på, som nummer to.
 - Til `pov`: `gaze: "up"` (ser op), `gaze: "moon"` (ser mod månen), `high: 30` (ser ned fra toppen af vartegnet).
 - `still: true` stopper vartegnet og skyerne (`still: 0.6` = midt i scenen), og `blink: true` giver et lys, der blinker tre gange i toppen. Nye ting: `lever` (rødt håndtag) og `ladder` (stige op i himlen).
 - Kun til `wave`: `near: true` (tæt på) og `eyes: true` (øjne i bølgen).

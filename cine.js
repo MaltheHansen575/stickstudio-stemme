@@ -39,9 +39,9 @@ function cineGrain(){
 
 // ---------- steder: møblerede rum og særlige steder (scene.look) ----------
 // billeder af stedet uden hovedperson: brandtårnet udefra og flokken set forfra
-const CINE_TOMT=new Set(['firetower','horde']);
+const CINE_TOMT=new Set(['firetower','horde','blaze']);
 const CINE_IN=new Set(['bunker','cellar','supermarket','house','room','elevator','school','hospital','lab','cave']);
-const CINE_LOOKS=['firetower','horde','cabin','tower','control','rubble','lifeboat','field','bridge','library','incar','barn','river'];
+const CINE_LOOKS=['firetower','horde','blaze','cabin','tower','control','rubble','lifeboat','field','bridge','library','incar','barn','river'];
 // zombieflok set forfra. y0-y1 = dybden, s0-s1 = størrelsen bagest og forrest
 function flok(c,t,y0,y1,n,s0,s1){const R=seed(31),L=[];for(let i=0;i<n;i++){const k=Math.sqrt((i+.5)/n);L.push([R(),k,i])}
   const F=['#6f7f8f','#7d6a74','#8a7a5c','#5f7466','#77706a','#6a6488'];for(const[a,k,i]of L)cineMan(c,-30+a*(SW+60),y0+(y1-y0)*k,i%3?'stand':'look',t*.6+i,{dir:i%2?1:-1,zombie:true,shirt:F[i%6],shirtHex:F[i%6],s:s0+(s1-s0)*k,seed:i*.7+.1,long:i%5===0})}
@@ -79,6 +79,10 @@ function cineBG(c,sc,th,t){
     box(224,372,272,24,W,2);box(250,250,220,124,night?'#6b4a42':'#a8704c',2);for(const x of[262,334,406]){c.fillStyle=night?lg(c,262,340,'#ffe6a0','#f0a648'):'#b9d3da';c.fillRect(x,264,54,62);c.strokeStyle=ink;c.lineWidth=4;c.strokeRect(x,264,54,62)}if(night)glow(c,360,300,330,'rgba(255,190,95,1)',.5);
     c.fillStyle='#fbfaf4';c.beginPath();c.arc(361,300,15,0,7);c.fill();c.lineWidth=3.4;c.stroke();c.fillStyle=(sc.sigC||'#c9402f');c.beginPath();c.arc(361,294,16,Math.PI,0);c.fill();c.stroke();c.fillStyle=ink;c.beginPath();c.arc(357,302,2.2,0,7);c.arc(367,302,2.2,0,7);c.fill();c.strokeStyle=W;c.lineWidth=5;c.beginPath();for(let x=230;x<=490;x+=26){c.moveTo(x,372);c.lineTo(x,340)}c.moveTo(226,342);c.lineTo(494,342);c.stroke();
     c.fillStyle='#3a3340';c.beginPath();c.moveTo(218,252);c.lineTo(360,164);c.lineTo(502,252);c.closePath();c.fill();c.strokeStyle=ink;c.lineWidth=5;c.stroke();if(sc.empty!==true)flok(c,t,FLOOR-40,FLOOR+250,46,.2,.5);break}
+  case'blaze':{ // ildmuren: flammer højere end skoven, set uden hovedperson
+    c.fillStyle=lg(c,0,FLOOR,'#2a0d12','#e0621c');c.fillRect(0,0,SW,FLOOR);c.fillStyle='#2b1408';c.fillRect(0,FLOOR-80,SW,SH);const R=seed(17),ild=(y,h,n,f)=>{c.fillStyle=f;for(let i=0;i<n;i++){const x=(i+R()*.7)*SW/n,w=60+R()*70,q=h*(.6+R()*.6)*(1+Math.sin(t*7+i*2.3)*.12),b=Math.sin(t*5+i)*26;c.beginPath();c.moveTo(x-w,y);c.quadraticCurveTo(x-w*.5,y-q*.5,x+b,y-q);c.quadraticCurveTo(x+w*.3,y-q*.45,x+w,y);c.fill()}};
+    ild(FLOOR-60,720,9,'#c8320f');for(let i=0;i<7;i++){const x=40+i*108,h=240+R()*170;c.fillStyle='#160b08';c.beginPath();c.moveTo(x,FLOOR-40-h);c.lineTo(x+56,FLOOR-30);c.lineTo(x-56,FLOOR-30);c.fill()}ild(FLOOR+10,420,11,'#ff7a18');ild(FLOOR+60,230,13,'#ffd23f');glow(c,360,FLOOR-200,620,'rgba(255,140,40,1)',.45);
+    c.fillStyle='#ffd98a';for(let i=0;i<60;i++){const x=(R()*SW+t*90)%SW,y=FLOOR-((R()*FLOOR+t*140)%FLOOR);c.fillRect(x,y,6,6)}break}
   case'horde':{ // flokken forfra: rækker af zombier, størst forrest
     c.fillStyle=lg(c,0,FLOOR,...(night?['#141b3c','#56608f']:['#8a93a8','#dcc6b2']));c.fillRect(0,0,SW,FLOOR);clouds();const R=seed(11);for(let i=0;i<16;i++){const x=i*50-20,h=180+R()*220;c.fillStyle=night?'#212c52':'#7f9188';c.beginPath();c.moveTo(x,FLOOR-190-h);c.lineTo(x+46,FLOOR-160);c.lineTo(x-46,FLOOR-160);c.fill()}c.fillStyle=night?'#242a45':'#85805f';c.fillRect(0,FLOOR-170,SW,SH);flok(c,t,FLOOR-120,FLOOR+330,54,.28,.98);break}
   case'tower':{ // brandtårn: vinduer hele vejen rundt
