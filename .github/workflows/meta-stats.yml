@@ -1,0 +1,28 @@
+# Henter følgere og visninger fra Facebook og Instagram til dashboardet. Lægger intet op.
+name: Facebook og Instagram tal
+on:
+  schedule:
+    - cron: '51 1,11,17 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: meta-stats
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Hent tal
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: '17841480335922133'
+        run: node auto/meta-stats.cjs
+      - name: Gem
+        run: |
+          git add -A kanal-fb town
+          git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" commit -m "Tal fra Facebook og Instagram $(date -u +%F)" || exit 0
+          for i in 1 2 3; do git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" pull --rebase -q && git push && exit 0; sleep 10; done; exit 1
