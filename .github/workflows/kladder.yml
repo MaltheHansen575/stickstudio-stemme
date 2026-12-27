@@ -1,0 +1,90 @@
+# Laver udkast i town/kladde og kanal/kladde til video og bedømmer dem (auto/score.cjs). Intet lægges op.
+# Resultatet (point + billeder) lægges på grenen "rapporter". DRIFT.md beskriver, hvordan vinderne kommer i køen.
+name: Udkast
+on:
+  push:
+    branches: [main]
+    paths: ['town/kladde/*.json', 'kanal/kladde/*.json']
+  workflow_dispatch:
+concurrency:
+  group: kladder
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.f.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - id: f
+        run: |
+          git fetch -q origin rapporter && git worktree add -q /tmp/r FETCH_HEAD || mkdir -p /tmp/r
+          echo "list=$(node auto/kladder.cjs /tmp/r)" >> "$GITHUB_OUTPUT"
+  lav:
+    needs: find
+    if: needs.find.outputs.list != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 8   # resten af maskinerne er til de videoer, der skal udgives
+      matrix:
+        k: ${{ fromJSON(needs.find.outputs.list) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, path: site }
+      - name: Installer Chromium
+        run: |
+          cd site && npm i --no-save --no-package-lock playwright@1 >/dev/null
+          npx playwright install --with-deps chromium
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+      - name: Lav videoen og bedøm den
+        env:
+          FILE: ${{ matrix.k.file }}
+          KANAL: ${{ matrix.k.kanal }}
+          NAME: ${{ matrix.k.name }}
+          SHA: ${{ matrix.k.sha }}
+          RENDER_MIN: 150
+        run: |
+          cd site
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 2
+          mkdir -p ../out/$KANAL
+          (
+            set -e
+            if [ "$KANAL" = town ]; then
+              node auto/tts.cjs "$FILE" ../tmp
+              W=540 H=960 node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../tmp/v.mp4
+            else
+              mkdir -p ../tmp && node auto/render.cjs "$FILE" ../tmp/v.mp4
+            fi
+            node auto/score.cjs ../tmp/v.mp4 "$FILE" ../out/$KANAL
+          ) || echo '{"point":0,"fail":["videoen kunne ikke laves"],"note":[]}' > ../out/$KANAL/$NAME.json
+          node -e 'const fs=require("fs"),f=process.argv[1],r=JSON.parse(fs.readFileSync(f));r.sha=process.env.SHA;fs.writeFileSync(f,JSON.stringify(r,null,1))' ../out/$KANAL/$NAME.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rapport-${{ matrix.k.kanal }}-${{ matrix.k.name }}
+          path: out
+          retention-days: 3
+  saml:
+    needs: lav
+    if: always() && needs.lav.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'rapport-*', merge-multiple: true, path: /tmp/ny }
+      - name: Læg rapporterne på grenen "rapporter"
+        run: |
+          mkdir -p /tmp/r
+          if git fetch -q origin rapporter; then git archive FETCH_HEAD | tar -x -C /tmp/r; fi
+          cp -r /tmp/ny/. /tmp/r/
+          # kun rapporter for udkast, der stadig findes
+          for f in /tmp/r/*/*; do c=$(basename $(dirname $f)); n=$(basename ${f%.*}); [ -f $c/kladde/$n.json ] || rm $f; done
+          cd /tmp/r && git init -q && git add -A
+          git -c user.name="kladde-bot" -c user.email="kladde-bot@users.noreply.github.com" commit -qm "Rapporter over udkast" || exit 0
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" HEAD:rapporter
