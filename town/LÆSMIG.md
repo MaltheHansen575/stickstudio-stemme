@@ -21,7 +21,7 @@ Malthe vil have videoer som @Xenost-j3i, @JustStudsStudios og @DannysFam. Ni af 
 Kevin, mailman, baker, teacher og edna (gammel nabo) er biroller.
 
 **Opskriften**
-1. **0-3 sek.:** den skøre regel eller problemet, med det samme og tæt på. Første beat bruger `medium`, `close`, `react` eller `low`, ikke `far` eller `dive`.
+1. **0-3 sek.:** Kameraet starter højt over byen og flyver ned til figurerne (Malthes faste ønske, gentaget 27. dec). Første beat foregår derfor altid udenfor og skrives `"shots": ["drop", "close", "react"]`. Glemmes `drop`, sætter motoren det selv ind. Den skøre regel siges imens, og det mærkelige skal stå klar, hvor kameraet lander.
 2. **Tre hurtige eksempler**, hvor det sidste er det mest skøre. Kun når de er sjove i sig selv, og højst én beat.
 3. **"But something was weird"** cirka en tredjedel inde.
 4. **Optrapning:** hver ting er vildere end den forrige.
@@ -34,6 +34,7 @@ Kevin, mailman, baker, teacher og edna (gammel nabo) er biroller.
 **Ansigter.** Sæt `+face=` på alle i billedet: smile, laugh, sad, shock, neutral, scared, angry, smug, cry, talk. Mindst hver anden beat har `close` eller `react`, og ansigtet passer til følelsen. Brug højst to billeder uden figurer pr. video.
 **Tempo.** Ét billede pr. ca. 1,2 sek., altså 2-4 `shots` pr. beat.
 **Tekst.** Ordene i beatets andet felt bliver orange. Skriv 1-3 ord, som også bliver sagt.
+**Detaljer.** Motoren laver selv tøj, skæg, forklæde, ting langs husene, duer, blade, fugle og en møbleret stue. Manus giver resten: mindst én rekvisit, ting i hånden, publikum eller vejr i hver anden beat, og skift mellem gade, stue, dag og nat.
 **Nye ting:** `hole`, `pot`, `moon` og `"nomoon": true` (ingen måne på himlen).
 **Forbilleder:** `2026-12-24-a0a`, `a0b` og `a0c` (i `queue/` eller `done/`).
 

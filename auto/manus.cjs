@@ -7,7 +7,7 @@ const fs = require('fs'), path = require('path');
   const src = fs.readFileSync(path.join(__dirname, '../town3d/rules.js'), 'utf8');
   const R = await import('data:text/javascript;base64,' + Buffer.from(src).toString('base64'));
   const ws = fs.readFileSync(path.join(__dirname, '../town3d/worlds.js'), 'utf8'), wn = k => ws.match(new RegExp(`const ${k} = \\[(.*?)\\]`))[1].match(/\w+/g), WORLDS = wn('WORLDS'), MARKS = wn('LANDMARKS');
-  const ENV = fs.readFileSync(path.join(__dirname, '../town3d/town3d.js'), 'utf8').match(/const ENV = \[(.*?)\]/)[1].match(/\w+/g), SHOTS = [...ENV, 'wide', 'medium', 'close', 'low', 'over', 'react'];
+  const ENV = fs.readFileSync(path.join(__dirname, '../town3d/town3d.js'), 'utf8').match(/const ENV = \[(.*?)\]/)[1].match(/\w+/g), SHOTS = [...ENV, 'drop', 'wide', 'medium', 'close', 'low', 'over', 'react'];
   const stick = fs.readFileSync(path.join(__dirname, '../stick.js'), 'utf8'), names = k => stick.match(new RegExp(`const ${k}=\\[(.*?)\\]`))[1].match(/\w+/g);
   const SETS = names('SETS'), ACTS = names('ACTS'), PROPS = names('PROPS'), LOOKS = fs.readFileSync(path.join(__dirname, '../cine.js'), 'utf8').match(/const CINE_LOOKS=\[(.*?)\]/)[1].match(/\w+/g);
   let bad = 0; const seen = {};
