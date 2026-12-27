@@ -55,7 +55,7 @@ const fs = require('fs'), path = require('path');
       if (!ACTS.includes(s.act)) err.push(`beat ${n}: ukendt handling "${s.act}"`);
       props.forEach(p => { if (!PROPS.includes(p)) err.push(`beat ${n}: ukendt rekvisit "${p}"`) });
       // nævnes en ting, som motoren kan tegne, skal den også ses
-      const miss = ['zombie', 'dog', 'fire', 'radio', 'map', 'flashlight', 'phone', 'tent', 'backpack'].filter(p => new RegExp(`\\b${p}s?\\b`).test(say) && !props.includes(p));
+      const miss = ['zombie', 'dog', 'fire', 'radio', 'map', 'flashlight', 'phone', 'tent', 'backpack'].filter(p => new RegExp(`\\b${p}s?\\b`).test(say) && !props.includes(p) && !(p === 'fire' && s.look === 'blaze'));
       if (miss.length) warn.push(`beat ${n}: nævner ${miss.join(', ')}, men viser det ikke`);
       const look = s.set + s.act + props.join(); run = look === last ? run + 1 : 1; last = look;
       if (run === 3) warn.push(`beat ${n}: samme billede tre gange i træk`) });

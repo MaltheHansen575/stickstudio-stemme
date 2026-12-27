@@ -31,6 +31,9 @@ Malthe har sendt to lange overlevelsesfilm fra Facebook (Karry Foru og Ek Dk): *
 - `mood` styrer ansigt og farver: calm smiler, tense er bekymret, danger er bange og rød. Skift mellem dem.
 - Skriv ikke "Real fact:" foran fakta. Brug højst ét "Real rule:" eller "Real trick:" pr. video.
 
+## Første billede (27. dec 2026)
+Se første billede med lyden fra: kan man se faren uden en eneste lyd? Vis faren stort, ikke en figur der står og ser bange ud. Zombier: `look: "horde"`. Brand: `look: "blaze"` (ildmuren, uden hovedperson). Ellers et nærbillede af det mærkelige.
+
 ## Vis det, der bliver sagt
 Tjek altid nye manus med `node auto/manus.cjs kanal/queue/*.json kanal/long/*.json`. Ukendte steder, handlinger og rekvisitter er fejl, for dem tegner motoren ikke. Den advarer også, når en ting nævnes uden at blive vist, og når samme billede kommer tre gange i træk. Listerne står øverst i `stick.js`.
 

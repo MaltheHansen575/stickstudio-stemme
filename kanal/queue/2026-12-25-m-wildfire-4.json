@@ -12,11 +12,10 @@
    {
     "set": "forest",
     "act": "look",
-    "props": [
-     "fire"
-    ],
+    "props": [],
     "mood": "danger",
-    "night": true
+    "night": true,
+    "look": "blaze"
    }
   ],
   [
