@@ -5,7 +5,8 @@
 export const PEOPLE = {
   kevin: { base: 'kid', skin: '#f2c9a8', shirt: '#ff8a1c', pants: '#34495e', hairC: '#e2b65a', long: false },
   linda: { base: 'adult', skin: '#ffd9b8', shirt: '#e84393', pants: '#5d4037', hairC: '#a0522d', long: true },
-  grandma: { base: 'old', skin: '#ffd9b8', shirt: '#9b7bb5', pants: '#5d5d6b', hairC: '#e8e8e8', glasses: true, long: true },
+  grandma: { base: 'old', s: .74, skin: '#ffd9b8', shirt: '#9b7bb5', pants: '#5d5d6b', hairC: '#e8e8e8', glasses: true, long: true },
+  edna: { base: 'old', skin: '#8d5524', shirt: '#1fa39a', pants: '#3a3a4a', hairC: '#c9a7e8', glasses: true, long: true },
   grandpa: { base: 'old', skin: '#e8b48c', shirt: '#6d8b3a', pants: '#5d4037', hairC: '#e8e8e8', glasses: true, long: false },
   teacher: { base: 'adult', skin: '#c68642', shirt: '#8e44ad', pants: '#2c3e50', hairC: '#1b1b1b', glasses: true, long: true },
   baker: { base: 'adult', skin: '#f2c9a8', shirt: '#ffffff', pants: '#7b4a2f', hairC: '#5a3a22', long: false, chef: true },
@@ -17,12 +18,14 @@ export const PEOPLE = {
   zlinda: { base: 'zombie', shirt: '#a83a70', pants: '#5d4037', hairC: '#7a4426', long: true, torn: false },
   driver: { base: 'adult', skin: '#c68642', shirt: '#2e6b8a', pants: '#1b1b1b', hairC: '#1b1b1b', long: false, cap: '#1b1b1b' },
 };
-export const KINDS = ['hero', 'kid', 'adult', 'mom', 'dad', 'old', 'clown', 'doctor', 'mayor', 'zombie', 'dog', ...Object.keys(PEOPLE)];
+export const KINDS = ['hero', 'kid', 'adult', 'mom', 'dad', 'old', 'clown', 'doctor', 'mayor', 'zombie', 'dog', 'biscuit', ...Object.keys(PEOPLE)];
 export const ACTS = ['stand', 'walk', 'run', 'talk', 'point', 'laugh', 'cheer', 'panic', 'sit', 'sad', 'think', 'look', 'hide', 'fall', 'sleep', 'reach', 'carry', 'sneeze'];
 export const MODS = ['float', 'upside', 'wall', 'glass', 'hair', 'frozen', 'mirror', 'sneeze', 'hold', 'say', 'tether', 'blow', 'at', 'face', 'scale', 'turn', 'free', 'pack', 'emo'];
+// Ansigter til face= og scenens "face"
+export const FACES = ['smile', 'laugh', 'sad', 'shock', 'neutral', 'scared', 'angry', 'smug', 'cry', 'talk', 'blink'];
 export const HOLDS = ['letter', 'bread', 'duster', 'rake', 'coin', 'bill', 'can', 'umbrella', 'donut', 'chalk', 'scissors', 'ball', 'suit', 'candle', 'basket', 'moneybasket', 'present', 'presents', 'cake', 'puppy', 'book', 'bag', 'soup'];
 export const BIG = ['basket', 'moneybasket', 'present', 'presents', 'cake', 'puppy', 'book', 'bag', 'soup', 'suit'];
-export const PROPS = ['fire', 'box', 'cans', 'tree', 'person', 'zombie', 'dog', 'rain', 'fence', 'podium', 'drivecar', 'laundry', 'chimney', 'suitstick', 'swing', 'moneytree', 'moneybush', 'dimes', 'deadtree', 'vegplot', 'crates', 'finish', 'breadair', 'table', 'cake', 'hoop', 'presents', 'porch', 'puddle', 'bunting', 'bench', 'bike', 'tower', 'lever', 'ladder'];
+export const PROPS = ['fire', 'box', 'cans', 'tree', 'person', 'zombie', 'dog', 'rain', 'fence', 'podium', 'drivecar', 'laundry', 'chimney', 'suitstick', 'swing', 'moneytree', 'moneybush', 'dimes', 'deadtree', 'vegplot', 'crates', 'finish', 'breadair', 'table', 'cake', 'hoop', 'presents', 'porch', 'puddle', 'bunting', 'bench', 'bike', 'tower', 'lever', 'ladder', 'hole', 'pot', 'moon'];
 export const WEATHER = ['snow', 'rain', 'confetti', 'coins', 'bills', 'papers'];
 
 // "kevin:cheer+float=2+hold=ball" -> { kind, act, mods }
@@ -72,6 +75,9 @@ export function makeKit(THREE, box, mat, at) {
     fence: () => [G(...[-1.2, -.8, -.4, 0, .4, .8, 1.2].map(x => at(box(.16, .9, .08, '#ffffff', .02), x, .45, 0)), at(box(2.7, .1, .06, '#ffffff', 0), 0, .65, -.05), at(box(2.7, .1, .06, '#ffffff', 0), 0, .3, -.05)), 0, -.9, 1.2],
     lever: () => { const h = new THREE.Group(); h.add(at(box(.1, 1, .1, '#3a3f4a', .02), 0, .5, 0), at(ball(.17, '#e3311b'), 0, 1.05, 0)); h.position.y = .5; h.rotation.z = -.5; return [G(at(box(.95, .5, .7, '#5a6a8a', .05), 0, .25, 0), at(box(1.05, .1, .8, '#ffd23f', .02), 0, .5, 0), h), 1.1, .4, .6] },
     ladder: () => { const g = G(); [-1, 1].forEach(q => g.add(at(box(.1, 30, .1, '#a9713c', .02), q * .38, 15, 0))); for (let k = 0; k < 60; k++) g.add(at(box(.8, .08, .1, '#c98f48', .02), 0, .3 + k * .5, 0)); return [g, 1.4, -.8, .5] },
+    hole: () => [G(at(cyl(1.15, 1.15, .06, '#6b5136', 26), 0, .05, 0), at(cyl(.95, .95, .06, '#050507', 26), 0, .08, 0)), 0, .4, 1.2],
+    pot: () => [G(at(cyl(.8, .68, .8, '#c0392b', 22), 0, .42, 0), at(cyl(.86, .86, .1, '#e8e2d6', 22), 0, .84, 0), at(cyl(.72, .72, .05, '#e67e22', 22), 0, .9, 0), ...[-1, 1].map(q => at(box(.26, .12, .3, '#7d2419', .03), q * .9, .6, 0))), 0, .4, .9],
+    moon: () => { const m = new THREE.Mesh(new THREE.SphereGeometry(.62, 26, 20), new THREE.MeshBasicMaterial({ color: '#fff3b8' })); return [G(at(m, 0, .66, 0), ...[[.2, .85, .54, .13], [-.22, .6, .55, .1], [.1, .42, .54, .08]].map(([x, y, z, r]) => at(new THREE.Mesh(new THREE.SphereGeometry(r, 12, 10), new THREE.MeshBasicMaterial({ color: '#e6d48a' })), x, y, z))), 1.1, .4, .7] },
     podium: () => [G(at(box(1.1, 1.05, .5, '#8b5a2b', .04), 0, .52, 0), at(box(1.25, .1, .65, '#a9713c', .02), 0, 1.08, 0), at(ball(.22, '#ffd23f'), 0, .6, .22)), 0, .95, .6],
     drivecar: () => { const c = G(at(box(3.2, .7, 1.5, '#f1c40f', .12), 0, .6, 0), at(box(1.7, .6, 1.35, '#f1c40f', .12), -.1, 1.2, 0), at(box(1.5, .42, 1.4, '#9fd3ff', .05), -.1, 1.22, 0)); [[-1, .75], [1, .75], [-1, -.75], [1, -.75]].forEach(([x, z]) => { const w = cyl(.32, .32, .22, '#1b1b1b'); w.rotation.x = Math.PI / 2; c.add(at(w, x, .32, z)) }); c.userData.drive = true; return [c, 0, 0, 0] },
     laundry: () => [G(at(box(.1, 3, .1, '#7b4a2f', 0), -2.4, 1.5, 0), at(box(.1, 3, .1, '#7b4a2f', 0), 2.4, 1.5, 0), at(box(4.8, .03, .03, '#eee', 0), 0, 2.85, 0), ...['#e74c3c', '#ffffff', '#3a7bd5', '#ffd23f', '#ff6fa5'].map((c, i) => at(box(.65, .75, .05, c, .03), (i - 2) * .85, 2.45, 0))), 0, -.8, 1.4],

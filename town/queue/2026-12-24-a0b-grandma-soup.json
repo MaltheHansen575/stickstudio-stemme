@@ -1,0 +1,344 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "My Grandma Fixes EVERYTHING With Soup! 🍲",
+ "world": "autumn",
+ "landmark": "bigtree",
+ "b": [
+  [
+   "In this town, there is no doctor. There's my grandma, and she only has soup.",
+   "GRANDMA SOUP",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+hold=soup+at=-.8+face=smug",
+     "kevin:panic+at=.9+face=cry"
+    ],
+    "shots": [
+     "medium",
+     "react",
+     "low"
+    ]
+   }
+  ],
+  [
+   "Kevin broke his arm. Soup. The mailman lost his hair. Soup. Too much soup.",
+   "SOUP HAIR MUCH",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mailman:panic+hair=rainbow+at=.8+face=shock",
+     "kevin:cheer+at=-.9+face=laugh"
+    ],
+    "shots": [
+     "react",
+     "medium",
+     "low",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "The baker had the flu. One spoon, and he could not stop dancing.",
+   "SPOON DANCING",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "baker:cheer+at=-.4+face=laugh",
+     "hero:look+at=1.7+face=shock"
+    ],
+    "shots": [
+     "close",
+     "low",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "Nobody knows what's in it. So Mayor Pickle asked. She hit his hand with the spoon.",
+   "NOBODY HIT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:panic+at=.9+face=cry",
+     "grandma:point+at=-.8+face=angry"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react",
+     "low"
+    ],
+    "props": [
+     "pot@0,.6"
+    ]
+   }
+  ],
+  [
+   "That night, he stole the whole pot.",
+   "STOLE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mayor:hide+at=-.9+face=smug",
+     "biscuit:look+at=1.6"
+    ],
+    "shots": [
+     "medium",
+     "low"
+    ],
+    "props": [
+     "pot@.4,.5"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "By morning, he was selling it for a hundred dollars a bowl.",
+   "HUNDRED DOLLARS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:cheer+at=0+face=smug"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "low"
+    ],
+    "props": [
+     "pot@1.3,.5"
+    ],
+    "weather": "bills",
+    "crowd": {
+     "n": 8,
+     "act": "reach"
+    }
+   }
+  ],
+  [
+   "But his soup did nothing. Kevin drank four bowls and burped.",
+   "NOTHING BURPED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "kevin:reach+hold=soup+at=-.8+face=sad",
+     "mayor:look+at=.9+face=scared"
+    ],
+    "shots": [
+     "medium",
+     "react",
+     "low"
+    ]
+   }
+  ],
+  [
+   "Then Grandma got sick. And nobody in town had any soup.",
+   "SICK",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "grandma:sad+scale=.8+at=.6+face=sad",
+     "hero:look+at=-.8+face=scared"
+    ],
+    "shots": [
+     "medium",
+     "react"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "She got smaller, and colder. I didn't know the recipe.",
+   "SMALLER COLDER",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:sad+at=-.7+face=cry",
+     "grandma:sad+scale=.5+at=.7+face=sad"
+    ],
+    "shots": [
+     "close",
+     "medium"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "I opened her cookbook. Every page was empty, except for one line.",
+   "EMPTY",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+hold=book+at=0+face=shock"
+    ],
+    "shots": [
+     "medium",
+     "low",
+     "medium"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "Sit with them until the bowl is empty.",
+   "SIT WITH THEM",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=0+face=cry"
+    ],
+    "shots": [
+     "close"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "So I made the worst soup in town. Water, salt, and one of Biscuit's bones.",
+   "WORST BONES",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=soup+at=-.8+face=scared",
+     "biscuit:look+at=1.2"
+    ],
+    "shots": [
+     "medium",
+     "low",
+     "medium"
+    ],
+    "props": [
+     "table@1.6,-.8"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "I sat next to her all night. I didn't leave once.",
+   "NIGHT",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=-.7+face=sad",
+     "grandma:look+scale=.5+at=.6+face=neutral"
+    ],
+    "shots": [
+     "medium",
+     "close"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "In the morning she took one sip, and she grew right back.",
+   "SIP GREW",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:cheer+at=.6+face=laugh",
+     "hero:cheer+at=-.9+face=cry"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ],
+    "weather": "confetti"
+   }
+  ],
+  [
+   "She looked at me, held my hand, and said,",
+   "HAND",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:look+at=.6+face=cry",
+     "hero:look+at=-.6+face=smile"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Needs salt.",
+   "SALT",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:point+at=.3+face=smug",
+     "hero:look+at=-1.1+face=shock"
+    ],
+    "shots": [
+     "close"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Grandma Fixes EVERYTHING With Soup! 🍲",
+  "description": "There is no doctor in this town, only my grandma and her soup. Then the mayor stole the pot, and she got sick.\nComment \"soup\" and Grandma saves you a bowl.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town every day.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "grandma",
+   "family",
+   "soup"
+  ]
+ }
+}

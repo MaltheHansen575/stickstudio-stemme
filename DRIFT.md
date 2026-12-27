@@ -48,7 +48,8 @@ Malthe har givet længere tid pr. video, så hver video skal være meget bedre. 
 - **Ét spor:** Stickmind holder sig til én slags fare, nu zombieudbrud på kendte steder (vores bedste tal; supermarked, skole, gård og hospital er brugt). Skift ikke emne fra serie til serie.
 - **Hits:** går en video 3 gange over kanalens normale, så lav de næste 5 i samme form. Døm ikke en idé før 20-30 videoer, og slet eller genupload aldrig en video.
 - **Detaljer i billedet:** hvert beat har sit eget udsnit og mindst én ting, der kan ses (In This Town: 2-3 forskellige `shots` pr. beat, rekvisitter, publikum, vejr, tid på døgnet; Stickmind: nyt sted eller ny ting i hvert beat, `look` hvor det passer). Lav stillbilleder af hele videoen, se dem, og ret det, der er tomt eller ens.
-- **Forbillederne i køen:** `2026-12-24-a*` (In This Town) og `2026-12-24-h-hospital-*` (Stickmind), også når de ligger i `done/`. Nye manus skal mindst være så gode.
+- **In This Town:** følg "Familien og opskriften" øverst i `town/LÆSMIG.md`. Den vinder over de ældre råd. Skriv også de gamle manus i køen om til familien, før de laves.
+- **Forbillederne i køen:** `2026-12-24-a0*` (In This Town) og `2026-12-24-h-hospital-*` (Stickmind), også når de ligger i `done/`. Nye manus skal mindst være så gode.
 - **Anden gennemlæsning:** find det svageste sted, hvor du selv ville swipe, og skriv det om.
 
 ## Kommentarer (Malthe sagde ja til automatiske svar 25. dec 2026)
