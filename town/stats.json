@@ -1,13 +1,78 @@
 {
- "updated": "2026-12-27T02:23:11.489Z",
+ "updated": "2026-12-27T12:18:18.235Z",
  "videos": [
+  {
+   "id": "NlLBjzHeHGY",
+   "title": "In This Town, Everybody Can See Your Thoughts 💭",
+   "published": "2026-12-27T15:00:00Z",
+   "privacy": "private",
+   "duration": "PT59S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-25-22-thoughts.json"
+  },
+  {
+   "id": "kaiaj7ikxOE",
+   "title": "In This Town, Everybody Is a Giant 👣",
+   "published": "2026-12-27T13:00:00Z",
+   "privacy": "private",
+   "duration": "PT57S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-25-21-giants.json"
+  },
+  {
+   "id": "tJ-PDR6Z2zk",
+   "title": "In This Town, It's Illegal to Say Goodbye… My Mom Broke the Law 🚫",
+   "published": "2026-12-27T11:00:19Z",
+   "privacy": "public",
+   "duration": "PT54S",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-25-20-no-goodbyes.json"
+  },
+  {
+   "id": "gThGYNMIi0c",
+   "title": "In This Town Stories Compilation #5 | 7 Strange Town Rules",
+   "published": "2026-12-27T09:19:36Z",
+   "privacy": "public",
+   "duration": "PT5M49S",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "FZXLDKSy4Zg",
+   "title": "In This Town, Two Skies Share One Wheel 🎡 (Part 3)",
+   "published": "2026-12-27T09:00:12Z",
+   "privacy": "public",
+   "duration": "PT54S",
+   "views": 161,
+   "likes": 2,
+   "comments": 0,
+   "script": "done/2026-12-25-00-hjulet-3.json"
+  },
+  {
+   "id": "ncqKBjL-cM8",
+   "title": "In This Town, There's Another Town in the Sky 🎡 (Part 2)",
+   "published": "2026-12-27T07:00:23Z",
+   "privacy": "public",
+   "duration": "PT57S",
+   "views": 977,
+   "likes": 11,
+   "comments": 0,
+   "script": "done/2026-12-25-00-hjulet-2.json"
+  },
   {
    "id": "HgOrvM6g9wc",
    "title": "In This Town, the Ferris Wheel Never Stops 🎡 (Part 1)",
    "published": "2026-12-26T23:00:16Z",
    "privacy": "public",
    "duration": "PT53S",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-00-hjulet-1.json"
@@ -39,7 +104,7 @@
    "published": "2026-12-26T20:00:28Z",
    "privacy": "public",
    "duration": "PT51S",
-   "views": 1259,
+   "views": 1290,
    "likes": 17,
    "comments": 0,
    "script": "done/2026-12-25-18-grandma-candle.json"
@@ -50,9 +115,9 @@
    "published": "2026-12-26T19:00:05Z",
    "privacy": "public",
    "duration": "PT1M",
-   "views": 1312,
+   "views": 1320,
    "likes": 18,
-   "comments": 1,
+   "comments": 2,
    "script": "done/2026-12-25-17-year-birthday.json"
   },
   {
@@ -61,8 +126,8 @@
    "published": "2026-12-26T18:00:28Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 1074,
-   "likes": 15,
+   "views": 1107,
+   "likes": 14,
    "comments": 0,
    "script": "done/2026-12-25-16-zombie-friend.json"
   },
@@ -72,7 +137,7 @@
    "published": "2026-12-26T17:00:22Z",
    "privacy": "public",
    "duration": "PT58S",
-   "views": 1294,
+   "views": 1298,
    "likes": 13,
    "comments": 0,
    "script": "done/2026-12-25-15-walls.json"
@@ -83,8 +148,8 @@
    "published": "2026-12-26T16:00:35Z",
    "privacy": "public",
    "duration": "PT51S",
-   "views": 1329,
-   "likes": 27,
+   "views": 1336,
+   "likes": 25,
    "comments": 0,
    "script": "done/2026-12-25-14-empty-letter.json"
   },
@@ -94,7 +159,7 @@
    "published": "2026-12-26T15:00:02Z",
    "privacy": "public",
    "duration": "PT1M5S",
-   "views": 1239,
+   "views": 1250,
    "likes": 21,
    "comments": 0,
    "script": "done/2026-12-25-13-reflection.json"
@@ -105,8 +170,8 @@
    "published": "2026-12-26T13:00:02Z",
    "privacy": "public",
    "duration": "PT47S",
-   "views": 1240,
-   "likes": 14,
+   "views": 1242,
+   "likes": 13,
    "comments": 1,
    "script": "done/2026-12-25-12-dog-bus-stop.json"
   },
@@ -116,7 +181,7 @@
    "published": "2026-12-26T11:00:13Z",
    "privacy": "public",
    "duration": "PT59S",
-   "views": 1381,
+   "views": 1386,
    "likes": 19,
    "comments": 3,
    "script": "done/2026-12-25-11-dog-talk.json"
@@ -127,7 +192,7 @@
    "published": "2026-12-26T09:00:27Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 1270,
+   "views": 1280,
    "likes": 23,
    "comments": 0,
    "script": "done/2026-12-25-10-cry-money.json"
@@ -138,7 +203,7 @@
    "published": "2026-12-26T07:00:08Z",
    "privacy": "public",
    "duration": "PT1M1S",
-   "views": 1090,
+   "views": 1092,
    "likes": 15,
    "comments": 0,
    "script": "done/2026-12-25-09-confetti.json"
@@ -149,8 +214,8 @@
    "published": "2026-12-25T23:00:05Z",
    "privacy": "public",
    "duration": "PT47S",
-   "views": 1165,
-   "likes": 11,
+   "views": 1359,
+   "likes": 14,
    "comments": 0,
    "script": "done/2026-12-25-08-float-away.json"
   },
@@ -160,7 +225,7 @@
    "published": "2026-12-25T21:31:48Z",
    "privacy": "public",
    "duration": "PT6M34S",
-   "views": 53,
+   "views": 60,
    "likes": 0,
    "comments": 0
   },
@@ -170,8 +235,8 @@
    "published": "2026-12-25T21:00:16Z",
    "privacy": "public",
    "duration": "PT59S",
-   "views": 943,
-   "likes": 12,
+   "views": 1209,
+   "likes": 14,
    "comments": 0,
    "script": "done/2026-12-25-05-hair.json"
   },
@@ -192,7 +257,7 @@
    "published": "2026-12-25T19:00:01Z",
    "privacy": "public",
    "duration": "PT51S",
-   "views": 1321,
+   "views": 1322,
    "likes": 18,
    "comments": 0,
    "script": "done/2026-12-25-04-dad-shrinks.json"
@@ -203,7 +268,7 @@
    "published": "2026-12-25T18:01:44Z",
    "privacy": "public",
    "duration": "PT55S",
-   "views": 1047,
+   "views": 1048,
    "likes": 14,
    "comments": 0,
    "script": "done/2026-12-25-06-nobody-says-your-name.json"
@@ -214,8 +279,8 @@
    "published": "2026-12-25T17:00:09Z",
    "privacy": "public",
    "duration": "PT1M9S",
-   "views": 847,
-   "likes": 15,
+   "views": 1044,
+   "likes": 16,
    "comments": 0,
    "script": "done/2026-12-25-03-money-garden.json"
   },
@@ -225,8 +290,8 @@
    "published": "2026-12-25T16:00:34Z",
    "privacy": "public",
    "duration": "PT49S",
-   "views": 870,
-   "likes": 20,
+   "views": 1095,
+   "likes": 21,
    "comments": 0,
    "script": "done/2026-12-25-02-midnight-freeze.json"
   },
@@ -261,8 +326,8 @@
    "views": 1284,
    "likes": 21,
    "comments": 1,
-   "avgViewSec": 25,
-   "avgViewPct": 48.14,
+   "avgViewSec": 26,
+   "avgViewPct": 48.21,
    "subsGained": 1,
    "shares": 1,
    "script": "done/2026-12-22-f-secret-room.json"
@@ -291,8 +356,8 @@
    "views": 189,
    "likes": 0,
    "comments": 0,
-   "avgViewSec": 36,
-   "avgViewPct": 11.37,
+   "avgViewSec": 37,
+   "avgViewPct": 11.39,
    "subsGained": 0,
    "shares": 0
   },
@@ -306,7 +371,7 @@
    "likes": 12,
    "comments": 0,
    "avgViewSec": 27,
-   "avgViewPct": 49.8,
+   "avgViewPct": 49.87,
    "subsGained": 1,
    "shares": 0,
    "script": "done/2026-12-22-d-one-song.json"
@@ -321,7 +386,7 @@
    "likes": 16,
    "comments": 0,
    "avgViewSec": 48,
-   "avgViewPct": 89.31,
+   "avgViewPct": 89.34,
    "subsGained": 1,
    "shares": 2,
    "script": "done/2026-12-22-c-backward-clock.json"
@@ -336,7 +401,7 @@
    "likes": 14,
    "comments": 0,
    "avgViewSec": 33,
-   "avgViewPct": 66.6,
+   "avgViewPct": 66.71,
    "subsGained": 3,
    "shares": 0,
    "script": "done/2026-12-22-b-no-whistling.json"
@@ -351,7 +416,7 @@
    "likes": 21,
    "comments": 0,
    "avgViewSec": 54,
-   "avgViewPct": 73.19,
+   "avgViewPct": 73.3,
    "subsGained": 4,
    "shares": 0,
    "curve": [
@@ -766,413 +831,11 @@
    "duration": "PT52S",
    "views": 1320,
    "likes": 10,
-   "comments": 3,
+   "comments": 4,
    "avgViewSec": 34,
-   "avgViewPct": 66.63,
+   "avgViewPct": 66.79,
    "subsGained": 2,
    "shares": 0,
-   "curve": [
-    [
-     0.01,
-     1.3473
-    ],
-    [
-     0.02,
-     1.3415000000000001
-    ],
-    [
-     0.03,
-     1.3329
-    ],
-    [
-     0.04,
-     1.3314
-    ],
-    [
-     0.05,
-     1.3213
-    ],
-    [
-     0.06,
-     1.3127000000000002
-    ],
-    [
-     0.07,
-     1.3069
-    ],
-    [
-     0.08,
-     1.304
-    ],
-    [
-     0.09,
-     1.2723
-    ],
-    [
-     0.1,
-     1.2061
-    ],
-    [
-     0.11,
-     1.1556
-    ],
-    [
-     0.12,
-     1.1153
-    ],
-    [
-     0.13,
-     1.0793000000000001
-    ],
-    [
-     0.14,
-     1.0447
-    ],
-    [
-     0.15,
-     1.0086
-    ],
-    [
-     0.16,
-     0.9539
-    ],
-    [
-     0.17,
-     0.9120999999999999
-    ],
-    [
-     0.18,
-     0.8833
-    ],
-    [
-     0.19,
-     0.8631
-    ],
-    [
-     0.2,
-     0.8415
-    ],
-    [
-     0.21,
-     0.8228
-    ],
-    [
-     0.22,
-     0.7997
-    ],
-    [
-     0.23,
-     0.7695000000000001
-    ],
-    [
-     0.24,
-     0.7608
-    ],
-    [
-     0.25,
-     0.7464
-    ],
-    [
-     0.26,
-     0.7363
-    ],
-    [
-     0.27,
-     0.7291
-    ],
-    [
-     0.28,
-     0.7204999999999999
-    ],
-    [
-     0.29,
-     0.7132999999999999
-    ],
-    [
-     0.3,
-     0.7017
-    ],
-    [
-     0.31,
-     0.6945
-    ],
-    [
-     0.32,
-     0.6844
-    ],
-    [
-     0.33,
-     0.6772
-    ],
-    [
-     0.34,
-     0.6670999999999999
-    ],
-    [
-     0.35,
-     0.6556000000000001
-    ],
-    [
-     0.36,
-     0.6441
-    ],
-    [
-     0.37,
-     0.6369
-    ],
-    [
-     0.38,
-     0.6297
-    ],
-    [
-     0.39,
-     0.6268
-    ],
-    [
-     0.4,
-     0.6239
-    ],
-    [
-     0.41,
-     0.621
-    ],
-    [
-     0.42,
-     0.621
-    ],
-    [
-     0.43,
-     0.6124
-    ],
-    [
-     0.44,
-     0.6081
-    ],
-    [
-     0.45,
-     0.6052000000000001
-    ],
-    [
-     0.46,
-     0.6052000000000001
-    ],
-    [
-     0.47,
-     0.6009
-    ],
-    [
-     0.48,
-     0.5937
-    ],
-    [
-     0.49,
-     0.585
-    ],
-    [
-     0.5,
-     0.5778
-    ],
-    [
-     0.51,
-     0.5720000000000001
-    ],
-    [
-     0.52,
-     0.5677
-    ],
-    [
-     0.53,
-     0.5648
-    ],
-    [
-     0.54,
-     0.5562
-    ],
-    [
-     0.55,
-     0.5533
-    ],
-    [
-     0.56,
-     0.5476
-    ],
-    [
-     0.57,
-     0.5461
-    ],
-    [
-     0.58,
-     0.5418
-    ],
-    [
-     0.59,
-     0.5403
-    ],
-    [
-     0.6,
-     0.5375
-    ],
-    [
-     0.61,
-     0.5317000000000001
-    ],
-    [
-     0.62,
-     0.5303
-    ],
-    [
-     0.63,
-     0.5303
-    ],
-    [
-     0.64,
-     0.5259
-    ],
-    [
-     0.65,
-     0.5186999999999999
-    ],
-    [
-     0.66,
-     0.5173
-    ],
-    [
-     0.67,
-     0.5101
-    ],
-    [
-     0.68,
-     0.5072
-    ],
-    [
-     0.69,
-     0.5043
-    ],
-    [
-     0.7,
-     0.5043
-    ],
-    [
-     0.71,
-     0.5043
-    ],
-    [
-     0.72,
-     0.5043
-    ],
-    [
-     0.73,
-     0.4986
-    ],
-    [
-     0.74,
-     0.49570000000000003
-    ],
-    [
-     0.75,
-     0.49420000000000003
-    ],
-    [
-     0.76,
-     0.48700000000000004
-    ],
-    [
-     0.77,
-     0.4841
-    ],
-    [
-     0.78,
-     0.4813
-    ],
-    [
-     0.79,
-     0.4813
-    ],
-    [
-     0.8,
-     0.4769
-    ],
-    [
-     0.81,
-     0.4755
-    ],
-    [
-     0.82,
-     0.4755
-    ],
-    [
-     0.83,
-     0.4755
-    ],
-    [
-     0.84,
-     0.47119999999999995
-    ],
-    [
-     0.85,
-     0.4697
-    ],
-    [
-     0.86,
-     0.4697
-    ],
-    [
-     0.87,
-     0.4669
-    ],
-    [
-     0.88,
-     0.4669
-    ],
-    [
-     0.89,
-     0.4669
-    ],
-    [
-     0.9,
-     0.4669
-    ],
-    [
-     0.91,
-     0.4669
-    ],
-    [
-     0.92,
-     0.4669
-    ],
-    [
-     0.93,
-     0.4669
-    ],
-    [
-     0.94,
-     0.4654
-    ],
-    [
-     0.95,
-     0.4625
-    ],
-    [
-     0.96,
-     0.4568
-    ],
-    [
-     0.97,
-     0.43520000000000003
-    ],
-    [
-     0.98,
-     0.4092
-    ],
-    [
-     0.99,
-     0.389
-    ],
-    [
-     1,
-     0.389
-    ]
-   ],
    "script": "done/2026-12-20-h-gaming.json"
   },
   {
@@ -1185,7 +848,7 @@
    "likes": 14,
    "comments": 0,
    "avgViewSec": 23,
-   "avgViewPct": 43.52,
+   "avgViewPct": 43.61,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-20-g-lies-sink.json"
@@ -1200,7 +863,7 @@
    "likes": 12,
    "comments": 0,
    "avgViewSec": 26,
-   "avgViewPct": 47.27,
+   "avgViewPct": 47.31,
    "subsGained": 2,
    "shares": 0,
    "script": "done/2026-12-20-f-shadow.json"
@@ -1214,8 +877,8 @@
    "views": 216,
    "likes": 2,
    "comments": 0,
-   "avgViewSec": 62,
-   "avgViewPct": 14.24,
+   "avgViewSec": 63,
+   "avgViewPct": 14.3,
    "subsGained": 1,
    "shares": 0
   },
@@ -1229,7 +892,7 @@
    "likes": 12,
    "comments": 0,
    "avgViewSec": 29,
-   "avgViewPct": 53.5,
+   "avgViewPct": 53.68999999999999,
    "subsGained": 2,
    "shares": 0,
    "script": "done/2026-12-20-e-zombie-pet.json"
@@ -1244,7 +907,7 @@
    "likes": 4,
    "comments": 0,
    "avgViewSec": 36,
-   "avgViewPct": 66.85,
+   "avgViewPct": 67.06,
    "subsGained": 2,
    "shares": 0,
    "script": "done/2026-12-20-d-bedtime.json"
@@ -1999,9 +1662,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "26426",
-  "subscriberCount": "72",
+  "viewCount": "41191",
+  "subscriberCount": "71",
   "hiddenSubscriberCount": false,
-  "videoCount": "60"
+  "videoCount": "64"
  }
 }
