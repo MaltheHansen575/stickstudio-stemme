@@ -37,6 +37,7 @@ Kilder: vidIQ-tal for @inthistown-q5v (16.900 følgere, 7,8 mio. visninger), mak
 - 25. dec: **billeder der viser reglen** (`rule`, `hook`, ting, publikum). Før stod en figur bare på gaden, uanset hvad der blev fortalt. De 10 manus fra `g-float` til `t-year-birthday` er de første, og de 12 fra 26. dec (`a-upside-down` til `l-candle`) følger samme regel, men har friere slutninger. Sammenlign `avgViewPct` med de 14 gamle (43-85 %) efter 5 uploads, og skift ikke andet imens.
 
 ## Log
+- 27. dec (yt-retention + Studio): "Blev for at se" er 62 % på kanalen (28 dage). Nye videoer: dogs 74 %, money 67 %, pariserhjul del 2 55 %. Gamle kurver: det største fald er 5-11 sek., hvor eksempel-remsen "You see, ..." ligger (ca. 124 % til 85 %). **Gentag:** beat 2 går direkte til den, jeg holder af, og hvad der sker med dem nu. **Stop:** "You see, ..."-remser i beat 2-4. Det vinder over punkt 2 i "Formatet". Pariserhjul del 1 og de andre med 1 visning er ikke vist i Shorts-feedet; døm dem ikke på det.
 - 27. dec: første billede er nu det mærkelige tæt på og så langt væk, og der lægges 9 Shorts op om dagen. Vurder efter 10 uploads.
 - 20. dec 2026: start med 8 manus. Ingen tal endnu.
 - 25. dec (kommentar): en seer så, at Kevins mor stod på jorden, selvom alle svæver (`mom:look+free`). Brug kun `free`, når manus selv siger, at personen er undtaget.

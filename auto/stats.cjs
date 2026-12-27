@@ -34,7 +34,9 @@ const get = (url, tok) => fetch(url, { headers: { Authorization: 'Bearer ' + tok
     for (const row of a.rows || []) { const o = Object.fromEntries(h.map((n, i) => [n, row[i]])); if (byId[o.video]) Object.assign(byId[o.video], { avgViewSec: o.averageViewDuration, avgViewPct: o.averageViewPercentage, subsGained: o.subscribersGained, shares: o.shares }) }
   } catch (e) { out.errors.push('analytics: ' + e.message) }
   // fastholdelses-kurve for de 8 mest sete (bruges af yt-retention via auto/skilltjek.py)
-  for (const v of Object.values(byId).filter(v => v.privacy === 'public' && v.views >= 100).sort((a, b) => b.views - a.views).slice(0, 8)) {
+  for (const v of Object.values(byId).filter(v => v.privacy === 'public' && v.views >= 100).sort((a, b) => b.views - a.views)) {
+    // Analytics er 2-3 dage bagud: nye videoer har ingen kurve endnu og må ikke optage en af de 8 pladser
+    if (Object.values(byId).filter(x => x.curve).length >= 8) break;
     try {
       const a = await get(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=2020-01-01&endDate=${new Date().toISOString().slice(0, 10)}&metrics=audienceWatchRatio&dimensions=elapsedVideoTimeRatio&filters=video==${v.id}`, tok);
       if (a.rows?.length) v.curve = a.rows;
