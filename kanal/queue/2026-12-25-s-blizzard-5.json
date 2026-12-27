@@ -138,18 +138,6 @@
     "mood": "calm",
     "night": false
    }
-  ],
-  [
-   "Would you have walked for help on the first night? Be honest in the comments.",
-   "WOULD YOU?",
-   4,
-   {
-    "set": "hospital",
-    "act": "point",
-    "props": [],
-    "mood": "calm",
-    "night": false
-   }
   ]
  ],
  "yt": {

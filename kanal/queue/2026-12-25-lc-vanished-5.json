@@ -148,18 +148,6 @@
     "mood": "calm",
     "night": false
    }
-  ],
-  [
-   "What if it happened to you? Who's the first person you'd look for? Tell me in the comments.",
-   "WHAT WOULD YOU DO?",
-   30,
-   {
-    "set": "forest",
-    "act": "point",
-    "props": [],
-    "mood": "calm",
-    "night": false
-   }
   ]
  ],
  "yt": {

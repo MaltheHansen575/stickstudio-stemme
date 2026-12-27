@@ -13,7 +13,7 @@ Den natlige opgave læser `stats.json`, sammenligner videoerne og skriver her, h
 - Titler: regel/twist-form ("Zombies Can't Smell You If...", "Never Eat Snow When...", "The One Rule That Kept Me Alive...") eller "X Days ..." med et konkret twist. Ingen generiske titler.
 - Samme hovedperson i hver serie (kendetegn i sg), så folk genkender ham.
 - Længde 45-60 s. Hvert beat er en ny hændelse; ingen fyld.
-- Loop: sidste sætning skal kunne glide over i den første (ingen sort udtoning), plus cliffhanger og "Follow for part X".
+- Loop: sidste sætning skal kunne glide over i den første (ingen sort udtoning), plus cliffhanger. Intet spørgsmål til seeren til sidst (27. dec).
 - Variation: skift sted, vejr, tid på døgnet og type fare mellem serier. Aldrig to næsten ens videoer i træk.
 - Intet gore og intet overdrevent ubehageligt (YouTube tjener ikke penge på "distressing" indhold).
 - Research dec. 2026 (`mq-lTGn-ykM`, 3.098 shorts / 47 kanaler): **ideen og det genkendelige format forklarer 77% af viewforskellen**, ikke animationen. Tjek første billede med lyden fra: kan man se det mærkeligste øjeblik i første sekund? Sæt det direkte i beat 1, ikke en etableringsscene.
@@ -34,7 +34,7 @@ Den natlige opgave læser `stats.json`, sammenligner videoerne og skriver her, h
 ## Hvad de største stickman-videoer gør (undersøgt 25. dec 2026)
 Kilder: vidIQ-tal for @guyheadlamp (lange overlevelsesfilm 1,9 mio. og 804.000), pixteller.com og clippie.ai om "what if"-stickman.
 - **"What if you ..." i anden person**, som én linje på skærmen i det første sekund. Seeren er hovedpersonen.
-- **Én fare, der bliver værre, og én beslutning pr. beat.** Slut på et valg, som seeren kan svare på (A eller B).
+- **Én fare, der bliver værre, og én beslutning pr. beat.** Spørg ikke seeren til sidst; slut, når historien slutter (ændret 27. dec).
 - **Byer og zombier vinder hos os** (supermarkedet), natur taber. Læg de serier først i køen.
 - **Ca. 3,2 ord i sekundet**, billedet skifter mindst hvert 2.-3. sekund, musikken skal kunne høres under stemmen.
 

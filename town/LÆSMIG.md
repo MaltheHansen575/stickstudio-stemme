@@ -18,7 +18,7 @@ Malthe har sendt tre videoer fra @jexarioo på Instagram: **sådan skal In This 
 - Opbygning: 1) hvad er mærkeligt ved byen, og hvad må man ikke, 2) 4-5 sjove eksempler på hverdagen dér, 3) hovedpersonen opdager noget, 4) går hen til det forbudte, 5) en slutning, der vender det hele. Forbillederne er 110 sek., men hold jer til højst 221 ord (under 60 sek.), så længe musikken kan få et krav på YouTube: Shorts over ét minut bliver så blokeret.
 - Teksten er ét lille gulgrønt ord ad gangen. `hook`-skiltet og tegn over hovedet bruges ikke mere (`emo=` kan stadig slå et tegn til).
 - **Historier i flere dele:** 2-3 dele, der hænger sammen. Hver del starter forfra med stedet i én sætning, så den også kan ses alene, og slutter med et spørgsmål, man vil have svar på, plus "Follow for part two." Skriv `(Part 1)` i titlen, og læg delene lige efter hinanden i køen (samme navn med `-1`, `-2`, `-3`). Sidste del giver et rigtigt svar og en rolig, rørende slutning.
-- Fortællingen er i jeg-form og datid: reglen, "but one night I broke that rule", opdagelsen, et nyt sted med 3-4 sjove detaljer, sandheden bag reglen. Nyt spørgsmål ca. hver 10. sekund.
+- Fortællingen er i jeg-form og datid: reglen, "but one night I broke that rule", opdagelsen, et nyt sted med 3-4 sjove detaljer, sandheden bag reglen. Nyt spørgsmål ca. hver 10. sekund. Intet "Comment" eller spørgsmål til seeren til sidst, og ingen sætning, der kun forklarer.
 - Forbilledet er `2026-12-25-00-hjulet-1.json` til `-3.json` (i `queue/` eller `done/`).
 
 ## 3D-stil (blokkede figurer)

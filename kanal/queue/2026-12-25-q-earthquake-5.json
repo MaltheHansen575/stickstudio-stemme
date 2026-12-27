@@ -144,18 +144,6 @@
     "mood": "calm",
     "night": false
    }
-  ],
-  [
-   "Did you know the doorway rule was a myth? Tell me in the comments.",
-   "DID YOU KNOW?",
-   7,
-   {
-    "set": "street",
-    "act": "point",
-    "props": [],
-    "mood": "calm",
-    "night": false
-   }
   ]
  ],
  "yt": {
