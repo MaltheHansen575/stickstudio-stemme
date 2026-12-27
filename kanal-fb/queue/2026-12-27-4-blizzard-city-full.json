@@ -1,0 +1,1254 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "a": "16:9",
+ "sg": "red scarf",
+ "ti": "10 Days in a City Where the Dead Don't Freeze (Full Story)",
+ "b": [
+  [
+   "It is minus thirty outside, you have one match left, and the thing crawling up your stairs does not feel cold.",
+   "10 DAYS",
+   1,
+   {
+    "set": "snow",
+    "act": "panic",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The blizzard shut the city down at noon. By night the sick were walking in it with no coats on.",
+   "THE BLIZZARD",
+   1,
+   {
+    "set": "city",
+    "act": "look",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You live on the fourth floor. The power is gone, the pipes are frozen and your breath is white.",
+   "YOU LIVE",
+   1,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You have six cans, half a bag of rice, two candles, a box of matches and your mother's red scarf.",
+   "YOU HAVE",
+   1,
+   {
+    "set": "room",
+    "act": "count",
+    "props": [
+     "cans",
+     "lamp",
+     "backpack",
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The radio says the snowplows and the army are coming in ten days. Then it plays the same message again.",
+   "THE RADIO",
+   1,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Your phone has one bar. Your mother writes, stay where you are, I love you. Then the bar is gone.",
+   "YOUR PHONE",
+   1,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: heat one small room, not the whole home, and hang blankets over the door and windows.",
+   "REAL TRICK",
+   1,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "door",
+     "window"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You drag your mattress into the bathroom, the only room with no window, and it becomes your cave.",
+   "YOU DRAG",
+   1,
+   {
+    "set": "room",
+    "act": "carry",
+    "props": [
+     "bed",
+     "window"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You pitch your old summer tent inside it. Under the nylon your breath starts to feel warm.",
+   "YOU PITCH",
+   1,
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "tent"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You wind the kitchen clock and set it next to your head. Ten days is two hundred and forty hours.",
+   "YOU WIND",
+   1,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "clock"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Sometime after midnight you hear the neighbor's door open, then bare feet on the stairs, going down.",
+   "SOMETIME AFTER",
+   1,
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "door",
+     "window"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day two. The street is white and smooth except for the tracks, and the tracks never stop.",
+   "DAY TWO",
+   2,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "They walk in slow circles with frost in their hair. The cold should have stopped them hours ago.",
+   "THEY WALK",
+   2,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "One of them is the man from the bakery. He still has flour on his sleeves and ice in his eyebrows.",
+   "ONE OF",
+   2,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "person",
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Water is the first problem. Your taps make one cough and then nothing at all.",
+   "WATER IS",
+   2,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Real trick: melt snow with a little water already in the pot, and it goes faster and tastes less burnt.",
+   "REAL TRICK",
+   2,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "water",
+     "window"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Never eat snow straight. It steals the heat you are trying so hard to keep inside your body.",
+   "NEVER EAT",
+   2,
+   {
+    "set": "room",
+    "act": "eat",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You eat half a can, cold, and put the other half outside the window, the best fridge in town.",
+   "YOU EAT",
+   2,
+   {
+    "set": "room",
+    "act": "count",
+    "props": [
+     "cans",
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day three. Someone knocks softly, three floors up, then your floor, then your door.",
+   "DAY THREE",
+   3,
+   {
+    "set": "house",
+    "act": "knock",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "A voice says, please, I am not one of them, I can prove it, I am shivering.",
+   "A VOICE",
+   3,
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "cans",
+     "door"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The dead do not shiver. You have thought about this for three days, and you are almost sure.",
+   "THE DEAD",
+   3,
+   {
+    "set": "house",
+    "act": "think",
+    "props": [
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You open the chain one link. An old man stands there in slippers with a birdcage in his arms.",
+   "YOU OPEN",
+   3,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "person",
+     "door"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "His name is Mr Osei. He taught physics for forty years, and the bird's name is Pepper.",
+   "HIS NAME",
+   3,
+   {
+    "set": "house",
+    "act": "sit",
+    "props": [
+     "dog",
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "He says two bodies in one tent are warmer than one, and a bird is a very good alarm.",
+   "HE SAYS",
+   3,
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "alarm",
+     "tent"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "He has brought a pillow case with tea bags, a wool hat, two batteries and a bag of bird seed.",
+   "HE HAS",
+   3,
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "backpack"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "So there are three of you in the bathroom, and Pepper complains about the arrangement all night.",
+   "SO THERE",
+   3,
+   {
+    "set": "house",
+    "act": "sit",
+    "props": [
+     "dog",
+     "tent"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "In the dark he explains why the stars are still there behind the snow, and you fall asleep halfway.",
+   "IN THE",
+   3,
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "tent"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day four. Two people eat faster than one. Three cans are left and the rice is nearly gone.",
+   "DAY FOUR",
+   4,
+   {
+    "set": "room",
+    "act": "count",
+    "props": [
+     "cans",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Mr Osei draws the block from memory. There is a corner shop across the street, sixty meters away.",
+   "MR OSEI",
+   4,
+   {
+    "set": "room",
+    "act": "point",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "He says the dead follow warmth, not sight. He has watched them turn toward every lit window.",
+   "HE SAYS",
+   4,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "window",
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You hold your candle to the glass and watch. Every face below turns up at the same moment.",
+   "YOU HOLD",
+   4,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "lamp",
+     "clock",
+     "window"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "So he is right. And that means a body wrapped in cold is almost invisible to them.",
+   "SO HE",
+   4,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: foil and damp towels on the outside, dry wool on the inside, and you hide your heat.",
+   "REAL TRICK",
+   4,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "He says you should practice first, so you walk around the hallway like that while he grades you.",
+   "HE SAYS",
+   4,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You get a seven out of ten. Pepper gives you nothing, because Pepper does not like the towels.",
+   "YOU GET",
+   4,
+   {
+    "set": "room",
+    "act": "cheer",
+    "props": [
+     "dog"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day five. You cross the street wrapped in a frozen shower curtain, looking like a terrible ghost.",
+   "DAY FIVE",
+   5,
+   {
+    "set": "snow",
+    "act": "walk",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "A woman in a nightgown stops one step away and tilts her head, and you hold your breath.",
+   "A WOMAN",
+   5,
+   {
+    "set": "snow",
+    "act": "hide",
+    "props": [
+     "person",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Your breath is warm. You put the red scarf over your mouth and breathe down, into your coat.",
+   "YOUR BREATH",
+   5,
+   {
+    "set": "snow",
+    "act": "think",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "She waits. Then she walks on, and you count to fifty before your legs will move.",
+   "SHE WAITS",
+   5,
+   {
+    "set": "snow",
+    "act": "walk",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The shop door is jammed with snow. You dig it open with a frying pan like a very cold badger.",
+   "THE SHOP",
+   5,
+   {
+    "set": "house",
+    "act": "reach",
+    "props": [
+     "door"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Soup, matches, batteries, dog biscuits and one whole shelf of chocolate that nobody has touched.",
+   "SOUP MATCHES",
+   5,
+   {
+    "set": "supermarket",
+    "act": "cheer",
+    "props": [
+     "shelf",
+     "dog",
+     "cans"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "For one minute you just stand there with your mouth open, deciding how many cans a back can carry.",
+   "FOR ONE",
+   5,
+   {
+    "set": "supermarket",
+    "act": "think",
+    "props": [
+     "cans"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Behind the counter a girl about twelve is hiding under coats. Her lips are blue and she cannot stand.",
+   "BEHIND THE",
+   5,
+   {
+    "set": "supermarket",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You leave the soup. You leave half the cans. You put her on your back instead.",
+   "YOU LEAVE",
+   5,
+   {
+    "set": "supermarket",
+    "act": "carry",
+    "props": [
+     "cans",
+     "backpack"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Sixty meters with a child on your back takes a very long time when you cannot breathe out.",
+   "SIXTY METERS",
+   5,
+   {
+    "set": "snow",
+    "act": "walk",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Twice she moans in her sleep. Twice every head in the street turns, and you become a statue.",
+   "TWICE SHE",
+   5,
+   {
+    "set": "snow",
+    "act": "hide",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Her name is Sunny. You warm her slowly, with dry clothes and your own back, never by the flame.",
+   "HER NAME",
+   5,
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "fire",
+     "tent"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Real trick: warm the chest first, give small sweet sips, and never rub frozen hands or feet.",
+   "REAL TRICK",
+   5,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "At midnight she opens her eyes, sees the bird and asks if this is heaven. Mr Osei says it is a bathroom.",
+   "AT MIDNIGHT",
+   5,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "She holds the cup with both hands. She says her dad went out for help on day one.",
+   "SHE HOLDS",
+   5,
+   {
+    "set": "room",
+    "act": "eat",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Nobody says anything about that. Mr Osei just moves the bird cage closer, where she can see it.",
+   "NOBODY SAYS",
+   5,
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "cans"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day six. The radio changes. The plows will not come up your street, only to the river bridge.",
+   "DAY SIX",
+   6,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The bridge is two kilometers. Three people, one of them weak, and one man with very bad knees.",
+   "THE BRIDGE",
+   6,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "person",
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Mr Osei says go without him. He says it politely, like he is asking you to close a window.",
+   "MR OSEI",
+   6,
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "window",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You tell him the bird will not go without him, and he has no answer to that.",
+   "YOU TELL",
+   6,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "So you pack. Socks in bags, soup against your stomach, the radio wrapped in a hat.",
+   "SO YOU",
+   6,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "radio",
+     "backpack"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You write on the wall with a burnt match, three of us and a bird, gone to the bridge.",
+   "YOU WRITE",
+   6,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day eight. Pepper screams in the dark. The front door downstairs has broken and the stairs are creaking.",
+   "DAY EIGHT",
+   8,
+   {
+    "set": "house",
+    "act": "panic",
+    "props": [
+     "door",
+     "dog",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Frost covered heads climb up one by one. They found you because three people are very warm.",
+   "FROST COVERED",
+   8,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "person",
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You pour your last pot of water down the stairs. In this cold it turns to ice almost at once.",
+   "YOU POUR",
+   8,
+   {
+    "set": "house",
+    "act": "defend",
+    "props": [
+     "water"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The first one steps on it and takes the whole crowd down with him to the second floor.",
+   "THE FIRST",
+   8,
+   {
+    "set": "house",
+    "act": "look",
+    "props": [
+     "person",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You grab the tent, the bird and the girl. Mr Osei grabs his slippers, which were already on.",
+   "YOU GRAB",
+   8,
+   {
+    "set": "house",
+    "act": "carry",
+    "props": [
+     "tent",
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "He wants to lock the door behind you. You tell him nobody is coming home to this one tonight.",
+   "HE WANTS",
+   8,
+   {
+    "set": "house",
+    "act": "talk",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Up the last flight you count the steps out loud, so Sunny has something to hold on to.",
+   "UP THE",
+   8,
+   {
+    "set": "house",
+    "act": "run",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "It will not hold them long. The only other way out is the roof.",
+   "IT WILL",
+   8,
+   {
+    "set": "house",
+    "act": "think",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The roof is flat and white. The next building is one long step away, four floors above the alley.",
+   "THE ROOF",
+   8,
+   {
+    "set": "roof",
+    "act": "walk",
+    "props": [
+     "rain"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You rip the cupboard door off the stair hut and lay it across the gap like a plank.",
+   "YOU RIP",
+   8,
+   {
+    "set": "roof",
+    "act": "reach",
+    "props": [
+     "door"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Sunny crawls over first. Then you take the bird. Then Mr Osei looks down and stops.",
+   "SUNNY CRAWLS",
+   8,
+   {
+    "set": "roof",
+    "act": "walk",
+    "props": [],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "He says, forty years of teaching gravity, and I would rather not meet it personally.",
+   "HE SAYS",
+   8,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Do not look down, you tell him. Look at Pepper. Tell Pepper how to calculate the fall.",
+   "DO NOT",
+   8,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "dog"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "He is halfway through the formula when his slippers touch the other side.",
+   "HE IS",
+   8,
+   {
+    "set": "roof",
+    "act": "cheer",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Behind you the roof door bangs open. You kick the plank into the alley.",
+   "BEHIND YOU",
+   8,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "door",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You sit with your backs to the chimney, too tired to talk, while they stand across the gap staring.",
+   "YOU SIT",
+   8,
+   {
+    "set": "roof",
+    "act": "sit",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day nine. An empty office, one metal bin, a small fire and the window open a crack for the smoke.",
+   "DAY NINE",
+   9,
+   {
+    "set": "city",
+    "act": "sit",
+    "props": [
+     "window",
+     "fire"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Mr Osei's feet are white and hard. He will not walk two kilometers, and he knows it.",
+   "MR OSEI'S",
+   9,
+   {
+    "set": "city",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "He asks you to take down a message for his daughter. You say he can tell her himself.",
+   "HE ASKS",
+   9,
+   {
+    "set": "city",
+    "act": "talk",
+    "props": [
+     "cans"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Then Sunny finds a children's sled in a cupboard, bright green, with a broken rope.",
+   "THEN SUNNY",
+   9,
+   {
+    "set": "city",
+    "act": "look",
+    "props": [
+     "window"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You tie your mother's scarf to the front. It is exactly long enough to go around your waist.",
+   "YOU TIE",
+   9,
+   {
+    "set": "city",
+    "act": "carry",
+    "props": [],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "That night Sunny wraps his feet in every dry sock you own and tells him it is homework.",
+   "THAT NIGHT",
+   9,
+   {
+    "set": "city",
+    "act": "sit",
+    "props": [
+     "fire"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day ten. You pull the old man and the bird through the drifts while Sunny walks ahead calling the way.",
+   "DAY TEN",
+   10,
+   {
+    "set": "snow",
+    "act": "walk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Halfway there the sun comes out, and the dead begin to steam, and then to move much faster.",
+   "HALFWAY THERE",
+   10,
+   {
+    "set": "snow",
+    "act": "look",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You run with the sled banging at your heels. Mr Osei is shouting angles at you the whole way.",
+   "YOU RUN",
+   10,
+   {
+    "set": "snow",
+    "act": "run",
+    "props": [],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "And there is the bridge, orange trucks, a plow, people with blankets waving you in.",
+   "AND THERE",
+   10,
+   {
+    "set": "snow",
+    "act": "point",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The soldier says one seat in the warm truck now. The open sled can wait for the next run.",
+   "THE SOLDIER",
+   10,
+   {
+    "set": "snow",
+    "act": "look",
+    "props": [
+     "cans",
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The next run is in an hour, and behind you the street is filling with people who are not cold.",
+   "THE NEXT",
+   10,
+   {
+    "set": "snow",
+    "act": "think",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "So who gets the seat, the girl with blue lips or the old man with white feet? And what do you do?",
+   "SO WHO",
+   10,
+   {
+    "set": "snow",
+    "act": "stand",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Tell me in the comments. Pepper has already chosen, and climbed into the soldier's hat.",
+   "TELL ME",
+   10,
+   {
+    "set": "snow",
+    "act": "cheer",
+    "props": [
+     "dog"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "10 Days in a City Where the Dead Don't Freeze (Full Story)",
+  "description": "The city is buried in snow, the power is gone and the dead keep walking while the living freeze. Ten days in one apartment block.\\n\\nA full zombie winter survival story with real tricks for staying warm, melting snow and moving unseen.\\n\\nWould you have opened the door to the stranger? Tell me in the comments.",
+  "tags": [
+   "zombie survival",
+   "blizzard",
+   "stickman",
+   "winter survival",
+   "full story"
+  ]
+ },
+ "fb": {
+  "title": "10 Days in a City Where the Dead Don't Freeze (Full Story)",
+  "description": "The city is buried in snow, the power is gone and the dead keep walking while the living freeze. Ten days in one apartment block.\\n\\nA full zombie winter survival story with real tricks for staying warm, melting snow and moving unseen.\\n\\nWould you have opened the door to the stranger? Tell me in the comments.",
+  "tags": [
+   "zombie survival",
+   "blizzard",
+   "stickman",
+   "winter survival",
+   "full story"
+  ]
+ }
+}
