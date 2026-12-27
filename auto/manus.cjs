@@ -13,7 +13,7 @@ const fs = require('fs'), path = require('path');
   let bad = 0; const seen = {};
   for (const f of process.argv.slice(2)) {
     const err = [], warn = []; let d; try { d = JSON.parse(fs.readFileSync(f, 'utf8')) } catch (e) { console.log(`FEJL ${f}: ${e.message}`); bad++; continue }
-    const b = d.b || [], mods = (m, n) => Object.entries(m).forEach(([k, v]) => { if (!R.MODS.includes(k)) err.push(`beat ${n}: ukendt effekt "${k}"`); if (k === 'hold' && !R.HOLDS.includes(v)) err.push(`beat ${n}: ukendt ting i hånden "${v}"`) });
+    const b = d.b || [], mods = (m, n) => Object.entries(m).forEach(([k, v]) => { if (!R.MODS.includes(k)) err.push(`beat ${n}: ukendt effekt "${k}"`); if (k === 'hold' && !R.HOLDS.includes(v)) err.push(`beat ${n}: ukendt ting i hånden "${v}"`); if (k === 'face' && !R.FACES.includes(v)) err.push(`beat ${n}: ukendt ansigt "${v}"`) });
     const same = String(d.ti).toLowerCase(), done = () => { if (seen[same]) err.push('samme titel som ' + seen[same]); seen[same] = f; console.log(`${err.length ? 'FEJL' : 'ok  '} ${path.basename(f)}`); err.forEach(e => console.log('   FEJL ' + e)); warn.forEach(w => console.log('   obs  ' + w)); bad += err.length ? 1 : 0 };
     if (!path.resolve(f).split(path.sep).includes('town')) { stickman(d, b, err, warn); done(); continue }
     if (b.length < 12 || b.length > 20) warn.push(`${b.length} beats (mål 16-20)`);
@@ -28,6 +28,7 @@ const fs = require('fs'), path = require('path');
       if (/—|–/.test(x[0])) warn.push(`beat ${n}: tankestreg i talen`);
       c.forEach(a => { if (!R.KINDS.includes(a.kind)) err.push(`beat ${n}: ukendt figur "${a.kind}"`); if (a.act && !R.ACTS.includes(a.act)) err.push(`beat ${n}: ukendt handling "${a.act}"`); mods(a.mods, n) });
       (s.props || []).forEach(p => { if (!R.PROPS.includes(p.split('@')[0])) err.push(`beat ${n}: ukendt rekvisit "${p}"`) });
+      if (s.face && !R.FACES.includes(s.face)) err.push(`beat ${n}: ukendt ansigt "${s.face}"`);
       if (s.weather && !R.WEATHER.includes(s.weather)) err.push(`beat ${n}: ukendt vejr "${s.weather}"`);
       if (s.crowd && !R.ACTS.includes(s.crowd.act || 'cheer')) err.push(`beat ${n}: ukendt handling i crowd`);
       const shows = c.some(a => Object.keys(a.mods).some(k => !['at', 'face', 'turn', 'free', 'emo', 'scale'].includes(k)) || (d.rule && a.kind !== 'hero' && !a.mods.free)) || (s.props || []).length || s.weather || s.crowd || s.count || s.wind || s.world || (s.shots || []).some(k => ENV.includes(k));

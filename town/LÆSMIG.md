@@ -6,6 +6,37 @@ Fungerer præcis som `kanal/`, men uploader til den anden YouTube-kanal.
 - Login til kanal 2 ligger som GitHub-hemmeligheder: YT2_CLIENT_ID, YT2_CLIENT_SECRET, YT2_REFRESH_TOKEN.
   Mangler YT2_REFRESH_TOKEN, springer workflowet bare over (ingen fejl).
 
+## Familien og opskriften (27. dec 2026, Malthes valg. Vinder over alt nedenfor, hvor de er uenige)
+Malthe vil have videoer som @Xenost-j3i, @JustStudsStudios og @DannysFam. Ni af deres videoer er set igennem (seks hits, tre svage). **Lån måden at fortælle på, aldrig figurer, titler, replikker eller plots.**
+
+**Faste figurer.** Mindst to af dem er med i hver ny video, og de opfører sig altid ens:
+| Figur | I manus | Fast regel |
+|---|---|---|
+| Red (fortælleren) | `hero` | Bryder altid reglen. Rød kasket |
+| Grandpa | `grandpa` | Siger kun ét ord: "Nope." |
+| Grandma | `grandma` | Lille, bange for ingenting, løser alt med suppe (`hold=soup`, `pot`) |
+| Biscuit | `biscuit` | Hunden stjæler altid netop den vigtigste ting |
+| Mayor Pickle | `mayor` | Skurken: ny dum regel hver morgen. Taber altid |
+
+Kevin, mailman, baker, teacher og edna (gammel nabo) er biroller.
+
+**Opskriften**
+1. **0-3 sek.:** den skøre regel eller problemet, med det samme og tæt på. Første beat bruger `medium`, `close`, `react` eller `low`, ikke `far` eller `dive`.
+2. **Tre hurtige eksempler**, hvor det sidste er det mest skøre. Kun når de er sjove i sig selv, og højst én beat.
+3. **"But something was weird"** cirka en tredjedel inde.
+4. **Optrapning:** hver ting er vildere end den forrige.
+5. **Vendingen** forklarer figurens faste regel, gerne rørende.
+6. **Sidste linje er 1-4 ord** og vender noget fra starten om ("Nope." / "Needs salt."). Stop dér.
+- 40-55 sek. og 150-210 ord. Længden er ikke hemmeligheden: 42 sekunder kan slå 2½ minut.
+- Titel: kort og i jeg-form om figuren, fx "My Grandpa CAN'T Be Moved!". Historien starter stadig med "In this town,".
+- Kommentar-opfordring står i beskrivelsen, ikke i talen.
+
+**Ansigter.** Sæt `+face=` på alle i billedet: smile, laugh, sad, shock, neutral, scared, angry, smug, cry, talk. Mindst hver anden beat har `close` eller `react`, og ansigtet passer til følelsen. Brug højst to billeder uden figurer pr. video.
+**Tempo.** Ét billede pr. ca. 1,2 sek., altså 2-4 `shots` pr. beat.
+**Tekst.** Ordene i beatets andet felt bliver orange. Skriv 1-3 ord, som også bliver sagt.
+**Nye ting:** `hole`, `pot`, `moon` og `"nomoon": true` (ingen måne på himlen).
+**Forbilleder:** `2026-12-24-a0a`, `a0b` og `a0c` (i `queue/` eller `done/`).
+
 ## Verdener (nyt 26. dec 2026, efter Malthes forbilleder)
 Malthe har sendt tre videoer fra @jexarioo på Instagram: **sådan skal In This Town se ud**. Lav egne historier, figurer og verdener, aldrig en kopi.
 - Hver video har sin egen by. Sæt øverst i manus: `world` = town, spring, autumn, snow, harbor (hav, strand og både), seabed (havbund om natten), desert, candy eller magic, og `landmark` = clocktower, lighthouse, volcano, bigtree, ferris, castle, ship, wave eller none. Begge kan også stå i en enkelt scene, når historien skifter sted. Mangler `world`, vælges en ud fra titlen.
@@ -51,7 +82,7 @@ Kameraet finder selv afstanden, så alle kommer med. Hovedpersonen skal stå ved
 `auto/mix.cjs` bruger én fast melodi på alle videoer med `kind = town`, korte og lange: den, der står i `TOWN` (nu `"In This Town Roblox"`). Det er Malthes egen fil `roblox-in-this-town.mp3`, valgt 25. dec 2026. **Malthe oplyser, at han har bekræftelse på, at han må bruge lyden.** Skift den ikke uden hans ja. Stemmen i filen er fjernet, lydstyrken er jævnet, og den gentages uden hak (10,2 sek.). Melder YouTube en ophavsretssag på en video, så skriv det straks til Malthe, og foreslå at sætte `TOWN` tilbage til `"In This Town Slowed 1"`, som er vores egen melodi (`music/lav_tema.py`, CC0). Vælg en anden til én video med `"music"` i manus. Brug ikke anden lyd fra TikTok eller Myinstants uden Malthes ja: teksten "free to use" dér giver ingen rettigheder.
 `auto/mix.cjs` lægger selv musikken 16 dB under stemmen (målt over 250 Hz, så den kan høres på en telefon), falder ud i stilhedsmomentet og krediteres automatisk i beskrivelsen. Højst ét `whoosh` hvert 4. sekund.
 Sæt `"rate": 1.2` i manus: stemmen bliver lidt lysere, men taler ca. 3,5 ord i sekundet (1.32 gav 4,3 og var for hurtigt at følge med i).
-`town3d/town3d.js` klipper ca. hvert 1,7. sekund og bruger ét lille gulgrønt ord ad gangen.
+`town3d/town3d.js` klipper ca. hvert 1,2. sekund og bruger ét lille gulgrønt ord ad gangen (nøgleord er orange).
 
 ## Lange samlevideoer (4 om dagen)
 `.github/workflows/long-kanal2.yml` kører kl. ca. 08.41, 12.41, 16.41 og 20.41 dansk tid. `auto/long.cjs town` samler 8 historier (kun dem, der allerede er lagt op som Shorts; der skal være mindst 6 ubrugte) til én "In This Town Stories Compilation #N" i 16:9 (1280×720, ca. 9-10 min), som laves i 3D og lægges op som almindelig video. Brugte historier huskes i `town/long.json`.

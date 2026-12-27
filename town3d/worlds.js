@@ -181,12 +181,12 @@ export function makeWorlds(THREE) {
   const cache = {}, marks = {}; let cur = null, mark = null;
   return {
     // Viser verdenen; night/mood styrer himlen. Returnerer den aktive verden.
-    show(scene, name, { night, mood, sky, landmark: lm, x = 0, eyes, near }) {
+    show(scene, name, { night, mood, sky, landmark: lm, x = 0, eyes, near, nomoon }) {
       if (!cache[name]) { cache[name] = build(name); scene.add(cache[name].g) } Object.values(cache).forEach(c => { c.g.visible = c === cache[name] });
       cur = cache[name]; const t = cur.t, dark = !!(night || t.night), dang = mood === 'danger' && !dark;
       scene.background = dark ? cur.nightSky : dang ? cur.danger : sky === 'grey' ? cur.grey : cur.day; scene.fog = new THREE.Fog(dark ? '#1c3a94' : dang ? '#c06058' : sky === 'grey' ? '#b8c4d0' : t.sky[1], dark ? 60 : 75, dark ? 260 : 300);
       cur.wins.forEach((m, i) => { m.emissive.set(dark && i % 4 ? '#ffae3c' : '#000000'); m.color.set(dark ? '#5a4a3a' : '#8fd4ff') }); if (cur.lampM) cur.lampM.emissive.set(dark ? '#ffc861' : '#000000');
-      cur.glow.visible = cur.stars.visible = dark; cur.moon.forEach(m => { m.visible = dark; }); cur.cloudM.color.set(dark ? '#2c4080' : dang ? '#ff9a80' : '#ffffff'); cur.cloudM.emissive.set(dark ? '#101c4a' : dang ? '#803040' : '#9fb8d8');
+      cur.glow.visible = cur.stars.visible = dark; cur.moon.forEach(m => { m.visible = dark && !nomoon; }); cur.cloudM.color.set(dark ? '#2c4080' : dang ? '#ff9a80' : '#ffffff'); cur.cloudM.emissive.set(dark ? '#101c4a' : dang ? '#803040' : '#9fb8d8');
       Object.values(marks).forEach(m => { m.g.visible = false }); const k = lm || t.mark, key = k + '|' + name; mark = null;
       if (k !== 'none') { if (!marks[key]) { marks[key] = landmark(k, t.bare ? T.harbor : t); marks[key].top = new THREE.Group(); marks[key].top.add(marks[key].g); scene.add(marks[key].top) } mark = marks[key]; mark.g.visible = true; mark.winM.emissive.set(dark ? '#ffb84a' : k === 'volcano' ? '#ff5a10' : '#000000'); if (k === 'volcano') mark.winM.color.set('#ff8a2a'); if (mark.g.userData.eyes) mark.g.userData.eyes.visible = !!eyes;
         if (t.bare) cur.houses.forEach(h => { h.visible = k !== 'wave' }); if (k === 'lighthouse' && t.sea) mark.top.position.set(x - 1, -.8, 27); else if (k === 'ship') mark.top.position.set(x + 3, 3.2, -30); else if (k === 'wave') (mark.top.position.set(x, -1, near ? -30 : -44), mark.g.scale.y = near ? .52 : .56, mark.g.userData.eyes.scale.y = 1 / .52); else { const z = t.tall ? -52 : -40; mark.top.position.set(x + (k === 'volcano' ? 6 : 7), height(t, 0, z) - 1, z) } mark.pos = mark.top.position }

@@ -1,0 +1,381 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "My Dog Stole the MOON! 🌙",
+ "world": "harbor",
+ "landmark": "lighthouse",
+ "b": [
+  [
+   "In this town, my dog steals one thing every night. Last night, he stole the moon.",
+   "STOLE MOON",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:panic+at=-1.2+face=shock",
+     "biscuit:stand+at=.1,.6"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "low"
+    ],
+    "props": [
+     "moon@1.2,.5"
+    ],
+    "night": true,
+    "nomoon": true
+   }
+  ],
+  [
+   "On Monday it was a shoe. On Tuesday it was Mayor Pickle's pants.",
+   "SHOE PANTS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:panic+at=-.7+face=angry",
+     "biscuit:run+at=1.1"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "low"
+    ],
+    "nomoon": true
+   }
+  ],
+  [
+   "On Wednesday it was a car. He can't even drive.",
+   "CAR DRIVE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:panic+at=-1.4+face=scared",
+     "biscuit:stand+at=1.2,.8"
+    ],
+    "shots": [
+     "wide",
+     "close",
+     "medium"
+    ],
+    "props": [
+     "drivecar@0,-1"
+    ],
+    "nomoon": true
+   }
+  ],
+  [
+   "But without the moon, the whole town went wrong. The sea stopped. Nobody could sleep.",
+   "WRONG STOPPED SLEEP",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "kevin:sad+at=-.8+face=cry",
+     "linda:sad+at=.8+face=neutral"
+    ],
+    "shots": [
+     "skyline",
+     "close",
+     "react"
+    ],
+    "night": true,
+    "crowd": {
+     "n": 6,
+     "act": "sad"
+    },
+    "nomoon": true
+   }
+  ],
+  [
+   "Mayor Pickle banged on our door. Whoever took my moon goes to jail!",
+   "MOON JAIL",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "danger",
+    "cast": [
+     "mayor:point+at=.7+face=angry",
+     "hero:look+at=-.9+face=scared"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ],
+    "night": true,
+    "nomoon": true
+   }
+  ],
+  [
+   "So I hid it under my bed. The whole house glowed.",
+   "HID GLOWED",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:hide+at=-.8+face=scared",
+     "biscuit:look+at=1.8,.9"
+    ],
+    "shots": [
+     "medium",
+     "low"
+    ],
+    "props": [
+     "moon@.6,.4"
+    ],
+    "nomoon": true
+   }
+  ],
+  [
+   "I said, Grandpa, did you see a moon? Nope. He was getting a tan.",
+   "NOPE TAN",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:stand+at=-.5+face=smug",
+     "hero:talk+at=-1.9"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ],
+    "props": [
+     "moon@1,.4"
+    ],
+    "nomoon": true
+   }
+  ],
+  [
+   "I asked Biscuit why. He just rolled it out the door.",
+   "WHY DOOR",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:walk+at=-.2,.6",
+     "hero:look+at=-1.6+face=shock"
+    ],
+    "shots": [
+     "low",
+     "medium"
+    ],
+    "props": [
+     "moon@1,.6"
+    ],
+    "night": true,
+    "nomoon": true
+   }
+  ],
+  [
+   "I followed him past the school, past the boats, to the very last house.",
+   "LAST HOUSE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+at=0+face=scared",
+     "biscuit:walk+at=1.2,.5"
+    ],
+    "shots": [
+     "back",
+     "high",
+     "medium"
+    ],
+    "night": true,
+    "nomoon": true
+   }
+  ],
+  [
+   "An old woman was sitting there in the dark. Her lamp broke in the spring, and nobody came.",
+   "DARK NOBODY",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "edna:sad+at=.4+face=sad",
+     "hero:look+at=-1.2+face=sad"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ],
+    "night": true,
+    "nomoon": true
+   }
+  ],
+  [
+   "Biscuit put the moon in front of her. And she smiled.",
+   "SMILED",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "edna:reach+at=-.5+face=cry",
+     "biscuit:look+at=1.7,.5"
+    ],
+    "shots": [
+     "medium",
+     "close"
+    ],
+    "props": [
+     "moon@.7,.7"
+    ],
+    "nomoon": true
+   }
+  ],
+  [
+   "Then I saw the shoe. The pants. The car. He was never stealing.",
+   "NEVER STEALING",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=-.6+face=shock",
+     "biscuit:stand+at=.8,.6"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "close"
+    ],
+    "props": [
+     "box@-1.9,0",
+     "drivecar@0,-1.8"
+    ],
+    "night": true,
+    "nomoon": true
+   }
+  ],
+  [
+   "He was the only one who ever visited her.",
+   "ONLY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=-.6+face=cry",
+     "biscuit:look+at=.7,.5"
+    ],
+    "shots": [
+     "close",
+     "medium"
+    ],
+    "night": true,
+    "nomoon": true
+   }
+  ],
+  [
+   "So the whole town came with lights. She laughed, and threw the moon back up.",
+   "LIGHTS LAUGHED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "edna:cheer+at=-.6+face=laugh",
+     "hero:cheer+hold=candle+at=.9+face=laugh"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "low"
+    ],
+    "night": true,
+    "crowd": {
+     "n": 10,
+     "act": "cheer",
+     "mods": "hold=candle"
+    },
+    "weather": "confetti"
+   }
+  ],
+  [
+   "I was so proud of him. Then I woke up, and it was still dark.",
+   "PROUD DARK",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:look+at=0+face=scared"
+    ],
+    "shots": [
+     "close",
+     "low"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "Biscuit. Where is the sun?",
+   "SUN",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "biscuit:stand+at=0,.6",
+     "hero:look+at=-1.5+face=shock"
+    ],
+    "shots": [
+     "medium",
+     "close"
+    ],
+    "night": true,
+    "props": [
+     "fire@1.3,.4"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Dog Stole the MOON! 🌙",
+  "description": "My dog steals one thing every night. Last night it was the moon, and the mayor wants it back.\nComment what Biscuit should steal next.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town every day.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "dog",
+   "moon",
+   "funny"
+  ]
+ }
+}

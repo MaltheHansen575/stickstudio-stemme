@@ -50,6 +50,11 @@ function faceTex(kind, skin) {
   const brows = (a, b, y = 84) => { line(10, '#3a2214', 54, y + a, 104, y + b); line(10, '#3a2214', 202, y + a, 152, y + b) };
   if (kind === 'laugh') { line(9, '#1b1b1b', 60, 124, 80, 100, 102, 124); line(9, '#1b1b1b', 154, 124, 176, 100, 196, 124); brows(2, -4, 78); g.fillStyle = '#5a1420'; g.beginPath(); g.moveTo(84, 168); g.quadraticCurveTo(128, 164, 172, 168); g.quadraticCurveTo(166, 222, 128, 222); g.quadraticCurveTo(90, 222, 84, 168); g.fill(); g.fillStyle = '#fff'; g.fillRect(94, 169, 68, 11); el(128, 208, 22, 10, '#e2556b') }
   else if (kind === 'shock') { eyes(1.28); brows(-2, -12, 72); el(128, 198, 15, 21, '#5a1420') }
+  else if (kind === 'scared') { [76, 180].forEach(x => { el(x, 116, 34, 40, '#ffffff'); el(x, 118, 9, 11, '#0d0d0d') }); brows(8, -16, 62); g.fillStyle = '#5a1420'; g.beginPath(); g.roundRect(82, 182, 92, 44, 14); g.fill(); g.fillStyle = '#fff'; g.fillRect(88, 186, 80, 14); g.fillRect(88, 208, 80, 13) }
+  else if (kind === 'angry') { eyes(1.1); g.fillStyle = skin; g.fillRect(50, 88, 62, 22); g.fillRect(144, 88, 62, 22); line(15, '#3a2214', 50, 84, 110, 110); line(15, '#3a2214', 206, 84, 146, 110); g.fillStyle = '#5a1420'; g.beginPath(); g.roundRect(84, 180, 88, 40, 12); g.fill(); g.fillStyle = '#fff'; g.fillRect(90, 185, 76, 30); for (let k = 1; k < 5; k++) line(3, '#5a1420', 90 + k * 15, 185, 90 + k * 15, 215); line(3, '#5a1420', 90, 200, 166, 200) }
+  else if (kind === 'smug') { eyes(1.05); g.fillStyle = skin; g.fillRect(50, 90, 156, 26); line(9, '#3a2214', 56, 116, 104, 116); line(9, '#3a2214', 152, 116, 200, 116); brows(-10, 2, 76); line(10, '#6a2a22', 98, 200, 140, 214, 168, 180) }
+  else if (kind === 'cry') { eyes(1.15); brows(14, -12, 80); [70, 186].forEach(x => { g.fillStyle = '#5fc4ff'; g.beginPath(); g.roundRect(x - 9, 142, 18, 84, 9); g.fill() }); el(128, 200, 26, 18, '#5a1420'); el(128, 211, 14, 6, '#e2556b') }
+  else if (kind === 'talk') { eyes(1.1); brows(0, -6, 78); el(128, 198, 26, 20, '#5a1420'); g.fillStyle = '#fff'; g.fillRect(110, 181, 36, 8); el(128, 210, 14, 6, '#e2556b') }
   else if (kind === 'sad') { eyes(.95); brows(10, -8); line(8, '#6a2a22', 104, 204, 128, 182, 152, 204) }
   else if (kind === 'blink') { line(8, '#1b1b1b', 60, 124, 80, 132, 100, 124); line(8, '#1b1b1b', 156, 124, 176, 132, 196, 124); brows(0, 0); line(8, '#6a2a22', 106, 190, 128, 200, 150, 190) }
   else if (kind === 'neutral') { eyes(.95); brows(-2, 4); line(8, '#6a2a22', 108, 194, 148, 194) }
@@ -68,7 +73,7 @@ const LOOKS = {
   doctor: { skin: '#e8b48c', shirt: '#f4f6f8', pants: '#7fb3e0', coat: true, hairC: '#1b1b1b' },
   zombie: { skin: '#7fbf5a', shirt: '#6b5b4a', pants: '#3b3b4a', hairC: '#2b2b2b', torn: true },
   old: { skin: '#ffd9b8', shirt: '#9b7bb5', pants: '#5d5d6b', hairC: '#e8e8e8', glasses: true },
-  mayor: { skin: '#e8b48c', shirt: '#2c3e50', pants: '#2c3e50', tophat: true, hairC: '#3a2a1a' },
+  mayor: { skin: '#e8b48c', shirt: '#4f8f3a', pants: '#2f5a26', tophat: true, hairC: '#3a2a1a', inner: '#ffffff', stripe: '#ffd23f' },
   mom: { skin: '#f2c9a8', shirt: '#ff6fa5', pants: '#34495e', hairC: '#7a4a2a', long: true },
   dad: { skin: '#e8b48c', shirt: '#27ae60', pants: '#2b2b3a', hairC: '#2b1d14' },
 };
@@ -79,7 +84,7 @@ function makeChar(kind0, seed, mods = {}) {
   const R = rnd(seed * 97 + 13), pick = a => a[Math.floor(R() * a.length)];
   const L = { skin: pick(SKINS), shirt: pick(SHIRTS), pants: pick(PANTS), hairC: pick(HAIRC), long: R() < .35, ...(LOOKS[kind] || {}), ...(who || {}) };
   if (mods.hair) L.tophat = L.chef = L.clown = false;
-  const kid = kind === 'kid' || kind === 'hero', s = kid ? .82 : 1;
+  const kid = kind === 'kid' || kind === 'hero', s = L.s || (kid ? .82 : 1);
   const root = new THREE.Group(), body = new THREE.Group(); root.add(body);
   const legL = new THREE.Group(), legR = new THREE.Group(), armL = new THREE.Group(), armR = new THREE.Group(), neck = new THREE.Group();
   const lw = .44, lh = .9, tw = .9, th = .9, d = .45;
@@ -90,11 +95,11 @@ function makeChar(kind0, seed, mods = {}) {
   else if (!L.coat && !L.clown) body.add(at(box(.34, .06, .05, '#ffffff', .01), 0, lh + th - .03, z1));
   if (!L.coat) { body.add(at(box(tw + .03, .12, d + .03, '#4a2f1c', .02), 0, lh + .05, 0)); body.add(at(box(.16, .13, .04, '#ffd23f', .02), 0, lh + .05, z1 + .02)) }
   if (L.bag) { const st = box(.09, 1.25, .04, L.bag, .01); st.rotation.z = .72; body.add(at(st, 0, lh + th / 2, z1 + .03)); body.add(at(box(.34, .3, .16, L.bag, .04), .5, lh + .08, .16)) }
-  [legL, legR].forEach(g => { g.add(at(box(lw + .05, .17, d + .15, L.shoe || '#3a2a20', .05), 0, -lh + .1, .06)); g.add(at(box(lw + .06, .06, d + .17, '#f2ece0', .02), 0, -lh + .03, .06)) });
+  [legL, legR].forEach(g => { g.add(at(box(lw + .05, .17, d + .15, L.shoe || '#3a2a20', .05), 0, -lh + .1, .06)); g.add(at(box(lw + .06, .06, d + .17, '#cdbfa6', .02), 0, -lh + .02, .06)) });
   if (L.coat) { body.add(at(box(tw + .04, th * .98, .06, '#ffffff'), 0, lh + th / 2, d / 2 + .01)); body.add(at(box(.12, th * .9, .07, '#d0d6dc'), 0, lh + th / 2, d / 2 + .04)) }
   if (L.clown) [['#e74c3c', -.2, .2], ['#3a7bd5', .22, -.1], ['#27ae60', -.15, -.25]].forEach(([c, x, y]) => body.add(at(box(.16, .16, .03, c, .02), x, lh + th / 2 + y, d / 2 + .01)));
   [armL, armR].forEach((g, i) => { g.position.set((i ? 1 : -1) * (tw / 2 + .22), lh + th - .08, 0); const a = at(box(.42, .9, .42, L.coat ? '#ffffff' : L.shirt), 0, -.37, 0); g.add(a); const hand = at(box(.4, .2, .4, L.skin), 0, -.78, 0); skinM.push(hand); g.add(hand); g.add(at(box(.46, .1, .46, L.cuff || (L.coat ? '#dfe5ea' : inner || L.shirt), .03), 0, -.66, 0)); body.add(g) });
-  neck.position.set(0, lh + th, 0); body.add(neck);
+  neck.position.set(0, lh + th, 0); neck.scale.setScalar(1.3); body.add(neck);
   const hs = .56, head = box(hs, hs, hs, L.skin, .1); head.position.y = hs / 2 + .02; neck.add(head);
   const faceMat = new THREE.MeshBasicMaterial({ map: faceTex('smile', L.skin) });
   const face = new THREE.Mesh(new THREE.PlaneGeometry(hs * .86, hs * .86), new THREE.MeshStandardMaterial({ map: faceTex('smile', L.skin), roughness: .8 }));
@@ -127,12 +132,13 @@ function makeChar(kind0, seed, mods = {}) {
   root.scale.setScalar(s);
   return { root, body, legL, legR, armL, armR, neck, face, L, kid, kind, mane, s, expr: 'smile', setFace(k) { if (k !== this.expr) { this.expr = k; face.material.map = faceTex(k, L.skin); face.material.needsUpdate = true } } };
 }
-function makeDog(seed, mods = {}) {
-  const R = rnd(seed + 5), c = ['#c8874a', '#f2e2c4', '#3b2a20', '#9a9a9a'][Math.floor(R() * 4)];
+function makeDog(seed, mods = {}, biscuit) {
+  const R = rnd(seed + 5), c = biscuit ? '#e8a04a' : ['#c8874a', '#f2e2c4', '#3b2a20', '#9a9a9a'][Math.floor(R() * 4)];
   const root = new THREE.Group(), body = new THREE.Group(); root.add(body);
   body.add(at(box(.5, .4, .9, c, .08), 0, .55, 0)); body.add(at(box(.42, .4, .42, c, .08), 0, .85, .5));
   body.add(at(box(.16, .1, .12, '#222', .03), 0, .82, .74)); [-1, 1].forEach(sx => body.add(at(box(.1, .2, .08, '#5a3a22', .02), sx * .17, 1.08, .45)));
   [-1, 1].forEach(sx => body.add(at(box(.05, .06, .02, '#111', .01), sx * .1, .92, .72)));
+  if (biscuit) { [-1, 1].forEach(q => body.add(at(box(.17, .19, .02, '#ffffff', .02), q * .11, .94, .72), at(box(.08, .1, .03, '#111111', .01), q * .1, .93, .73))); body.add(at(box(.5, .12, .5, '#e3311b', .03), 0, .66, .42), at(box(.2, .2, .04, '#e3311b', .02), 0, .56, .68), at(box(.26, .22, .06, '#fff1dc', .04), 0, .8, .7), at(box(.14, .09, .1, '#222', .03), 0, .85, .75)) }
   const legs = []; [[-.15, .32], [.15, .32], [-.15, -.32], [.15, -.32]].forEach(([x, z]) => { const g = new THREE.Group(); g.position.set(x, .4, z); g.add(at(box(.14, .4, .14, c, .03), 0, -.2, 0)); body.add(g); legs.push(g) });
   const tail = new THREE.Group(); tail.position.set(0, .7, -.45); tail.add(at(box(.08, .08, .3, c, .03), 0, .05, -.12)); body.add(tail);
   if (mods.glass) { root.traverse(o => { if (o.isMesh) o.visible = false }); body.add(at(box(.58, .46, .7, '#e74c3c', .08), 0, .57, -.02), at(box(.5, .14, .2, '#ffd23f', .04), 0, .74, .3)) }
@@ -221,7 +227,7 @@ function updSnow(t, amount, center, rain, kind = rain ? 'rain' : 'snow') {
 const worldOf = sc => sc.world || (sc.set === 'snow' || sc.snowy ? 'snow' : 'town');
 function setEnv(sc, P) {
   const w = worldOf(sc), night = !!sc.night || !!theme(w).night, danger = sc.mood === 'danger' && !night;
-  WORLD.show(scene, w, { night: sc.night, mood: sc.mood, sky: sc.sky, landmark: sc.landmark, eyes: sc.eyes, near: sc.near, x: P.x > 200 ? 0 : P.x });
+  WORLD.show(scene, w, { night: sc.night, mood: sc.mood, sky: sc.sky, landmark: sc.landmark, nomoon: sc.nomoon, eyes: sc.eyes, near: sc.near, x: P.x > 200 ? 0 : P.x });
   hemi.intensity = night ? 1.7 : danger ? 1.5 : 2; hemi.color.set(night ? 0x6f8cff : danger ? 0xffb0a0 : 0xe6f2ff); hemi.groundColor.set(night ? 0x2a2f5a : theme(w).ground);
   sun.intensity = night ? 1.3 : danger ? 2 : 3; sun.color.set(night ? 0x9fb8ff : danger ? 0xffa27a : 0xfff0d2);
   roomWin.material.color.set(night ? 0x1c2f78 : 0x7cc8ff);
@@ -235,7 +241,7 @@ function parseCast(sc, i) {
   let list = sc.cast;
   if (!list) { list = ['hero:' + (sc.act || 'stand')]; const p = sc.props || []; if (p.includes('person')) list.push('adult', 'kid'); if (p.includes('zombie')) list.push('zombie'); if (p.includes('dog')) list.push('dog') }
   const rule = parseMods(sc.rule);
-  return list.map((s, k) => { const a = parseActor(s); if (!a.act && k === 0) a.act = sc.act; if (a.kind !== 'hero' && a.kind !== 'dog' && !a.mods.free) a.mods = { ...rule, ...a.mods }; return a });
+  return list.map((s, k) => { const a = parseActor(s); if (!a.act && k === 0) a.act = sc.act; if (!['hero', 'dog', 'biscuit'].includes(a.kind) && !a.mods.free) a.mods = { ...rule, ...a.mods }; return a });
 }
 const emoCache = {};
 function emoTex(k) { if (emoCache[k]) return emoCache[k]; const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d');
@@ -305,9 +311,10 @@ function actorFrame(c, b, t) {
     if (ch.mane) { const v = String(m.hair); ch.mane.forEach((mm, k) => { if (v === 'rainbow') HC.setHSL((k / 5 + t * .35) % 1, .9, .55); else if (v === 'mood' || v === 'true') HC.setHSL(MOOD[Math.floor((t - b.start) * 1.1 + c.ph * 1.7) % 6], .9, .52); else if (v === 'gold') HC.set(Math.sin(t * 9) > 0 ? '#ffd21f' : '#b8860b'); else if (v === 'turnblue') HC.set('#e8a13a').lerp(new THREE.Color('#2f7bff'), ease((dt / b.dur - .3 - (c.ph % 1.3) * .2) * 4)); else HC.set(v); mm.color.copy(HC) }) }
   }
   // ingen smil midt i en fare
-  if (face === 'smile' && ['tense', 'danger'].includes(b.scene.mood)) face = b.scene.mood === 'danger' || c.act === 'run' ? 'shock' : 'neutral';
+  if (face === 'smile' && ['tense', 'danger'].includes(b.scene.mood)) face = b.scene.mood === 'danger' || c.act === 'run' ? 'scared' : 'neutral';
+  if (c.act === 'talk' && !m.frozen && Math.sin(t * 19 + c.ph) > 0) face = 'talk';
   if (m.face) face = m.face; else if (b.scene.face && c === cast[0]) face = b.scene.face;
-  if (!m.frozen && face !== 'laugh' && face !== 'shock' && ((t + .5 + c.ph * 1.7) % 3.3) < .13) face = 'blink';
+  if (!m.frozen && ['smile', 'neutral', 'sad'].includes(face) && ((t + .5 + c.ph * 1.7) % 3.3) < .13) face = 'blink';
   ch.setFace(face);
   if (c.twin) { const tw = c.twin; tw.setFace(pose(tw, c.twinAct || c.act, t, c.ph)); if (!c.twinAct) tw.setFace(face) }
   if (c.rope) { const a = new THREE.Vector3(c.base.x + .5, .8, c.base.z - .6), z = r.position.clone(); z.y += .1; const d = z.clone().sub(a); c.rope.position.copy(a).addScaledVector(d, .5); c.rope.scale.y = d.length(); c.rope.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()) }
@@ -347,7 +354,7 @@ function setupBeat(i) {
   addProps(sc, P, inside);
   const list = parseCast(sc, i), n = list.length;
   list.forEach((c, k) => {
-    const ch = c.kind === 'dog' ? makeDog(c.mods.say || c.kind === 'dog' ? 10 + k : i * 10 + k, c.mods) : makeChar(c.kind, i * 31 + k * 7 + (c.kind === 'hero' ? 0 : 3), c.mods);
+    const ch = c.kind === 'dog' || c.kind === 'biscuit' ? makeDog(10 + k, c.mods, c.kind === 'biscuit') : makeChar(c.kind, i * 31 + k * 7 + (c.kind === 'hero' ? 0 : 3), c.mods);
     const off = n === 1 ? 0 : (k - (n - 1) / 2) * 1.6;
     ch.root.position.set(P.x + off, 0, P.z + (k === 0 ? .3 : -.3 - Math.abs(off) * .15)); ch.root.rotation.y = n > 1 ? -off * .12 : 0;
     if (inside && c.act === 'sit') { ch.root.position.set(P.x + 1.2, .45, P.z - 2.4); ch.root.rotation.y = .3 }
@@ -375,7 +382,7 @@ function shotsFor(b) {
   if (b.scene.oneShot) return [b.shot];
   const inside = ['room', 'house', 'school', 'hospital', 'lab', 'bunker', 'cellar', 'elevator'].includes(b.scene.set) && !b.scene.outside;
   const alt = { aerial: 'medium', wide: 'close', medium: 'close', close: 'medium', low: 'close', over: 'medium' };
-  const l0 = parseCast(b.scene, 0)[0], second = b.scene.shot2 || (b.scene.hook || (l0 && l0.mods.float) ? 'low' : null) || alt[b.shot] || 'medium', n = Math.max(1, Math.min(5, Math.round(b.dur / 1.75)));
+  const l0 = parseCast(b.scene, 0)[0], second = b.scene.shot2 || (b.scene.hook || (l0 && l0.mods.float) ? 'low' : null) || alt[b.shot] || 'medium', n = Math.max(1, Math.min(6, Math.round(b.dur / 1.25)));
   // tredje og fjerde klip viser noget nyt: ansigtet på den anden person, og scenen fra den modsatte side
   const c1 = cast[1], third = c1 && canClose(c1) ? 'react' : 'low';
   const s = []; for (let j = 0; j < n; j++) s.push([b.shot, second, third, b.shot][j % 4]);
@@ -458,8 +465,9 @@ function camFor(b, k, t) {
 }
 
 // ---------- tekst ----------
+const bare = w => w.toLowerCase().replace(/[^a-z0-9']/g, ''), isKey = (b, w) => bare(w).length > 2 && String(b.kw || '').split(/\s+/).some(k => bare(k) === bare(w));
 function wordAt(t) {
-  for (const b of beats) { if (t < b.start || t >= b.start + b.dur) continue; let cur = b === beats[0] ? b.words[0] || null : null; for (const w of b.words) if (t >= b.start + w.s - .02) cur = w; if (cur && t < b.start + cur.e + .35) return { w: cur.w, since: t - b.start - cur.s }; return cur ? { w: cur.w, since: t - b.start - cur.s } : null }
+  for (const b of beats) { if (t < b.start || t >= b.start + b.dur) continue; let cur = b === beats[0] ? b.words[0] || null : null; for (const w of b.words) if (t >= b.start + w.s - .02) cur = w; if (cur && t < b.start + cur.e + .35) return { w: cur.w, key: isKey(b, cur.w), since: t - b.start - cur.s }; return cur ? { w: cur.w, key: isKey(b, cur.w), since: t - b.start - cur.s } : null }
   return null;
 }
 function caption(t) {
@@ -468,7 +476,7 @@ function caption(t) {
   const S0 = Math.min(W, H) / 1080; let size = Math.round((word.length > 5 ? 108 : word.length > 3 ? 94 : 82) * S0); ctx.font = `800 ${size}px Cap`; while (ctx.measureText(word).width > W * .8 && size > 40 * S0) { size -= 4; ctx.font = `800 ${size}px Cap` }
   ctx.save(); ctx.translate(W / 2, H * (W > H ? .84 : .738)); ctx.scale(pop, pop); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.lineJoin = 'round'; ctx.lineWidth = size * .2; ctx.strokeStyle = '#141a08'; ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 10 * S0; ctx.shadowOffsetX = 4 * S0; ctx.shadowOffsetY = 6 * S0; ctx.strokeText(word, 0, 0); ctx.shadowColor = 'transparent';
-  ctx.fillStyle = '#d9ff2b'; ctx.fillText(word, 0, 0); ctx.restore();
+  ctx.fillStyle = c.key ? '#ff9a1f' : '#d9ff2b'; ctx.fillText(word, 0, 0); ctx.restore();
 }
 
 // Store tal, der tæller op

@@ -1,0 +1,385 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "My Grandpa CAN'T Be Moved! 💨",
+ "world": "spring",
+ "landmark": "clocktower",
+ "b": [
+  [
+   "In this town, the wind takes people. But my grandpa has never moved an inch.",
+   "WIND NEVER",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:panic+blow+tether+at=-1.1+face=scared",
+     "grandpa:sit+at=1,.2+face=smug"
+    ],
+    "shots": [
+     "medium",
+     "react",
+     "low"
+    ],
+    "props": [
+     "bench@1,-.1"
+    ],
+    "wind": true
+   }
+  ],
+  [
+   "It took the mailman. It took the baker. It took my math teacher, and nobody looked for her.",
+   "MAILMAN BAKER TEACHER",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mailman:panic+blow=1.2+float=1.4+at=-1.4+face=scared",
+     "baker:panic+blow=1+float=2.1+at=0+face=scared",
+     "teacher:panic+blow=1.1+float=1+at=1.4+face=shock"
+    ],
+    "shots": [
+     "medium",
+     "low",
+     "wide"
+    ],
+    "wind": true
+   }
+  ],
+  [
+   "Grandpa just sits on his bench, and says one word. Nope.",
+   "NOPE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+at=0,.2+face=smug",
+     "hero:look+at=-1.5+tether"
+    ],
+    "shots": [
+     "medium",
+     "low"
+    ],
+    "props": [
+     "bench@0,-.1"
+    ],
+    "wind": true
+   }
+  ],
+  [
+   "Mayor Pickle hates that bench. He pushed it. Nope. He tied it to his car. The car lost.",
+   "NOPE CAR LOST",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:reach+at=-1.3+face=angry",
+     "grandpa:sit+at=.6,.2+face=smug"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "low",
+     "react",
+     "wide"
+    ],
+    "props": [
+     "bench@.6,-.1",
+     "drivecar@0,-1.8"
+    ],
+    "wind": true
+   }
+  ],
+  [
+   "He sent six strong men. Grandpa was asleep. He still won.",
+   "ASLEEP WON",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+at=0,.4+face=neutral",
+     "mayor:point+at=-1.8+face=angry"
+    ],
+    "shots": [
+     "medium",
+     "react",
+     "low"
+    ],
+    "props": [
+     "bench@0,.1"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "reach",
+     "mods": "face=angry"
+    }
+   }
+  ],
+  [
+   "But something was weird. He never got up. Not for dinner. Not even for Grandma's soup.",
+   "WEIRD SOUP",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+hold=soup+at=-1.1+face=sad",
+     "grandpa:sit+at=.8,.2+face=sad"
+    ],
+    "shots": [
+     "medium",
+     "react",
+     "low"
+    ],
+    "props": [
+     "bench@.8,-.1"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "I said, Grandpa, are you stuck? He looked scared, and he held on tighter.",
+   "STUCK SCARED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "grandpa:sit+at=.7,.2+face=scared",
+     "hero:talk+at=-.9"
+    ],
+    "shots": [
+     "react",
+     "medium",
+     "low"
+    ],
+    "props": [
+     "bench@.7,-.1"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "Then the big wind came. My rope snapped, and up I went.",
+   "SNAPPED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:panic+float=2.4+blow=.6+at=0+face=scared"
+    ],
+    "shots": [
+     "medium",
+     "high",
+     "low"
+    ],
+    "wind": true,
+    "sky": "grey"
+   }
+  ],
+  [
+   "I was higher than the houses, screaming his name.",
+   "SCREAMING",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:panic+float=5+at=0+face=cry"
+    ],
+    "shots": [
+     "low",
+     "medium"
+    ],
+    "wind": true,
+    "sky": "grey"
+   }
+  ],
+  [
+   "And my grandpa, who never moves, stood up.",
+   "STOOD",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "grandpa:stand+at=0+face=angry"
+    ],
+    "shots": [
+     "close",
+     "low"
+    ],
+    "wind": true,
+    "sky": "grey",
+    "props": [
+     "bench@0,-.8"
+    ]
+   }
+  ],
+  [
+   "He jumped. He caught my shoe.",
+   "CAUGHT SHOE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "grandpa:cheer+float=1.2+at=.3+face=angry",
+     "hero:panic+float=3+at=.1+face=shock"
+    ],
+    "shots": [
+     "low",
+     "medium"
+    ],
+    "wind": true,
+    "sky": "grey"
+   }
+  ],
+  [
+   "Behind us, the bench flew away. Under it was a hole, and all the wind in town came out of it.",
+   "HOLE WIND",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:look+at=-1.6+face=shock",
+     "grandpa:look+at=1.6+face=scared"
+    ],
+    "shots": [
+     "medium",
+     "high",
+     "close",
+     "react"
+    ],
+    "props": [
+     "hole@0,.4"
+    ],
+    "wind": true,
+    "sky": "grey"
+   }
+  ],
+  [
+   "He was never stuck. He was holding it shut, since before I was born.",
+   "HOLDING SHUT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sad+at=.8+face=sad",
+     "hero:look+at=-.8+face=cry"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ],
+    "wind": true,
+    "sky": "grey",
+    "props": [
+     "hole@0,1.2"
+    ]
+   }
+  ],
+  [
+   "Then Grandma walked up, four feet tall, and dropped her soup pot on the hole.",
+   "SOUP POT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:cheer+at=-1.5+face=angry",
+     "hero:look+at=1.7+face=shock"
+    ],
+    "shots": [
+     "low",
+     "close",
+     "medium"
+    ],
+    "props": [
+     "pot@0,.4"
+    ],
+    "sky": "day"
+   }
+  ],
+  [
+   "Mayor Pickle smiled. So, can I have that bench now? Grandpa sat down on the pot.",
+   "BENCH POT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:talk+at=-1.3+face=smug",
+     "grandpa:sit+at=.7,.5+face=smug"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ],
+    "props": [
+     "pot@.7,.2"
+    ]
+   }
+  ],
+  [
+   "Nope.",
+   "NOPE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+at=0,.5+face=smug",
+     "mayor:sad+at=-1.7+face=angry"
+    ],
+    "shots": [
+     "medium"
+    ],
+    "props": [
+     "pot@0,.2"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Grandpa CAN'T Be Moved! 💨",
+  "description": "The wind takes everyone in this town, except my grandpa. He has not left his bench in years, and nobody knows why.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town every day.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "grandpa",
+   "family",
+   "wind"
+  ]
+ }
+}
