@@ -153,18 +153,6 @@
     "mood": "calm",
     "night": false
    }
-  ],
-  [
-   "Would you have taken the fourth seat in a boat built for three? Comment yes or no.",
-   "WOULD YOU?",
-   30,
-   {
-    "set": "ship",
-    "act": "point",
-    "props": [],
-    "mood": "calm",
-    "night": false
-   }
   ]
  ],
  "yt": {

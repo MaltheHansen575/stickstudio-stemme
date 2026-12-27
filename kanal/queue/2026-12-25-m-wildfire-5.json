@@ -147,18 +147,6 @@
     "mood": "calm",
     "night": false
    }
-  ],
-  [
-   "Would you have run uphill on day one? Be honest. Tell me in the comments.",
-   "WOULD YOU?",
-   10,
-   {
-    "set": "forest",
-    "act": "point",
-    "props": [],
-    "mood": "calm",
-    "night": false
-   }
   ]
  ],
  "yt": {

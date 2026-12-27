@@ -24,7 +24,7 @@ Malthe har sendt to lange overlevelsesfilm fra Facebook (Karry Foru og Ek Dk): *
 - Teksten er små hvide sætninger. Kun nøgleordet i beat 1 vises, stort og gult: hold det på 1-2 ord (`"1 YEAR"`). De andre nøgleord vises ikke.
 - Nævnes en mindre ting (reb, dåse, vand, nøgle ...), klippes der selv til et nærbillede af den. Ordene står i `ting.js`. `"things": false` i scenen slår det fra.
 - `look: "firetower"` (brandtårn udefra med flokken om benene, `empty: true` uden flok) og `look: "horde"` (flokken forfra) viser stedet uden hovedperson. Brug et af dem mindst hver 4. beat, når historien har zombier.
-- Historien: "du" bor et umuligt sted i et år (`"1 Year Living in ..."`), faste regler, dage der går, og en slutning med et valg.
+- Historien: "du" bor et umuligt sted i et år (`"1 Year Living in ..."`), faste regler, dage der går, og en slutning, der afgør det hele. Intet spørgsmål til seeren til sidst, og første sætning handler om "you".
 - Se på et manus uden at lave video: `node auto/stills.cjs manus.json udmappe`. Forbilledet er `kanal/prove-taarn.json`.
 - `look` i scenen giver et særligt sted oven på `set`: `cabin` (kahyt), `tower` (brandtårn), `control` (maskinrum), `rubble` (murbrokker), `lifeboat` (redningsbåd), `field` (mark med gård), `barn`, `bridge`, `river`, `library`, `incar` (inde i bilen, med `"snowy": true` for sne). Brug det altid, når det passer.
 - Siger teksten crowd, people, families, students eller lignende, og er `person` med i `props`, kommer der flere mennesker. Zombier kommer i flok ved `"mood": "danger"`.
