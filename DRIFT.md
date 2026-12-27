@@ -6,7 +6,7 @@ Den daglige opgave følger denne fil. Ret her, ikke i opgavens egen tekst, så a
 |---|---|---|---|
 | In This Town (YouTube) | `town/` | kører | 9:16, 3D (`town3d/`), ny byregel hver gang |
 | Stickmind (YouTube) | `kanal/` | kører | 9:16 Shorts og 16:9 lange film, stickman (`cine.js`) |
-| Facebook (Stickmind689) | `kanal-fb/` | kører | Stickmind-film på 8-10 min, 16:9, 4 om dagen kl. 9, 13, 18 og 21 (Malthes valg 27. dec 2026) |
+| Facebook (Stickmind689) | `kanal-fb/` | kører | Stickmind-film på 8-10 min, 16:9, 2 om dagen kl. 13 og 21 (færre og bedre, 27. dec 2026) |
 | Instagram (@inthistownredcap) | ingen, bruger `town/` | kører | Præcis de samme korte videoer som In This Town, på samme tid (Malthes valg 22. dec 2026). `instagram.yml` + `auto/upload-ig.cjs`. Skal ikke have egne manus |
 
 Kun kanaler med status "kører" får nye manus.
@@ -14,8 +14,8 @@ Kun kanaler med status "kører" får nye manus.
 ## Den daglige runde (én runde for alle kanaler)
 Brug så lidt forbrug som muligt: ingen underagenter, og læs kun de filer, der er nævnt.
 
-1. **Hent** `origin/main`. Tæl manus i køen for hver kanal, der kører, og se tiderne i `config.json` (Malthes valg 27. dec 2026: In This Town 9 Shorts om dagen, også på Instagram; Stickmind 6 Shorts på YouTube og 4 film på Facebook). Ligger der manus i en `failed/`-mappe, så ret dem og læg dem tilbage i køen.
-2. **Forbedr først** det næste døgns manus i køen efter "Kvalitet før antal" herunder. **Skriv så** til den kanal, der løber tør først. Mål: 2 døgns Shorts pr. kanal (18 til In This Town, 12 til Stickmind) og 8 film i `kanal-fb/queue` (op til fire nye pr. runde efter `kanal-fb/LÆSMIG.md`, hver film committes og pushes, når den er færdig). Den må ikke springes over, fordi Shorts-køerne er fulde. Skriv ingen lange film til YouTube. Kan du ikke nå det hele med god kvalitet, så skriv færre og sig det til Malthe. Stop efter en hel serie eller historie. Følg `LÆSMIG.md` og `laering.md` i kanalens mappe. **Skillene er faste trin, ikke et valg.** Hent `yt-hook`, `yt-title`, `yt-seo`, `yt-script` og `yt-human` én gang pr. runde, før du skriver (reglerne står i `CLAUDE.md`). For hvert manus:
+1. **Hent** `origin/main`. Tæl manus i køen for hver kanal, der kører, og se tiderne i `config.json` (27. dec 2026, Malthe: skru ned for mængden og meget op for kvaliteten: In This Town 5 Shorts om dagen, også på Instagram; Stickmind 3 Shorts på YouTube og 2 film på Facebook). Ligger der manus i en `failed/`-mappe, så ret dem og læg dem tilbage i køen. `parked/` er sorteret fra: læg dem ikke tilbage.
+2. **Forbedr først** det næste døgns manus i køen efter "Kvalitet før antal" herunder. **Skriv så** til den kanal, der løber tør først. Mål: 2 døgns Shorts pr. kanal (10 til In This Town, 6 til Stickmind) og 4 film i `kanal-fb/queue` (højst to nye pr. runde efter `kanal-fb/LÆSMIG.md`, hver film committes og pushes, når den er færdig). Skriv ikke flere, end målet kræver: tiden skal bruges på hver enkelt. Skriv ingen lange film til YouTube. Stop efter en hel serie eller historie. Følg `LÆSMIG.md` og `laering.md` i kanalens mappe. **Skillene er faste trin, ikke et valg.** Hent `yt-hook`, `yt-title`, `yt-seo`, `yt-script` og `yt-human` én gang pr. runde, før du skriver (reglerne står i `CLAUDE.md`). For hvert manus:
    - `yt-hook`: skriv 3 åbninger (resultat, problem, øjeblik), og brug den, der bedst passer til titlen.
    - `yt-title`: skriv mindst 5 titler med forskellige vinkler, og tag den bedste på højst 60 tegn. Kanalens titelform vinder over skillens formler.
    - `yt-seo`: de første to linjer i beskrivelsen siger, hvad folk vil søge på.
@@ -35,8 +35,10 @@ Malthe har givet længere tid pr. video, så hver video skal være meget bedre. 
 - **Slutningen:** svarer på det, første sætning lovede, og kan glide over i den første. Slut, når historien slutter: intet "Comment", "A or B" eller andet spørgsmål til seeren.
 - **Første sætning:** trækker seeren ind i scenen (Stickmind: "You wake up..."). Ingen navne, folk ikke kender.
 - **Ingen ren forklaring:** hver sætning har sit eget billede, hvor noget bevæger sig. En sætning, der kun forklarer (fx en løs "Real trick"), slettes eller spilles ud som handling.
-- **Ét spor:** Stickmind holder sig til én slags fare, nu zombieudbrud på kendte steder (vores bedste tal). Skift ikke emne fra serie til serie.
+- **Ét spor:** Stickmind holder sig til én slags fare, nu zombieudbrud på kendte steder (vores bedste tal; supermarked, skole, gård og hospital er brugt). Skift ikke emne fra serie til serie.
 - **Hits:** går en video 3 gange over kanalens normale, så lav de næste 5 i samme form. Døm ikke en idé før 20-30 videoer, og slet eller genupload aldrig en video.
+- **Detaljer i billedet:** hvert beat har sit eget udsnit og mindst én ting, der kan ses (In This Town: 2-3 forskellige `shots` pr. beat, rekvisitter, publikum, vejr, tid på døgnet; Stickmind: nyt sted eller ny ting i hvert beat, `look` hvor det passer). Lav stillbilleder af hele videoen, se dem, og ret det, der er tomt eller ens.
+- **Forbillederne i køen:** `2026-12-24-a*` (In This Town) og `2026-12-24-h-hospital-*` (Stickmind), også når de ligger i `done/`. Nye manus skal mindst være så gode.
 - **Anden gennemlæsning:** find det svageste sted, hvor du selv ville swipe, og skriv det om.
 
 ## Kommentarer (Malthe sagde ja til automatiske svar 25. dec 2026)

@@ -2,7 +2,7 @@
 
 - Stickmind-film på 8-10 min (16:9, 1280x720) til Facebook-siden Stickmind689 (Malthes valg 26. dec 2026).
 - `queue/` er køen, tages i alfabetisk rækkefølge. `done/` er dem der er lagt op. `kladde/` bliver aldrig lagt op. `state.json` husker tidspunkter og video-id.
-- `config.json`: `hours` = faste tidspunkter i dansk tid (nu kl. 9, 13, 18 og 21, Malthes valg 26. dec 2026), `paused: true` = pause.
+- `config.json`: `hours` = faste tidspunkter i dansk tid (nu kl. 13 og 21, færre og bedre fra 27. dec 2026), `paused: true` = pause.
 - Workflowet `.github/workflows/facebook-auto.yml` kigger hver time, laver videoen op til ca. 2 timer før, lægger musik på, tjekker den og lægger den op til tiden.
 - Nøglen er den samme som til Instagram: hemmeligheden IG_TOKEN i GitHub (systembrugeren "Stickmind uploder", udløber ikke), aldrig i filerne. Systembrugeren skal have adgang til siden i Business Suite. Side-id står i config.json som pageId.
 

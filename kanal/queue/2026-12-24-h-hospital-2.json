@@ -1,0 +1,202 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "green jacket",
+ "ti": "The Keys Were in My Hand, the Roof Was Locked (Part 2)",
+ "b": [
+  [
+   "Thirty zombies are running at you, and you're barefoot.",
+   "RUN",
+   1,
+   {
+    "set": "hospital",
+    "act": "run",
+    "props": [],
+    "mood": "danger",
+    "look": "horde",
+    "things": false
+   }
+  ],
+  [
+   "You slam a door behind you. It's a supply closet.",
+   "THE CLOSET",
+   1,
+   {
+    "set": "cellar",
+    "act": "hide",
+    "props": [
+     "door",
+     "shelf",
+     "box"
+    ],
+    "mood": "danger"
+   }
+  ],
+  [
+   "Hands hit the door. The handle starts to move.",
+   "THE HANDLE",
+   1,
+   {
+    "set": "cellar",
+    "act": "defend",
+    "props": [
+     "door",
+     "zombie"
+    ],
+    "mood": "danger"
+   }
+  ],
+  [
+   "You push a whole shelf against it. Bottles break everywhere.",
+   "THE SHELF",
+   1,
+   {
+    "set": "cellar",
+    "act": "carry",
+    "props": [
+     "shelf",
+     "door"
+    ],
+    "mood": "danger"
+   }
+  ],
+  [
+   "On the floor: a pair of nurse shoes, a flashlight and a roll of tape.",
+   "THREE THINGS",
+   1,
+   {
+    "set": "cellar",
+    "act": "look",
+    "props": [
+     "flashlight",
+     "box"
+    ],
+    "mood": "tense"
+   }
+  ],
+  [
+   "Your sister texts again. They follow light.",
+   "THEY FOLLOW LIGHT",
+   1,
+   {
+    "set": "cellar",
+    "act": "look",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "things": false
+   }
+  ],
+  [
+   "One percent. So you make a plan.",
+   "ONE PERCENT",
+   1,
+   {
+    "set": "cellar",
+    "act": "think",
+    "props": [
+     "phone",
+     "clock"
+    ],
+    "mood": "tense",
+    "things": false
+   }
+  ],
+  [
+   "You tape the flashlight to a wheelchair and switch it on.",
+   "THE TRAP",
+   1,
+   {
+    "set": "hospital",
+    "act": "reach",
+    "props": [
+     "flashlight",
+     "door"
+    ],
+    "mood": "tense"
+   }
+  ],
+  [
+   "You open the door and push the chair down the long hallway.",
+   "PUSH",
+   1,
+   {
+    "set": "hospital",
+    "act": "point",
+    "props": [
+     "flashlight",
+     "zombie"
+    ],
+    "mood": "danger"
+   }
+  ],
+  [
+   "The whole crowd chases the light, away from you.",
+   "IT WORKS",
+   1,
+   {
+    "set": "hospital",
+    "act": "hide",
+    "props": [],
+    "mood": "tense",
+    "look": "horde",
+    "things": false
+   }
+  ],
+  [
+   "You run the other way, up six floors, in shoes two sizes too small.",
+   "SIX FLOORS",
+   1,
+   {
+    "set": "elevator",
+    "act": "run",
+    "props": [
+     "door"
+    ],
+    "mood": "tense"
+   }
+  ],
+  [
+   "The key turns. The roof door opens.",
+   "THE ROOF",
+   1,
+   {
+    "set": "roof",
+    "act": "walk",
+    "props": [
+     "door"
+    ],
+    "mood": "tense"
+   }
+  ],
+  [
+   "Your sister is not there. Only her phone, still typing.",
+   "STILL TYPING",
+   1,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "phone"
+    ],
+    "mood": "danger",
+    "night": true,
+    "things": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Keys Were in My Hand, the Roof Was Locked (Part 2)",
+  "description": "The only way up is six floors, one elevator and a very loud sister.\n\nOne locked hospital, one night at a time.\n#survival #stickman #zombie #shorts",
+  "tags": [
+   "zombie",
+   "survival",
+   "hospital",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "green jacket",
+ "ti": "My Sister's Phone Was Typing by Itself (Part 3)",
+ "b": [
+  [
+   "Your sister's phone is typing, and she's nowhere on the roof.",
+   "WHO'S TYPING?",
+   2,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "phone"
+    ],
+    "mood": "danger",
+    "night": true,
+    "things": false
+   }
+  ],
+  [
+   "Then you see it. The messages were timed yesterday, to send one by one.",
+   "SENT YESTERDAY",
+   2,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "phone",
+     "clock"
+    ],
+    "mood": "tense",
+    "night": true,
+    "things": false
+   }
+  ],
+  [
+   "The last one says: I didn't want you to give up.",
+   "DON'T GIVE UP",
+   2,
+   {
+    "set": "roof",
+    "act": "sit",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "night": true,
+    "things": false
+   }
+  ],
+  [
+   "Below you, the parking lot is full of them.",
+   "THE PARKING LOT",
+   2,
+   {
+    "set": "street",
+    "act": "look",
+    "props": [],
+    "mood": "danger",
+    "look": "horde",
+    "night": true,
+    "things": false
+   }
+  ],
+  [
+   "Across the street, one window blinks. Three short, three long, three short.",
+   "S O S",
+   2,
+   {
+    "set": "roof",
+    "act": "point",
+    "props": [
+     "window",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Your sister learned that from you, when you were eight.",
+   "FROM YOU",
+   2,
+   {
+    "set": "house",
+    "act": "think",
+    "props": [
+     "lamp",
+     "bed"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "There's no way down the stairs. So you tie bed sheets together.",
+   "BED SHEETS",
+   2,
+   {
+    "set": "roof",
+    "act": "carry",
+    "props": [
+     "bed",
+     "box"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Your arms burn. The knot slips. You hang three floors up.",
+   "IT SLIPS",
+   2,
+   {
+    "set": "roof",
+    "act": "fall",
+    "props": [
+     "window"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "One of them looks up and reaches for your foot.",
+   "YOUR FOOT",
+   2,
+   {
+    "set": "street",
+    "act": "panic",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You swing, kick off the wall and land on top of an ambulance.",
+   "THE AMBULANCE",
+   2,
+   {
+    "set": "street",
+    "act": "fall",
+    "props": [
+     "zombie",
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The keys are in it. You turn on the siren and send it rolling downhill.",
+   "THE SIREN",
+   2,
+   {
+    "set": "car",
+    "act": "reach",
+    "props": [
+     "alarm",
+     "radio"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "They all follow the noise, and you walk across the empty street.",
+   "EMPTY STREET",
+   2,
+   {
+    "set": "street",
+    "act": "walk",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The door opens before you knock. She's holding your old flashlight.",
+   "SHE KEPT IT",
+   2,
+   {
+    "set": "house",
+    "act": "stand",
+    "props": [
+     "door",
+     "flashlight",
+     "person"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "You took your time, she says. And then she doesn't let go.",
+   "SHE HOLDS ON",
+   2,
+   {
+    "set": "house",
+    "act": "sit",
+    "props": [
+     "person",
+     "lamp",
+     "bed"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Sister's Phone Was Typing by Itself (Part 3)",
+  "description": "On the roof there's a phone, a rope of bed sheets and one person who won't open the door.\n\nOne locked hospital, one night at a time.\n#survival #stickman #zombie #shorts",
+  "tags": [
+   "zombie",
+   "survival",
+   "hospital",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

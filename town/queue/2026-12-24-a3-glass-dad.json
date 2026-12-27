@@ -1,0 +1,303 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Broken Promises Turn You to Glass 🫥",
+ "world": "harbor",
+ "landmark": "lighthouse",
+ "b": [
+  [
+   "In this town, every broken promise turns a piece of you to glass. This morning, I could see through my dad.",
+   "THROUGH DAD",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "dad:stand+glass+at=.7",
+     "hero:look+at=-.8"
+    ],
+    "shots": [
+     "medium",
+     "far",
+     "dive"
+    ],
+    "hook": "BREAK A PROMISE|TURN TO GLASS|dad is almost gone"
+   }
+  ],
+  [
+   "Most people here have one glass finger.",
+   "ONE FINGER",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "linda:talk+at=-.8",
+     "adult:point+at=.8"
+    ],
+    "shots": [
+     "high",
+     "medium"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "walk"
+    }
+   }
+  ],
+  [
+   "The mayor is glass up to his ears. He promised a swimming pool.",
+   "THE MAYOR",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:point+glass+say=Soon!+at=0",
+     "kid:sad+at=1.5"
+    ],
+    "shots": [
+     "low",
+     "react"
+    ],
+    "props": [
+     "podium@-1.2,0"
+    ]
+   }
+  ],
+  [
+   "But dad is my dad.",
+   "MY DAD",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:sad+at=0"
+    ],
+    "shots": [
+     "close"
+    ]
+   }
+  ],
+  [
+   "He promised to fix my bike. He promised the zoo. He promised Saturday.",
+   "SATURDAY",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "dad:talk+glass+say=Saturday.+at=.8",
+     "hero:stand+at=-.8"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "low"
+    ],
+    "props": [
+     "bike@1.9,-.4"
+    ]
+   }
+  ],
+  [
+   "At breakfast, his spoon floated by itself.",
+   "THE SPOON",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "dad:sit+glass+hold=soup+at=.6",
+     "hero:panic+at=-.8"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ],
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "So I made him a list, and we had until dark.",
+   "UNTIL DARK",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:point+hold=letter+at=-.6",
+     "dad:look+glass+at=.8"
+    ],
+    "shots": [
+     "medium",
+     "react"
+    ]
+   }
+  ],
+  [
+   "We started with the bike. He couldn't see his own hands.",
+   "THE BIKE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "dad:reach+glass+at=.5",
+     "hero:look+at=-.9"
+    ],
+    "shots": [
+     "close",
+     "medium"
+    ],
+    "props": [
+     "bike@0,.3",
+     "bench@1.8,-.5"
+    ]
+   }
+  ],
+  [
+   "The bus to the zoo had left. So we watched the gulls and gave them lion names.",
+   "LION NAMES",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:point+at=-.6",
+     "dad:laugh+glass+at=.7"
+    ],
+    "shots": [
+     "back",
+     "sea",
+     "medium"
+    ],
+    "sky": "party"
+   }
+  ],
+  [
+   "The sun was almost down, and one thing was left.",
+   "ONE LEFT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:look+at=-.5",
+     "dad:sad+glass+at=.7"
+    ],
+    "shots": [
+     "mark",
+     "close"
+    ],
+    "sky": "party"
+   }
+  ],
+  [
+   "It wasn't on my list. He'd promised it when I was born.",
+   "WHEN I WAS BORN",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "dad:think+glass+at=0"
+    ],
+    "shots": [
+     "close",
+     "close"
+    ],
+    "sky": "party"
+   }
+  ],
+  [
+   "I'll be there, he said.",
+   "I'LL BE THERE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "dad:talk+glass+say=I'll_be_there.+at=.6",
+     "hero:look+at=-.6"
+    ],
+    "shots": [
+     "react",
+     "low"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "And he sat down next to me, and he stayed.",
+   "HE STAYED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:sit+at=-.4",
+     "dad:sit+at=.4"
+    ],
+    "shots": [
+     "medium",
+     "high"
+    ],
+    "night": true,
+    "props": [
+     "porch"
+    ]
+   }
+  ],
+  [
+   "In this town, broken promises turn you to glass. Kept ones turn you back.",
+   "TURN YOU BACK",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+at=-.4",
+     "dad:walk+at=.4"
+    ],
+    "shots": [
+     "back",
+     "pull"
+    ],
+    "sky": "day"
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Broken Promises Turn You to Glass 🫥",
+  "description": "Break a promise and you start to disappear. This morning I could see the window through my dad.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "dad",
+   "family"
+  ]
+ }
+}
