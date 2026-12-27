@@ -100,6 +100,26 @@ export function makeWorlds(THREE) {
     else for (let i = 0; i < 7; i++) { const x = (R() - .5) * 1.8, z = (R() - .5) * 1.8; if (k === 'shells' && i < 1 && seed === 1) for (let p = 0; p < 5; p++) b.add('box', i ? '#ff7a4a' : '#ffd0b0', x + Math.cos(p * 1.257) * .13, .05, z + Math.sin(p * 1.257) * .13, .24, .07, .1, 0, -p * 1.257); else b.add(i % 2 ? 'rock' : 'dome', f(), x, .02, z, .07 + R() * .1, .06 + R() * .07, .07 + R() * .1, 0, R() * 3) }
     return b.geo();
   }
+  // ---------- ting langs husene og på gaden ----------
+  function dress(t, v) {
+    const b = new Build(v + 600), R = b.R, f = k => t.flower[k % t.flower.length], wd = '#9a6236', wl = '#b9834a', gr = t.white ? '#e8f2ff' : '#4bb03c';
+    if (v === 0) { b.add('cyl', wd, 0, .42, 0, .4, .84, .4); for (const y of [.18, .66]) b.add('cyl', '#4a4f58', 0, y, 0, .43, .08, .43); for (let k = 0; k < 9; k++) b.add('ball', k % 3 ? gr : f(k), Math.cos(k * 2.4) * .28, .98 + (k % 3) * .12, Math.sin(k * 2.4) * .28, .2) } // tønde med blomster
+    if (v === 1) { b.add('cyl', '#d62839', 0, .62, 0, .3, 1.1, .3).add('dome', '#d62839', 0, 1.16, 0, .34, .26, .34).add('cyl', '#8f1a26', 0, .08, 0, .36, .16, .36).box('#1b1b1b', 0, .98, .29, .34, .06, .04).box('#ffffff', 0, .72, .3, .3, .22, .03) } // postkasse
+    if (v === 2) { for (const [x, y] of [[-.5, 0], [.5, 0], [0, .55]]) { b.box(wl, x, y + .27, 0, .92, .5, .7).box(wd, x, y + .12, .36, .92, .07, .03).box(wd, x, y + .4, .36, .92, .07, .03); for (let k = 0; k < 8; k++) b.add('ball', [['#e74c3c', '#ff8a1c', '#7bd44b'][(x * 2 + 1) | 0]][0], x - .32 + (k % 4) * .21, y + .56, -.18 + Math.floor(k / 4) * .3, .13) } } // frugtkasser
+    if (v === 3) { b.box(wd, 0, .62, 0, 2, .1, .56).box(wd, 0, 1, -.26, 2, .16, .07).box(wd, 0, 1.24, -.28, 2, .16, .07); [-1, 1].forEach(q => b.box('#3a3f4a', q * .82, .3, 0, .09, .6, .5).box('#3a3f4a', q * .82, .95, -.28, .09, .7, .07)); b.box('#ffffff', .5, .7, .02, .42, .03, .3).box(f(0), -.5, .8, -.05, .42, .32, .16, .2) } // bænk med avis og pude
+    if (v === 4) { [-1, 1].forEach(q => b.add('tor', '#1b1b1b', q * .62, .42, 0, .38)); b.box(f(1), -.12, .74, 0, 1, .07, .07, 0, 0, .3).box(f(1), .3, .7, 0, .9, .07, .07, 0, 0, -.7).box(f(1), 0, 1, 0, .8, .07, .07).box('#222222', -.36, 1.1, 0, .32, .08, .18).box('#222222', .5, 1.2, 0, .07, .07, .6).box(wl, .78, 1, 0, .4, .3, .42); for (let k = 0; k < 4; k++) b.add('ball', f(k), .7 + (k % 2) * .16, 1.2, -.1 + (k >> 1) * .2, .11) } // cykel med kurv
+    if (v === 5) { b.box(wd, -.32, .6, 0, .08, 1.2, .08, 0, 0, .12).box(wd, .32, .6, 0, .08, 1.2, .08, 0, 0, -.12).box('#26352c', 0, .72, .05, .66, .84, .05).box('#ffffff', 0, .95, .09, .42, .05, .02).box('#ffd23f', -.04, .8, .09, .34, .05, .02).box('#ff9fb0', .03, .65, .09, .4, .05, .02); b.add('cyl', '#c96a3a', .72, .2, .1, .2, .4, .2); for (let k = 0; k < 6; k++) b.add('ball', k % 2 ? gr : f(k), .72 + Math.cos(k * 2) * .14, .5 + (k % 3) * .1, .1 + Math.sin(k * 2) * .14, .14) } // skilt
+    if (v === 6) { b.add('cyl', '#ffffff', 0, .72, 0, .6, .07, .6).add('cyl', '#3a3f4a', 0, .36, 0, .06, .72, .06).add('cyl', '#3a3f4a', 0, 1.6, 0, .04, 2.4, .04); for (let k = 0; k < 8; k++) b.add('box', k % 2 ? '#ffffff' : t.roof[0], Math.cos(k * .785) * .62, 2.62, Math.sin(k * .785) * .62, 1.25, .07, .54, 0, -k * .785, -.32); b.add('cyl', '#fffaf0', .22, .82, .1, .09, .14, .09).add('cyl', '#e8a13a', -.2, .8, .12, .13, .07, .13); [-1, 1].forEach(q => b.box(t.roof[1], q * .95, .45, 0, .46, .07, .46).box(t.roof[1], q * 1.16, .8, 0, .06, .7, .46).box('#3a3f4a', q * .95, .2, 0, .3, .42, .3)) } // cafébord
+    if (v === 7) { b.box('#f0a04a', 0, .24, 0, .26, .3, .5).box('#f0a04a', 0, .5, .24, .3, .28, .28).add('pyr', '#f0a04a', -.09, .7, .24, .08, .14, .08).add('pyr', '#f0a04a', .09, .7, .24, .08, .14, .08).box('#ffffff', 0, .44, .39, .16, .1, .03).box('#1b1b1b', -.07, .54, .385, .04, .06, .02).box('#1b1b1b', .07, .54, .385, .04, .06, .02).box('#f0a04a', .04, .46, -.34, .08, .5, .08, 0, .3).box('#d97f2a', 0, .4, -.04, .27, .02, .1).box('#5fc4ff', .5, .06, .3, .3, .1, .3) } // kat med vandskål
+    return b.geo();
+  }
+  function litter(t, v) { // fladt pynt på stenene: blade, småsten, duer og kloakdæksel
+    const b = new Build(v + 700), R = b.R, col = () => (t.clutter === 'grass' ? t.leaf : t.flower)[Math.floor(R() * Math.min(3, t.flower.length))]; b.ao = false;
+    if (v < 2) for (let k = 0; k < 11; k++) { const x = (R() - .5) * 1.7, z = (R() - .5) * 1.4; k % 3 ? b.box(col(), x, .05, z, .13, .015, .08, R() * 3) : b.add('rock', '#a99f90', x, .05, z, .05) }
+    else if (v === 2) { b.add('cyl', '#6d7480', 0, .04, 0, .5, .03, .5).add('cyl', '#4c525c', 0, .055, 0, .42, .02, .42); for (let k = -3; k < 4; k++) b.box('#7f8794', k * .11, .07, 0, .05, .02, .7 - Math.abs(k) * .1) }
+    else for (let k = 0; k < 3; k++) { const x = k * .5 - .5, z = (k % 2) * .4, a = R() * 3; b.add('ball', '#8d97a6', x, .2, z, .12, .11, .19, 0, a).add('ball', '#5b6b8c', x + Math.sin(a) * .14, .34, z + Math.cos(a) * .14, .08).box('#ff9a1f', x + Math.sin(a) * .24, .33, z + Math.cos(a) * .24, .04, .03, .08, a).box('#ff7f50', x, .05, z, .1, .08, .03) }
+    return b.geo();
+  }
   // ---------- folk i baggrunden ----------
   const SK = ['#ffd9b8', '#e8b48c', '#c68642', '#8d5524'], HA = ['#2b1d14', '#6b3f1e', '#e2b65a', '#b5452c', '#1b1b1b'];
   function folk(t, seed) {
@@ -144,8 +164,8 @@ export function makeWorlds(THREE) {
     const gg = new THREE.PlaneGeometry(260, 200, 104, 80); gg.rotateX(-Math.PI / 2); const p = gg.attributes.position, col = []; const A = new THREE.Color(t.ground), H = new THREE.Color(t.hill);
     for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i) - 20; p.setZ(i, z); p.setY(i, height(t, x, z)); C.copy(A).lerp(H, z < -13 ? 1 : 0).multiplyScalar(.9 + .1 * Math.sin(x * .7) * Math.sin(z * .9) + R() * .1); if (t.sea && z > 12) C.set('#f0d69a').multiplyScalar(.94 + R() * .08); col.push(C.r, C.g, C.b) }
     gg.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); gg.computeVertexNormals(); const gr = new THREE.Mesh(gg, new THREE.MeshLambertMaterial({ vertexColors: true })); gr.receiveShadow = true; g.add(gr);
-    if (!t.bare) { const tx = stoneTex(t.road, '#' + new THREE.Color(t.road).multiplyScalar(.62).getHexString()); tx.repeat.set(38, 2.1); const rd = new THREE.Mesh(new THREE.PlaneGeometry(200, 11), new THREE.MeshLambertMaterial({ map: tx })); rd.rotation.x = -Math.PI / 2; rd.position.set(0, .03, -.6); rd.receiveShadow = true; g.add(rd);
-      const kb = new Build(3); for (let x = -80; x < 80; x += 1.3) kb.add('box', t.trim === '#ffffff' ? '#efe6d6' : t.road, x, .1, -6.2, 1.2, .24, .34, 0, 0, 0, .08).add('box', '#efe6d6', x, .1, 5, 1.2, .24, .34, 0, 0, 0, .08); g.add(inst(kb.geo(), matV, [{ x: 0, z: 0 }], false)) }
+    if (!t.bare) { const tx = stoneTex(t.road, '#' + new THREE.Color(t.road).multiplyScalar(.62).getHexString()); tx.repeat.set(38, 2.7); const rd = new THREE.Mesh(new THREE.PlaneGeometry(200, 14.2), new THREE.MeshLambertMaterial({ map: tx })); rd.rotation.x = -Math.PI / 2; rd.position.set(0, .03, 1); rd.receiveShadow = true; g.add(rd);
+      const kb = new Build(3); for (let x = -80; x < 80; x += 1.3) kb.add('box', t.trim === '#ffffff' ? '#efe6d6' : t.road, x, .1, -6.2, 1.2, .24, .34, 0, 0, 0, .08).add('box', '#efe6d6', x, .1, 8.2, 1.2, .24, .34, 0, 0, 0, .08); g.add(inst(kb.geo(), matV, [{ x: 0, z: 0 }], false)) }
     // huse
     const nv = 7, spots = Array.from({ length: nv }, () => []), trees = Array.from({ length: 6 }, () => []), mk = t.tall ? tall : cottage; let n = Math.floor(R() * 9);
     const rows = t.bare ? [-47, -55, -63] : [-9.6, -20, -30, -40, -50, -61, -72];
@@ -156,7 +176,13 @@ export function makeWorlds(THREE) {
     w.houses = []; spots.forEach((L, i) => { const [b, wi] = mk(t.bare ? T.harbor : t, i + 1), wm = new THREE.MeshLambertMaterial({ color: '#8fd4ff' }); wins.push(wm); const a = inst(b, matV, L), q = inst(wi, wm, L, false); w.houses.push(a, q); g.add(a, q) });
     trees.forEach((L, i) => g.add(inst(plant(t, i), matV, L)));
     // småting på jorden, tættest hvor kameraet står
-    for (let v = 0; v < 4; v++) { const L = []; for (let k = 0; k < 420; k++) { const near = k % 3 > 0, x = (R() - .5) * 124; let z = near ? (R() < .45 ? -8.7 + R() * 2.3 : 5.2 + R() * 6) : -10 - R() * 20; if (t.bare || t.clutter === 'leaves') z = 9 - R() * 26; L.push({ x, z, y: height(t, x, z), s: .8 + R() * .8, r: R() * 6 }) } g.add(inst(clutter(t, v), matV, L, false)) }
+    for (let v = 0; v < 4; v++) { const L = []; for (let k = 0; k < 420; k++) { const near = k % 3 > 0, x = (R() - .5) * 124; let z = near ? (R() < .45 ? -8.7 + R() * 2.3 : 8.5 + R() * 5) : -10 - R() * 20; if (t.bare || t.clutter === 'leaves') z = 9 - R() * 26; L.push({ x, z, y: height(t, x, z), s: .8 + R() * .8, r: R() * 6 }) } g.add(inst(clutter(t, v), matV, L, false)) }
+    if (!t.bare) {
+      const D = Array.from({ length: 8 }, () => []), F = Array.from({ length: 4 }, () => []); let q = 0;
+      for (let x = -72; x < 74; x += 2.3 + R() * .8) if (Math.abs((x + 72) % 9) > .8) D[q++ * 5 % 8].push({ x, z: -6.75 + R() * .25, r: (R() - .5) * .5, s: 1 });
+      for (let k = 0; k < 150; k++) { const v = k % 11 === 0 ? 2 : k % 7 === 0 ? 3 : k % 2; F[v].push({ x: (R() - .5) * 124, z: v === 3 ? -4.9 + R() * 1.2 : -5 + R() * 12.4, r: v === 2 ? 0 : R() * 6, s: v === 2 ? 1 : .8 + R() * .5 }) }
+      D.forEach((L, v) => g.add(inst(dress(t, v), matV, L))); F.forEach((L, v) => g.add(inst(litter(t, v), matV, L, v === 3)));
+    }
     // lygter og guirlander
     const glow = [], lampL = []; if (!t.bare) { for (let x = -72; x < 74; x += 9) { lampL.push({ x, z: -5.7 }); glow.push([x, 3.75, -5.7]) } const l = new Build(5); l.box('#3a3f4a', 0, 1.7, 0, .13, 3.4, .13).box('#3a3f4a', 0, .2, 0, .4, .4, .4).box('#3a3f4a', 0, 3.45, 0, .5, .08, .5).add('pyr', '#3a3f4a', 0, 4.2, 0, .42, .35, .42, 0, Math.PI / 4); const lg = new Build(6); lg.ao = false; lg.box('#ffffff', 0, 3.75, 0, .36, .5, .36); const lm = new THREE.MeshLambertMaterial({ color: '#fff3c8' }); w.lampM = lm; g.add(inst(l.geo(), matV, lampL), inst(lg.geo(), lm, lampL, false));
       const bu = new Build(7); bu.ao = false; for (let s = 0; s < 8; s++) for (let k = 0; k < 14; k++) { const u = k / 13, x = -72 + s * 18 + u * 9; bu.add('gable', t.flower.concat(t.roof)[k % (t.flower.length + t.roof.length)], x, 5.2 - Math.sin(u * 3.14) * .9 , -5.5, .5, -.6, .05); bu.box('#5a4a3a', x + .33, 5.22 - Math.sin((u + .035) * 3.14) * .9, -5.5, .7, .03, .03) } g.add(inst(bu.geo(), matV, [{ x: 0, z: 0 }], false)) }

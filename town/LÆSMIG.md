@@ -21,7 +21,7 @@ Malthe vil have videoer som @Xenost-j3i, @JustStudsStudios og @DannysFam. Ni af 
 Kevin, mailman, baker, teacher og edna (gammel nabo) er biroller.
 
 **Opskriften**
-1. **0-3 sek.:** den skøre regel eller problemet, med det samme og tæt på. Første beat bruger `medium`, `close`, `react` eller `low`, ikke `far` eller `dive`.
+1. **0-3 sek.:** Kameraet starter højt over byen og flyver ned til figurerne (Malthes faste ønske, gentaget 27. dec). Første beat foregår derfor altid udenfor og skrives `"shots": ["drop", "close", "react"]`. Glemmes `drop`, sætter motoren det selv ind. Den skøre regel siges imens, og det mærkelige skal stå klar, hvor kameraet lander.
 2. **Tre hurtige eksempler**, hvor det sidste er det mest skøre. Kun når de er sjove i sig selv, og højst én beat.
 3. **"But something was weird"** cirka en tredjedel inde.
 4. **Optrapning:** hver ting er vildere end den forrige.
@@ -34,6 +34,7 @@ Kevin, mailman, baker, teacher og edna (gammel nabo) er biroller.
 **Ansigter.** Sæt `+face=` på alle i billedet: smile, laugh, sad, shock, neutral, scared, angry, smug, cry, talk. Mindst hver anden beat har `close` eller `react`, og ansigtet passer til følelsen. Brug højst to billeder uden figurer pr. video.
 **Tempo.** Ét billede pr. ca. 1,2 sek., altså 2-4 `shots` pr. beat.
 **Tekst.** Ordene i beatets andet felt bliver orange. Skriv 1-3 ord, som også bliver sagt.
+**Detaljer.** Motoren laver selv tøj, skæg, forklæde, ting langs husene, duer, blade, fugle og en møbleret stue. Manus giver resten: mindst én rekvisit, ting i hånden, publikum eller vejr i hver anden beat, og skift mellem gade, stue, dag og nat.
 **Nye ting:** `hole`, `pot`, `moon` og `"nomoon": true` (ingen måne på himlen).
 **Forbilleder:** `2026-12-24-a0a`, `a0b` og `a0c` (i `queue/` eller `done/`).
 
@@ -42,7 +43,6 @@ Malthe har sendt tre videoer fra @jexarioo på Instagram: **sådan skal In This 
 - Hver video har sin egen by. Sæt øverst i manus: `world` = town, spring, autumn, snow, harbor (hav, strand og både), seabed (havbund om natten), desert, candy eller magic, og `landmark` = clocktower, lighthouse, volcano, bigtree, ferris, castle, ship, wave eller none. Begge kan også stå i en enkelt scene, når historien skifter sted. Mangler `world`, vælges en ud fra titlen.
 - `shots` i scenen er en liste med ét billede pr. klip, ca. ét pr. 1,7 sek.: `aerial` (byen fra luften), `skyline`, `street`, `top`, `ground`, `mark` og `markup` (vartegnet), `back` (hovedpersonen bagfra mod byen), `sea` (bagfra mod havet) og figurbillederne `medium`, `close`, `wide`, `low`, `react`. Bland dem: ca. halvdelen skal vise verdenen.
 - **Inde** (`room`, `house`, `school`): brug kun `close`, `medium`, `wide`, `low` og `react`. `over`, `high`, `far` og `pull` giver et tomt billede.
-- **Første billede viser det mærkelige tæt på** (27. dec 2026): cirka 1 sekund på reglen, så langt væk. Sæt `shots` i beat 1 til `medium`, `far`, `dive`; uden `shots` sker det af sig selv. Er der `rule`, skal den ses i det første billede.
 - **Kameraet starter langt væk** (Malthes ønske 26. dec 2026: "Især med at kameraet starter langt væk og hele den måde POV fungerer"). Lige efter kommer `far` (hele byen helt ude fra), gerne fulgt af `dive` (én lang flyvetur ned bag hovedpersonen). Andre billeder: `high` (lille figur set oppefra), `pov` (set med hovedpersonens egne øjne, hænderne kan ses) og `pull` (kameraet trækker sig væk, godt som det sidste billede). Brug `pov` 3-5 gange, når hovedpersonen ser, møder eller rører noget. Hovedpersonen skal stå først i `cast`, og den, man ser på, som nummer to.
 - Til `pov`: `gaze: "up"` (ser op), `gaze: "moon"` (ser mod månen), `high: 30` (ser ned fra toppen af vartegnet).
 - `still: true` stopper vartegnet og skyerne (`still: 0.6` = midt i scenen), og `blink: true` giver et lys, der blinker tre gange i toppen. Nye ting: `lever` (rødt håndtag) og `ladder` (stige op i himlen).

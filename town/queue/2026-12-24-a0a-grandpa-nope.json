@@ -17,11 +17,11 @@
     "act": "look",
     "mood": "tense",
     "cast": [
-     "hero:panic+blow+tether+at=-1.1+face=scared",
+     "hero:panic+blow+tether+at=-1.9+face=scared",
      "grandpa:sit+at=1,.2+face=smug"
     ],
     "shots": [
-     "medium",
+     "drop",
      "react",
      "low"
     ],

@@ -40,12 +40,15 @@ const SKY = {
 
 // ---------- faces ----------
 const faceCache = {};
-function faceTex(kind, skin) {
-  const k = kind + skin; if (faceCache[k]) return faceCache[k];
-  const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+function faceTex(kind, skin, x = '') {
+  const k = kind + skin + x; if (faceCache[k]) return faceCache[k];
+  const c = document.createElement('canvas'); c.width = c.height = 512; const g = c.getContext('2d'); g.scale(2, 2);
   g.fillStyle = skin; g.fillRect(0, 0, 256, 256); g.lineCap = 'round';
   const line = (w, col, ...p) => { g.lineWidth = w; g.strokeStyle = col; g.beginPath(); g.moveTo(p[0], p[1]); p.length > 4 ? g.quadraticCurveTo(p[2], p[3], p[4], p[5]) : g.lineTo(p[2], p[3]); g.stroke() };
   const el = (x, y, rx, ry, col) => { g.fillStyle = col; g.beginPath(); g.ellipse(x, y, rx, ry, 0, 0, 7); g.fill() };
+  g.globalAlpha = .28; el(46, 168, 24, 15, '#ff5a4a'); el(210, 168, 24, 15, '#ff5a4a'); g.globalAlpha = 1;
+  if (x === 'fregner') [[36, 158], [50, 166], [62, 156], [194, 156], [206, 166], [220, 158]].forEach(([a, b]) => el(a, b, 3.4, 3.4, '#b8693c'));
+  if (x === 'rynker') { g.globalAlpha = .45; line(4, '#8a5a40', 70, 40, 128, 32, 186, 40); line(4, '#8a5a40', 80, 56, 128, 49, 176, 56); line(4, '#8a5a40', 32, 134, 24, 142, 20, 152); line(4, '#8a5a40', 224, 134, 232, 142, 236, 152); g.globalAlpha = 1 }
   const eyes = (r = 1, iris = '#5a3418') => [80, 176].forEach(x => { el(x, 122, 21 * r, 25 * r, '#ffffff'); el(x, 124, 14, 17, iris); el(x, 125, 8, 10, '#0d0d0d'); el(x + 5, 117, 4.5, 5, '#ffffff') });
   const brows = (a, b, y = 84) => { line(10, '#3a2214', 54, y + a, 104, y + b); line(10, '#3a2214', 202, y + a, 152, y + b) };
   if (kind === 'laugh') { line(9, '#1b1b1b', 60, 124, 80, 100, 102, 124); line(9, '#1b1b1b', 154, 124, 176, 100, 196, 124); brows(2, -4, 78); g.fillStyle = '#5a1420'; g.beginPath(); g.moveTo(84, 168); g.quadraticCurveTo(128, 164, 172, 168); g.quadraticCurveTo(166, 222, 128, 222); g.quadraticCurveTo(90, 222, 84, 168); g.fill(); g.fillStyle = '#fff'; g.fillRect(94, 169, 68, 11); el(128, 208, 22, 10, '#e2556b') }
@@ -77,7 +80,11 @@ const LOOKS = {
   mom: { skin: '#f2c9a8', shirt: '#ff6fa5', pants: '#34495e', hairC: '#7a4a2a', long: true },
   dad: { skin: '#e8b48c', shirt: '#27ae60', pants: '#2b2b3a', hairC: '#2b1d14' },
 };
-function makeChar(kind0, seed, mods = {}) {
+const shade = (c, k) => '#' + new THREE.Color(c).multiplyScalar(k).getHexString();
+// små pynteting uden skygge, så de er billige at tegne
+const bit = (w, h, d, c, r = 0) => { const m = box(w, h, d, c, r); m.castShadow = false; return m };
+function tag(txt, w, h, bg, fg) { const c = document.createElement('canvas'); c.width = 256; c.height = Math.round(256 * h / w); const g = c.getContext('2d'); if (bg) { g.fillStyle = bg; g.fillRect(0, 0, 256, c.height) } let z = c.height * .8; do g.font = `800 ${z}px Cap`; while (g.measureText(txt).width > 236 && (z -= 2) > 8); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = fg; g.fillText(txt, 128, c.height * .54); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshStandardMaterial({ map: t, roughness: .8, transparent: !bg })) }
+function makeChar(kind0, seed, mods = {}, lite = false) {
   const who = PEOPLE[kind0], kind = who ? who.base : kind0, skinM = [], hairM = [];
   // navngivne personer har altid samme tøj og hår; kun tilfældige folk skifter
   if (who || LOOKS[kind0]) seed = [...kind0].reduce((a, c) => a * 31 + c.charCodeAt(0) & 0xfffff, 7);
@@ -95,14 +102,14 @@ function makeChar(kind0, seed, mods = {}) {
   else if (!L.coat && !L.clown) body.add(at(box(.34, .06, .05, '#ffffff', .01), 0, lh + th - .03, z1));
   if (!L.coat) { body.add(at(box(tw + .03, .12, d + .03, '#4a2f1c', .02), 0, lh + .05, 0)); body.add(at(box(.16, .13, .04, '#ffd23f', .02), 0, lh + .05, z1 + .02)) }
   if (L.bag) { const st = box(.09, 1.25, .04, L.bag, .01); st.rotation.z = .72; body.add(at(st, 0, lh + th / 2, z1 + .03)); body.add(at(box(.34, .3, .16, L.bag, .04), .5, lh + .08, .16)) }
-  [legL, legR].forEach(g => { g.add(at(box(lw + .05, .17, d + .15, L.shoe || '#3a2a20', .05), 0, -lh + .1, .06)); g.add(at(box(lw + .06, .06, d + .17, '#cdbfa6', .02), 0, -lh + .02, .06)) });
+  [legL, legR].forEach(g => { g.add(at(box(lw + .05, .17, d + .15, L.shoe || '#3a2a20', .05), 0, -lh + .1, .06)); g.add(at(box(lw - .02, .06, d + .17, '#cdbfa6', .02), 0, -lh + .02, .06)); for (let k = 0; k < 4; k++) g.add(at(box(lw * .72, .02, .06, '#7d6a52', 0), 0, -lh - .015, -.14 + k * .14)) });
   if (L.coat) { body.add(at(box(tw + .04, th * .98, .06, '#ffffff'), 0, lh + th / 2, d / 2 + .01)); body.add(at(box(.12, th * .9, .07, '#d0d6dc'), 0, lh + th / 2, d / 2 + .04)) }
   if (L.clown) [['#e74c3c', -.2, .2], ['#3a7bd5', .22, -.1], ['#27ae60', -.15, -.25]].forEach(([c, x, y]) => body.add(at(box(.16, .16, .03, c, .02), x, lh + th / 2 + y, d / 2 + .01)));
   [armL, armR].forEach((g, i) => { g.position.set((i ? 1 : -1) * (tw / 2 + .22), lh + th - .08, 0); const a = at(box(.42, .9, .42, L.coat ? '#ffffff' : L.shirt), 0, -.37, 0); g.add(a); const hand = at(box(.4, .2, .4, L.skin), 0, -.78, 0); skinM.push(hand); g.add(hand); g.add(at(box(.46, .1, .46, L.cuff || (L.coat ? '#dfe5ea' : inner || L.shirt), .03), 0, -.66, 0)); body.add(g) });
   neck.position.set(0, lh + th, 0); neck.scale.setScalar(1.3); body.add(neck);
   const hs = .56, head = box(hs, hs, hs, L.skin, .1); head.position.y = hs / 2 + .02; neck.add(head);
-  const faceMat = new THREE.MeshBasicMaterial({ map: faceTex('smile', L.skin) });
-  const face = new THREE.Mesh(new THREE.PlaneGeometry(hs * .86, hs * .86), new THREE.MeshStandardMaterial({ map: faceTex('smile', L.skin), roughness: .8 }));
+  const fx = kind === 'hero' ? 'fregner' : kind === 'old' ? 'rynker' : '';
+  const face = new THREE.Mesh(new THREE.PlaneGeometry(hs * .86, hs * .86), new THREE.MeshStandardMaterial({ map: faceTex('smile', L.skin, fx), roughness: .8 }));
   face.position.set(0, hs / 2 + .02, hs / 2 + .002); neck.add(face); skinM.push(head, face);
   const hy = hs + .02;
   if (L.chef) { neck.add(at(box(hs + .06, .18, hs + .06, '#ffffff', .03), 0, hy + .02, 0)); neck.add(at(box(hs + .2, .3, hs + .2, '#ffffff', .12), 0, hy + .24, 0)) }
@@ -119,6 +126,26 @@ function makeChar(kind0, seed, mods = {}) {
   }
   // brillestel, så øjnene kan ses (før var glassene helt sorte)
   if (L.glasses) { [-1, 1].forEach(sx => [[.15, .018, 0, .066], [.15, .018, 0, -.066], [.018, .15, .066, 0], [.018, .15, -.066, 0]].forEach(([w, h, x, y]) => neck.add(at(box(w, h, .02, '#222', 0), sx * .083 + x, hs / 2 + .055 + y, hs / 2 + .02)))); neck.add(at(box(.03, .018, .02, '#222', 0), 0, hs / 2 + .06, hs / 2 + .02)) }
+  if (!lite) {
+    const nk = m => { hairM.push(m); neck.add(m) }, sk = m => { skinM.push(m); neck.add(m) }, dark = shade(L.pants, .68), z2 = z1 + .03;
+    sk(at(bit(.1, .1, .08, L.skin, .03), 0, .255, hs / 2 + .03)); if (!L.long) [-1, 1].forEach(q => sk(at(bit(.07, .15, .13, L.skin, .03), q * (hs / 2 + .025), .29, 0)));
+    [legL, legR].forEach((g, i) => { const q = i ? 1 : -1; g.add(at(bit(.2, .17, .02, dark), 0, -.2, d / 2 + .01), at(bit(.2, .02, .03, shade(L.pants, 1.5)), 0, -.12, d / 2 + .012), at(bit(lw + .03, .1, d + .03, shade(L.pants, 1.35)), 0, -lh + .24, 0), at(bit(.02, .5, .02, dark), q * .17, -.5, d / 2 + .01)); [0, .07].forEach(y => g.add(at(bit(.22, .025, .02, '#ffffff'), 0, -lh + .13 + y * .6, d / 2 + .15 - y))) });
+    [armL, armR].forEach((g, i) => { const q = i ? 1 : -1; g.add(at(bit(.43, .03, .43, shade(L.shirt, .72)), 0, -.22, 0), at(bit(.2, .22, .02, shade(L.shirt, .72)), 0, -.42, -.215)); const th = at(bit(.12, .17, .14, L.skin, .04), -q * .2, -.76, .14); skinM.push(th); g.add(th) });
+    [-1, 1].forEach(q => { const c = bit(.2, .13, .05, inner || shade(L.shirt, 1.25)); c.rotation.z = q * .5; body.add(at(c, q * .13, lh + th - .05, z2)) });
+    if (!L.coat && !L.clown) { body.add(at(bit(.2, .2, .02, shade(L.shirt, .78)), -.32, lh + .62, z1), at(bit(.2, .03, .03, shade(L.shirt, 1.3)), -.32, lh + .72, z1)); for (let k = 0; k < 3; k++) body.add(at(bit(.045, .045, .03, '#fff3d0'), .235, lh + .24 + k * .22, z2 + .02)) }
+    if (kid) legR.add(at(bit(.24, .2, .02, '#ffd23f'), 0, -.5, d / 2 + .02), at(bit(.16, .03, .03, '#c0392b'), 0, -.5, d / 2 + .025), at(bit(.03, .14, .03, '#c0392b'), 0, -.5, d / 2 + .025));
+    const stache = (c, w) => [-1, 1].forEach(q => { const m = bit(w, .075, .07, c, .03); m.rotation.z = -q * .28; nk(at(m, q * w * .46, .205, hs / 2 + .05)) });
+    const apron = c => { body.add(at(bit(.62, .86, .03, c), 0, lh + .38, z2 + .02), at(bit(.86, .06, .04, shade(c, .8)), 0, lh + .3, z2 + .03), at(bit(.36, .2, .03, shade(c, .88)), 0, lh + .12, z2 + .04)); for (let k = 0; k < 5; k++) body.add(at(bit(.09, .09, .03, '#e74c3c'), -.25 + k * .125, lh + .01, z2 + .03)) };
+    if (kind0 === 'hero') { const m = tag('R', .15, .15, null, '#e3311b'); neck.add(at(m, 0, hy + .02, hs / 2 + .058)) }
+    if (kind0 === 'grandpa') { stache('#f4f4f4', .2); body.add(at(bit(.03, .03, .03, '#ffd23f'), .3, lh + .4, z2)); for (let k = 0; k < 5; k++) body.add(at(bit(.035, .035, .02, '#ffd23f'), .3 - k * .06, lh + .4 - Math.sin(k / 4 * 3.14) * .08, z2)); [armL, armR].forEach(g => g.add(at(bit(.26, .2, .02, '#8a5a34'), 0, -.42, -.225))) }
+    if (kind0 === 'grandma') { const b = new THREE.Mesh(new THREE.IcosahedronGeometry(.2, 1), mat(L.hairC, { flatShading: true })); b.castShadow = true; nk(at(b, 0, hy + .3, -.05)); nk(at(bit(.5, .03, .03, '#c0392b'), 0, hy + .3, -.02)); apron('#fff1dc'); body.add(at(bit(.05, .42, .04, '#a9713c'), .1, lh + .3, z2 + .06), at(bit(.13, .15, .05, '#a9713c', .04), .1, lh + .52, z2 + .06)) }
+    if (kind0 === 'edna') { [-1, 1].forEach(q => nk(at(bit(.06, .06, .06, '#ffd23f'), q * (hs / 2 + .1), .16, .08))); for (let k = 0; k < 7; k++) body.add(at(bit(.06, .06, .05, '#fff7e8', .02), (k - 3) * .075, lh + th - .1 - Math.cos((k - 3) / 3 * 1.4) * .1, z2 + .04)) }
+    if (kind0 === 'mayor') { stache('#2a1a10', .17); [-1, 1].forEach(q => nk(at(bit(.045, .1, .06, '#2a1a10', .02), q * .165, .215, hs / 2 + .05))); const sa = tag('MAYOR', 1.2, .22, '#d62839', '#ffe27a'); sa.rotation.z = -.62; body.add(at(sa, 0, lh + .46, z2 + .035), at(bit(.17, .17, .04, '#ffd23f', .03), .29, lh + .2, z2 + .06)); neck.add(at(bit(hs * .8 + .02, .1, hs * .8 + .02, '#d62839'), 0, hy + .08, 0), at(bit(.12, .12, .03, '#ffd23f'), 0, hy + .08, hs * .4 + .02)) }
+    if (kind0 === 'baker') { apron('#ffffff'); stache('#5a3a22', .15) }
+    if (kind0 === 'mailman') { body.add(at(tag('MAIL', .3, .12, '#ffd23f', '#1f3a5f'), -.3, lh + .72, z2 + .01)); const st = bit(.08, 1.2, .03, '#7a4a2a'); st.rotation.z = -.72; body.add(at(st, 0, lh + .46, z2 + .02), at(bit(.4, .34, .16, '#7a4a2a', .04), -.52, lh + .06, .14), at(bit(.2, .13, .03, '#ffffff'), -.52, lh + .24, .16)) }
+    if (kind0 === 'kevin') [-1, 1].forEach(q => body.add(at(bit(.1, .8, .04, '#2f78c9'), q * .33, lh + .5, z2))), body.add(at(bit(.74, .8, .3, '#2f78c9', .06), 0, lh + .5, -d / 2 - .14));
+    if (kind0 === 'teacher') body.add(at(bit(.1, .4, .04, '#ffd23f'), 0, lh + .6, z2 + .02), at(bit(.05, .05, .3, '#ffd23f'), .3, lh + .74, .1));
+  }
   // hår der viser noget: stor manke i fem striber, så farven kan ses på en telefon
   let mane = null;
   if (mods.hair) { hairM.forEach(m => m.visible = false); mane = []; const cap = !!L.cap;
@@ -130,7 +157,7 @@ function makeChar(kind0, seed, mods = {}) {
   if (mods.hold && KIT.holds[mods.hold]) { const o = KIT.holds[mods.hold]();
     if (BIG.includes(mods.hold)) body.add(at(o, 0, lh + th * .5, .72)); else { o.rotation.x = Math.PI / 2; armR.add(at(o, 0, -.92, .1)) } }
   root.scale.setScalar(s);
-  return { root, body, legL, legR, armL, armR, neck, face, L, kid, kind, mane, s, expr: 'smile', setFace(k) { if (k !== this.expr) { this.expr = k; face.material.map = faceTex(k, L.skin); face.material.needsUpdate = true } } };
+  return { root, body, legL, legR, armL, armR, neck, face, L, kid, kind, mane, s, expr: 'smile', setFace(k) { if (k !== this.expr) { this.expr = k; face.material.map = faceTex(k, L.skin, fx); face.material.needsUpdate = true } } };
 }
 function makeDog(seed, mods = {}, biscuit) {
   const R = rnd(seed + 5), c = biscuit ? '#e8a04a' : ['#c8874a', '#f2e2c4', '#3b2a20', '#9a9a9a'][Math.floor(R() * 4)];
@@ -138,7 +165,7 @@ function makeDog(seed, mods = {}, biscuit) {
   body.add(at(box(.5, .4, .9, c, .08), 0, .55, 0)); body.add(at(box(.42, .4, .42, c, .08), 0, .85, .5));
   body.add(at(box(.16, .1, .12, '#222', .03), 0, .82, .74)); [-1, 1].forEach(sx => body.add(at(box(.1, .2, .08, '#5a3a22', .02), sx * .17, 1.08, .45)));
   [-1, 1].forEach(sx => body.add(at(box(.05, .06, .02, '#111', .01), sx * .1, .92, .72)));
-  if (biscuit) { [-1, 1].forEach(q => body.add(at(box(.17, .19, .02, '#ffffff', .02), q * .11, .94, .72), at(box(.08, .1, .03, '#111111', .01), q * .1, .93, .73))); body.add(at(box(.5, .12, .5, '#e3311b', .03), 0, .66, .42), at(box(.2, .2, .04, '#e3311b', .02), 0, .56, .68), at(box(.26, .22, .06, '#fff1dc', .04), 0, .8, .7), at(box(.14, .09, .1, '#222', .03), 0, .85, .75)) }
+  if (biscuit) { [-1, 1].forEach(q => body.add(at(box(.17, .19, .02, '#ffffff', .02), q * .11, .94, .72), at(box(.08, .1, .03, '#111111', .01), q * .1, .93, .73))); body.add(at(box(.5, .12, .5, '#e3311b', .03), 0, .66, .42), at(box(.2, .2, .04, '#e3311b', .02), 0, .56, .68), at(box(.26, .22, .06, '#fff1dc', .04), 0, .8, .7), at(box(.14, .09, .1, '#222', .03), 0, .85, .75), at(bit(.13, .13, .03, '#ffd23f', .03), 0, .5, .72), at(bit(.3, .02, .34, '#fff1dc'), .06, .765, -.15), at(bit(.02, .22, .26, '#fff1dc'), .26, .6, .1), at(bit(.1, .1, .03, '#ff7f9a', .03), .02, .73, .75)) }
   const legs = []; [[-.15, .32], [.15, .32], [-.15, -.32], [.15, -.32]].forEach(([x, z]) => { const g = new THREE.Group(); g.position.set(x, .4, z); g.add(at(box(.14, .4, .14, c, .03), 0, -.2, 0)); body.add(g); legs.push(g) });
   const tail = new THREE.Group(); tail.position.set(0, .7, -.45); tail.add(at(box(.08, .08, .3, c, .03), 0, .05, -.12)); body.add(tail);
   if (mods.glass) { root.traverse(o => { if (o.isMesh) o.visible = false }); body.add(at(box(.58, .46, .7, '#e74c3c', .08), 0, .57, -.02), at(box(.5, .14, .2, '#ffd23f', .04), 0, .74, .3)) }
@@ -204,21 +231,31 @@ function buildRoom() {
   schoolG = new THREE.Group(); schoolG.add(at(box(4.4, 2, .1, '#2f5d46', .02), -.8, 2.5, -3.85)); schoolG.add(at(box(4.6, .12, .2, '#7b4a2f', .02), -.8, 1.45, -3.8));
   [[-2.4, -.8], [0, -.8], [2.4, -.8], [-2.4, 1.6], [2.4, 1.6]].forEach(([x, z]) => { schoolG.add(at(box(1.4, .1, .9, '#d9b38c', .02), x, .9, z)); schoolG.add(at(box(.1, .85, .7, '#777', 0), x, .45, z)) }); room.add(schoolG);
   room.add(at(box(1.4, .8, .8, '#e3c08f', .04), 2.8, .4, -3.3)); room.add(at(box(.9, .14, 1, '#d63a3a', .04), -2.4, .07, 1.4));
+  // tapet, tæppe og småting, så stuen ser beboet ud
+  const wc = document.createElement('canvas'); wc.width = 512; wc.height = 256; const wg = wc.getContext('2d'); wg.fillStyle = '#8fc7c4'; wg.fillRect(0, 0, 512, 256); for (let k = 0; k < 16; k++) { wg.fillStyle = k % 2 ? '#86bfbc' : '#9ad0cc'; wg.fillRect(k * 32, 0, 32, 256) } for (let y = 0; y < 8; y++) for (let k = 0; k < 16; k++) { const X = k * 32 + 16, Y = y * 32 + (k % 2) * 16 + 8; wg.fillStyle = '#f6e7c4'; for (let a = 0; a < 4; a++) { wg.beginPath(); wg.arc(X + Math.cos(a * 1.57) * 3.4, Y + Math.sin(a * 1.57) * 3.4, 2.6, 0, 7); wg.fill() } wg.fillStyle = '#e8836a'; wg.beginPath(); wg.arc(X, Y, 2.1, 0, 7); wg.fill() }
+  const wt = new THREE.CanvasTexture(wc); wt.colorSpace = THREE.SRGBColorSpace; const wp = new THREE.Mesh(new THREE.PlaneGeometry(8, 3.6), new THREE.MeshStandardMaterial({ map: wt, roughness: .9 })); wp.receiveShadow = true; room.add(at(wp, 0, 2.7, -3.885));
+  const disc = (rr, c, y, x, z, h = .03) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(rr, rr, h, 36), mat(c)); m.receiveShadow = true; return at(m, x, y, z) };
+  [[2.5, '#c0392b'], [2.3, '#f6e7c4'], [2.1, '#2f78c9'], [1.5, '#f6e7c4'], [1.35, '#e8a13a'], [.6, '#c0392b']].forEach(([q, c], k) => room.add(disc(q, c, .055 + k * .006, .3, .9))); for (let k = 0; k < 40; k++) { const a = k / 40 * 6.28, f = bit(.05, .02, .22, '#f6e7c4'); f.rotation.y = -a + 1.57; room.add(at(f, .3 + Math.cos(a) * 2.58, .05, .9 + Math.sin(a) * 2.58)) }
+  [[-.75, 3.05, '#ffd15c'], [-.72, 2.25, '#ff9fb0']].forEach(([x, y, c], k) => room.add(at(bit(.62, .62, .06, '#7a4a28'), x, y, -3.84), at(bit(.5, .5, .07, c), x, y, -3.83), at(bit(.18, .2, .08, k ? '#8d5524' : '#ffd9b8'), x, y + .04, -3.82), at(bit(.28, .14, .08, '#2f6fe0'), x, y - .14, -3.82), at(bit(.2, .06, .09, '#e3311b'), x, y + .16, -3.82)));
+  const cl = disc(.36, '#7a4a28', 0, 0, 0, .06), cf = disc(.3, '#fffaf0', 0, 0, 0, .08); [cl, cf].forEach(m => { m.rotation.x = Math.PI / 2; m.position.set(3.25, 3.1, -3.8); room.add(m) }); room.add(at(bit(.03, .2, .02, '#222'), 3.25, 3.18, -3.74), at(bit(.15, .03, .02, '#222'), 3.31, 3.1, -3.74)); for (let k = 0; k < 12; k++) room.add(at(bit(.03, .03, .02, '#444'), 3.25 + Math.cos(k * .5236) * .25, 3.1 + Math.sin(k * .5236) * .25, -3.75));
+  const pot = new THREE.Group(); pot.add(disc(.3, '#d9622b', .3, 0, 0, .5), disc(.34, '#e8773a', .56, 0, 0, .1)); for (let k = 0; k < 11; k++) { const l = bit(.13, .8, .04, k % 2 ? '#3f9e4d' : '#57bf4c', .02); l.rotation.set(Math.sin(k * 2.4) * .6, k, Math.cos(k * 2.4) * .6); pot.add(at(l, Math.cos(k * 2.4) * .2, .95 + (k % 3) * .12, Math.sin(k * 2.4) * .2)) } room.add(at(pot, 3.35, 0, -1.6));
+  room.add(at(disc(.16, '#fffaf0', 0, 0, 0, .26), 2.55, .94, -3.2), at(bit(.16, .05, .05, '#fffaf0'), 2.74, .96, -3.2), at(disc(.12, '#e74c3c', 0, 0, 0, .18), 3.1, .9, -3.1)); [['#e74c3c', 0, 0], ['#ffd23f', .32, 0], ['#3a7bd5', .16, .28]].forEach(([c, x, y]) => room.add(at(bit(.27, .27, .27, c, .03), -3.3 + x, .17 + y, 1.6)));
+  const bo = new THREE.Mesh(new THREE.SphereGeometry(.26, 18, 14), mat('#ff8a1c')); bo.castShadow = true; room.add(at(bo, 3.3, .3, .6), at(bit(.54, .05, .06, '#ffffff'), 3.3, .3, .85)); [-.14, .14].forEach(q => room.add(at(bit(.2, .1, .4, '#a974ff', .05), -1.55 + q, .1, -.9), at(bit(.16, .05, .1, '#ffffff', .02), -1.55 + q, .17, -.95)));
 }
 buildRoom();
 
 // ---------- sne / regn ----------
 const NS = 2600, snowGeo = new THREE.BoxGeometry(.07, .07, .07), snow = new THREE.InstancedMesh(snowGeo, new THREE.MeshBasicMaterial({ color: 0xffffff }), NS);
-const PALC = ['#ff4d6d', '#ffd23f', '#3ec1d3', '#7bd389', '#b388ff', '#ff8a1c'].map(c => new THREE.Color(c)), WHITE = new THREE.Color('#ffffff'), GOLD = new THREE.Color('#ffc928'), BILLC = new THREE.Color('#4fae60'), RAINC = new THREE.Color('#9fc3e8');
+const PALC = ['#ff4d6d', '#ffd23f', '#3ec1d3', '#7bd389', '#b388ff', '#ff8a1c'].map(c => new THREE.Color(c)), PETAL = [0, 1, 2].map(() => new THREE.Color()), WHITE = new THREE.Color('#ffffff'), GOLD = new THREE.Color('#ffc928'), BILLC = new THREE.Color('#4fae60'), RAINC = new THREE.Color('#9fc3e8');
 snow.frustumCulled = false; scene.add(snow); const sR = rnd(3), sd = []; for (let i = 0; i < NS; i++) sd.push([sR() * 24 - 12, sR() * 14, sR() * 24 - 12, .6 + sR() * .8, sR() * 6]);
 const dummy = new THREE.Object3D();
 function updSnow(t, amount, center, rain, kind = rain ? 'rain' : 'snow') {
   const n = Math.floor(NS * amount); snow.count = n; snow.material.color.set(0xffffff);
-  const conf = kind === 'confetti', coin = kind === 'coins', paper = kind === 'bills' || kind === 'papers';
+  const pet = kind === 'petals', conf = kind === 'confetti' || pet, coin = kind === 'coins', paper = kind === 'bills' || kind === 'papers';
   for (let i = 0; i < n; i++) { const [x, y, z, sp, ph] = sd[i]; const yy = ((y - t * sp * (rain ? 9 : 1.4)) % 14 + 14) % 14;
     dummy.position.set(center.x + x + Math.sin(t * .8 + ph) * (rain ? 0 : .4), yy, center.z + z);
     if (paper) { dummy.scale.set(4.6, .3, 2.6); dummy.rotation.set(Math.sin(t * 2 + ph) * .9 + .6, ph, Math.cos(t * 1.7 + ph) * .7) } else if (conf) { dummy.scale.set(2.2, .4, 1.4); dummy.rotation.set(t * 3 + ph, t * 2 + ph, 0) } else if (coin) { dummy.scale.set(2.6, 2.6, .6); dummy.rotation.set(0, t * 6 + ph, 0) } else { dummy.scale.set(rain ? .3 : 1, rain ? 6 : 1, rain ? .3 : 1); dummy.rotation.set(0, 0, 0) }
-    dummy.updateMatrix(); snow.setMatrixAt(i, dummy.matrix); snow.setColorAt(i, conf ? PALC[i % PALC.length] : coin ? GOLD : kind === 'bills' ? BILLC : rain ? RAINC : WHITE) }
+    dummy.updateMatrix(); snow.setMatrixAt(i, dummy.matrix); snow.setColorAt(i, pet ? PETAL[i % 3] : conf ? PALC[i % PALC.length] : coin ? GOLD : kind === 'bills' ? BILLC : rain ? RAINC : WHITE) }
   if (snow.instanceColor) snow.instanceColor.needsUpdate = true;
   snow.instanceMatrix.needsUpdate = true;
 }
@@ -232,6 +269,10 @@ function setEnv(sc, P) {
   sun.intensity = night ? 1.3 : danger ? 2 : 3; sun.color.set(night ? 0x9fb8ff : danger ? 0xffa27a : 0xfff0d2);
   roomWin.material.color.set(night ? 0x1c2f78 : 0x7cc8ff);
 }
+
+// ---------- fugle over byen ----------
+const birds = Array.from({ length: 12 }, (_, k) => { const g = new THREE.Group(), wings = [-1, 1].map(q => { const w = new THREE.Group(); w.add(at(bit(.62, .05, .26, '#ffffff'), q * .31, 0, 0), at(bit(.2, .05, .2, '#5b6470'), q * .7, 0, 0)); g.add(w); return w }); g.add(at(bit(.2, .16, .6, '#ffffff'), 0, 0, 0), at(bit(.08, .07, .14, '#ff9a1f'), 0, 0, .36)); g.userData = { wings, k }; scene.add(g); return g });
+function updBirds(b, t) { birds.forEach(g => { const { wings, k } = g.userData, a = t * .35 + k * .52 + (k % 3) * .2, r = 13 + (k % 4) * 4; g.visible = !b.inside; g.position.set(b.P.x + Math.cos(a) * r, 14 + (k % 5) * 2.6 + Math.sin(t + k) * .5, Math.sin(a) * r + 6); g.rotation.y = -a; wings.forEach((w, i) => { w.rotation.z = (i ? 1 : -1) * Math.sin(t * 11 + k * 2) * .6 }) }) }
 
 // ---------- instruktør ----------
 const STAGES = [[-12, -2.4], [12, -2.4], [34, -2.4], [-34, -2.4], [-22, -2.4], [22, -2.4], [44, -2.4], [-44, -2.4]];
@@ -264,7 +305,7 @@ function addProps(sc, P, inside) {
 function spawnExtras(i, P, inside, night, rule, skip) {
   extras.forEach(e => e.ch.root.parent && e.ch.root.parent.remove(e.ch.root)); extras = [];
   const em = parseMods(rule); if (inside || skip || !Object.keys(em).length) return; const R = rnd(i * 13 + 7), n = night ? 2 : 6;
-  for (let k = 0; k < n; k++) { const ch = makeChar(R() < .3 ? 'kid' : 'adult', 500 + i * 17 + k, em), side = R() < .5 ? 1 : -1, dir = R() < .5 ? 1 : -1;
+  for (let k = 0; k < n; k++) { const ch = makeChar(R() < .3 ? 'kid' : 'adult', 500 + i * 17 + k, em, true), side = R() < .5 ? 1 : -1, dir = R() < .5 ? 1 : -1;
     const z = side > 0 ? -4.3 : -3.9; ch.root.position.set(P.x + (R() < .5 ? -1 : 1) * (7 + R() * 22), 0, z); ch.root.rotation.y = dir > 0 ? Math.PI / 2 : -Math.PI / 2; scene.add(ch.root); extras.push({ ch, mods: em, dir, sp: .9 + R() * .7, x0: ch.root.position.x, ph: R() * 6 }) }
 }
 // ---------- effekter der viser byens regel ----------
@@ -286,7 +327,7 @@ function addExtras(o, c, seed) {
 }
 function addCrowd(sc, P, i, list) {
   const w = sc.crowd; if (!w) return; const n = w.n || 10, m = parseMods(w.mods ?? sc.rule), R = rnd(i * 41 + 9);
-  for (let k = 0; k < n; k++) { const row = k % 2, x = (Math.floor(k / 2) - (Math.ceil(n / 2) - 1) / 2) * 1.25 + row * .6, kind = R() < .3 ? 'kid' : R() < .2 ? 'old' : 'adult', ch = makeChar(kind, 900 + i * 23 + k, m);
+  for (let k = 0; k < n; k++) { const row = k % 2, x = (Math.floor(k / 2) - (Math.ceil(n / 2) - 1) / 2) * 1.25 + row * .6, kind = R() < .3 ? 'kid' : R() < .2 ? 'old' : 'adult', ch = makeChar(kind, 900 + i * 23 + k, m, k > 5);
     ch.root.position.set(P.x + x, 0, P.z - 1.5 - row * 1.1); if (m.wall) { ch.root.position.x = P.x }
     scene.add(ch.root); const o = { ch, act: w.act || 'cheer', base: ch.root.position.clone(), ry: -x * .1, ph: R() * 6, mods: { ...m }, extra: [], crowd: true };
     if (m.float) o.mods.float = String((+m.float || 1) * (.7 + R() * .9)); if (m.wall) o.mods.wall = (k % 2 ? 'R' : 'L') + (2.2 + Math.floor(k / 2) * 1.5); if (m.mirror) delete o.mods.mirror; if (m.say) delete o.mods.say; crowd.push(o) }
@@ -378,7 +419,7 @@ function setupBeat(i) {
 }
 const canClose = c => !c.ch.dog && !['wall', 'float', 'upside', 'mirror', 'say', 'frozen', 'glass', 'scale', 'blow'].some(m => c.mods[m]) && !BIG.includes(c.mods.hold) && !['fall', 'sleep', 'sit', 'hide', 'walk', 'run', 'carry'].includes(c.act);
 function shotsFor(b) {
-  if (b.scene.shots) return b.scene.shots;
+  if (b.scene.shots) return opening(b, b.scene.shots);
   if (b.scene.oneShot) return [b.shot];
   const inside = ['room', 'house', 'school', 'hospital', 'lab', 'bunker', 'cellar', 'elevator'].includes(b.scene.set) && !b.scene.outside;
   const alt = { aerial: 'medium', wide: 'close', medium: 'close', close: 'medium', low: 'close', over: 'medium' };
@@ -389,13 +430,18 @@ function shotsFor(b) {
   // hvert andet beat udenfor starter med byen, så verdenen fylder lige så meget som figurerne
   const i = beats.indexOf(b); if (!inside && i > 0 && i % 2 && n > 1) s[0] = ['skyline', 'aerial', 'mark'][(i >> 1) % 3];
   // første billede viser det mærkelige tæt på, så langt væk; videoen slutter med, at kameraet trækker sig væk igen
-  if (!inside && i === 0) { s[0] = 'medium'; if (n > 1) s[1] = 'far'; } if (!inside && i === beats.length - 1 && i && n > 1) s[n - 1] = 'pull'; return s;
+  if (!inside && i === beats.length - 1 && i && n > 1) s[n - 1] = 'pull'; return opening(b, s);
+}
+// Malthes regel: enhver video starter højt oppe og flyver ned til figurerne ('drop'), også når manus glemmer det
+function opening(b, s) {
+  if (beats.indexOf(b) !== 0 || b.inside || ['drop', 'far', 'dive'].includes(s[0])) return s;
+  return ['drop', ...s.filter(q => !ENV.includes(q))];
 }
 // Billeder af selve verdenen. 'back' og 'sea' har hovedpersonen med bagfra; 'crowd' viser folk på gaden.
 // 'far' = hele byen fra meget langt væk, 'dive' = én lang flyvetur ned bag hovedpersonen, 'high' = lille figur set oppefra,
 // 'pov' = set med hovedpersonens egne øjne, 'pull' = kameraet trækker sig væk til sidst
 const ENV = ['far', 'dive', 'high', 'pov', 'pull', 'aerial', 'skyline', 'top', 'mark', 'markup', 'back', 'sea', 'street', 'ground'];
-const WEIGHT = { far: 1.7, dive: 2.4, pull: 1.8 }; // de lange kamerature får mere tid end de andre klip
+const WEIGHT = { drop: 2.2, far: 1.7, dive: 2.4, pull: 1.8 }; // de lange kamerature får mere tid end de andre klip
 const FOLKFRI = ['far', 'skyline', 'street', 'mark', 'markup', 'ground', 'aerial', 'top'], FAR = PORTRAIT ? [-14, 60, 106] : [-9, 34, 62]; // i det brede format ses byens kant, hvis kameraet er længere væk
 // hænderne i 'pov' hænger på kameraet
 // 'blink' i scenen: et lys, der blinker tre gange i toppen af vartegnet
@@ -431,6 +477,7 @@ function camFor(b, k, t) {
   const W1 = b.shots.map(q => WEIGHT[q] || 1), sum = W1.reduce((a, q) => a + q, 0); let si = 0, u = k * sum; while (si < W1.length - 1 && u >= W1[si]) u -= W1[si++]; b.shot = b.shots[si]; k = u / W1[si]; hands.visible = false;
   if (scene.fog) { b.fog ||= [scene.fog.near, scene.fog.far]; [scene.fog.near, scene.fog.far] = b.fog }
   if (ENV.includes(b.shot)) return envCam(b, ease(k), t);
+  const drop = b.shot === 'drop'; if (drop) b.shot = 'medium';
   const react = b.shot === 'react'; if (react) b.shot = 'close';
   const e = ease(k), lead = cast[react ? 1 : 0], hp = new THREE.Vector3();
   if (lead && !lead.ch.dog) lead.ch.neck.getWorldPosition(hp); else hp.set(b.focus.x, 1.3, b.focus.z);
@@ -453,6 +500,12 @@ function camFor(b, k, t) {
     const X = extents(b), top = b.scene.count ? .43 : .57, d = Math.max(PORTRAIT ? 4.3 : 5, (X.x1 - X.x0 + .35) / (.975 * W0 / H0), X.y1 / top) * (b.shot === 'wide' ? 1.18 : 1), cx = (X.x0 + X.x1) / 2, a = (si > 2 ? -1.4 : 1) * (b.shot === 'wide' ? lerp(-.38, -.28, e) : b.shot === 'low' ? lerp(.2, -.12, e) : lerp(.2, .1, e)), dd = d * lerp(1.05, .98, e), ly = .185 * d;
     cp = [cx + Math.sin(a) * dd, b.shot === 'low' ? .5 : ly + d * .07, gz + Math.cos(a) * dd]; look = [cx, ly, gz];
   } else if (b.shot === 'close') look[1] -= .12;
+  if (drop) { // starter over tagene, falder hurtigt og bremser blødt lige foran figurerne
+    const u = Math.min(1, k / .86), q = 1 - (1 - u) ** 2.3, sx = b.focus.x + (WORLD.mark && WORLD.mark.pos.z > 0 ? 22 : -9), // uden om fyrtårnet, som står foran byen
+      a = Math.max(0, 1 - q);
+    cp = [lerp(sx, cp[0], q), lerp(PORTRAIT ? 48 : 30, cp[1], q), lerp(PORTRAIT ? 70 : 46, cp[2], q)]; look = [look[0], lerp(3, look[1], q), lerp(-9, look[2], q)];
+    if (scene.fog) { scene.fog.near = b.fog[0] + 60 * a; scene.fog.far = b.fog[1] + 140 * a }
+  }
   const sh = b.scene.mood === 'danger' ? .05 : .015;
   camera.position.set(cp[0] + Math.sin(t * 1.7) * sh, cp[1] + Math.sin(t * 2.3 + 1) * sh, cp[2]);
   camera.lookAt(look[0] + Math.sin(t * 1.1) * sh, look[1], look[2]);
@@ -493,7 +546,7 @@ window.FRAME = (f, q = .9) => {
   const t = f / FPS; let i = beats.findIndex(b => t >= b.start && t < b.start + b.dur); if (i < 0) i = beats.length - 1;
   if (i !== curBeat) { setupBeat(i); curBeat = i }
   const b = beats[i], k = (t - b.start) / b.dur, sc = b.scene;
-  cast.forEach(c => actorFrame(c, b, t)); crowd.forEach(c => actorFrame(c, b, t)); updBurst(b, t);
+  cast.forEach(c => actorFrame(c, b, t)); crowd.forEach(c => actorFrame(c, b, t)); updBurst(b, t); updBirds(b, t);
   propObjs.forEach(o => { if (o.userData.drive) o.position.x = b.P.x + 5 - ((t - b.start) * 4.2 % 11) });
   extras.forEach(e => { e.ch.root.position.x = e.x0 + e.dir * e.sp * (t - b.start); e.ch.root.visible = Math.abs(e.ch.root.position.x - b.focus.x) > 2.5; pose(e.ch, 'walk', t * .8, e.ph); if (e.mods.float) e.ch.root.position.y = (+e.mods.float || 1) + Math.sin(t * 2 + e.ph) * .1; if (e.ch.mane) e.ch.mane.forEach(m => m.color.setHSL(MOOD[Math.floor(e.ph)], .9, .52)); if (e.mods.frozen) e.ch.root.position.x = e.x0; if (((t + e.ph) % 3.7) < .12) e.ch.setFace('blink'); else e.ch.setFace('smile') });
   propObjs.forEach(o => o.userData.flame && o.userData.flame.forEach((f, j) => { f.scale.set(1 + Math.sin(t * 20 + j) * .12, 1 + Math.sin(t * 13 + j * 2) * .2, 1) }));
@@ -501,10 +554,12 @@ window.FRAME = (f, q = .9) => {
   camFor(b, k, t); camera.updateMatrixWorld();
   blinker.visible = !!sc.blink && !b.inside && !!WORLD.mark && ((t - b.start) % 2.4) < 1.5 && ((t - b.start) % .5) < .28; if (blinker.visible) blinker.position.copy(WORLD.mark.pos).add(new THREE.Vector3(0, (MARKY[sc.landmark || theme(worldOf(sc)).mark] || 14) * ((sc.landmark || theme(worldOf(sc)).mark) === 'ferris' ? 1.8 : 1.15), 2));
   if (!b.inside) WORLD.frame(t, b.P.x, FOLKFRI.includes(b.shot) ? null : b.P.x, sc.landmark === 'wave' || sc.alone, sc.still === true ? 0 : sc.still ? Math.min(t, b.start + sc.still * b.dur) : t);
-  const wx = sc.weather || (sc.set === 'snow' && (sc.props || []).length ? 'snow' : (sc.props || []).includes('rain') ? ((sc.set === 'snow' || sc.snowy) ? 'snow' : 'rain') : null);
+  const air = !b.inside && !b.dark && { spring: 'petals', autumn: 'petals', town: 'petals', magic: 'petals' }[worldOf(sc)];
+  const wx = sc.weather || (sc.set === 'snow' && (sc.props || []).length ? 'snow' : (sc.props || []).includes('rain') ? ((sc.set === 'snow' || sc.snowy) ? 'snow' : 'rain') : air || null);
   let amt = wx ? (sc.snowAmt ?? .45) : 0; if (sc.snowRamp) amt = k < sc.snowRamp ? .08 : Math.min(1, .08 + (k - sc.snowRamp) * 3);
   if (wx === 'confetti' || wx === 'coins') amt = sc.snowAmt ?? (wx === 'coins' ? .12 : .35);
   if (wx === 'bills' || wx === 'papers') amt = sc.snowAmt ?? .05;
+  if (wx === 'petals') { amt = .035; const f = theme(worldOf(sc)).leaf; PETAL.forEach((c, j) => c.set(f[j % f.length])) }
   updSnow(t, b.inside && !['confetti', 'bills', 'papers'].includes(wx) ? 0 : amt, camera.position.clone().add(camera.getWorldDirection(new THREE.Vector3()).multiplyScalar(6)), wx === 'rain', wx || 'snow');
   renderer.render(scene, camera);
   ctx.filter = 'saturate(1.2) contrast(1.07)'; ctx.drawImage(gl, 0, 0); ctx.filter = 'none';
