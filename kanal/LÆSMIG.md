@@ -3,7 +3,7 @@
 - `queue/` er køen: hvert manus (JSON) bliver til én video. De tages i alfabetisk rækkefølge.
 - `done/` er dem der er lagt op. `state.json` husker hvornår og hvilket video-id.
 - `stats.json`: tal fra YouTube (hentes hver nat). `laering.md`: hvad der virker, og hvad der prøves af.
-- `config.json`: `shortHours` = klokkeslæt (dansk tid, kl. 24 = 0) med en Short, `longHours` = klokkeslæt med en lang film (springes over, når `long/` er tom), `leadHours` = hvor mange timer før videoen må laves, `paused: true` = pause. Malthe valgte 27. dec 2026 6 Shorts om dagen: kl. 10, 12, 15, 17, 18 og 20.
+- `config.json`: `shortHours` = klokkeslæt (dansk tid, kl. 24 = 0) med en Short, `longHours` = klokkeslæt med en lang film (springes over, når `long/` er tom), `leadHours` = hvor mange timer før videoen må laves, `paused: true` = pause. Fra 27. dec 2026 (færre og bedre): 3 Shorts om dagen kl. 12, 20 og 22.
 - Selve arbejdet laves af GitHub Actions (`.github/workflows/youtube-auto.yml`). Videoen laves i forvejen, og YouTube gør den selv offentlig præcis til tiden.
 - `failed/`: manus, der ikke bestod tjekket. Find fejlen, ret dem, og læg dem tilbage i `queue/`.
 - Login til YouTube ligger som hemmeligheder i GitHub (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN), aldrig i filerne.
@@ -22,6 +22,7 @@ Malthe har sendt to lange overlevelsesfilm fra Facebook (Karry Foru og Ek Dk): *
 - Figurerne har hvidt hoved, tyk sort streg, hår og tøj (`figur.js`). `sg` med "hat" eller "cap" giver en strikhue.
 - Stederne er tegnet med streg i dæmpede farver og blå nætter. Brug `night: true` tit.
 - Teksten er små hvide sætninger. Kun nøgleordet i beat 1 vises, stort og gult: hold det på 1-2 ord (`"1 YEAR"`). De andre nøgleord vises ikke.
+- Med `look: "horde"` må `zombie` og `person` ikke også stå i `props` (de tegnes oveni flokken).
 - Nævnes en mindre ting (reb, dåse, vand, nøgle ...), klippes der selv til et nærbillede af den. Ordene står i `ting.js`. `"things": false` i scenen slår det fra.
 - `look: "firetower"` (brandtårn udefra med flokken om benene, `empty: true` uden flok) og `look: "horde"` (flokken forfra) viser stedet uden hovedperson. Brug et af dem mindst hver 4. beat, når historien har zombier.
 - Historien: "du" bor et umuligt sted i et år (`"1 Year Living in ..."`), faste regler, dage der går, og en slutning, der afgør det hele. Intet spørgsmål til seeren til sidst, og første sætning handler om "you".

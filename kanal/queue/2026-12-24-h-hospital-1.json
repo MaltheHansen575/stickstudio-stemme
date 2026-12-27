@@ -1,0 +1,198 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "sg": "green jacket",
+ "ti": "You Wake Up in a Hospital Full of Zombies (Part 1)",
+ "b": [
+  [
+   "You wake up in a hospital bed, and the whole hallway is full of zombies.",
+   "DON'T MOVE",
+   1,
+   {
+    "set": "hospital",
+    "act": "look",
+    "props": [],
+    "mood": "danger",
+    "look": "horde",
+    "things": false
+   }
+  ],
+  [
+   "There's a needle in your arm. The bag above it is empty.",
+   "EMPTY BAG",
+   1,
+   {
+    "set": "hospital",
+    "act": "look",
+    "props": [
+     "bed"
+    ],
+    "mood": "tense",
+    "things": false
+   }
+  ],
+  [
+   "The clock says three. The calendar says you've slept for nine days.",
+   "NINE DAYS",
+   1,
+   {
+    "set": "hospital",
+    "act": "point",
+    "props": [
+     "clock",
+     "bed"
+    ],
+    "mood": "tense"
+   }
+  ],
+  [
+   "Your phone has two percent left, and one message from your sister.",
+   "2 PERCENT",
+   1,
+   {
+    "set": "hospital",
+    "act": "look",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "things": false
+   }
+  ],
+  [
+   "Don't use the stairs. I'm on the roof.",
+   "THE ROOF",
+   1,
+   {
+    "set": "hospital",
+    "act": "think",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "things": false
+   }
+  ],
+  [
+   "You pull out the needle and your feet touch the cold floor.",
+   "GET UP",
+   1,
+   {
+    "set": "hospital",
+    "act": "walk",
+    "props": [
+     "bed"
+    ],
+    "mood": "tense"
+   }
+  ],
+  [
+   "Outside your door, a nurse is standing with her face against the wall.",
+   "THE NURSE",
+   1,
+   {
+    "set": "hospital",
+    "act": "hide",
+    "props": [
+     "door",
+     "person"
+    ],
+    "mood": "danger"
+   }
+  ],
+  [
+   "Her keys hang from her belt. The roof door is locked.",
+   "THE KEYS",
+   1,
+   {
+    "set": "hospital",
+    "act": "think",
+    "props": [
+     "door",
+     "person"
+    ],
+    "mood": "tense"
+   }
+  ],
+  [
+   "You take off your socks, so your steps make no sound.",
+   "NO SOUND",
+   1,
+   {
+    "set": "hospital",
+    "act": "walk",
+    "props": [
+     "door"
+    ],
+    "mood": "tense"
+   }
+  ],
+  [
+   "One step. Two. You can hear her breathing.",
+   "ONE STEP",
+   1,
+   {
+    "set": "hospital",
+    "act": "reach",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger"
+   }
+  ],
+  [
+   "Your fingers close around the keys.",
+   "GOT THEM",
+   1,
+   {
+    "set": "hospital",
+    "act": "reach",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger"
+   }
+  ],
+  [
+   "And your phone lights up in your pocket.",
+   "IT BUZZES",
+   1,
+   {
+    "set": "hospital",
+    "act": "panic",
+    "props": [
+     "phone",
+     "zombie"
+    ],
+    "mood": "danger",
+    "things": false
+   }
+  ],
+  [
+   "She turns her head. Then the whole hallway turns with her.",
+   "THEY ALL TURN",
+   1,
+   {
+    "set": "hospital",
+    "act": "run",
+    "props": [],
+    "mood": "danger",
+    "look": "horde",
+    "things": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "You Wake Up in a Hospital Full of Zombies (Part 1)",
+  "description": "You wake up with a needle in your arm, and the nurses are not nurses anymore.\n\nOne locked hospital, one night at a time.\n#survival #stickman #zombie #shorts",
+  "tags": [
+   "zombie",
+   "survival",
+   "hospital",
+   "stickman",
+   "animation",
+   "shorts"
+  ]
+ }
+}

@@ -1,0 +1,308 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, My Baby Sister Sneezes Snow ❄️",
+ "world": "desert",
+ "landmark": "volcano",
+ "b": [
+  [
+   "In this town, my baby sister sneezes snow. And today is the hottest day ever.",
+   "SNOW SNEEZE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "girl:sneeze+scale=.6+sneeze=snow+at=.5",
+     "hero:look+at=-.9"
+    ],
+    "shots": [
+     "medium",
+     "far",
+     "dive"
+    ],
+    "hook": "HOTTEST DAY EVER|MY SISTER|sneezes snow"
+   }
+  ],
+  [
+   "The road melted. The candles bent. The mailman stuck to his own bike.",
+   "MELTING",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mailman:panic+at=0",
+     "hero:look+at=-1.5"
+    ],
+    "shots": [
+     "street",
+     "medium",
+     "low"
+    ],
+    "props": [
+     "bike@.6,0"
+    ],
+    "sky": "day"
+   }
+  ],
+  [
+   "Then the baker saw her sneeze.",
+   "HE SAW IT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "baker:point+at=-.8",
+     "girl:sneeze+scale=.6+sneeze=snow+at=.7"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "In one minute, the whole town was at our door.",
+   "OUR DOOR",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:stand+at=-.6",
+     "mayor:point+say=Sneeze!+at=.8"
+    ],
+    "shots": [
+     "high",
+     "medium"
+    ],
+    "crowd": {
+     "n": 14,
+     "act": "point"
+    }
+   }
+  ],
+  [
+   "They brought pepper.",
+   "PEPPER",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "linda:reach+hold=can+at=-.7",
+     "girl:stand+scale=.6+at=.7"
+    ],
+    "shots": [
+     "close",
+     "over"
+    ]
+   }
+  ],
+  [
+   "They brought feathers, and a cat, and a very dusty rug.",
+   "A DUSTY RUG",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+hold=duster+at=-.7",
+     "girl:look+scale=.6+at=.7"
+    ],
+    "shots": [
+     "medium",
+     "react"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "She sneezed and sneezed. Snow covered the street, and everybody cheered.",
+   "THEY CHEERED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "girl:sneeze+scale=.6+sneeze=snow+at=0"
+    ],
+    "shots": [
+     "low",
+     "skyline",
+     "medium"
+    ],
+    "weather": "snow",
+    "snowy": true,
+    "crowd": {
+     "n": 12,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "Except her. Her nose was red, and she was crying.",
+   "SHE CRIED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "girl:sad+scale=.6+at=0",
+     "hero:look+at=-1.2"
+    ],
+    "shots": [
+     "close",
+     "close"
+    ],
+    "weather": "snow",
+    "snowy": true
+   }
+  ],
+  [
+   "Again, said the mayor, holding the pepper.",
+   "AGAIN",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:point+hold=can+say=Again!+at=.8",
+     "girl:sad+scale=.6+at=-.7"
+    ],
+    "shots": [
+     "low",
+     "react"
+    ],
+    "snowy": true
+   }
+  ],
+  [
+   "I'm eight, and he's very tall.",
+   "VERY TALL",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=-.5",
+     "mayor:stand+scale=1.35+at=.8"
+    ],
+    "shots": [
+     "pov",
+     "low"
+    ],
+    "snowy": true
+   }
+  ],
+  [
+   "But I put my red cap on her head and said, she's done.",
+   "SHE'S DONE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:point+say=She's_done.+at=-.5",
+     "girl:stand+scale=.6+at=.5"
+    ],
+    "shots": [
+     "medium",
+     "close"
+    ],
+    "snowy": true
+   }
+  ],
+  [
+   "Nobody moved. Then the snow started to melt.",
+   "IT MELTED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:think+at=.9",
+     "hero:stand+at=-.4",
+     "girl:stand+scale=.6+at=.2"
+    ],
+    "shots": [
+     "high",
+     "mark"
+    ],
+    "sky": "day"
+   }
+  ],
+  [
+   "So grandma made a fan out of newspaper. Then everybody did.",
+   "A PAPER FAN",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+hold=letter+at=-.7",
+     "girl:laugh+scale=.6+at=.7"
+    ],
+    "shots": [
+     "medium",
+     "react"
+    ],
+    "crowd": {
+     "n": 10,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "In this town, my sister sneezes snow. But only when she feels like it.",
+   "ONLY WHEN SHE LIKES",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+at=-.4",
+     "girl:sneeze+scale=.6+sneeze=snow+at=.5"
+    ],
+    "shots": [
+     "close",
+     "pull"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, My Baby Sister Sneezes Snow ❄️",
+  "description": "It was the hottest day ever, and the whole town wanted one thing: my sister's sneeze.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "sister",
+   "snow"
+  ]
+ }
+}

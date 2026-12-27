@@ -1,0 +1,294 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Missing Someone Turns Your Hair Blue 💙",
+ "world": "snow",
+ "landmark": "clocktower",
+ "b": [
+  [
+   "In this town, your hair turns blue when you miss somebody. Grandpa's turned last night.",
+   "BLUE HAIR",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sad+hair=#2f7bff+at=.6",
+     "hero:look+at=-.8"
+    ],
+    "shots": [
+     "medium",
+     "wide",
+     "dive"
+    ],
+    "hook": "MISS SOMEONE|HAIR TURNS BLUE|grandpa's just did"
+   }
+  ],
+  [
+   "Kids get one blue hair when summer ends.",
+   "ONE HAIR",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "kevin:sad+at=-.6",
+     "girl:look+at=.8"
+    ],
+    "shots": [
+     "close",
+     "high"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "walk"
+    }
+   }
+  ],
+  [
+   "The mailman's turns blue every Sunday, when there's no mail.",
+   "SUNDAYS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mailman:sad+hair=#2f7bff+hold=letter+at=0"
+    ],
+    "shots": [
+     "medium",
+     "close"
+    ],
+    "sky": "grey"
+   }
+  ],
+  [
+   "But grandma was right there, sitting next to grandpa.",
+   "SHE'S RIGHT THERE",
+   "",
+   {
+    "set": "room",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "grandma:sit+at=.8",
+     "grandpa:sit+hair=#2f7bff+at=-.2"
+    ],
+    "shots": [
+     "medium",
+     "react"
+    ]
+   }
+  ],
+  [
+   "So who was he missing?",
+   "WHO?",
+   "",
+   {
+    "set": "room",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:think+at=0"
+    ],
+    "shots": [
+     "close"
+    ]
+   }
+  ],
+  [
+   "I asked him. He said, nobody.",
+   "NOBODY",
+   "",
+   {
+    "set": "room",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:talk+hair=#2f7bff+say=Nobody.+at=.7",
+     "hero:look+at=-.7"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "I asked grandma. She smiled and asked my name.",
+   "MY NAME",
+   "",
+   {
+    "set": "room",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "grandma:talk+say=Who_are_you?+at=.7",
+     "hero:sad+at=-.7"
+    ],
+    "shots": [
+     "react",
+     "close"
+    ]
+   }
+  ],
+  [
+   "That's when I understood.",
+   "OH",
+   "",
+   {
+    "set": "room",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=0"
+    ],
+    "shots": [
+     "close",
+     "wide"
+    ]
+   }
+  ],
+  [
+   "He was missing her, while she was sitting right there.",
+   "MISSING HER",
+   "",
+   {
+    "set": "room",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sad+hair=#2f7bff+at=-.4",
+     "grandma:look+at=.9"
+    ],
+    "shots": [
+     "medium",
+     "wide"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "So I found their old picture, under the clock in the square.",
+   "THE PICTURE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+hold=book+at=0"
+    ],
+    "shots": [
+     "mark",
+     "markup",
+     "close"
+    ],
+    "snowy": true
+   }
+  ],
+  [
+   "It showed them dancing, right here.",
+   "DANCING",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:cheer+at=-.6",
+     "grandma:cheer+at=.6"
+    ],
+    "shots": [
+     "high",
+     "medium"
+    ],
+    "night": true,
+    "weather": "confetti",
+    "snowy": true
+   }
+  ],
+  [
+   "I brought them both back, and grandpa held out his hand.",
+   "HIS HAND",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:reach+hair=#2f7bff+at=-.6",
+     "grandma:look+at=.6"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ],
+    "night": true,
+    "weather": "snow",
+    "snowy": true
+   }
+  ],
+  [
+   "She didn't know his name. But her feet knew the steps.",
+   "THE STEPS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:walk+hair=#2f7bff+at=-.5",
+     "grandma:walk+at=.5"
+    ],
+    "shots": [
+     "low",
+     "medium",
+     "far"
+    ],
+    "night": true,
+    "weather": "snow",
+    "snowy": true
+   }
+  ],
+  [
+   "In this town, missing somebody turns your hair blue. Dancing with them turns one hair back.",
+   "ONE HAIR BACK",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=-1.2",
+     "grandpa:cheer+hair=#2f7bff+at=.2",
+     "grandma:cheer+at=1"
+    ],
+    "shots": [
+     "back",
+     "pull"
+    ],
+    "night": true,
+    "snowy": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Missing Someone Turns Your Hair Blue 💙",
+  "description": "When you miss someone, your hair turns blue. Last night my grandpa's turned, and grandma was right next to him.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "grandpa",
+   "grandma"
+  ]
+ }
+}

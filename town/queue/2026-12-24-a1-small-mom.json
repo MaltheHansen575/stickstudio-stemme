@@ -1,0 +1,308 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "In This Town, Moms Shrink When Kids Grow 📏",
+ "world": "spring",
+ "landmark": "bigtree",
+ "b": [
+  [
+   "In this town, when a kid grows, their mom shrinks. This morning, mine fit in a teacup.",
+   "TEACUP",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:look+at=-.9",
+     "mom:stand+scale=.3+at=.6+say=Morning!"
+    ],
+    "shots": [
+     "medium",
+     "far",
+     "dive"
+    ],
+    "hook": "EVERY KID GROWS|EVERY MOM SHRINKS|mine is tiny"
+   }
+  ],
+  [
+   "Everybody here has a tiny mom.",
+   "TINY MOMS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "linda:talk+scale=.45+at=-.8",
+     "kid:stand+at=.8"
+    ],
+    "shots": [
+     "high",
+     "medium"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "walk"
+    }
+   }
+  ],
+  [
+   "The baker carries his in a bread basket, and she still tells him to wear a coat.",
+   "BREAD BASKET",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "baker:reach+hold=basket+at=-.7",
+     "linda:point+scale=.3+say=Coat!+at=.9"
+    ],
+    "shots": [
+     "medium",
+     "react"
+    ],
+    "props": [
+     "breadair@1.8,-.6"
+    ]
+   }
+  ],
+  [
+   "Kevin grew a whole inch in June. His mom had to move into a shoebox.",
+   "ONE INCH",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "kevin:cheer+scale=1.2+at=-.8",
+     "linda:sad+scale=.3+at=.9"
+    ],
+    "shots": [
+     "low",
+     "close"
+    ],
+    "props": [
+     "box@1,0"
+    ]
+   }
+  ],
+  [
+   "So I stopped growing. Or I tried.",
+   "I TRIED",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:think+at=0",
+     "mom:look+scale=.3+at=1.2"
+    ],
+    "shots": [
+     "close",
+     "medium"
+    ],
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "I skipped dinner. I slept standing up. I put a heavy book on my head.",
+   "HEAVY BOOK",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:stand+hold=book+at=-.3",
+     "mom:point+scale=.3+at=1.1"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "low"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "Mom watched me from the sugar bowl.",
+   "SUGAR BOWL",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mom:sad+scale=.25+at=0",
+     "hero:look+at=-1.2"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ],
+    "props": [
+     "table",
+     "cake@1,0"
+    ]
+   }
+  ],
+  [
+   "Stop it, she said. You're supposed to get big.",
+   "STOP IT",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mom:point+scale=.35+at=.5+say=Stop_it.",
+     "hero:sad+at=-.9"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "But then you'll disappear.",
+   "DISAPPEAR",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:sad+at=-.5",
+     "mom:look+scale=.35+at=.7"
+    ],
+    "shots": [
+     "close",
+     "close"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "She took me outside, to the big tree.",
+   "THE TREE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+at=0",
+     "mom:walk+scale=.3+at=.9"
+    ],
+    "shots": [
+     "back",
+     "mark"
+    ],
+    "sky": "party"
+   }
+  ],
+  [
+   "Under it sat every grandma in town, each one small enough to sit on a leaf.",
+   "ON A LEAF",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:sit+scale=.3+at=-.8",
+     "grandma:laugh+scale=.25+at=0",
+     "grandma:sit+scale=.3+at=.8"
+    ],
+    "shots": [
+     "markup",
+     "medium",
+     "pull"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "sit"
+    }
+   }
+  ],
+  [
+   "None of them were gone. They were just easier to carry.",
+   "EASIER TO CARRY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+at=-.7",
+     "grandma:cheer+scale=.3+at=.6"
+    ],
+    "shots": [
+     "pov",
+     "close"
+    ]
+   }
+  ],
+  [
+   "So I ate my dinner. All of it.",
+   "ALL OF IT",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:laugh+at=-.4",
+     "mom:cheer+scale=.25+at=.9"
+    ],
+    "shots": [
+     "medium",
+     "react"
+    ],
+    "props": [
+     "table"
+    ]
+   }
+  ],
+  [
+   "In this town, when a kid grows, their mom shrinks. Mine rides in my pocket, and she still says wear a coat.",
+   "WEAR A COAT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:walk+at=0",
+     "mom:point+scale=.2+say=Coat!+at=.8"
+    ],
+    "shots": [
+     "close",
+     "pull"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Moms Shrink When Kids Grow 📏",
+  "description": "Every time a kid grows, their mom gets smaller. This morning, mine fit on the kitchen table.\n\nEvery town has a strange rule. Follow for the next one.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "mom",
+   "family"
+  ]
+ }
+}
