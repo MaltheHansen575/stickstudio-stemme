@@ -1,0 +1,1262 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "a": "16:9",
+ "sg": "red jacket",
+ "ti": "30 Days on a Dead Cruise Ship (Full Story)",
+ "b": [
+  [
+   "At three in the morning somebody knocks on your cabin door, and the captain has already been dead for an hour.",
+   "30 DAYS",
+   1,
+   {
+    "set": "ship",
+    "act": "panic",
+    "props": [
+     "door",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You are on a cruise ship, eight hundred kilometers from land. The engines stopped just after midnight.",
+   "YOU ARE",
+   1,
+   {
+    "set": "ship",
+    "act": "look",
+    "props": [
+     "bed",
+     "window"
+    ],
+    "mood": "tense",
+    "night": true,
+    "look": "cabin"
+   }
+  ],
+  [
+   "A voice on the speakers said stay in your rooms. Then the voice started coughing and did not stop.",
+   "A VOICE",
+   1,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [],
+    "mood": "tense",
+    "night": true,
+    "look": "cabin"
+   }
+  ],
+  [
+   "The knock comes again. It is slow and wet, and whoever it is does not say a word.",
+   "THE KNOCK",
+   1,
+   {
+    "set": "ship",
+    "act": "knock",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Your phone has no signal. It says thirty one percent, and you turn it off right away.",
+   "YOUR PHONE",
+   1,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [
+     "phone"
+    ],
+    "mood": "tense",
+    "night": true,
+    "look": "cabin"
+   }
+  ],
+  [
+   "You push the bed against the door and sit on the floor until the sky turns grey.",
+   "YOU PUSH",
+   1,
+   {
+    "set": "ship",
+    "act": "hide",
+    "props": [
+     "door",
+     "bed"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You try to remember the safety drill from the first day. You were looking at your drink the whole time.",
+   "YOU TRY",
+   1,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": true,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Under the bed there is one orange life vest with a whistle. You put it on and feel a little braver.",
+   "UNDER THE",
+   1,
+   {
+    "set": "ship",
+    "act": "reach",
+    "props": [
+     "bed",
+     "box"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "At dawn you look out from your balcony. There is no land, no other ship, only flat water.",
+   "AT DAWN",
+   2,
+   {
+    "set": "ship",
+    "act": "look",
+    "props": [
+     "water",
+     "window"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "You have two small bottles, a bag of nuts, a bathrobe, a sewing kit and a red jacket.",
+   "YOU HAVE",
+   2,
+   {
+    "set": "ship",
+    "act": "count",
+    "props": [
+     "backpack",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "The ship has food for four thousand people. All of it is below you, past the things in the hallway.",
+   "THE SHIP",
+   2,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Real trick: climb balcony to balcony only when the sea is flat, and always tie yourself on first.",
+   "REAL TRICK",
+   2,
+   {
+    "set": "ship",
+    "act": "reach",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "You knot two bathrobe belts around your waist, swing one leg over the rail and do not look down.",
+   "YOU KNOT",
+   2,
+   {
+    "set": "ship",
+    "act": "carry",
+    "props": [
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The next balcony door is open. The room is empty, and the minibar is completely full.",
+   "THE NEXT",
+   2,
+   {
+    "set": "ship",
+    "act": "walk",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Six bottles of water, two chocolate bars and a tiny jar of olives. You have never been this rich.",
+   "SIX BOTTLES",
+   2,
+   {
+    "set": "ship",
+    "act": "cheer",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "You also find a paperback, a sewing magazine and a postcard somebody never sent. It says, wish you were here.",
+   "YOU ALSO",
+   2,
+   {
+    "set": "ship",
+    "act": "look",
+    "props": [],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "You make a rule. One bottle every two days, and the chocolate only when something good happens.",
+   "YOU MAKE",
+   2,
+   {
+    "set": "ship",
+    "act": "count",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "That evening the sun goes down red, and not one light comes on anywhere on the whole ship.",
+   "THAT EVENING",
+   2,
+   {
+    "set": "ship",
+    "act": "look",
+    "props": [
+     "window"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Day four. Someone taps on the wall. Three taps, then a pause, then three taps again.",
+   "DAY FOUR",
+   4,
+   {
+    "set": "ship",
+    "act": "knock",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "It is a boy named Teo, nine years old, traveling with his grandmother, who has not woken up.",
+   "IT IS",
+   4,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "You climb around to him. His grandmother is asleep in the bathroom, and you shut that door very quietly.",
+   "YOU CLIMB",
+   4,
+   {
+    "set": "ship",
+    "act": "look",
+    "props": [
+     "door",
+     "person"
+    ],
+    "mood": "danger",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "You tie the door handle with the sewing thread and a bell, so you will hear it if she gets up.",
+   "YOU TIE",
+   4,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "door"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "He asks if she is sick like the others. You say you do not know, and he knows you are lying.",
+   "HE ASKS",
+   4,
+   {
+    "set": "ship",
+    "act": "sit",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "So you tell him the truth, and he nods, and shows you the ship map he has been coloring.",
+   "SO YOU",
+   4,
+   {
+    "set": "ship",
+    "act": "sit",
+    "props": [
+     "map"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "He has marked everything. The kitchen, the clinic, the bridge, and a small door that says crew only.",
+   "HE HAS",
+   4,
+   {
+    "set": "ship",
+    "act": "point",
+    "props": [
+     "door",
+     "map"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day six. The bottles are gone. You go into the dark hallway with Teo's flashlight and a curtain rod.",
+   "DAY SIX",
+   6,
+   {
+    "set": "ship",
+    "act": "walk",
+    "props": [
+     "flashlight",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Halfway down, a man in a dinner jacket stands facing the wall, swaying with the ship.",
+   "HALFWAY DOWN",
+   6,
+   {
+    "set": "ship",
+    "act": "hide",
+    "props": [
+     "person",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: on a moving ship, walk when the floor creaks loudest, so your steps disappear in the noise.",
+   "REAL TRICK",
+   6,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You wait for the big roll, take five steps, stop, and wait for the next one.",
+   "YOU WAIT",
+   6,
+   {
+    "set": "ship",
+    "act": "walk",
+    "props": [],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "It takes you forty minutes to go thirty meters, and the crew door is not locked.",
+   "IT TAKES",
+   6,
+   {
+    "set": "ship",
+    "act": "reach",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Behind it are metal stairs, the smell of bread, and a storeroom taller than your house.",
+   "BEHIND IT",
+   6,
+   {
+    "set": "ship",
+    "act": "look",
+    "props": [],
+    "mood": "calm",
+    "night": false,
+    "look": "control"
+   }
+  ],
+  [
+   "You fill two pillowcases with cans, rice and lemons, and you drag them up one step at a time.",
+   "YOU FILL",
+   6,
+   {
+    "set": "ship",
+    "act": "carry",
+    "props": [
+     "cans",
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "On the last step a lemon drops. It bounces all the way down, and something at the bottom picks up its head.",
+   "ON THE",
+   6,
+   {
+    "set": "ship",
+    "act": "hide",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You leave the lemon. You leave the flashlight on the stairs too, still shining, so it has something to stare at.",
+   "YOU LEAVE",
+   6,
+   {
+    "set": "ship",
+    "act": "run",
+    "props": [
+     "flashlight",
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Back in the room Teo counts the cans twice and says you did a very good shopping.",
+   "BACK IN",
+   6,
+   {
+    "set": "ship",
+    "act": "sit",
+    "props": [
+     "cans"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Day nine. The taps stop running. Teo turns the handle back and forth and looks at you.",
+   "DAY NINE",
+   9,
+   {
+    "set": "ship",
+    "act": "point",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Seawater will kill you faster than thirst. But the ship still has one swimming pool and four hot tubs.",
+   "SEAWATER WILL",
+   9,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "The pool is salt. The hot tubs are fresh water, full of chlorine and whatever fell in.",
+   "THE POOL",
+   9,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Real trick: collect the drips under air vents and rain off the lifeboat covers, and drink that first.",
+   "REAL TRICK",
+   9,
+   {
+    "set": "ship",
+    "act": "reach",
+    "props": [
+     "rain",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You stretch a shower curtain between two chairs on the balcony, and at night it actually rains.",
+   "YOU STRETCH",
+   9,
+   {
+    "set": "ship",
+    "act": "carry",
+    "props": [
+     "water",
+     "rain"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "lifeboat"
+   }
+  ],
+  [
+   "By morning there are six bottles of rain water. Teo tastes it and says it is better than the store kind.",
+   "BY MORNING",
+   9,
+   {
+    "set": "ship",
+    "act": "cheer",
+    "props": [
+     "water",
+     "rain"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "You boil nothing, because you have no stove, so you only drink what never touched the deck.",
+   "YOU BOIL",
+   9,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Day twelve. In the crew room you find a handheld radio with half a battery.",
+   "DAY TWELVE",
+   12,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "A woman answers from the bridge. Her name is Nadia, she is second officer, and she is locked in.",
+   "A WOMAN",
+   12,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "person",
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "She can see the whole ship on her cameras. She can see you, and she can see them.",
+   "SHE CAN",
+   12,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [
+     "cans",
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "There are three hundred and ten on the open decks, she says. They follow the warm places.",
+   "THERE ARE",
+   12,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Then she tells you the bad part. The ship is drifting, and in two weeks it reaches the reefs.",
+   "THEN SHE",
+   12,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "radio",
+     "door"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "To drop the anchor, someone has to pull a red lever at the very front of the ship.",
+   "TO DROP",
+   12,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "control"
+   }
+  ],
+  [
+   "Teo finds it on his map. It is two hundred and ninety meters from your door, across the open deck.",
+   "TEO FINDS",
+   12,
+   {
+    "set": "ship",
+    "act": "point",
+    "props": [
+     "door",
+     "map"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "You say someone else will do it. Then you both sit and listen to how nobody else is coming.",
+   "YOU SAY",
+   12,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Day fourteen. Teo asks if you have kids. You say no, and he says you are pretty good at it anyway.",
+   "DAY FOURTEEN",
+   14,
+   {
+    "set": "ship",
+    "act": "sit",
+    "props": [
+     "phone"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "You play cards on the floor, and he cheats, and you let him, because he laughed for the first time.",
+   "YOU PLAY",
+   14,
+   {
+    "set": "ship",
+    "act": "sit",
+    "props": [],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Every night at nine Nadia reads the weather to you both, even when the weather is only, warm and flat.",
+   "EVERY NIGHT",
+   14,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Once she cries on the radio. Teo takes it from you and tells her about his cat until she stops.",
+   "ONCE SHE",
+   14,
+   {
+    "set": "ship",
+    "act": "sit",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Dinner is cold beans and one lemon slice each. He calls it the fancy night and puts on a bow tie.",
+   "DINNER IS",
+   14,
+   {
+    "set": "ship",
+    "act": "eat",
+    "props": [
+     "cans"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Day eighteen. A storm. The ship rolls so far that the cans slide across the ceiling of your dreams.",
+   "DAY EIGHTEEN",
+   18,
+   {
+    "set": "ship",
+    "act": "look",
+    "props": [
+     "cans",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The hallway door bangs open and shut. The man in the dinner jacket is no longer facing the wall.",
+   "THE HALLWAY",
+   18,
+   {
+    "set": "ship",
+    "act": "panic",
+    "props": [
+     "door",
+     "person",
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "He is inside the room before you stand up. You catch his chest with the curtain rod.",
+   "HE IS",
+   18,
+   {
+    "set": "ship",
+    "act": "defend",
+    "props": [
+     "door",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The ship rolls again. You push with the sea, not against it, and he goes over the balcony rail.",
+   "THE SHIP",
+   18,
+   {
+    "set": "ship",
+    "act": "defend",
+    "props": [
+     "window"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You sit on the wet floor shaking. Teo wraps the bathrobe around you like you are the child.",
+   "YOU SIT",
+   18,
+   {
+    "set": "ship",
+    "act": "sit",
+    "props": [
+     "rain"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The door latch is broken now. You wedge it shut with a chair and a wet shoe, and neither of you sleeps.",
+   "THE DOOR",
+   18,
+   {
+    "set": "ship",
+    "act": "knock",
+    "props": [
+     "door"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Day twenty one. Nadia says the reef is six days away. It has to be tonight.",
+   "DAY TWENTY",
+   21,
+   {
+    "set": "ship",
+    "act": "point",
+    "props": [
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The plan is simple. At two o'clock she sounds the horn at the back, and they all walk toward it.",
+   "THE PLAN",
+   21,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [
+     "clock"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You tell Teo to stay. He says people who say stay here do not always come back.",
+   "YOU TELL",
+   21,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "So you give him your red jacket, and tell him you are coming back for it, because it is your favorite.",
+   "SO YOU",
+   21,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The horn goes. It is so loud your teeth hurt. Shapes start moving, all in the same direction.",
+   "THE HORN",
+   21,
+   {
+    "set": "ship",
+    "act": "look",
+    "props": [
+     "clock"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You run the other way along the open deck, under the dead lights, with salt spray in your face.",
+   "YOU RUN",
+   21,
+   {
+    "set": "ship",
+    "act": "run",
+    "props": [
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You slip on the wet boards and go down hard. Your knee opens, and two heads turn back.",
+   "YOU SLIP",
+   21,
+   {
+    "set": "ship",
+    "act": "fall",
+    "props": [
+     "water"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You roll under a lifeboat and hold your breath until their shoes pass your nose.",
+   "YOU ROLL",
+   21,
+   {
+    "set": "ship",
+    "act": "hide",
+    "props": [],
+    "mood": "danger",
+    "night": true,
+    "look": "lifeboat"
+   }
+  ],
+  [
+   "The front deck is empty. The lever is rusted, taller than your hip, and it will not move.",
+   "THE FRONT",
+   21,
+   {
+    "set": "ship",
+    "act": "reach",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: hit a stuck lever near the base with something heavy, then pull while it still rings.",
+   "REAL TRICK",
+   21,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You swing a fire extinguisher three times. On the fourth pull the whole ship screams and the chain runs out.",
+   "YOU SWING",
+   21,
+   {
+    "set": "ship",
+    "act": "defend",
+    "props": [
+     "fire"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The noise brings them. You climb the signal mast and hang there while they crowd the deck below.",
+   "THE NOISE",
+   21,
+   {
+    "set": "ship",
+    "act": "hide",
+    "props": [
+     "person",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You stay until your arms burn and the horn sounds again, and they slowly drift away from you.",
+   "YOU STAY",
+   21,
+   {
+    "set": "ship",
+    "act": "sit",
+    "props": [
+     "clock"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The anchor bites. The ship swings around like a tired dog and stops.",
+   "THE ANCHOR",
+   21,
+   {
+    "set": "ship",
+    "act": "fall",
+    "props": [
+     "dog"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You make it back at sunrise. Teo opens the door before you knock, still wearing your jacket.",
+   "YOU MAKE",
+   22,
+   {
+    "set": "ship",
+    "act": "cheer",
+    "props": [
+     "door"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "He asks if it hurt. You show him your knee, and he puts a sticker from the map on it.",
+   "HE ASKS",
+   22,
+   {
+    "set": "ship",
+    "act": "sit",
+    "props": [
+     "map"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Nadia gets power to the big radio. She sends your position again and again, every hour.",
+   "NADIA GETS",
+   22,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "control"
+   }
+  ],
+  [
+   "Day twenty seven. Rain water, beans, cards. Nobody has answered, but the ship is not moving toward anything.",
+   "DAY TWENTY",
+   27,
+   {
+    "set": "ship",
+    "act": "sit",
+    "props": [
+     "water",
+     "rain"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Teo draws the three of you on the wall, though he has never seen Nadia's face.",
+   "TEO DRAWS",
+   27,
+   {
+    "set": "ship",
+    "act": "look",
+    "props": [
+     "window"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Day thirty. A helicopter, orange and loud, circles once and hangs over the front deck.",
+   "DAY THIRTY",
+   30,
+   {
+    "set": "ship",
+    "act": "point",
+    "props": [
+     "radio"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The man on the rope says there is room for two now and one tomorrow, if the weather holds.",
+   "THE MAN",
+   30,
+   {
+    "set": "ship",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Nadia is still locked behind a door with fifty of them outside it. Teo is holding your hand.",
+   "NADIA IS",
+   30,
+   {
+    "set": "ship",
+    "act": "think",
+    "props": [
+     "door"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "So do you go up with the boy, or send him alone and walk back into the hallway for Nadia?",
+   "SO DO",
+   30,
+   {
+    "set": "ship",
+    "act": "stand",
+    "props": [
+     "person",
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false,
+    "look": "cabin"
+   }
+  ],
+  [
+   "Tell me what you would do. Then listen, because Teo just clipped his flashlight to your belt.",
+   "TELL ME",
+   30,
+   {
+    "set": "ship",
+    "act": "cheer",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "30 Days on a Dead Cruise Ship (Full Story)",
+  "description": "The ship lost power, the captain is gone and something is walking on deck nine. Thirty days, one passenger, no land.\\n\\nA full zombie survival story at sea, with real tricks for water, signals and staying alive when there is nowhere to run.\\n\\nWould you have taken the lifeboat? Tell me in the comments.",
+  "tags": [
+   "zombie survival",
+   "cruise ship",
+   "stickman",
+   "survival story",
+   "full story"
+  ]
+ },
+ "fb": {
+  "title": "30 Days on a Dead Cruise Ship (Full Story)",
+  "description": "The ship lost power, the captain is gone and something is walking on deck nine. Thirty days, one passenger, no land.\\n\\nA full zombie survival story at sea, with real tricks for water, signals and staying alive when there is nowhere to run.\\n\\nWould you have taken the lifeboat? Tell me in the comments.",
+  "tags": [
+   "zombie survival",
+   "cruise ship",
+   "stickman",
+   "survival story",
+   "full story"
+  ]
+ }
+}
