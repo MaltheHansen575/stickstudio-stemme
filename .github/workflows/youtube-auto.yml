@@ -48,8 +48,30 @@ jobs:
           KIND: ${{ inputs.kind }}
         run: node site/auto/next.cjs site/kanal
 
-      - name: Installer Chromium
+      # "st": "toy" i manus = 3D-figurfilm (film/make.py). Alt andet er de gamle stickman-film.
+      - name: Hvilken motor
+        id: style
         if: steps.next.outputs.file
+        run: echo "st=$(node -p 'require(process.argv[1]).st' "$GITHUB_WORKSPACE/${{ steps.next.outputs.file }}")" >> "$GITHUB_OUTPUT"
+
+      - name: Gem stemme-modellerne mellem kørsler
+        if: steps.style.outputs.st == 'toy'
+        uses: actions/cache@v4
+        with:
+          path: ~/models
+          key: film-models-1
+
+      - name: Installer til 3D-figurfilm
+        if: steps.style.outputs.st == 'toy'
+        run: |
+          cd site
+          sh film/models.sh ~/models
+          pip install -q --break-system-packages sherpa-onnx==1.13.8 numpy
+          (cd film && npm ci --no-audit --no-fund >/dev/null && npx remotion browser ensure)
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+
+      - name: Installer Chromium
+        if: steps.next.outputs.file && steps.style.outputs.st != 'toy'
         run: |
           cd site && npm i --no-save --no-package-lock playwright@1 >/dev/null
           npx playwright install --with-deps chromium
@@ -60,8 +82,13 @@ jobs:
         if: steps.next.outputs.file
         env:
           RENDER_MIN: 180
+          ST: ${{ steps.style.outputs.st }}
         run: |
           cd site
+          if [ "$ST" = toy ]; then
+            MODELS=~/models python3 film/make.py "../${{ steps.next.outputs.file }}" ../video.mp4
+            exit 0
+          fi
           python3 -m http.server 8765 >/dev/null 2>&1 &
           sleep 2
           node auto/render.cjs "../${{ steps.next.outputs.file }}" raw.mp4

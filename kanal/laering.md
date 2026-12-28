@@ -1,5 +1,10 @@
 # Hvad virker på Stickmind (opdateres hver nat)
 
+## 28. dec 2026: ny stil
+Stickman og zombier er stoppet på Stickmind. Nu: 3D-figurer og overdreven POV-komedie (`LÆSMIG.md`). Rådene herunder om zombier, byer og stickman gælder ikke længere for YouTube.
+Mål nu: se de første 10-20 film, før noget dømmes. Kig efter, om folk falder fra i beat 3-6.
+
+
 Den natlige opgave læser `stats.json`, sammenligner videoerne og skriver her, hvad der virker. Næste manus bygger på det.
 
 ## Malthes forbilleder (26. dec 2026, målt på to lange film på Facebook)

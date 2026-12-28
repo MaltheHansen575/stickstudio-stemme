@@ -1,0 +1,23 @@
+{"st": "toy", "ti": "Never tell your friend you can bake", "yt": {"title": "POV: you lied about being a professional baker 🎂", "description": "You have five minutes, no flour and one sandwich.\n\n#shorts #animation #pov #funny", "tags": ["animation", "3d animation", "pov", "funny", "baking fail", "comedy", "shorts"], "categoryId": "23"},
+"b": [
+["Never tell your friend you are a professional BAKER!", {"set": "kitchen", "max": "proud", "dee": "cheer", "props": ["cake@dee"], "cam": ["two", "max!@professional", "prop!@BAKER"], "fx": ["zoom"], "sfx": ["ding"], "speed": 1.22}],
+["Especially if you burn water.", {"max": "shock", "cam": "max!", "fx": ["shake", "!"], "pause": 0.2, "speed": 1.1}],
+["She goes, \"My birthday cake! In five minutes! I BELIEVE IN YOU!\"", {"dee": "cheer", "max": "nod", "who": "dee", "props": [], "cam": ["dee!", "two@five", "dee!@BELIEVE"], "fx": ["zoom"]}],
+["And you go, \"Easy! Child's play! I was born in an oven!\"", {"dee": "happy", "max": "proud", "who": "max", "cam": ["max!", "two@born", "max!@oven"]}],
+["She leaves. You start screaming.", {"cast": ["max"], "max": "panic", "cam": ["wide", "max!@screaming"], "fx": ["shake", "sweat"], "sfx": ["riser"], "pause": 0.15}],
+["You do not own flour. You do not own eggs.", {"max": "panic", "cam": ["max!", "wide@eggs"], "fx": ["sweat"], "speed": 1.28}],
+["You try to make flour out of crackers. With your FACE.", {"max": "angry", "props": ["cracker@max"], "cam": ["max!", "prop!@flour", "max!@FACE"], "fx": ["shake"], "sfx": ["boom@FACE"]}],
+["You own one SAD sandwich.", {"max": "sad", "props": ["sandwich"], "quiet": 1, "cam": ["prop!", "max!@sandwich"], "sfx": ["record"], "fx": ["zoom"], "speed": 1.05, "pause": 0.35}],
+["So you put a candle on it.", {"max": "show", "props": ["sandwich@max", "cake@floor"], "cam": ["max!", "prop!@candle"], "sfx": ["pop@candle"]}],
+["Then you call it French.", {"max": "proud", "props": ["sandwich@max"], "cam": ["max!", "two@French"], "sfx": ["ding"], "pause": 0.25}],
+["You even practice the accent. \"Oui oui! Le sandwich de birthday!\"", {"max": "talk", "props": ["sandwich@max"], "who": "max", "cam": ["max!", "two@Oui", "max!@Le"], "fx": ["zoom"]}],
+["Ding dong!", {"max": "shock", "cam": "bell!", "sfx": ["ding"], "pause": 0.1, "quiet": 1}],
+["She is back. With forty people!", {"dee": "cheer", "max": "shock", "bruno": "wave", "props": ["sandwich@max"], "cam": ["two", "max!@forty", "wide@people"], "fx": ["shake", "!"], "sfx": ["boom"], "speed": 1.25}],
+["Dee takes one bite. Total silence.", {"dee": "stare", "max": "suspicious", "bruno": "stare", "props": ["sandwich@dee"], "cam": ["dee!", "max!@silence"], "quiet": 1, "speed": 1.02, "pause": 0.55}],
+["Then she starts CRYING.", {"dee": "cry", "max": "cry", "bruno": "shock", "cam": ["dee!", "max!@CRYING"], "sfx": ["riser"], "speed": 1.05, "pause": 0.3}],
+["You go, \"I am so sorry! I am a FRAUD!\"", {"max": "cry", "bruno": "angry", "who": "max", "cam": ["max!", "bruno!@sorry", "max!@FRAUD"], "fx": ["shake", "sweat"], "speed": 1.28}],
+["And she goes, \"This is the best thing I have ever eaten!", {"dee": "cheer", "max": "shock", "bruno": "idle", "who": "dee", "cam": ["dee!", "max!@eaten"], "fx": ["zoom", "?"], "sfx": ["ding"], "pause": 0.15}],
+["You are baking my wedding cake!\"", {"dee": "point", "who": "dee", "cam": ["dee!", "two@wedding"], "fx": ["zoom"], "pause": 0.25, "speed": 1.15}],
+["\"Three hundred guests! It is TOMORROW!\"", {"dee": "cheer", "max": "panic", "who": "dee", "cam": ["two", "max!@TOMORROW"], "fx": ["shake", "!", "tilt"], "sfx": ["boom"], "pause": 0.2}],
+["So anyway, you live in Peru now.", {"set": "street", "night": 1, "max": "wave", "props": ["present@max"], "cam": ["wide", "max!@Peru"], "sfx": ["whoosh"], "speed": 1.05, "pause": 0.1}]
+]}

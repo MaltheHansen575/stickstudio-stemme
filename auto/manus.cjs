@@ -15,6 +15,7 @@ const fs = require('fs'), path = require('path');
     const err = [], warn = []; let d; try { d = JSON.parse(fs.readFileSync(f, 'utf8')) } catch (e) { console.log(`FEJL ${f}: ${e.message}`); bad++; continue }
     const b = d.b || [], mods = (m, n) => Object.entries(m).forEach(([k, v]) => { if (!R.MODS.includes(k)) err.push(`beat ${n}: ukendt effekt "${k}"`); if (k === 'hold' && !R.HOLDS.includes(v)) err.push(`beat ${n}: ukendt ting i hånden "${v}"`); if (k === 'face' && !R.FACES.includes(v)) err.push(`beat ${n}: ukendt ansigt "${v}"`) });
     const same = String(d.ti).toLowerCase(), done = () => { if (seen[same]) err.push('samme titel som ' + seen[same]); seen[same] = f; console.log(`${err.length ? 'FEJL' : 'ok  '} ${path.basename(f)}`); err.forEach(e => console.log('   FEJL ' + e)); warn.forEach(w => console.log('   obs  ' + w)); bad += err.length ? 1 : 0 };
+    if (d.st === 'toy') { toy(d, b, err, warn); done(); continue }
     if (!path.resolve(f).split(path.sep).includes('town')) { stickman(d, b, err, warn); done(); continue }
     if (b.length < 12 || b.length > 20) warn.push(`${b.length} beats (mål 16-20)`);
     if (!d.world) warn.push('mangler "world" (videoens egen by)');
@@ -38,6 +39,33 @@ const fs = require('fs'), path = require('path');
     done();
   }
   process.exit(bad ? 1 : 0);
+
+  function toy(d, b, err, warn) {
+    // listerne læses fra motoren selv, så de ikke kan komme ud af takt
+    const eng = fs.readFileSync(path.join(__dirname, '../film/src/scene.js'), 'utf8'), mk = fs.readFileSync(path.join(__dirname, '../film/make.py'), 'utf8');
+    const keys = (from, to) => [...eng.slice(eng.indexOf(from), eng.indexOf(to)).matchAll(/^  (\w+):/gm)].map(m => m[1]);
+    const ACT = keys('const ACTIONS={', 'const RESET='), SET = keys('const PLACE={', 'const SETOF='), THING = ['fish', 'picture', 'sandwich', 'cracker', 'stroller', ...keys('const THINGS={', 'const mark=')];
+    const WHO = ['max', 'bruno', 'dee'], CAM = [...WHO, 'two', 'wide', 'fish', 'prop', 'bell', 'clock', 'tap'], FX = ['zoom', 'shake', 'tilt', '!', '?', 'sweat'], SFX = [...mk.matchAll(/^        '(\w+)': lambda/gm)].map(m => m[1]);
+    const words = b.map(x => x[0]).join(' ').split(/\s+/).length;
+    if (!(d.yt && d.yt.title && d.yt.description && d.yt.tags)) err.push('mangler yt.title, yt.description eller yt.tags');
+    else if (d.yt.title.length > 100) err.push('titlen er over 100 tegn');
+    if (words < 130 || words > 215) warn.push(`${words} ord (mål 150-200, så filmen bliver 40-55 s)`);
+    if (!(b[0] && b[0][1] && b[0][1].set)) err.push('beat 1 skal have "set"');
+    const one = (w, list, v, what) => { if (!list.includes(v)) err.push(`${w}: ukendt ${what} "${v}"`) };
+    b.forEach((x, i) => { const w = 'beat ' + (i + 1), o = x[1] || {};
+      if (!x[0] || !String(x[0]).trim()) err.push(w + ': ingen tale');
+      if (/—|–/.test(x[0])) warn.push(w + ': tankestreg i talen');
+      Object.keys(o).forEach(k => one(w, [...WHO, 'set', 'cast', 'cam', 'fx', 'sfx', 'fish', 'props', 'night', 'who', 'quiet', 'pause', 'speed', 'sid'], k, 'felt'));
+      if (o.set) one(w, SET, o.set, 'sted');
+      WHO.forEach(n => { if (o[n]) one(w, ACT, o[n], 'udtryk') });
+      [].concat(o.cast || [], o.who || []).forEach(n => one(w, WHO, n, 'figur'));
+      [].concat(o.cam || []).forEach(c => one(w, CAM, c.split('@')[0].replace('!', ''), 'billede'));
+      (o.fx || []).forEach(v => one(w, FX, v, 'effekt'));
+      (o.sfx || []).forEach(v => one(w, SFX, v.split('@')[0], 'lyd'));
+      (o.props || []).forEach(v => one(w, THING, v.split('@')[0], 'ting'));
+      if (o.fish) one(w, ['swim', 'still', 'asleep', 'wild'], o.fish, 'fisk');
+      if (String(x[0]).split(/\s+/).length > 18) warn.push(w + ': over 18 ord, del den i to, så der sker noget nyt') });
+  }
 
   function stickman(d, b, err, warn) {
     const wide = d.a === '16:9', meta = d.fb || d.yt, words = b.map(x => x[0]).join(' ').split(/\s+/).length;
