@@ -1,13 +1,24 @@
 {
- "updated": "2026-12-28T02:21:18.199Z",
+ "updated": "2026-12-28T12:18:22.141Z",
  "videos": [
+  {
+   "id": "8wpOYtOLy6I",
+   "title": "The Keys Were in My Hand, the Roof Was Locked (Part 2)",
+   "published": "2026-12-28T11:00:02Z",
+   "privacy": "public",
+   "duration": "PT37S",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-24-h-hospital-2.json"
+  },
   {
    "id": "7N5-MX9E-bs",
    "title": "You Wake Up in a Hospital Full of Zombies (Part 1)",
    "published": "2026-12-27T21:00:34Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 42,
+   "views": 55,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-24-h-hospital-1.json"
@@ -29,7 +40,7 @@
    "published": "2026-12-27T17:00:00Z",
    "privacy": "public",
    "duration": "PT56S",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-m-wildfire-1.json"
@@ -40,7 +51,7 @@
    "published": "2026-12-27T16:00:01Z",
    "privacy": "public",
    "duration": "PT55S",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lc-vanished-4.json"
@@ -62,7 +73,7 @@
    "published": "2026-12-27T14:42:38Z",
    "privacy": "public",
    "duration": "PT49S",
-   "views": 4,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lc-vanished-5.json"
@@ -73,7 +84,7 @@
    "published": "2026-12-27T13:00:03Z",
    "privacy": "public",
    "duration": "PT53S",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lc-vanished-2.json"
@@ -84,7 +95,7 @@
    "published": "2026-12-27T11:00:28Z",
    "privacy": "public",
    "duration": "PT48S",
-   "views": 27,
+   "views": 28,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-25-lc-vanished-1.json"
@@ -95,7 +106,7 @@
    "published": "2026-12-27T09:00:08Z",
    "privacy": "public",
    "duration": "PT52S",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lb-farmhouse-5.json"
@@ -150,7 +161,7 @@
    "published": "2026-12-26T17:00:36Z",
    "privacy": "public",
    "duration": "PT48S",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-la-school-5.json"
@@ -531,7 +542,7 @@
    "likes": 2,
    "comments": 0,
    "avgViewSec": 17,
-   "avgViewPct": 34.05,
+   "avgViewPct": 34.19,
    "subsGained": 0,
    "shares": 0,
    "curve": [
@@ -3239,7 +3250,7 @@
    "likes": 15,
    "comments": 0,
    "avgViewSec": 29,
-   "avgViewPct": 46.79,
+   "avgViewPct": 46.94,
    "subsGained": 2,
    "shares": 0,
    "curve": [
@@ -3868,9 +3879,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "6517",
+  "viewCount": "6570",
   "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "62"
+  "videoCount": "63"
  }
 }
