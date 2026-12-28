@@ -1,13 +1,35 @@
 {
- "updated": "2026-12-28T12:18:22.141Z",
+ "updated": "2026-12-28T18:18:25.009Z",
  "videos": [
+  {
+   "id": "p1qTQeHuy08",
+   "title": "POV: you lied about being a professional baker 🎂",
+   "published": "2026-12-28T19:00:00Z",
+   "privacy": "private",
+   "duration": "PT44S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-28-toy-kage.json"
+  },
+  {
+   "id": "niG1v1xlKy4",
+   "title": "POV: you babysit a goldfish after 3 days awake 🐟",
+   "published": "2026-12-28T14:55:25Z",
+   "privacy": "public",
+   "duration": "PT55S",
+   "views": 739,
+   "likes": 16,
+   "comments": 1,
+   "script": "done/2026-12-28-toy-goldfish.json"
+  },
   {
    "id": "8wpOYtOLy6I",
    "title": "The Keys Were in My Hand, the Roof Was Locked (Part 2)",
    "published": "2026-12-28T11:00:02Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 1,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-24-h-hospital-2.json"
@@ -18,8 +40,8 @@
    "published": "2026-12-27T21:00:34Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 55,
-   "likes": 0,
+   "views": 65,
+   "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-h-hospital-1.json"
   },
@@ -106,7 +128,7 @@
    "published": "2026-12-27T09:00:08Z",
    "privacy": "public",
    "duration": "PT52S",
-   "views": 4,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lb-farmhouse-5.json"
@@ -139,7 +161,7 @@
    "published": "2026-12-26T21:00:14Z",
    "privacy": "public",
    "duration": "PT44S",
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lb-farmhouse-2.json"
@@ -508,7 +530,7 @@
    "published": "2026-12-22T18:56:39Z",
    "privacy": "public",
    "duration": "PT44S",
-   "views": 17,
+   "views": 19,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 8,
@@ -3879,9 +3901,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "6570",
-  "subscriberCount": "9",
+  "viewCount": "6637",
+  "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "63"
+  "videoCount": "64"
  }
 }
