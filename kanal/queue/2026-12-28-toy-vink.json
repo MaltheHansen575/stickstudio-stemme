@@ -1,0 +1,22 @@
+{"st": "toy", "ti": "Never wave back at a stranger", "yt": {"title": "POV: they weren't waving at you 👋", "description": "You waved back. There is no way out now.\n\n#shorts #animation #pov #funny", "tags": ["animation", "3d animation", "pov", "funny", "awkward moments", "comedy", "shorts"], "categoryId": "23"},
+"b": [
+["Never wave back at someone who was NOT waving at you!", {"set": "street", "dee": "wave", "max": "wave", "cam": ["two", "dee!@someone", "max!@NOT"], "fx": ["zoom"], "sfx": ["ding"], "speed": 1.22}],
+["Because now you are trapped.", {"max": "shock", "dee": "suspicious", "cam": "max!", "fx": ["shake", "!"], "pause": 0.2, "speed": 1.1}],
+["She was waving at the guy behind you.", {"dee": "wave", "bruno": "wave", "max": "shock", "cam": ["dee!", "bruno!@guy", "max!@you"], "sfx": ["record"], "fx": ["zoom"], "pause": 0.3}],
+["And the guy behind you is Bruno. And he SAW you.", {"bruno": "stare", "max": "shock", "dee": "idle", "cam": ["bruno!", "max!@SAW"], "quiet": 1, "fx": ["zoom"], "pause": 0.3, "speed": 1.1}],
+["A normal person would put the hand down.", {"max": "think", "cam": ["wide", "max!@hand"], "quiet": 1, "pause": 0.2, "speed": 1.1}],
+["You are not a normal person.", {"max": "proud", "cam": "max!", "sfx": ["ding"], "pause": 0.25, "speed": 1.05}],
+["You go, \"I was just STRETCHING!\"", {"max": "shrug", "dee": "suspicious", "who": "max", "cam": ["max!", "dee!@STRETCHING"], "fx": ["sweat"]}],
+["So now you have to stretch. Forever.", {"max": "cheer", "dee": "stare", "cam": ["wide", "max!@Forever"], "fx": ["shake"], "speed": 1.25}],
+["You stretch left. You stretch right. You stretch in ways doctors have never seen.", {"max": "panic", "dee": "stare", "cam": ["max!", "wide@right", "max!@doctors"], "fx": ["sweat"], "sfx": ["whoosh@right"], "speed": 1.28}],
+["She goes, \"Are you okay?\" And you go, \"NEVER BEEN BETTER!\"", {"dee": "think", "max": "cry", "who": ["dee", "max"], "cam": ["dee!", "max!@NEVER"], "fx": ["shake"], "speed": 1.22}],
+["You turn it into a dance.", {"max": "sing", "cam": ["max!", "two@dance"], "fx": ["zoom"], "speed": 1.3}],
+["The dance gets out of CONTROL.", {"max": "panic", "dee": "shock", "bruno": "shock", "cam": ["max!", "wide@CONTROL", "dee!"], "fx": ["shake", "tilt", "!"], "sfx": ["riser"], "speed": 1.3}],
+["A lady drops her baby stroller. Full of sandwiches!", {"max": "panic", "dee": "panic", "props": ["stroller", "sandwich@floor"], "cam": ["two", "prop!@sandwiches"], "sfx": ["boom@stroller"], "fx": ["shake"], "pause": 0.2}],
+["Bruno walks over, very slowly, and goes, \"Son.", {"props": [], "bruno": "stare", "max": "tired", "dee": "idle", "cam": ["bruno!", "max!@slowly", "bruno!@Son"], "quiet": 1, "speed": 1.05, "pause": 0.45, "who": "bruno"}],
+["\"I was not waving at her either.\"", {"bruno": "sad", "max": "shock", "who": "bruno", "cam": ["bruno!", "max!@either"], "quiet": 1, "speed": 1.02, "pause": 0.4}],
+["\"I have been stretching since nineteen ninety eight!\"", {"bruno": "cry", "max": "shock", "who": "bruno", "cam": ["bruno!", "two@since", "max!"], "fx": ["zoom", "?"], "sfx": ["ding"], "pause": 0.3, "speed": 1.15}],
+["So now it is midnight, and you are both still waving.", {"night": 1, "max": "wave", "bruno": "wave", "cast": ["max", "bruno"], "cam": ["clock", "two@you", "max!@waving"], "sfx": ["whoosh"], "speed": 1.15}],
+["Nobody can stop.", {"max": "cry", "bruno": "cry", "cam": ["two", "max!@stop"], "fx": ["shake"], "pause": 0.25, "speed": 1.05}],
+["Send help. Or a sandwich.", {"max": "sad", "bruno": "wave", "props": ["sandwich@max"], "cam": ["max!", "prop!@sandwich"], "sfx": ["plop@sandwich"], "pause": 0.1}]
+]}

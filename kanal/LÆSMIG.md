@@ -3,43 +3,37 @@
 - `queue/` er køen: hvert manus (JSON) bliver til én video. De tages i alfabetisk rækkefølge.
 - `done/` er dem der er lagt op. `state.json` husker hvornår og hvilket video-id.
 - `stats.json`: tal fra YouTube (hentes hver nat). `laering.md`: hvad der virker, og hvad der prøves af.
-- `config.json`: `shortHours` = klokkeslæt (dansk tid, kl. 24 = 0) med en Short, `longHours` = klokkeslæt med en lang film (springes over, når `long/` er tom), `leadHours` = hvor mange timer før videoen må laves, `paused: true` = pause. Fra 27. dec 2026 (færre og bedre): 3 Shorts om dagen kl. 12, 20 og 22.
+- `config.json`: `shortHours` = klokkeslæt (dansk tid, kl. 24 = 0) med en Short, `longHours` = klokkeslæt med en lang film (bruges ikke lige nu, `long/` er tom), `leadHours` = hvor mange timer før videoen må laves, `paused: true` = pause. Fra 27. dec 2026 (færre og bedre): 3 Shorts om dagen kl. 12, 20 og 22.
 - Selve arbejdet laves af GitHub Actions (`.github/workflows/youtube-auto.yml`). Videoen laves i forvejen, og YouTube gør den selv offentlig præcis til tiden.
 - `failed/`: manus, der ikke bestod tjekket. Find fejlen, ret dem, og læg dem tilbage i `queue/`.
 - Login til YouTube ligger som hemmeligheder i GitHub (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN), aldrig i filerne.
 
-Manus-format: `{v: stemme, l: sprog, st: stil ("cine"), sg: kendetegn, ti: titel, b: [[tale, nøgleord, dag, scene]], yt: {title, description, tags}}`
+## Stilen (Malthe, 28. dec 2026): 3D-figurer, hurtigt, intenst og overdrevet
+Forbillederne er instagram.com/dannyissodrunk og /lil.timmy6769. Lån opbygningen, aldrig historier, replikker eller figurer.
 
-## Musik og lyd
-Efter optagelsen lægger `auto/mix.cjs` baggrundsmusik fra `music/` (Kevin MacLeod, CC BY 4.0, krediteres automatisk i YouTube-beskrivelsen) under stemmen og et bump i starten.
-Musikken vælges ud fra stemningen (action/tense/adventure). Sæt `"music": "Hitman"` eller `"musicMood": "action"` i manus for at vælge selv. Numrene står i `music/index.json`.
+**Historien (40-55 s, 150-200 engelske ord)**
+- Beat 1 er en regel, der straks går galt, i højst 14 ord: "Never give a goldfish to a man who hasn't slept in three days!" Beat 2 peger på seeren: "That man is you."
+- "You"-fortæller. Folk siger deres replikker højt i citationstegn: `And you go, "GERALD?! BUDDY?!"`
+- Alt er overdrevet: ingen er bare overraskede, de skriger, hulker eller synger opera. Reaktionen er altid for stor til problemet.
+- En joke eller et nyt problem hvert 5. sekund. Tre forsøg, der bliver dummere og dummere.
+- Kort pause (`pause` 0.3-0.5) og stille (`quiet`) lige før pointen. Pointen siges langsomt (`speed` 1.0-1.1), resten hurtigt (1.2-1.3).
+- Slutningen vender det hele en gang til. Intet spørgsmål til seeren.
+- Korte sætninger. STORE BOGSTAVER på det ord, der råbes. `!` gør teksten på skærmen stor og rød.
 
-## Fast lydstyrke og tjek før upload
-`auto/mix.cjs` løfter alle videoer til -14 LUFS (YouTubes niveau) med toppe under -1 dBTP. `auto/check.cjs` tjekker den færdige video og stopper upload ved manglende lyd, forkert format, sort eller frosset billede. Kontrolbillederne ligger sammen med videoen under GitHub Actions i 7 dage.
+**Manus:** `{st:"toy", ti, yt:{title, description, tags, categoryId}, b:[[tale, {...}], ...]}`. Forbillede: `done/` eller `queue/2026-12-28-toy-goldfish.json`.
+| Felt | Muligheder |
+|---|---|
+| `set` (sted, gælder til næste `set`) | door, living, kitchen, bath, street, shop |
+| `max`, `bruno`, `dee` (udtryk) | idle, tired, yawn, sleep, shock, panic, cry, happy, proud, sad, angry, suspicious, think, nod, no, point, shrug, wave, sing, offer, show, hold, reach, cheer, stare, talk |
+| `cam` (liste, deler beatet; `@ord` klipper på ordet) | max, bruno, dee, two, wide, fish, prop, bell, clock, tap. `max!` er tæt på |
+| `fx` | zoom, shake, tilt, !, ?, sweat |
+| `sfx` (`navn@ord`) | boom, whoosh, pop, huh, ding, record, tap, snore, riser, plop |
+| `props` (`ting@sted`) | fish, picture, sandwich, cracker, stroller, mug, phone, pizza, present, cake, duck. Sted: table, max, bruno, dee, bowl, floor, bath |
+| `fish` | swim, still, asleep, wild |
+| andet | `who` (hvem siger citatet), `night`, `quiet`, `pause`, `speed`, `cast` |
 
-## Billeder (ny stil 26. dec 2026, efter Malthes forbilleder)
-Malthe har sendt to lange overlevelsesfilm fra Facebook (Karry Foru og Ek Dk): **sådan skal Stickmind se ud**. Lav egne historier og figurer, aldrig en kopi.
-- Figurerne har hvidt hoved, tyk sort streg, hår og tøj (`figur.js`). `sg` med "hat" eller "cap" giver en strikhue.
-- Stederne er tegnet med streg i dæmpede farver og blå nætter. Brug `night: true` tit.
-- Teksten er små hvide sætninger. Kun nøgleordet i beat 1 vises, stort og gult: hold det på 1-2 ord (`"1 YEAR"`). De andre nøgleord vises ikke.
-- Med `look: "horde"` må `zombie` og `person` ikke også stå i `props` (de tegnes oveni flokken).
-- Nævnes en mindre ting (reb, dåse, vand, nøgle ...), klippes der selv til et nærbillede af den. Ordene står i `ting.js`. `"things": false` i scenen slår det fra.
-- `look: "firetower"` (brandtårn udefra med flokken om benene, `empty: true` uden flok) og `look: "horde"` (flokken forfra) viser stedet uden hovedperson. Brug et af dem mindst hver 4. beat, når historien har zombier.
-- Historien: "du" bor et umuligt sted i et år (`"1 Year Living in ..."`), faste regler, dage der går, og en slutning, der afgør det hele. Intet spørgsmål til seeren til sidst, og første sætning handler om "you".
-- Se på et manus uden at lave video: `node auto/stills.cjs manus.json udmappe`. Forbilledet er `kanal/prove-taarn.json`.
-- `look` i scenen giver et særligt sted oven på `set`: `cabin` (kahyt), `tower` (brandtårn), `control` (maskinrum), `rubble` (murbrokker), `lifeboat` (redningsbåd), `field` (mark med gård), `barn`, `bridge`, `river`, `library`, `incar` (inde i bilen, med `"snowy": true` for sne). Brug det altid, når det passer.
-- Siger teksten crowd, people, families, students eller lignende, og er `person` med i `props`, kommer der flere mennesker. Zombier kommer i flok ved `"mood": "danger"`.
-- `mood` styrer ansigt og farver: calm smiler, tense er bekymret, danger er bange og rød. Skift mellem dem.
-- Skriv ikke "Real fact:" foran fakta. Brug højst ét "Real rule:" eller "Real trick:" pr. video.
+Max er søvnig og god, Bruno er den gamle nabo med briller, Dee er veninden. Giv dem samme personlighed hver gang.
+Guldfisken Gerald må gerne vende tilbage, men skift problem og sted fra film til film. Mangler en historie et sted eller en ting, så vælg en anden historie; ændr ikke motoren i den daglige runde.
+Alle lyde og musikken laves i `film/make.py`, så der er ingen rettigheder at tænke på.
 
-## Første billede (27. dec 2026)
-Se første billede med lyden fra: kan man se faren uden en eneste lyd? Vis faren stort, ikke en figur der står og ser bange ud. Zombier: `look: "horde"`. Brand: `look: "blaze"` (ildmuren, uden hovedperson). Ellers et nærbillede af det mærkelige.
-
-## Vis det, der bliver sagt
-Tjek altid nye manus med `node auto/manus.cjs kanal/queue/*.json kanal/long/*.json`. Ukendte steder, handlinger og rekvisitter er fejl, for dem tegner motoren ikke. Den advarer også, når en ting nævnes uden at blive vist, og når samme billede kommer tre gange i træk. Listerne står øverst i `stick.js`.
-
-## Detaljer i billedet (27. dec 2026, efter sammenligningen med forbillederne)
-- **Nyt sted eller ny ting hvert 2.-3. sekund.** Skift `set` eller `look` i hvert beat, og brug `props` til en ting, der nævnes. Den samme stue eller skov må ikke gå igen i flere beats i træk.
-- **Hovedpersonen mindre i de brede billeder**: brug `look` eller et bredt skud, så stedet ses omkring ham. Nærbilleder kun, hvor en ting skal ses tæt.
-- **Små detaljer i baggrunden**: vinduer, skilte, hylder, billeder på væggen.
-- Bevar det faste: hovedpersonens udseende (`sg`), én lille hvid tekst nederst og "DAY X" af og til.
+Gammel stickman-stil (Facebook bruger den stadig, se `kanal-fb/`): `{v, l, st:"cine", sg, ti, b:[[tale, nøgleord, dag, scene]], yt}`.

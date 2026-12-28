@@ -5,7 +5,7 @@ Den daglige opgave følger denne fil. Ret her, ikke i opgavens egen tekst, så a
 | Kanal | Mappe | Status | Format |
 |---|---|---|---|
 | In This Town (YouTube) | `town/` | kører | 9:16, 3D (`town3d/`), ny byregel hver gang |
-| Stickmind (YouTube) | `kanal/` | kører | 9:16 Shorts og 16:9 lange film, stickman (`cine.js`) |
+| Stickmind (YouTube) | `kanal/` | kører | 9:16 Shorts, 3D-figurfilm (`film/`, `"st": "toy"`): overdreven POV-komedie. Ingen stickman og ingen zombier (Malthe 28. dec 2026) |
 | Facebook (Stickmind689) | `kanal-fb/` | kører | Stickmind-film på 8-10 min, 16:9, 2 om dagen kl. 13 og 21 (færre og bedre, 27. dec 2026) |
 | Instagram (@inthistownredcap) | ingen, bruger `town/` | kører | Præcis de samme korte videoer som In This Town, på samme tid (Malthes valg 22. dec 2026). `instagram.yml` + `auto/upload-ig.cjs`. Skal ikke have egne manus |
 
@@ -40,16 +40,16 @@ Malthe (27. dec 2026): produktionen skal arbejde lige så meget som ved 18 video
 ## Kvalitet før antal
 Malthe har givet længere tid pr. video, så hver video skal være meget bedre. For hvert udkast:
 - **Idé:** skriv 3 idéer, og vælg den, man forstår på ét sekund, og hvor det går ud over en, man holder af (familie, ven, dyr).
-- **Første billede:** lav et stillbillede (`auto/render3d.cjs --stills=0.05` eller `auto/stills.cjs`), og se på det. Kan man uden lyd se, hvad der er mærkeligt eller farligt? Ellers ret det.
+- **Første billede:** lav et stillbillede (`auto/render3d.cjs --stills=0.05`; Stickmind: se billedarket fra `Udkast`), og se på det. Kan man uden lyd se, hvad der er mærkeligt eller farligt? Ellers ret det.
 - **Midten:** sætning 2 og 3 handler allerede om problemet. Noget nyt sker hvert 10.-15. sekund, ingen fyld og ingen jokeliste.
 - **Slutningen:** svarer på det, første sætning lovede, og kan glide over i den første. Slut, når historien slutter: intet "Comment", "A or B" eller andet spørgsmål til seeren.
-- **Første sætning:** trækker seeren ind i scenen (Stickmind: "You wake up..."). Ingen navne, folk ikke kender.
+- **Første sætning:** trækker seeren ind i scenen (Stickmind: en regel, der straks går galt, "Never give a goldfish to a man who..."). Ingen navne, folk ikke kender.
 - **Ingen ren forklaring:** hver sætning har sit eget billede, hvor noget bevæger sig. En sætning, der kun forklarer (fx en løs "Real trick"), slettes eller spilles ud som handling.
-- **Ét spor:** Stickmind holder sig til én slags fare, nu zombieudbrud på kendte steder (vores bedste tal; supermarked, skole, gård og hospital er brugt). Skift ikke emne fra serie til serie.
+- **Ét spor (Stickmind):** overdreven POV-komedie i 3D med den faste rollebesætning (Max, Bruno, Dee) og en hverdag, der løber helt af sporet. Formen står i `kanal/LÆSMIG.md`. Ingen zombier eller overlevelse.
 - **Hits:** går en video 3 gange over kanalens normale, så lav de næste 5 i samme form. Døm ikke en idé før 20-30 videoer, og slet eller genupload aldrig en video.
-- **Detaljer i billedet:** hvert beat har sit eget udsnit og mindst én ting, der kan ses (In This Town: 2-3 forskellige `shots` pr. beat, rekvisitter, publikum, vejr, tid på døgnet; Stickmind: nyt sted eller ny ting i hvert beat, `look` hvor det passer). Lav stillbilleder af hele videoen, se dem, og ret det, der er tomt eller ens.
+- **Detaljer i billedet:** hvert beat har sit eget udsnit og mindst én ting, der kan ses (In This Town: 2-3 forskellige `shots` pr. beat, rekvisitter, publikum, vejr, tid på døgnet; Stickmind: hvert beat har sit eget udtryk, billede eller ting, og der klippes ca. hvert sekund). Lav stillbilleder af hele videoen (In This Town: `render3d.cjs`; Stickmind: `GitHub` laver filmen i `Udkast`, se billedarket), se dem, og ret det, der er tomt eller ens.
 - **In This Town:** følg "Familien og opskriften" øverst i `town/LÆSMIG.md`. Hver video starter højt oppe og flyver ned til figurerne (`drop`). Den vinder over de ældre råd. Skriv også de gamle manus i køen om til familien, før de laves.
-- **Forbillederne i køen:** `2026-12-24-a0*` (In This Town) og `2026-12-24-h-hospital-*` (Stickmind), også når de ligger i `done/`. Nye manus skal mindst være så gode.
+- **Forbillederne i køen:** `2026-12-24-a0*` (In This Town) og `2026-12-28-toy-goldfish.json` (Stickmind), også når de ligger i `done/`. Nye manus skal mindst være så gode.
 - **Anden gennemlæsning:** find det svageste sted, hvor du selv ville swipe, og skriv det om.
 
 ## Kommentarer (Malthe sagde ja til automatiske svar 25. dec 2026)
@@ -64,11 +64,11 @@ En del af den daglige runde, for hver kanal der kører. Følg `.claude/skills/yt
 - Ideen og det genkendelige format betyder mest, ikke antal uploads eller tidspunkt.
 - Første billede skal vise det mærkeligste øjeblik, også uden lyd.
 - Billedet skal vise det, der bliver sagt. Nævnes en hund, skal man se en hund.
-- Tal 25. dec 2026 for korte videoer: In This Town har 203 visninger på en typisk video, Stickmind 36. Stickminds bedste emner er zombier og byer i krise.
+- Tal 25. dec 2026 for korte videoer: In This Town har 203 visninger på en typisk video, Stickmind 36 (med den gamle stickman-stil). Fra 28. dec 2026 er Stickmind i den nye 3D-stil; sammenlign kun nye videoer med hinanden.
 
 ## Når en ny kanal skal på
 1. Lav en mappe med `config.json` (`"paused": true` fra start), `queue/`, `done/`, `state.json`, `LÆSMIG.md` og `laering.md`.
-2. Genbrug en af de to motorer, `auto/mix.cjs` og `auto/check.cjs`. Lav kun en ny upload-fil.
+2. Genbrug en af motorerne, `auto/mix.cjs` og `auto/check.cjs`. Lav kun en ny upload-fil.
 3. Nøgler ligger som hemmeligheder i GitHub, aldrig i filerne. Malthe logger selv ind.
 4. Lav en prøvevideo uden upload, vis Malthe den, og slå først kanalen til efter et ja. Sæt den så til "kører" i tabellen øverst.
 

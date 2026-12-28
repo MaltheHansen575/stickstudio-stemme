@@ -36,6 +36,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: main, path: site }
+      - name: Installer til 3D-figurfilm
+        if: matrix.k.kanal == 'kanal'
+        run: |
+          cd site
+          sh film/models.sh ~/models
+          pip install -q --break-system-packages sherpa-onnx==1.13.8 numpy
+          (cd film && npm ci --no-audit --no-fund >/dev/null && npx remotion browser ensure)
       - name: Installer Chromium
         run: |
           cd site && npm i --no-save --no-package-lock playwright@1 >/dev/null
@@ -58,6 +65,8 @@ jobs:
             if [ "$KANAL" = town ]; then
               node auto/tts.cjs "$FILE" ../tmp
               W=540 H=960 node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../tmp/v.mp4
+            elif [ "$(node -p 'require(process.argv[1]).st' "$PWD/$FILE")" = toy ]; then
+              mkdir -p ../tmp && MODELS=~/models python3 film/make.py "$FILE" ../tmp/v.mp4
             else
               mkdir -p ../tmp && node auto/render.cjs "$FILE" ../tmp/v.mp4
             fi
