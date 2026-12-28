@@ -17,7 +17,7 @@
     "act": "look",
     "mood": "calm",
     "cast": [
-     "grandma:sad+hair=turnblue+at=-.7+face=cry",
+     "grandma:sad+hair=#2f7bff+at=-.7+face=cry",
      "hero:look+at=.9+face=shock"
     ],
     "shots": [
@@ -60,7 +60,7 @@
     "act": "look",
     "mood": "calm",
     "cast": [
-     "grandma:sad+hair=turnblue+at=-.6+face=sad",
+     "grandma:sad+hair=#2f7bff+at=-.6+face=sad",
      "doctor:talk+at=1+face=smile"
     ],
     "shots": [
@@ -80,7 +80,7 @@
     "mood": "calm",
     "cast": [
      "mayor:point+at=.8+face=angry",
-     "grandma:look+hair=turnblue+at=-.9+face=neutral"
+     "grandma:look+hair=#2f7bff+at=-.9+face=neutral"
     ],
     "shots": [
      "medium",
@@ -121,7 +121,7 @@
     "mood": "calm",
     "cast": [
      "grandpa:think+at=.9+face=neutral",
-     "grandma:sad+hair=turnblue+at=-.8+face=cry"
+     "grandma:sad+hair=#2f7bff+at=-.8+face=cry"
     ],
     "shots": [
      "medium",
@@ -219,7 +219,7 @@
     "act": "look",
     "mood": "calm",
     "cast": [
-     "grandpa:sad+hair=turnblue+at=0+face=shock",
+     "grandpa:sad+hair=#2f7bff+at=0+face=shock",
      "grandma:laugh+at=1.3+face=smug"
     ],
     "shots": [
@@ -241,5 +241,6 @@
    "grandma",
    "blue hair"
   ]
- }
+ },
+ "runde": 2
 }

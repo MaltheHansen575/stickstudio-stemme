@@ -209,7 +209,24 @@
    }
   ],
   [
-   "He landed on both feet. She asked if her soup was good. Nope.",
+   "He landed on both feet.",
+   "LANDED",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:stand+at=.7+face=smile",
+     "grandma:cheer+at=-.8+face=laugh"
+    ],
+    "shots": [
+     "medium"
+    ]
+   }
+  ],
+  [
+   "Then she asked if her soup was good. Nope.",
    "NOPE",
    "",
    {
