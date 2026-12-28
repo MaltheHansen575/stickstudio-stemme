@@ -1,13 +1,24 @@
 {
- "updated": "2026-12-27T18:18:17.095Z",
+ "updated": "2026-12-28T02:21:18.199Z",
  "videos": [
+  {
+   "id": "7N5-MX9E-bs",
+   "title": "You Wake Up in a Hospital Full of Zombies (Part 1)",
+   "published": "2026-12-27T21:00:34Z",
+   "privacy": "public",
+   "duration": "PT37S",
+   "views": 42,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-24-h-hospital-1.json"
+  },
   {
    "id": "WbZ_WmjUMEw",
    "title": "The Animals Ran Past Me… Then I Saw Why (Part 2)",
-   "published": "2026-12-27T19:00:00Z",
-   "privacy": "private",
+   "published": "2026-12-27T19:00:25Z",
+   "privacy": "public",
    "duration": "PT51S",
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-m-wildfire-2.json"
@@ -29,7 +40,7 @@
    "published": "2026-12-27T16:00:01Z",
    "privacy": "public",
    "duration": "PT55S",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lc-vanished-4.json"
@@ -40,7 +51,7 @@
    "published": "2026-12-27T15:00:23Z",
    "privacy": "public",
    "duration": "PT47S",
-   "views": 0,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lc-vanished-3.json"
@@ -51,7 +62,7 @@
    "published": "2026-12-27T14:42:38Z",
    "privacy": "public",
    "duration": "PT49S",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lc-vanished-5.json"
@@ -62,7 +73,7 @@
    "published": "2026-12-27T13:00:03Z",
    "privacy": "public",
    "duration": "PT53S",
-   "views": 1,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lc-vanished-2.json"
@@ -73,8 +84,8 @@
    "published": "2026-12-27T11:00:28Z",
    "privacy": "public",
    "duration": "PT48S",
-   "views": 23,
-   "likes": 0,
+   "views": 27,
+   "likes": 1,
    "comments": 0,
    "script": "done/2026-12-25-lc-vanished-1.json"
   },
@@ -84,7 +95,7 @@
    "published": "2026-12-27T09:00:08Z",
    "privacy": "public",
    "duration": "PT52S",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lb-farmhouse-5.json"
@@ -128,7 +139,7 @@
    "published": "2026-12-26T19:00:26Z",
    "privacy": "public",
    "duration": "PT54S",
-   "views": 9,
+   "views": 11,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-lb-farmhouse-1.json"
@@ -183,7 +194,7 @@
    "published": "2026-12-26T11:00:11Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 29,
+   "views": 30,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-25-la-school-1.json"
@@ -194,7 +205,7 @@
    "published": "2026-12-26T09:00:09Z",
    "privacy": "public",
    "duration": "PT53S",
-   "views": 5,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-25-l-blackout-5.json"
@@ -219,6 +230,10 @@
    "views": 2,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 5,
+   "avgViewPct": 9.83,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-25-l-blackout-3.json"
   },
   {
@@ -230,6 +245,10 @@
    "views": 8,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 14,
+   "avgViewPct": 26.150000000000002,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-25-l-blackout-2.json"
   },
   {
@@ -241,6 +260,10 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 6,
+   "avgViewPct": 10.58,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-25-l-blackout-1.json"
   },
   {
@@ -252,6 +275,10 @@
    "views": 2,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 25,
+   "avgViewPct": 4.83,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-25-b-flooded-city-full.json"
   },
   {
@@ -263,6 +290,10 @@
    "views": 5,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 9,
+   "avgViewPct": 15.02,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-25-k-subway-5.json"
   },
   {
@@ -274,6 +305,10 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 8,
+   "avgViewPct": 17.3,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-25-k-subway-4.json"
   },
   {
@@ -285,6 +320,10 @@
    "views": 5,
    "likes": 1,
    "comments": 0,
+   "avgViewSec": 8,
+   "avgViewPct": 14.17,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-25-k-subway-3.json"
   },
   {
@@ -296,6 +335,10 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 448,
+   "avgViewPct": 85.66,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-25-a-supermarket-full.json"
   },
   {
@@ -307,6 +350,10 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 7,
+   "avgViewPct": 14.180000000000001,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-25-k-subway-2.json"
   },
   {
@@ -318,8 +365,8 @@
    "views": 16,
    "likes": 0,
    "comments": 0,
-   "avgViewSec": 9,
-   "avgViewPct": 15.079999999999998,
+   "avgViewSec": 8,
+   "avgViewPct": 12.9,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-25-k-subway-1.json"
@@ -360,7 +407,7 @@
    "published": "2026-12-23T01:08:28Z",
    "privacy": "public",
    "duration": "PT57S",
-   "views": 8,
+   "views": 9,
    "likes": 1,
    "comments": 0,
    "avgViewSec": 11,
@@ -2241,8 +2288,8 @@
    "views": 33,
    "likes": 4,
    "comments": 1,
-   "avgViewSec": 36,
-   "avgViewPct": 57.59000000000001,
+   "avgViewSec": 35,
+   "avgViewPct": 55.67999999999999,
    "subsGained": 1,
    "shares": 0,
    "script": "done/2026-12-20-a-frozen-island-5.json"
@@ -3821,9 +3868,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "6491",
+  "viewCount": "6517",
   "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "60"
+  "videoCount": "62"
  }
 }
