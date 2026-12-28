@@ -200,13 +200,15 @@
     "act": "look",
     "mood": "calm",
     "cast": [
-     "grandpa:sleep+at=-.8+face=neutral",
-     "grandma:look+at=.8+face=angry"
+     "grandpa:sit+at=-.5+face=neutral",
+     "grandma:look+at=.9+face=smile"
     ],
     "shots": [
-     "close",
-     "react",
-     "medium"
+     "medium",
+     "close"
+    ],
+    "props": [
+     "bench@-.5,-.1"
     ]
    }
   ],
@@ -242,5 +244,5 @@
    "blue hair"
   ]
  },
- "runde": 2
+ "runde": 3
 }
