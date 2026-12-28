@@ -1,0 +1,246 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "The Question My Grandpa Couldn't Answer \ud83d\ude43",
+ "world": "harbor",
+ "landmark": "lighthouse",
+ "b": [
+  [
+   "In this town, lying turns you upside down. My grandpa had stayed on his feet for seventy years.",
+   "LYING SEVENTY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+at=1+face=smug",
+     "hero:look+at=-.9+face=smile"
+    ],
+    "shots": [
+     "drop",
+     "close",
+     "react"
+    ],
+    "props": [
+     "bench@1,-.1"
+    ]
+   }
+  ],
+  [
+   "Then Grandma started coughing. He told me it was nothing, and over he went.",
+   "COUGHING OVER",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:panic+upside+float=1.5+at=.6+face=shock",
+     "grandma:sad+at=-1+face=sad",
+     "hero:panic+at=1.9+face=scared"
+    ],
+    "shots": [
+     "medium",
+     "react",
+     "low"
+    ]
+   }
+  ],
+  [
+   "Grandma asked if he ate her cookies. He said nope. Up went his feet.",
+   "COOKIES FEET",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:look+upside+float=1+at=.7+face=shock",
+     "grandma:point+at=-.8+face=angry"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Mayor Pickle loved it. He made everybody line up and ask my grandpa questions.",
+   "LINE QUESTIONS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:cheer+at=-1+face=smug",
+     "grandpa:stand+at=1+face=angry"
+    ],
+    "shots": [
+     "medium",
+     "low",
+     "react"
+    ],
+    "crowd": {
+     "n": 7,
+     "act": "point"
+    }
+   }
+  ],
+  [
+   "Did you take my rake? Nope. Do you like my hat? Nope. He spun like a fan.",
+   "RAKE HAT FAN",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:panic+upside+float=2+at=0+face=shock",
+     "baker:laugh+at=-1.6+face=laugh",
+     "mailman:point+hold=rake+at=1.6+face=angry"
+    ],
+    "shots": [
+     "low",
+     "react",
+     "medium",
+     "close"
+    ]
+   }
+  ],
+  [
+   "Then the mayor asked the big one. Old man, are you scared of anything?",
+   "SCARED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mayor:point+at=-.8+face=smug",
+     "grandpa:sad+at=.8+face=neutral"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "close"
+    ]
+   }
+  ],
+  [
+   "Grandpa looked at Grandma, coughing on the bench. He said, nope.",
+   "COUGHING NOPE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "grandma:sit+at=-.9+face=sad",
+     "grandpa:look+at=.8+face=sad"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ],
+    "props": [
+     "bench@-.9,-.1"
+    ]
+   }
+  ],
+  [
+   "And he flipped so hard that he flew up past the clock tower.",
+   "FLEW",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "grandpa:panic+upside+float=4+at=0+face=scared",
+     "hero:panic+at=-1.4+face=shock"
+    ],
+    "shots": [
+     "low",
+     "medium",
+     "low"
+    ]
+   }
+  ],
+  [
+   "Grandma stood up and shouted, then tell the truth, you old goat.",
+   "TRUTH GOAT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:point+at=-.6+face=angry",
+     "hero:look+at=1.2+face=scared"
+    ],
+    "shots": [
+     "close",
+     "low",
+     "react"
+    ]
+   }
+  ],
+  [
+   "From way up there he yelled, I am scared of breakfast without you.",
+   "WITHOUT YOU",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:reach+float=3+at=0+face=cry",
+     "grandma:look+at=-1+face=cry"
+    ],
+    "shots": [
+     "low",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "He landed on both feet. She asked if her soup was good. Nope.",
+   "NOPE",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:stand+upside+float=1+at=.7+face=smile",
+     "grandma:laugh+hold=soup+at=-.8+face=laugh"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Question My Grandpa Couldn't Answer \ud83d\ude43",
+  "description": "Seventy years on his feet. Then somebody asked my grandpa if he was scared.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town every day.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "grandpa"
+  ]
+ }
+}

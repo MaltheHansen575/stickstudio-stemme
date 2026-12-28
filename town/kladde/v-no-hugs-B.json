@@ -1,0 +1,259 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "The Mayor Made Hugs ILLEGAL \ud83d\udeab",
+ "world": "candy",
+ "landmark": "castle",
+ "b": [
+  [
+   "In this town, hugs are illegal since Monday. Mayor Pickle has never had one, so nobody gets one.",
+   "ILLEGAL MONDAY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:point+at=.6+face=angry",
+     "hero:sad+at=-1+face=sad"
+    ],
+    "shots": [
+     "drop",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Mothers waved at their babies from across the room. Biscuit was arrested for leaning.",
+   "WAVED LEANING",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mom:look+at=-.9+face=sad",
+     "biscuit:sad+at=.4",
+     "guard:point+at=1.5+face=angry"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "low",
+     "react"
+    ]
+   }
+  ],
+  [
+   "He put up a red lever. One pull, and a net drops on anybody who hugs.",
+   "LEVER NET",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:reach+at=-.8+face=smug",
+     "guard:stand+at=1+face=neutral"
+    ],
+    "shots": [
+     "close",
+     "low",
+     "medium"
+    ],
+    "props": [
+     "lever@0,.4"
+    ]
+   }
+  ],
+  [
+   "The baker hugged his bread. Caught. The mailman hugged a pole. Caught.",
+   "BREAD POLE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "baker:panic+hold=bread+at=-.9+face=shock",
+     "mailman:panic+at=.9+face=cry",
+     "guard:point+at=0+face=angry"
+    ],
+    "shots": [
+     "react",
+     "medium",
+     "low"
+    ]
+   }
+  ],
+  [
+   "Then I fell off my bike and scraped both knees. I cried in the middle of the street.",
+   "KNEES CRIED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:sad+at=0+face=cry",
+     "mayor:look+at=1.8+face=smug"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ],
+    "props": [
+     "bike@-1,.4"
+    ]
+   }
+  ],
+  [
+   "Everybody looked. Nobody moved. The guard reached for his net.",
+   "NOBODY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:sad+at=-.6+face=cry",
+     "guard:reach+at=1.2+face=neutral"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "low"
+    ],
+    "crowd": {
+     "n": 7,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Grandma put down her soup. She looked right at the mayor, and hugged me anyway.",
+   "HUGGED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+at=-.4+face=smug",
+     "hero:sad+at=.4+face=cry",
+     "mayor:panic+at=1.9+face=shock"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ]
+   }
+  ],
+  [
+   "They locked her up for ninety years. She asked if the cell had a stove.",
+   "NINETY STOVE",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:look+at=.6+face=smug",
+     "guard:point+at=-.9+face=angry"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ],
+    "props": [
+     "fence@.6,.6"
+    ]
+   }
+  ],
+  [
+   "That night the whole town lined up outside and hugged each other. Every single one.",
+   "EVERY ONE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "baker:cheer+at=-.8+face=laugh",
+     "mailman:cheer+at=.8+face=laugh"
+    ],
+    "shots": [
+     "low",
+     "medium",
+     "wide"
+    ],
+    "night": true,
+    "crowd": {
+     "n": 10,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "There was no room left in the jail, so they sent her home.",
+   "HOME",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:cheer+at=-.5+face=laugh",
+     "hero:cheer+at=.7+face=laugh",
+     "guard:sad+at=1.9+face=cry"
+    ],
+    "shots": [
+     "medium",
+     "react",
+     "close"
+    ]
+   }
+  ],
+  [
+   "Guess who fell off his bike next. Nope, said Grandpa.",
+   "NOPE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:sad+at=.8+face=cry",
+     "grandpa:look+at=-.8+face=smug"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ],
+    "props": [
+     "bike@1.6,.4"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Mayor Made Hugs ILLEGAL \ud83d\udeab",
+  "description": "One scraped knee, one illegal hug, and a mayor who never got one.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town every day.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "grandma",
+   "mayor"
+  ]
+ }
+}

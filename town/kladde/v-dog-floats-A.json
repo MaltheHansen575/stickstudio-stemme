@@ -1,0 +1,239 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "My Dog Is Floating AWAY! \ud83c\udf88",
+ "world": "autumn",
+ "landmark": "bigtree",
+ "b": [
+  [
+   "In this town, my dog started floating on Monday. By lunch he was higher than the fridge.",
+   "FLOATING FRIDGE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:look+float=1.8+at=.7",
+     "hero:panic+at=-.8+face=shock"
+    ],
+    "shots": [
+     "drop",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "He didn't bark. He just looked at me while he bumped into the lamp.",
+   "LOOKED LAMP",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:look+float=2.2+at=.5",
+     "hero:look+at=-1+face=scared"
+    ],
+    "shots": [
+     "low",
+     "react",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "I tied him to my chair with a shoelace. The chair went up too.",
+   "SHOELACE CHAIR",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:look+float=1.6+tether+at=.6",
+     "hero:panic+at=-.8+face=shock"
+    ],
+    "shots": [
+     "medium",
+     "low",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Grandma put a pot of soup under him. He smelled it and floated higher.",
+   "SOUP HIGHER",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:look+float=2+at=0",
+     "grandma:reach+hold=soup+at=-1.1+face=sad"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ],
+    "props": [
+     "pot@0,.5"
+    ]
+   }
+  ],
+  [
+   "Mayor Pickle said floating dogs cost ten dollars an hour.",
+   "TEN DOLLARS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:point+at=-.8+face=smug",
+     "biscuit:look+float=2.4+at=.8"
+    ],
+    "shots": [
+     "medium",
+     "low",
+     "close"
+    ],
+    "weather": "bills"
+   }
+  ],
+  [
+   "Grandpa looked up at the dog, then at me. Nope, he said, and pointed at my new game.",
+   "GAME",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:point+at=-.8+face=angry",
+     "hero:sad+at=.9+face=sad",
+     "biscuit:look+float=2.8+at=1.9"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "low"
+    ]
+   }
+  ],
+  [
+   "He was right. I had not scratched Biscuit's ears in six days.",
+   "SIX DAYS",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:sad+at=0+face=cry"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "close"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "By then he was a tiny dot above the big tree, still wagging for me.",
+   "DOT WAGGING",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "biscuit:look+float=4.5+at=0",
+     "hero:panic+at=-1.2+face=cry"
+    ],
+    "shots": [
+     "low",
+     "low",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "So I climbed. Branch after branch, all the way to the top, in my socks.",
+   "CLIMBED SOCKS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:reach+float=2.5+at=-.5+face=scared",
+     "biscuit:look+float=3+at=1"
+    ],
+    "shots": [
+     "low",
+     "medium",
+     "low"
+    ]
+   }
+  ],
+  [
+   "I caught one ear and scratched it. We came down slow, like a leaf.",
+   "EAR LEAF",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+float=1.2+at=-.4+face=smile",
+     "biscuit:look+float=1.2+at=.6"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "low"
+    ]
+   }
+  ],
+  [
+   "Now I scratch him every morning. Grandpa has started floating.",
+   "GRANDPA",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+float=1.8+at=.7+face=smug",
+     "hero:look+at=-.9+face=shock"
+    ],
+    "shots": [
+     "medium",
+     "react",
+     "close"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Dog Is Floating AWAY! \ud83c\udf88",
+  "description": "Biscuit started floating on Monday, and it took me way too long to work out why.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town every day.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "dog",
+   "puppy"
+  ]
+ }
+}

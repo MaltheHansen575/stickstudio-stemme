@@ -1,0 +1,266 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "My Mom FROZE While Making Dinner! \ud83e\uddca",
+ "world": "snow",
+ "landmark": "clocktower",
+ "b": [
+  [
+   "In this town, my mom froze in the middle of making dinner. Her spoon stopped, and so did she.",
+   "FROZE SPOON",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mom:stand+frozen=0+hold=soup+at=.6+face=neutral",
+     "hero:panic+at=-.9+face=shock"
+    ],
+    "shots": [
+     "drop",
+     "close",
+     "react"
+    ],
+    "weather": "snow"
+   }
+  ],
+  [
+   "I shook her arm. It was as cold as the freezer, and her eyes were open.",
+   "COLD OPEN",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+at=-.7+face=scared",
+     "mom:stand+frozen=0+at=.5+face=neutral"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "First it was one second. Then a whole minute, with the pan still in the air.",
+   "MINUTE PAN",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mom:carry+frozen=0+hold=soup+at=.6+face=neutral",
+     "hero:look+at=-.9+face=shock"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ],
+    "props": [
+     "table@1.6,-.8"
+    ]
+   }
+  ],
+  [
+   "Dad said she was resting. He sat down and waited for his dinner.",
+   "RESTING",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "dad:sit+at=-.8+face=smile",
+     "mom:carry+frozen=0+at=.9+face=neutral"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ],
+    "props": [
+     "table@-.8,-.6"
+    ]
+   }
+  ],
+  [
+   "I put a hat on her. Biscuit licked her ankle. She didn't even blink.",
+   "HAT ANKLE",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mom:stand+frozen=0+at=0+face=neutral",
+     "biscuit:look+at=.9",
+     "hero:reach+at=-1+face=scared"
+    ],
+    "shots": [
+     "close",
+     "low",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Mayor Pickle moved her to the square and sold tickets to see the new statue.",
+   "STATUE TICKETS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:cheer+at=-1+face=smug",
+     "mom:stand+frozen=0+at=.6+face=neutral"
+    ],
+    "shots": [
+     "wide",
+     "medium",
+     "low"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "point"
+    },
+    "weather": "bills"
+   }
+  ],
+  [
+   "Grandma pushed through the crowd. Nobody thaws from soup, she said. Not this time.",
+   "NOT SOUP",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "grandma:point+at=-.9+face=angry",
+     "mom:stand+frozen=0+at=.6",
+     "hero:sad+at=1.7+face=cry"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Then she asked me one thing. When did you last say thank you?",
+   "THANK YOU",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "grandma:look+at=.6+face=sad",
+     "hero:look+at=-.6+face=scared"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "close"
+    ]
+   }
+  ],
+  [
+   "I tried to remember. Breakfast, shoes, the school play. I had said nothing.",
+   "NOTHING",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:think+at=0+face=cry"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "close"
+    ]
+   }
+  ],
+  [
+   "So I climbed up and said it. Thank you for the sandwiches with no crust.",
+   "NO CRUST",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+at=-.6+face=cry",
+     "mom:stand+frozen=0+at=.5+face=neutral"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "low"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "One finger moved. Then she hugged me so hard my cap fell off.",
+   "FINGER CAP",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mom:cheer+at=.4+face=cry",
+     "hero:cheer+at=-.4+face=laugh"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ],
+    "weather": "confetti"
+   }
+  ],
+  [
+   "Behind us, Dad was still waiting for dinner. He was frozen solid.",
+   "FROZEN",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "dad:sit+frozen=0+at=0+face=shock",
+     "biscuit:look+at=1.2"
+    ],
+    "shots": [
+     "medium",
+     "close"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Mom FROZE While Making Dinner! \ud83e\uddca",
+  "description": "Mom stopped moving halfway through dinner. Grandma knew the only thing that could wake her.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town every day.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "mom"
+  ]
+ }
+}
