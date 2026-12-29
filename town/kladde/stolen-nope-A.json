@@ -1,7 +1,7 @@
 {
  "v": "am_puck",
  "l": "en",
- "st": "cine", "runde": 2,
+ "st": "cine", "runde": 3,
  "sg": "red cap",
  "rate": 1.2,
  "ti": "My Dog STOLE Grandpa's Only Word! 🐶",
@@ -179,7 +179,7 @@
    }
   ],
   [
-   "The mayor was already there, asking to marry her soup recipe.",
+   "The mayor was already there, asking for her secret soup recipe.",
    "RECIPE",
    "",
    {
