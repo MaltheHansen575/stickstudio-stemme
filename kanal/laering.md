@@ -52,6 +52,7 @@ Kilder: vidIQ-tal for @guyheadlamp (lange overlevelsesfilm 1,9 mio. og 804.000),
 - d) Krav for at tjene penge: 9 af 1.000 abonnenter, ca. 6.400 af 10 mio. Shorts-visninger. Langt væk; vigtigst er flere hits som supermarkedet.
 
 ## Log
+- 29. dec: de to 3D-film om en lille hverdagsfejl (vinke igen, passe en fisk) har 1.065 visninger, "løj om at være bager" 122, gamle zombie-film 1-70. Kun tre film, så usikkert. **Gentag:** "Never ..." om en fejl, alle selv har lavet ("you too", vinke, sende forkert besked).
 - 27. dec (yt-retention + Studio): "Blev for at se" er 43 % på kanalen (28 dage) mod 62 % på In This Town. Nye: skole del 1 32 %, bondegård del 1 20 % (kun 29 og 9 visninger, så usikkert). Flertallet stryger altså væk i starten. I 8 gamle kurver falder det desuden fra ca. 102 % til 57 % mellem 5 og 11 sek., hvor beat 2 typisk beskriver omgivelserne ("Outside, the street is a river"). **Gentag:** beat 2 er en ny fare eller et valg, der haster. **Stop:** beskrivelser af stedet i beat 2.
 - 20. dec 2026: start. Ingen tal endnu.
 - 25. dec 2026: første analyse. 26 uploads siden 20. dec, så tom kø i ca. 2 døgn. 15 nye Shorts (zombie i undergrundsbane, "What if"-blackout, skovbrand) og 1 lang film (supermarked Full Story) lagt i kø.
