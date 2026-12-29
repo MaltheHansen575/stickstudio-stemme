@@ -37,6 +37,9 @@ Malthe (27. dec 2026): produktionen skal arbejde lige så meget som ved 18 video
 5. **Forbedr** den bedste, der ikke klarede sig: ret det svageste, og sæt `"runde"` en op. GitHub laver den så igen. **Loft: `"runde": 3`** (to forbedringer). Består den stadig ikke, eller er den taberen i et par, så `git mv` til `<kanal>/parked/`.
 6. **Køen må aldrig løbe tom:** har en kanal under et døgn i `queue/` (5 town, 3 kanal), så flyt de bedste udkast uden `fail` over, uanset point. Findes ingen rapporter, så flyt de bedste, der består `auto/manus.cjs`, og skriv til Malthe, at workflowet fejler.
 
+## Forbedringsrunder (kl. 13.17 og 19.17)
+Malthe (29. dec 2026): tjekkene skal gøre de næste videoer bedre, ikke rapportere tal. Hver runde: find ud af, hvorfor konkrete videoer taber til de bedste, hent 1-2 greb fra nichen, og brug dem på videoerne i `kladde/` og `queue/`. Vinderne vælges stadig efter "Udkast og udvælgelse".
+
 ## Kvalitet før antal
 Malthe har givet længere tid pr. video, så hver video skal være meget bedre. For hvert udkast:
 - **Idé:** skriv 3 idéer, og vælg den, man forstår på ét sekund, og hvor det går ud over en, man holder af (familie, ven, dyr).
