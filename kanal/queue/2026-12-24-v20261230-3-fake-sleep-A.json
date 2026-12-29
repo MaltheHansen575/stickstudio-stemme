@@ -85,19 +85,22 @@
    }
   ],
   [
-   "She draws a mustache on you with a marker. A BIG one.",
+   "She puts a duck in your lap. It is a BIG one.",
    {
     "dee": "proud",
     "max": "sleep",
     "cam": [
      "dee!",
-     "max!@mustache",
+     "prop!@duck",
      "max!@BIG"
     ],
     "sfx": [
-     "pop@marker"
+     "pop@duck"
     ],
-    "speed": 1.15
+    "speed": 1.15,
+    "props": [
+     "duck@max"
+    ]
    }
   ],
   [

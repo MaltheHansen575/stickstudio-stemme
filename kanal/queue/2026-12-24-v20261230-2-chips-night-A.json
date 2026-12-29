@@ -1,8 +1,8 @@
 {
  "st": "toy",
- "ti": "Never open chips at night",
+ "ti": "Never eat fish crackers at night",
  "yt": {
-  "title": "POV: you opened chips at 2 A.M. 🤫",
+  "title": "POV: you ate ONE cracker at 2 A.M. 🤫",
   "description": "One quiet snack. That was the whole plan.\n\n#shorts #animation #pov",
   "tags": [
    "animation",
@@ -17,7 +17,7 @@
  },
  "b": [
   [
-   "Never open a snack bag when the whole house is ASLEEP!",
+   "Never eat fish crackers when the whole house is ASLEEP!",
    {
     "set": "kitchen",
     "max": "hold",
@@ -39,7 +39,7 @@
    }
   ],
   [
-   "Because that bag is louder than a TRUCK.",
+   "Because one cracker is louder than a TRUCK.",
    {
     "max": "shock",
     "night": 1,
@@ -56,7 +56,7 @@
    }
   ],
   [
-   "So you open it slowly. One. Tiny. Millimeter.",
+   "So you bite it slowly. One. Tiny. Millimeter.",
    {
     "max": "suspicious",
     "night": 1,
@@ -201,23 +201,22 @@
    }
   ],
   [
-   "You knock over a mug, a present and one very surprised duck.",
+   "You knock over a mug and one very surprised DUCK.",
    {
     "max": "panic",
     "night": 1,
     "props": [
-     "mug@table",
-     "present@floor",
-     "duck@floor"
+     "duck@floor",
+     "mug@table"
     ],
     "cam": [
      "max!",
      "prop!@mug",
-     "prop!@duck"
+     "prop!@DUCK"
     ],
     "sfx": [
      "pop@mug",
-     "boom@duck"
+     "boom@DUCK"
     ],
     "fx": [
      "shake"
@@ -226,7 +225,7 @@
    }
   ],
   [
-   "Dee calls. \"Is that CHIPS? I am coming!\"",
+   "Dee calls. \"Are those CRACKERS? I am coming!\"",
    {
     "set": "living",
     "dee": "proud",
@@ -237,7 +236,7 @@
      "phone@max"
     ],
     "cam": [
-     "prop!@CHIPS",
+     "prop!@CRACKERS",
      "dee!",
      "max!@coming"
     ],
@@ -269,7 +268,7 @@
    }
   ],
   [
-   "Bruno takes your bag, looks inside, and goes, \"It is EMPTY.\"",
+   "Bruno takes your cracker, stares at it, and goes, \"It is the LAST one.\"",
    {
     "set": "kitchen",
     "bruno": "sad",
@@ -281,7 +280,7 @@
     ],
     "cam": [
      "bruno!",
-     "prop!@inside",
+     "prop!@LAST",
      "max!@EMPTY"
     ],
     "quiet": 1,
