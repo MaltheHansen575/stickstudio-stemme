@@ -16,16 +16,17 @@ export const PEOPLE = {
   // Kevin og Linda som zombier, så man kan kende dem
   zkevin: { base: 'zombie', shirt: '#c9731f', pants: '#34495e', hairC: '#b79a4e', long: false, torn: false },
   zlinda: { base: 'zombie', shirt: '#a83a70', pants: '#5d4037', hairC: '#7a4426', long: true, torn: false },
+  giant: { base: 'adult', skin: '#f2c9a8', shirt: '#3a7bd5', pants: '#5d4037', hairC: '#c8641e', long: true },
   driver: { base: 'adult', skin: '#c68642', shirt: '#2e6b8a', pants: '#1b1b1b', hairC: '#1b1b1b', long: false, cap: '#1b1b1b' },
 };
 export const KINDS = ['hero', 'kid', 'adult', 'mom', 'dad', 'old', 'clown', 'doctor', 'mayor', 'zombie', 'dog', 'biscuit', ...Object.keys(PEOPLE)];
 export const ACTS = ['stand', 'walk', 'run', 'talk', 'point', 'laugh', 'cheer', 'panic', 'sit', 'sad', 'think', 'look', 'hide', 'fall', 'sleep', 'reach', 'carry', 'sneeze'];
-export const MODS = ['float', 'upside', 'wall', 'glass', 'hair', 'frozen', 'mirror', 'sneeze', 'hold', 'say', 'tether', 'blow', 'at', 'face', 'scale', 'turn', 'free', 'pack', 'emo'];
+export const MODS = ['float', 'upside', 'wall', 'glass', 'hair', 'frozen', 'mirror', 'sneeze', 'hold', 'say', 'tether', 'blow', 'at', 'face', 'scale', 'turn', 'free', 'pack', 'emo', 'bighair', 'cape', 'ladder', 'bald'];
 // Ansigter til face= og scenens "face"
 export const FACES = ['smile', 'laugh', 'sad', 'shock', 'neutral', 'scared', 'angry', 'smug', 'cry', 'talk', 'blink'];
-export const HOLDS = ['letter', 'bread', 'duster', 'rake', 'coin', 'bill', 'can', 'umbrella', 'donut', 'chalk', 'scissors', 'ball', 'suit', 'candle', 'basket', 'moneybasket', 'present', 'presents', 'cake', 'puppy', 'book', 'bag', 'soup'];
+export const HOLDS = ['letter', 'bread', 'duster', 'rake', 'coin', 'bill', 'can', 'umbrella', 'donut', 'chalk', 'scissors', 'goldscissors', 'ball', 'suit', 'candle', 'basket', 'moneybasket', 'present', 'presents', 'cake', 'puppy', 'book', 'bag', 'soup'];
 export const BIG = ['basket', 'moneybasket', 'present', 'presents', 'cake', 'puppy', 'book', 'bag', 'soup', 'suit'];
-export const PROPS = ['fire', 'box', 'cans', 'tree', 'person', 'zombie', 'dog', 'rain', 'fence', 'podium', 'drivecar', 'laundry', 'chimney', 'suitstick', 'swing', 'moneytree', 'moneybush', 'dimes', 'deadtree', 'vegplot', 'crates', 'finish', 'breadair', 'table', 'cake', 'hoop', 'presents', 'porch', 'puddle', 'bunting', 'bench', 'bike', 'tower', 'lever', 'ladder', 'hole', 'pot', 'moon'];
+export const PROPS = ['fire', 'box', 'cans', 'tree', 'person', 'zombie', 'dog', 'rain', 'fence', 'podium', 'drivecar', 'laundry', 'chimney', 'suitstick', 'swing', 'moneytree', 'moneybush', 'dimes', 'deadtree', 'vegplot', 'crates', 'finish', 'breadair', 'table', 'cake', 'hoop', 'presents', 'porch', 'puddle', 'bunting', 'bench', 'bike', 'tower', 'lever', 'ladder', 'hole', 'pot', 'moon', 'barberpole', 'hairpile'];
 export const WEATHER = ['snow', 'rain', 'confetti', 'coins', 'bills', 'papers'];
 
 // "kevin:cheer+float=2+hold=ball" -> { kind, act, mods }
@@ -58,6 +59,7 @@ export function makeKit(THREE, box, mat, at) {
     donut: () => { const d = new THREE.Mesh(new THREE.TorusGeometry(.2, .1, 10, 20), mat('#ff6fa5')); return G(d) },
     chalk: () => box(.07, .28, .07, '#ffffff', .01),
     scissors: () => G(box(.07, .5, .04, '#cfd6dd', 0), at(box(.3, .12, .06, '#e74c3c', .03), 0, -.25, 0)),
+    goldscissors: () => G(box(.11, .6, .05, '#ffc928', 0), at(box(.11, .55, .05, '#ffd94a', 0), .1, .02, 0), at(box(.36, .15, .08, '#ffc928', .03), .04, -.3, 0)),
     ball: () => new THREE.Mesh(new THREE.SphereGeometry(.24, 18, 14), mat('#e67e22')),
     suit: () => G(box(.9, .95, .3, '#2c3e50', .05), at(box(.2, .5, .32, '#ffffff', .02), 0, .2, 0), at(box(.08, .4, .34, '#e74c3c', .02), 0, .15, 0)),
     basket: () => G(box(.95, .4, .6, '#b9834a', .05), at(veg(), 0, .28, 0)),
@@ -78,6 +80,8 @@ export function makeKit(THREE, box, mat, at) {
     hole: () => [G(at(cyl(1.15, 1.15, .06, '#6b5136', 26), 0, .05, 0), at(cyl(.95, .95, .06, '#050507', 26), 0, .08, 0)), 0, .4, 1.2],
     pot: () => [G(at(cyl(.8, .68, .8, '#c0392b', 22), 0, .42, 0), at(cyl(.86, .86, .1, '#e8e2d6', 22), 0, .84, 0), at(cyl(.72, .72, .05, '#e67e22', 22), 0, .9, 0), ...[-1, 1].map(q => at(box(.26, .12, .3, '#7d2419', .03), q * .9, .6, 0))), 0, .4, .9],
     moon: () => { const m = new THREE.Mesh(new THREE.SphereGeometry(.62, 26, 20), new THREE.MeshBasicMaterial({ color: '#fff3b8' })); return [G(at(m, 0, .66, 0), ...[[.2, .85, .54, .13], [-.22, .6, .55, .1], [.1, .42, .54, .08]].map(([x, y, z, r]) => at(new THREE.Mesh(new THREE.SphereGeometry(r, 12, 10), new THREE.MeshBasicMaterial({ color: '#e6d48a' })), x, y, z))), 1.1, .4, .7] },
+    barberpole: () => { const g = G(at(cyl(.3, .3, 2.6, '#ffffff'), 0, 1.5, 0), at(cyl(.4, .4, .2, '#8a93a0'), 0, .15, 0), at(ball(.36, '#8a93a0'), 0, 2.95, 0)); for (let i = 0; i < 5; i++) { const r = at(cyl(.32, .32, .2, i % 2 ? '#2f6fe0' : '#e3311b'), 0, .5 + i * .5, 0); r.rotation.z = .25; g.add(r) } return [g, -2.2, .5, .5] },
+    hairpile: () => { const g = G(); for (let i = 0; i < 70; i++) { const a = i * 2.4, q = Math.sqrt((i + .5) / 70), l = box(.8, .22, .3, i % 3 ? '#c8641e' : '#e07b2c', .08); l.position.set(Math.cos(a) * q * 2.2, .15 + (1 - q) * 1.3, Math.sin(a) * q * 1.1); l.rotation.set(Math.sin(i), a, Math.cos(i * 3) * .6); g.add(l) } return [g, 0, 1.2, 2.2] },
     podium: () => [G(at(box(1.1, 1.05, .5, '#8b5a2b', .04), 0, .52, 0), at(box(1.25, .1, .65, '#a9713c', .02), 0, 1.08, 0), at(ball(.22, '#ffd23f'), 0, .6, .22)), 0, .95, .6],
     drivecar: () => { const c = G(at(box(3.2, .7, 1.5, '#f1c40f', .12), 0, .6, 0), at(box(1.7, .6, 1.35, '#f1c40f', .12), -.1, 1.2, 0), at(box(1.5, .42, 1.4, '#9fd3ff', .05), -.1, 1.22, 0)); [[-1, .75], [1, .75], [-1, -.75], [1, -.75]].forEach(([x, z]) => { const w = cyl(.32, .32, .22, '#1b1b1b'); w.rotation.x = Math.PI / 2; c.add(at(w, x, .32, z)) }); c.userData.drive = true; return [c, 0, 0, 0] },
     laundry: () => [G(at(box(.1, 3, .1, '#7b4a2f', 0), -2.4, 1.5, 0), at(box(.1, 3, .1, '#7b4a2f', 0), 2.4, 1.5, 0), at(box(4.8, .03, .03, '#eee', 0), 0, 2.85, 0), ...['#e74c3c', '#ffffff', '#3a7bd5', '#ffd23f', '#ff6fa5'].map((c, i) => at(box(.65, .75, .05, c, .03), (i - 2) * .85, 2.45, 0))), 0, -.8, 1.4],

@@ -153,11 +153,23 @@ function makeChar(kind0, seed, mods = {}, lite = false) {
       if (!cap) neck.add(at(box(.165, .42 - Math.abs(k - 2) * .05, hs + .26, mm, .05), x, hy + .12, -.03)); neck.add(at(box(.165, .6, .16, mm, .04), x, hy - .3, -hs / 2 - .08)); mane.push(mm) }
     [-1, 1].forEach(sx => neck.add(at(box(.13, .5, hs * .8, mane[sx < 0 ? 0 : 4], .04), sx * (hs / 2 + .07), hy - .24, -.08))) }
   if (mods.glass) [...skinM, ...hairM].forEach(m => m.visible = false);
+  if (mods.bald) { hairM.forEach(m => m.visible = false); neck.children.filter(m => m.position.y >= hy - .03).forEach(m => m.visible = false); neck.add(at(box(hs + .01, .1, hs + .01, L.skin, .05), 0, hy - .02, 0)) }
+  // bighair: en kæmpe manke og et skæg af totter. =cut: totterne klippes af én efter én og falder til jorden. =short: allerede klippet
+  let locks = null;
+  if (mods.bighair) { hairM.forEach(m => m.visible = false); locks = []; const v = mods.bighair, H = rnd(seed + 77);
+    const lock = (w, h, d, x, y, z, keep) => { if (v === 'short' && !keep) return; const m = box(w, h, d, H() < .3 ? shade(L.hairC, 1.18) : L.hairC, .08); m.position.set(x + (H() - .5) * .05, y, z); m.rotation.set((H() - .5) * .3, H() * .6, (H() - .5) * .4); neck.add(m); if (!keep) locks.push({ m, y, r: m.rotation.z, o: H() }) };
+    for (let k = 0; k < 9; k++) lock(.24, .14, .24, -.2 + (k % 3) * .2, hy + .03, -.2 + Math.floor(k / 3) * .2, true);
+    for (let k = 0; k < 16; k++) lock(.26, .24, .26, -.3 + (k % 4) * .2, hy + .17 + (k % 3) * .06, -.3 + Math.floor(k / 4) * .2);
+    for (let k = 0; k < 24; k++) { const q = k % 2 ? 1 : -1, j = Math.floor(k / 2); lock(.22, .3, .24, q * (hs / 2 + .1 + (j % 3) * .07), hy - .08 - Math.floor(j / 3) * .24, -.2 + (j % 3) * .12) }
+    for (let k = 0; k < 20; k++) lock(.24, .3, .2, -.3 + (k % 5) * .15, hy - .05 - Math.floor(k / 5) * .26, -hs / 2 - .12);
+    for (let k = 0; k < 9; k++) lock(.18, .2, .14, -.18 + (k % 3) * .18, .06 - Math.floor(k / 3) * .17, hs / 2 + .05) }
+  // cape: frisørkappen
+  if (mods.cape) { legL.visible = legR.visible = false; const hh = lh + th - .45, cy = .45 + hh / 2, c = new THREE.Mesh(new THREE.CylinderGeometry(.34, 1.1, hh, 16), mat('#f4f6f8')); c.position.y = cy; c.scale.z = .62; body.add(c); for (let k = 0; k < 8; k++) { const st = new THREE.Mesh(new THREE.CylinderGeometry(.345, 1.115, hh, 4, 1, true, k * Math.PI / 4, .2), mat('#e3311b')); st.position.y = cy; st.scale.z = .62; body.add(st) } }
   if (mods.pack) { body.add(at(box(.7, .85, .4, '#8b5a2b', .08), 0, lh + th * .55, -d / 2 - .2)); [[-.15, .5], [.16, .56], [0, .7]].forEach(([x, y]) => body.add(at(box(.3, .26, .3, '#8f979e', .08), x, lh + th * .55 + y, -d / 2 - .2))) }
   if (mods.hold && KIT.holds[mods.hold]) { const o = KIT.holds[mods.hold]();
     if (BIG.includes(mods.hold)) body.add(at(o, 0, lh + th * .5, .72)); else { o.rotation.x = Math.PI / 2; armR.add(at(o, 0, -.92, .1)) } }
   root.scale.setScalar(s);
-  return { root, body, legL, legR, armL, armR, neck, face, L, kid, kind, mane, s, expr: 'smile', setFace(k) { if (k !== this.expr) { this.expr = k; face.material.map = faceTex(k, L.skin, fx); face.material.needsUpdate = true } } };
+  return { root, body, legL, legR, armL, armR, neck, face, L, kid, kind, mane, locks, s, expr: 'smile', setFace(k) { if (k !== this.expr) { this.expr = k; face.material.map = faceTex(k, L.skin, fx); face.material.needsUpdate = true } } };
 }
 function makeDog(seed, mods = {}, biscuit) {
   const R = rnd(seed + 5), c = biscuit ? '#e8a04a' : ['#c8874a', '#f2e2c4', '#3b2a20', '#9a9a9a'][Math.floor(R() * 4)];
@@ -166,6 +178,7 @@ function makeDog(seed, mods = {}, biscuit) {
   body.add(at(box(.16, .1, .12, '#222', .03), 0, .82, .74)); [-1, 1].forEach(sx => body.add(at(box(.1, .2, .08, '#5a3a22', .02), sx * .17, 1.08, .45)));
   [-1, 1].forEach(sx => body.add(at(box(.05, .06, .02, '#111', .01), sx * .1, .92, .72)));
   if (biscuit) { [-1, 1].forEach(q => body.add(at(box(.17, .19, .02, '#ffffff', .02), q * .11, .94, .72), at(box(.08, .1, .03, '#111111', .01), q * .1, .93, .73))); body.add(at(box(.5, .12, .5, '#e3311b', .03), 0, .66, .42), at(box(.2, .2, .04, '#e3311b', .02), 0, .56, .68), at(box(.26, .22, .06, '#fff1dc', .04), 0, .8, .7), at(box(.14, .09, .1, '#222', .03), 0, .85, .75), at(bit(.13, .13, .03, '#ffd23f', .03), 0, .5, .72), at(bit(.3, .02, .34, '#fff1dc'), .06, .765, -.15), at(bit(.02, .22, .26, '#fff1dc'), .26, .6, .1), at(bit(.1, .1, .03, '#ff7f9a', .03), .02, .73, .75)) }
+  if (mods.hold && KIT.holds[mods.hold]) { const o = KIT.holds[mods.hold](); o.rotation.z = Math.PI / 2; body.add(at(o, 0, .78, .84)) }
   const legs = []; [[-.15, .32], [.15, .32], [-.15, -.32], [.15, -.32]].forEach(([x, z]) => { const g = new THREE.Group(); g.position.set(x, .4, z); g.add(at(box(.14, .4, .14, c, .03), 0, -.2, 0)); body.add(g); legs.push(g) });
   const tail = new THREE.Group(); tail.position.set(0, .7, -.45); tail.add(at(box(.08, .08, .3, c, .03), 0, .05, -.12)); body.add(tail);
   if (mods.glass) { root.traverse(o => { if (o.isMesh) o.visible = false }); body.add(at(box(.58, .46, .7, '#e74c3c', .08), 0, .57, -.02), at(box(.5, .14, .2, '#ffd23f', .04), 0, .74, .3)) }
@@ -320,6 +333,7 @@ function bubbleTex(txt) {
 function addExtras(o, c, seed) {
   const m = c.mods, add = x => { scene.add(x); o.extra.push(x); return x };
   if (m.say) { o.say = add(new THREE.Sprite(new THREE.SpriteMaterial({ map: bubbleTex(m.say), depthTest: false }))); o.say.renderOrder = 5 }
+  if (m.ladder) { const g = add(new THREE.Group()), h = +m.float || 1; [-1, 1].forEach(q => g.add(at(box(.1, h + .5, .1, '#a9713c', .02), q * .42, (h + .5) / 2 - h, 0))); for (let y = .3; y < h; y += .45) g.add(at(box(.84, .09, .1, '#c98f48', .02), 0, y - h, 0)); g.position.set(o.base.x, h, o.base.z - .3) }
   if (m.tether) o.rope = add(box(.05, 1, .05, '#f4e3b2', 0));
   if (m.mirror) { const g = add(new THREE.Group()), gl = new THREE.Mesh(new THREE.PlaneGeometry(1.75, 2.75), new THREE.MeshStandardMaterial({ color: '#a9dcf5', emissive: '#2c6f92', emissiveIntensity: .35, roughness: .3 }));
     g.add(at(box(2.05, 3.05, .14, '#d9a520', .05), 0, 1.5, -.35)); gl.position.set(0, 1.5, -.27); g.add(gl); g.position.set(o.base.x + 1.75, .05, o.base.z - .35);
@@ -336,7 +350,7 @@ const WALLX = 2.15;
 function addWalls(P) {
   [-1, 1].forEach(s => { const g = new THREE.Group(); g.add(at(box(2.4, 11, 2.6, s < 0 ? '#e59a7f' : '#8fb7d9', .03), s * 1.2, 5.5, 0)); for (let y = 1.6; y < 10; y += 2.4) g.add(at(box(.9, 1.1, .1, '#ffffff', .02), s * 1.2, y, 1.31), at(box(.7, .9, .1, '#fff0b3', 0), s * 1.2, y, 1.35)); g.position.set(P.x + s * WALLX, 0, P.z - .2); scene.add(g); propObjs.push(g) });
 }
-const HC = new THREE.Color(), MOOD = [.13, .33, .58, .95, .78, .06];
+const HV = new THREE.Vector3(), HC = new THREE.Color(), MOOD = [.13, .33, .58, .95, .78, .06];
 function actorFrame(c, b, t) {
   const m = c.mods, ch = c.ch, r = ch.root, dt = t - b.start; let pt = t;
   if (m.frozen) pt = Math.min(t, b.start + (+m.frozen || .45)); const pdt = pt - b.start;
@@ -345,12 +359,13 @@ function actorFrame(c, b, t) {
   if (moving) { r.position.x += (m.frozen ? .5 : 2.5) - pdt * (c.act === 'run' ? 3.2 : 1.3); r.rotation.y = -.85 }
   let face = pose(ch, c.act, pt, c.ph); if (ch.dog) { if (m.say) ch.body.position.y += Math.abs(Math.sin(t * 9)) * .06 } else {
     if (m.hold) { if (BIG.includes(m.hold)) ch.armL.rotation.set(-1.15, 0, .12), ch.armR.rotation.set(-1.15, 0, -.12); else if (!['cheer', 'panic', 'point'].includes(c.act)) ch.armR.rotation.set(-1.25 + Math.sin(pt * 3) * .12, 0, .05) }
-    if (m.float) { const h = +m.float || 1; r.position.y = c.base.y + h + Math.sin(pt * 2.1 + c.ph) * .1; if (!['walk', 'run', 'sit'].includes(c.act)) { ch.legL.rotation.x = Math.sin(pt * 2.6 + c.ph) * .3 + .15; ch.legR.rotation.x = Math.sin(pt * 2.6 + c.ph + 1.6) * .3 + .15 } if (!m.blow) r.rotation.z = Math.sin(pt * 1.5 + c.ph) * .07 }
+    if (m.float && m.ladder) r.position.y = c.base.y + +m.float; else if (m.float) { const h = +m.float || 1; r.position.y = c.base.y + h + Math.sin(pt * 2.1 + c.ph) * .1; if (!['walk', 'run', 'sit'].includes(c.act)) { ch.legL.rotation.x = Math.sin(pt * 2.6 + c.ph) * .3 + .15; ch.legR.rotation.x = Math.sin(pt * 2.6 + c.ph + 1.6) * .3 + .15 } if (!m.blow) r.rotation.z = Math.sin(pt * 1.5 + c.ph) * .07 }
     if (m.upside) { r.rotation.z = Math.PI; r.position.y += 2.5 * ch.s }
     if (m.blow) { const u = ease(dt / .5); r.rotation.z = -.55 * u + Math.sin(t * 9 + c.ph) * .12; r.position.x += u * .5 + dt * (+m.blow || .5) }
     if (m.wall) { const w = String(m.wall), L = w[0] !== 'R', h = parseFloat(w.slice(1)) || 2.6, go = c.act === 'walk' ? dt * .45 : c.act === 'run' ? dt * 1.3 : 0; r.position.set(b.P.x + (L ? -1 : 1) * WALLX, h + go, b.P.z + .55); r.rotation.set(0, 0, (L ? -1 : 1) * Math.PI / 2) }
     if (ch.mane) { const v = String(m.hair); ch.mane.forEach((mm, k) => { if (v === 'rainbow') HC.setHSL((k / 5 + t * .35) % 1, .9, .55); else if (v === 'mood' || v === 'true') HC.setHSL(MOOD[Math.floor((t - b.start) * 1.1 + c.ph * 1.7) % 6], .9, .52); else if (v === 'gold') HC.set(Math.sin(t * 9) > 0 ? '#ffd21f' : '#b8860b'); else if (v === 'turnblue') HC.set('#e8a13a').lerp(new THREE.Color('#2f7bff'), ease((dt / b.dur - .3 - (c.ph % 1.3) * .2) * 4)); else HC.set(v); mm.color.copy(HC) }) }
   }
+  if (ch.locks && m.bighair === 'cut') { r.updateMatrixWorld(true); const ny = ch.neck.getWorldPosition(HV).y, u = r.scale.y * 1.3; ch.locks.forEach(l => { const q = Math.max(0, dt - l.o * b.dur * .8), fall = 7 * q * q / u; l.m.position.y = Math.max(l.y - fall, (.12 - ny) / u); l.m.rotation.z = l.r + Math.min(q, 1.2) * (l.o - .5) * 7 }) }
   // ingen smil midt i en fare
   if (face === 'smile' && ['tense', 'danger'].includes(b.scene.mood)) face = b.scene.mood === 'danger' || c.act === 'run' ? 'scared' : 'neutral';
   if (c.act === 'talk' && !m.frozen && Math.sin(t * 19 + c.ph) > 0) face = 'talk';
@@ -367,7 +382,7 @@ function actorFrame(c, b, t) {
 // hvor meget skal med i billedet: alle figurer (også svævende og på væggen) og de store rekvisitter
 function extents(b) {
   let x0 = 1e9, x1 = -1e9, y1 = 1.6; const ld = cast[0], go = ld && !b.inside && ['walk', 'run'].includes(ld.act) && !ld.mods.wall && !ld.mods.mirror && !ld.mods.frozen;
-  cast.forEach(c => { if (c !== ld && (go || (['walk', 'run'].includes(c.act) && !c.mods.wall)) && Math.abs(c.ch.root.position.x - ld.ch.root.position.x) > 2) return; const p = c.ch.root.position, h = (c.ch.dog ? 1.2 : 2.4 * c.ch.s) * (+c.mods.scale || 1), w = c.mods.wall; const lo = w ? (w[0] !== 'R' ? p.x : p.x - h) : p.x - .9, hi = w ? (w[0] !== 'R' ? p.x + h : p.x) : p.x + .9;
+  cast.forEach(c => { if (c !== ld && (go || (['walk', 'run'].includes(c.act) && !c.mods.wall)) && Math.abs(c.ch.root.position.x - ld.ch.root.position.x) > 2) return; const p = c.ch.root.position, h = (c.ch.dog ? 1.2 : 2.4 * c.ch.s) * (+c.mods.scale || 1), w = c.mods.wall; const hw = +c.mods.scale >= 2.5 ? .9 * c.mods.scale * .75 : .9, lo = w ? (w[0] !== 'R' ? p.x : p.x - h) : p.x - hw, hi = w ? (w[0] !== 'R' ? p.x + h : p.x) : p.x + hw;
     x0 = Math.min(x0, c.say ? p.x - 1.05 : lo); x1 = Math.max(x1, (c.say ? p.x + 1.05 : hi) + (c.mirror ? 2.1 : 0)); y1 = Math.max(y1, c.mods.wall ? p.y + .8 : c.mods.upside ? p.y : p.y + h, c.mirror ? 3 : 0, c.say ? (c.hp ? c.hp.y : 1) + 1.65 : 0, c.emo && c.mods.frozen ? p.y + h + .7 : 0) });
   if (go) return { x0: x0 - .4, x1: x1 + .4, y1 };
   const mx = (x0 + x1) / 2; propObjs.forEach(o => { const u = o.userData; if (!u.hw || Math.abs(u.x0 - mx) > 3.5) return; x0 = Math.min(x0, u.x0 - u.hw); x1 = Math.max(x1, u.x0 + u.hw) });
@@ -417,7 +432,7 @@ function setupBeat(i) {
   const dark = sc.night || theme(worldOf(sc)).night; spot.position.set(P.x + 2.2, 3.2, P.z + 3.4); spot.intensity = dark ? 46 : inside ? 20 : 0; b.dark = dark;
   sun.position.set(P.x - 16, 26, P.z + 22); sun.target.position.copy(P);
 }
-const canClose = c => !c.ch.dog && !['wall', 'float', 'upside', 'mirror', 'say', 'frozen', 'glass', 'scale', 'blow'].some(m => c.mods[m]) && !BIG.includes(c.mods.hold) && !['fall', 'sleep', 'sit', 'hide', 'walk', 'run', 'carry'].includes(c.act);
+const canClose = c => !c.ch.dog && !['wall', 'float', 'upside', 'mirror', 'say', 'frozen', 'glass', 'blow'].some(m => c.mods[m]) && !(c.mods.scale && c.mods.scale < 2.5) && !BIG.includes(c.mods.hold) && (c.mods.scale >= 2.5 || !['fall', 'sleep', 'sit', 'hide', 'walk', 'run', 'carry'].includes(c.act));
 function shotsFor(b) {
   if (b.scene.shots) return opening(b, b.scene.shots);
   if (b.scene.oneShot) return [b.shot];
@@ -485,10 +500,10 @@ function camFor(b, k, t) {
   const xs = people.map(c => c.ch.root.position.x), gx = xs.length ? (Math.min(...xs) + Math.max(...xs)) / 2 : b.focus.x, spread = xs.length ? Math.max(...xs) - Math.min(...xs) : 0;
   const gz = b.focus.z, zMax = b.inside ? 6 : 7.4; let cp, look;
   if (b.shot === 'close' && lead && (lead.mods.wall || lead.mods.float || lead.mods.upside || lead.mods.mirror || lead.mods.say || lead.mods.frozen || BIG.includes(lead.mods.hold))) b.shot = 'medium';
-  if (b.shot === 'close' && lead && ['fall', 'sleep', 'sit', 'hide', 'walk', 'run', 'carry'].includes(lead.act)) b.shot = 'medium';
+  if (b.shot === 'close' && lead && !(lead.mods.scale >= 2.5) && ['fall', 'sleep', 'sit', 'hide', 'walk', 'run', 'carry'].includes(lead.act)) b.shot = 'medium';
   switch (b.shot) {
     case 'aerial': cp = [gx, lerp(34, 10, e), gz + lerp(22, 9, e)]; look = [gx, 1, gz]; break;
-    case 'close': cp = [hp.x + lerp(.55, .3, e), H - .12, hp.z + lerp(2.6, 2.15, e)]; look = [hp.x, H - .12, hp.z]; break;
+    case 'close': { const z = lead && +lead.mods.scale >= 2.5 ? +lead.mods.scale * .9 : 1, y = H - .12 + (z - 1) * .15; cp = [hp.x + lerp(.55, .3, e) * z, y, hp.z + lerp(2.6, 2.15, e) * z]; look = [hp.x, y, hp.z]; break }
     case 'wide': { const d = Math.max(8, spread * 2.2 + 5); cp = [gx - d * lerp(.72, .62, e), 3 + lerp(.4, 0, e), gz + Math.min(zMax, d * .55)]; look = [gx, 1.2, gz]; break }
     case 'low': { const d = Math.max(4.4, spread * 1.6 + 3.6); cp = [gx + lerp(1.2, -1, e), .55, gz + Math.min(zMax, d)]; look = [gx, H * .9, gz]; break }
     case 'over': cp = [gx + lerp(-2.5, -1.5, e), lerp(7, 5.5, e), gz + Math.min(zMax, lerp(7, 6, e))]; look = [gx, 1.1, gz]; break;

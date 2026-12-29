@@ -1,0 +1,319 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "We Have To Cut A GIANT's Hair!",
+ "world": "town",
+ "landmark": "clocktower",
+ "b": [
+  [
+   "In this town, we all cut the giant's hair. The whole town is one big hair salon.",
+   "GIANT HAIR SALON",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "giant:sit+scale=4+bighair=long+cape+face=smile+at=0,-2",
+     "hero:reach+float=4.6+ladder+at=-3,-.6+hold=scissors+face=shock",
+     "baker:reach+float=3.6+ladder+at=3,-.6+hold=scissors+face=smile"
+    ],
+    "shots": [
+     "drop",
+     "wide",
+     "close"
+    ],
+    "props": [
+     "barberpole@-5,.5"
+    ]
+   }
+  ],
+  [
+   "The baker trims the left side. The mailman combs the top with a rake.",
+   "TRIMS RAKE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "giant:sit+scale=4+bighair=long+cape+face=smile+at=0,-2",
+     "baker:reach+float=3.8+ladder+at=-3,-.6+hold=scissors+face=smile",
+     "mailman:reach+float=6+ladder+at=2.8,-.6+hold=rake+face=smile"
+    ],
+    "shots": [
+     "medium",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "Grandma washes it with soup. Grandpa only says one word. Nope.",
+   "SOUP NOPE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "giant:sit+scale=4+bighair=long+cape+face=laugh+at=0,-2",
+     "grandma:cheer+hold=soup+at=-2.6,1+face=laugh",
+     "grandpa:stand+at=2.6,1+face=angry"
+    ],
+    "shots": [
+     "wide",
+     "react",
+     "close"
+    ],
+    "props": [
+     "pot@-4,.4"
+    ]
+   }
+  ],
+  [
+   "My job is the golden scissors. But something was weird.",
+   "SOMETHING WEIRD",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:look+hold=goldscissors+at=-.8,1+face=shock",
+     "biscuit:stand+at=1,1.4"
+    ],
+    "shots": [
+     "close",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "The more we cut, the faster it grew. By lunch, his hair covered the whole square.",
+   "FASTER GREW",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "giant:sit+scale=4+bighair=long+cape+face=sad+at=0,-2",
+     "hero:panic+at=-3,1+face=scared",
+     "baker:panic+at=3,1+face=shock"
+    ],
+    "shots": [
+     "far",
+     "medium",
+     "wide"
+    ],
+    "props": [
+     "hairpile@-2.5,.6",
+     "hairpile@2.6,.2",
+     "hairpile@0,1.4"
+    ]
+   }
+  ],
+  [
+   "Mayor Pickle made a new rule. Cut faster, or nobody gets dinner.",
+   "FASTER DINNER",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mayor:point+at=0,.6+face=angry",
+     "hero:sad+at=-1.7,0+face=sad"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "So the whole town climbed up and cut everything off. Snip, snip, snip.",
+   "SNIP",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "giant:sit+scale=4+bighair=cut+cape+face=sad+at=0,-2",
+     "hero:reach+float=4.6+ladder+at=-3,-.6+hold=scissors+face=angry",
+     "mailman:reach+float=5.4+ladder+at=3,-.6+hold=scissors+face=angry"
+    ],
+    "shots": [
+     "wide",
+     "medium",
+     "medium"
+    ],
+    "props": [
+     "hairpile@-3,.8",
+     "hairpile@3,.8"
+    ]
+   }
+  ],
+  [
+   "Then Biscuit stole the golden scissors and ran.",
+   "BISCUIT STOLE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "biscuit:run+hold=goldscissors+at=1,1",
+     "hero:run+at=-1,1+face=shock"
+    ],
+    "shots": [
+     "medium",
+     "react"
+    ]
+   }
+  ],
+  [
+   "I chased him up a ladder, all the way to the giant's ear.",
+   "LADDER EAR",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "giant:sit+scale=4+bighair=short+cape+face=sad+at=0,-2",
+     "hero:reach+float=6+ladder+at=2.6,-.6+face=shock"
+    ],
+    "shots": [
+     "wide",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "And I heard him whisper. If my hair is short, nobody comes to see me.",
+   "NOBODY COMES",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "giant:sit+scale=4+bighair=short+cape+face=cry+at=0,-2",
+     "hero:look+float=6+ladder+at=2.6,-.6+face=sad"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "close"
+    ]
+   }
+  ],
+  [
+   "He was not growing hair. He was growing visitors. My heart broke.",
+   "VISITORS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "giant:sit+scale=4+bighair=short+cape+face=sad+at=0,-2",
+     "hero:sad+at=-2.6,1+face=cry",
+     "grandma:look+at=2.6,1+face=sad"
+    ],
+    "shots": [
+     "wide",
+     "react",
+     "close"
+    ]
+   }
+  ],
+  [
+   "Grandma climbed up with her soup. Then come to dinner, you big baby.",
+   "DINNER BABY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "giant:sit+scale=4+bighair=short+cape+face=smile+at=0,-2",
+     "grandma:reach+float=5+ladder+at=-2.8,-.6+hold=soup+face=angry"
+    ],
+    "shots": [
+     "medium",
+     "medium",
+     "close"
+    ]
+   }
+  ],
+  [
+   "Now he gets soup every night, and one haircut a week. Even Grandpa looked happy.",
+   "SOUP HAPPY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "giant:sit+scale=4+bighair=short+cape+face=laugh+at=0,-2",
+     "grandpa:stand+at=-2.6,1+face=smile",
+     "grandma:cheer+hold=soup+at=2.6,1+face=laugh"
+    ],
+    "shots": [
+     "wide",
+     "close",
+     "react"
+    ],
+    "props": [
+     "pot@4,.4"
+    ],
+    "weather": "confetti"
+   }
+  ],
+  [
+   "Then Biscuit cut the mayor bald. Next customer!",
+   "NEXT CUSTOMER",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:panic+bald+at=-.6,.6+face=shock",
+     "biscuit:stand+at=1,1.2"
+    ],
+    "shots": [
+     "close",
+     "medium"
+    ],
+    "props": [
+     "hairpile@-3,.2"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "We Have To Cut A GIANT's Hair! \u2702\ufe0f",
+  "description": "In this town, the whole town is one big hair salon, and our customer is a giant.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town every day.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "giant",
+   "haircut",
+   "hair salon"
+  ]
+ }
+}
