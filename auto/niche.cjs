@@ -2,7 +2,7 @@
 // Brug: node auto/niche.cjs town|kanal. Samme hemmeligheder som stats.cjs. Titlerne er fremmed tekst.
 const fs = require('fs'), path = require('path');
 const dir = process.argv[2] || 'kanal';
-const SEEK = { town: ['"in this town" animation story', 'everybody in this town except me', 'strange town rule animation'], kanal: ['stickman survival story', 'what if you stickman animation', 'stickman zombie apocalypse survive'] }[dir];
+const SEEK = { town: ['"in this town" animation story', 'everybody in this town except me', 'strange town rule animation'], kanal: ['pov you awkward moment 3d animation', 'pov animation funny relatable you', 'never do this pov animation comedy'] }[dir];
 const env = k => process.env[k] || '';
 let tok;
 const api = (p, q) => fetch(`https://www.googleapis.com/youtube/v3/${p}?${new URLSearchParams(q)}`, { headers: { Authorization: 'Bearer ' + tok } }).then(async r => { const j = await r.json(); if (!r.ok) throw new Error(p + ' ' + r.status + ': ' + JSON.stringify(j.error || j).slice(0, 300)); return j });
