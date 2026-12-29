@@ -1,0 +1,1260 @@
+{
+"v": "am_fenrir",
+"l": "en",
+"st": "cine",
+"a": "16:9",
+"sg": "red scarf",
+"ti": "12 Days on a Ski Lift Above the Dead (Full Story)",
+"yt": {
+"title": "12 Days on a Ski Lift Above the Dead (Full Story)",
+"description": "The last cable car leaves the ski slope with you, a nine year old and her dog. At the top, one old man has one rule: never start the motor.\n\nThen her dad calls on the radio from the village below.",
+"tags": [
+"zombie survival",
+"mountain",
+"stickman",
+"winter survival",
+"full story"
+]
+},
+"fb": {
+"title": "12 Days on a Ski Lift Above the Dead (Full Story)",
+"description": "The last cable car leaves the ski slope with you, a nine year old and her dog. At the top, one old man has one rule: never start the motor.\n\nThen her dad calls on the radio from the village below.",
+"tags": [
+"zombie survival",
+"mountain",
+"stickman",
+"winter survival",
+"full story"
+]
+},
+"b": [
+[
+"The last cable car leaves in ninety seconds, the dead are on the ski slope, and you are not on it.",
+"THE LAST",
+1,
+{
+"set": "snow",
+"act": "run",
+"props": [
+"zombie",
+"backpack"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"You run with your boots open and your lungs on fire. Something in a yellow jacket runs right behind you.",
+"YOU RUN",
+1,
+{
+"set": "snow",
+"act": "run",
+"props": [
+"zombie",
+"backpack",
+"fire"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"You dive through the closing doors. A hand slides off your ankle, and the cabin swings out over the trees.",
+"YOU DIVE",
+1,
+{
+"set": "car",
+"act": "fall",
+"props": [
+"door"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"There is one other rider. A girl of about nine, in a red helmet, holding a dog under her coat.",
+"THERE IS",
+1,
+{
+"set": "car",
+"act": "look",
+"props": [
+"person",
+"window",
+"dog"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"She says her name is Pip and the dog is called Biscuit. Her dad stayed behind to hold the doors.",
+"SHE SAYS",
+1,
+{
+"set": "car",
+"act": "look",
+"props": [
+"person",
+"window",
+"dog"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"You tell her he is probably fine. She looks at you for a long time and does not answer.",
+"YOU TELL",
+1,
+{
+"set": "car",
+"act": "talk",
+"props": [
+"person"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"Halfway up, the cabin passes over the bottom station roof. It is covered in people who are not moving at all.",
+"HALFWAY UP",
+1,
+{
+"set": "car",
+"act": "look",
+"props": [
+"window",
+"zombie"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"At the top an old man waits with a flare gun. His name is Walter, and he has run this lift for thirty years.",
+"AT THE",
+1,
+{
+"set": "room",
+"act": "look",
+"props": [
+"person",
+"lamp",
+"fire"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"He makes you show your arms, your neck and your ankles. Only then does he lower the gun.",
+"HE MAKES",
+1,
+{
+"set": "room",
+"act": "look",
+"props": [
+"person",
+"lamp"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"The rule is simple, he says. The lift stays off. If the motor runs, the whole valley hears it.",
+"THE RULE",
+1,
+{
+"set": "room",
+"act": "point",
+"props": [
+"person",
+"radio"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"The radio says a rescue helicopter will sweep the mountains in twelve days. Twelve. You ask him to check again.",
+"THE RADIO",
+1,
+{
+"set": "room",
+"act": "talk",
+"props": [
+"radio"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"You count what the station kitchen has. Eight cans of soup, a bag of pasta, coffee, sugar and one frozen loaf.",
+"YOU COUNT",
+1,
+{
+"set": "room",
+"act": "count",
+"props": [
+"cans",
+"shelf",
+"box"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"That is for three people and a dog. Walter cuts the loaf into twelve slices and nobody argues.",
+"THAT IS",
+1,
+{
+"set": "room",
+"act": "count",
+"props": [
+"cans",
+"shelf",
+"box",
+"dog"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Real trick: melt snow with a little water already in the pot, or it scorches and tastes like smoke.",
+"REAL TRICK:",
+2,
+{
+"set": "room",
+"act": "reach",
+"props": [
+"water",
+"fire"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"The big windows lose all the heat. You all move into the motor room, where the walls are thick.",
+"THE BIG",
+2,
+{
+"set": "room",
+"act": "think",
+"props": [
+"window"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You build beds from ski mats and old flags. Pip gets the middle one, between you and the dog.",
+"YOU BUILD",
+2,
+{
+"set": "cellar",
+"act": "carry",
+"props": [
+"box",
+"bed",
+"dog"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"From the window you see them at the bottom station. They are standing still, all facing uphill.",
+"FROM THE",
+2,
+{
+"set": "room",
+"act": "look",
+"props": [
+"window",
+"zombie"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Walter says they are not looking at us. They are looking at the cable, because the cable moved.",
+"WALTER SAYS",
+2,
+{
+"set": "room",
+"act": "talk",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"On day three you go out with a sled to the ski school hut, two hundred meters along the ridge.",
+"ON DAY",
+3,
+{
+"set": "snow",
+"act": "walk",
+"props": [
+"backpack"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"You poke the snow with a pole before every step. Walter told you there are holes that swallow cars.",
+"YOU POKE",
+3,
+{
+"set": "snow",
+"act": "walk",
+"props": [
+"backpack"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Inside the hut you find cocoa, a first aid bag, two sleeping bags and a box of birthday candles.",
+"INSIDE THE",
+3,
+{
+"set": "house",
+"act": "reach",
+"props": [
+"box",
+"shelf"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"The wall clock stopped at the minute the cabin left. You take it anyway and wind it.",
+"THE WALL",
+3,
+{
+"set": "house",
+"act": "look",
+"props": [
+"clock"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"On the way back the snow beside you starts to move. A ski instructor sits up, blue lips, goggles still on.",
+"ON THE",
+3,
+{
+"set": "snow",
+"act": "panic",
+"props": [
+"zombie"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"You swing the sled rope around its arms and kick it off the ridge. It does not scream on the way down.",
+"YOU SWING",
+3,
+{
+"set": "snow",
+"act": "panic",
+"props": [
+"zombie"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"Walter says nothing that night. He just moves his chair so it faces the door.",
+"WALTER SAYS",
+3,
+{
+"set": "room",
+"act": "sit",
+"props": [
+"person",
+"lamp"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"Pip asks Walter if he has a family. He shows her a picture of a woman standing in front of this station.",
+"PIP ASKS",
+4,
+{
+"set": "room",
+"act": "talk",
+"props": [
+"person",
+"fire"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"Her name was Elin. She sold tickets here, and every evening they rode the last cabin down together.",
+"HER NAME",
+4,
+{
+"set": "room",
+"act": "talk",
+"props": [
+"person",
+"fire"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"Pip starts a tally on the wall with a marker. She draws one extra line for her dad, a little apart.",
+"PIP STARTS",
+4,
+{
+"set": "room",
+"act": "count",
+"props": [
+"tally"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"The dog sleeps against the stove pipe. For one hour nobody talks about the valley, and it is the best hour of the week.",
+"THE DOG",
+4,
+{
+"set": "cellar",
+"act": "sit",
+"props": [
+"person",
+"dog",
+"fire"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"Day five. Four cans left. You pretend you ate at the window and give Pip your slice.",
+"DAY FIVE",
+5,
+{
+"set": "room",
+"act": "think",
+"props": [
+"cans"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Walter catches you. He says a hungry person on a mountain makes stupid choices, and stupid choices kill all three.",
+"WALTER CATCHES",
+5,
+{
+"set": "room",
+"act": "point",
+"props": [
+"person",
+"cans"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You eat the slice while he watches. He is right and you hate it.",
+"YOU EAT",
+5,
+{
+"set": "room",
+"act": "point",
+"props": [
+"person",
+"cans"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"He shows you the ration tin from the rescue sled. Hard biscuits, chocolate, and it has been there since before you were born.",
+"HE SHOWS",
+5,
+{
+"set": "cellar",
+"act": "look",
+"props": [
+"backpack"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"You split one biscuit three ways and save the chocolate. Pip breaks her piece again and gives a corner to Biscuit.",
+"YOU SPLIT",
+5,
+{
+"set": "room",
+"act": "eat",
+"props": [
+"box",
+"person",
+"dog"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"On day six the radio crackles. A man is calling from the village. He says he has a girl's name to ask about.",
+"ON DAY",
+6,
+{
+"set": "room",
+"act": "talk",
+"props": [
+"radio"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"Pip is on her feet before you can stop her. She shouts Dad into the handset three times.",
+"PIP IS",
+6,
+{
+"set": "room",
+"act": "panic",
+"props": [
+"radio",
+"person"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"It is him. He is on the roof of the bakery. His leg is broken and he has not been bitten.",
+"IT IS",
+6,
+{
+"set": "room",
+"act": "talk",
+"props": [
+"radio"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"Walter spreads the trail map on the floor. The bakery is eighty meters from the bottom station.",
+"WALTER SPREADS",
+6,
+{
+"set": "room",
+"act": "think",
+"props": [
+"person",
+"map"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"The only way down that fast is the cabin, and the cabin means the motor, and the motor means all of them.",
+"THE ONLY",
+6,
+{
+"set": "room",
+"act": "point",
+"props": [
+"map"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"You argue all morning. Walter says one man against three lives. Pip hears it through the door.",
+"YOU ARGUE",
+7,
+{
+"set": "room",
+"act": "talk",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"She does not cry. She packs her bag, puts on her helmet and starts walking toward the slope.",
+"SHE DOES",
+7,
+{
+"set": "room",
+"act": "look",
+"props": [
+"window",
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You catch her at the edge and promise. You will get him. You say it before you know how.",
+"YOU CATCH",
+7,
+{
+"set": "snow",
+"act": "run",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"That night Walter cleans his flare gun and says that Elin would have called him a coward. Then he goes to bed.",
+"THAT NIGHT",
+7,
+{
+"set": "room",
+"act": "sit",
+"props": [
+"person",
+"fire"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"You lie awake counting the lights in the village. There were nineteen on the first night. Now there is one, on the bakery roof.",
+"YOU LIE",
+7,
+{
+"set": "room",
+"act": "look",
+"props": [
+"person",
+"window"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"The plan takes a whole day. The avalanche siren is on the far peak, on its own battery, away from everything.",
+"THE PLAN",
+8,
+{
+"set": "room",
+"act": "think",
+"props": [
+"alarm",
+"clock"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"If it howls, the dead walk toward it. That gives you maybe fifteen minutes with a running motor.",
+"IF IT",
+8,
+{
+"set": "room",
+"act": "think",
+"props": [
+"alarm",
+"clock"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You ski across the ridge with the battery key around your neck and your hands too cold to feel it.",
+"YOU SKI",
+8,
+{
+"set": "snow",
+"act": "walk",
+"props": [
+"backpack",
+"flashlight"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You climb the siren mast. Real trick: wrap cloth around bare metal, because frozen steel will take your skin.",
+"YOU CLIMB",
+8,
+{
+"set": "roof",
+"act": "reach",
+"props": [
+"alarm"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You turn the key. The siren screams, and far below hundreds of heads turn at once.",
+"YOU TURN",
+8,
+{
+"set": "roof",
+"act": "point",
+"props": [
+"zombie"
+],
+"mood": "danger",
+"night": true,
+"look": "horde"
+}
+],
+[
+"Walter starts the motor. You stand in the cabin with the sled, a rope and the last chocolate in your pocket.",
+"WALTER STARTS",
+9,
+{
+"set": "car",
+"act": "stand",
+"props": [
+"window",
+"lamp"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"Under your feet the stream of bodies flows away toward the far peak, like water finding a drain.",
+"UNDER YOUR",
+9,
+{
+"set": "car",
+"act": "look",
+"props": [
+"zombie"
+],
+"mood": "tense",
+"night": true,
+"look": "horde"
+}
+],
+[
+"You jump out before the doors finish opening and run past the ski shop with the sled banging behind you.",
+"YOU JUMP",
+9,
+{
+"set": "street",
+"act": "run",
+"props": [
+"backpack"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"Pip's dad is grey with cold. You drag him down the bakery stairs one step at a time, and he does not complain.",
+"PIP'S DAD",
+9,
+{
+"set": "roof",
+"act": "reach",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"Then the siren stops. The battery is dead, seven minutes early, and every head turns back to you.",
+"THEN THE",
+9,
+{
+"set": "street",
+"act": "panic",
+"props": [
+"zombie",
+"door"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"You pull. He pushes with his good leg. A baker with flour on his sleeves gets two fingers on the sled.",
+"YOU PULL",
+9,
+{
+"set": "street",
+"act": "run",
+"props": [
+"zombie"
+],
+"mood": "danger",
+"night": true,
+"look": "horde"
+}
+],
+[
+"You roll into the cabin and kick the door. Walter pulls the lever and the floor lifts off the ground.",
+"YOU ROLL",
+9,
+{
+"set": "car",
+"act": "fall",
+"props": [
+"door"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"Something is hanging from the bottom rail. It is heavy, and the cable begins to groan.",
+"SOMETHING IS",
+9,
+{
+"set": "car",
+"act": "look",
+"props": [
+"person",
+"window"
+],
+"mood": "tense",
+"night": true
+}
+],
+[
+"It is the ski instructor, the one you kicked off the ridge. The goggles are still on, and it is climbing up the rail hand over hand.",
+"IT IS",
+9,
+{
+"set": "car",
+"act": "look",
+"props": [
+"zombie",
+"window"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"Pip's dad gives you his ski pole. You lean out over sixty meters of air and hit the fingers until they open.",
+"PIP'S DAD",
+9,
+{
+"set": "car",
+"act": "knock",
+"props": [
+"door"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"Pip does not run to him. She walks, very slowly, as if he might disappear if she moves fast.",
+"PIP DOES",
+10,
+{
+"set": "room",
+"act": "cheer",
+"props": [
+"person",
+"dog"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Then she shows him the wall, and the one line she drew a little apart. She crosses it over to the others.",
+"THEN SHE",
+10,
+{
+"set": "room",
+"act": "cheer",
+"props": [
+"person",
+"dog"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"You splint his leg with two ski poles and a strap. Real trick: check his toes stay warm after you tie it.",
+"YOU SPLINT",
+10,
+{
+"set": "room",
+"act": "reach",
+"props": [
+"water",
+"fire"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Now there are four people, a dog and two cans. The helicopter is still two days away.",
+"NOW THERE",
+10,
+{
+"set": "room",
+"act": "count",
+"props": [
+"cans",
+"dog"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"And the dead know where you are. They have started climbing the slope, slowly, falling, getting up again.",
+"AND THE",
+10,
+{
+"set": "room",
+"act": "look",
+"props": [
+"zombie"
+],
+"mood": "tense",
+"night": true,
+"look": "horde"
+}
+],
+[
+"You spend the morning pouring hot water on the last steep stretch, so it freezes into a sheet of glass.",
+"YOU SPEND",
+11,
+{
+"set": "snow",
+"act": "defend",
+"props": [
+"zombie"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"They climb, they slide, they climb again. By noon the first one is halfway up.",
+"THEY CLIMB",
+11,
+{
+"set": "snow",
+"act": "look",
+"props": [
+"zombie"
+],
+"mood": "tense",
+"night": false,
+"look": "horde"
+}
+],
+[
+"You and Pip draw the last lines on the wall. Her dad watches from the floor and tells her she kept better count than the radio.",
+"YOU AND",
+11,
+{
+"set": "room",
+"act": "count",
+"props": [
+"tally",
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"You open both cans. Walter lights one of the birthday candles and says it is somebody's birthday somewhere.",
+"YOU OPEN",
+11,
+{
+"set": "room",
+"act": "eat",
+"props": [
+"cans",
+"person"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"It turns out it is his. He is seventy four, and Pip makes him a crown from the trail map.",
+"IT TURNS",
+11,
+{
+"set": "room",
+"act": "eat",
+"props": [
+"cans",
+"person"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"He gives you the flare gun. He says one flare, and only when you can see the helicopter itself.",
+"HE GIVES",
+11,
+{
+"set": "room",
+"act": "talk",
+"props": [
+"person",
+"lamp",
+"fire"
+],
+"mood": "calm",
+"night": true
+}
+],
+[
+"At three in the morning something starts knocking. Not scratching. Knocking, slow and polite, on the front door.",
+"AT THREE",
+11,
+{
+"set": "room",
+"act": "knock",
+"props": [
+"door"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"The ice did not hold. The windows fill with faces in ski hats, and the big one starts to crack.",
+"THE ICE",
+12,
+{
+"set": "room",
+"act": "panic",
+"props": [
+"door",
+"zombie"
+],
+"mood": "danger",
+"night": true
+}
+],
+[
+"You get everyone onto the roof through the motor hatch. Walter comes last, with the radio and the dog.",
+"YOU GET",
+12,
+{
+"set": "roof",
+"act": "carry",
+"props": [
+"person",
+"box",
+"dog"
+],
+"mood": "danger",
+"night": false
+}
+],
+[
+"It is grey and empty up there. No sound but the glass breaking underneath your feet.",
+"IT IS",
+12,
+{
+"set": "roof",
+"act": "look",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Then Pip hears it before anyone. A thump, thump, thump from behind the far peak.",
+"THEN PIP",
+12,
+{
+"set": "roof",
+"act": "point",
+"props": [
+"zombie"
+],
+"mood": "tense",
+"night": false,
+"look": "horde"
+}
+],
+[
+"Your fingers want to fire now. You wait, like he told you, while a hand comes up through the hatch.",
+"YOUR FINGERS",
+12,
+{
+"set": "roof",
+"act": "reach",
+"props": [
+"person",
+"fire"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"Walter stamps on it. The helicopter clears the ridge, red and loud, and you finally pull the trigger.",
+"WALTER STAMPS",
+12,
+{
+"set": "roof",
+"act": "reach",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"The pilot can take three and the dog on the first trip. Walter is already shaking his head.",
+"THE PILOT",
+12,
+{
+"set": "roof",
+"act": "cheer",
+"props": [
+"person",
+"dog"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"He says someone has to run the lift, in case there are others down there. You tell him that is stupid.",
+"HE SAYS",
+12,
+{
+"set": "roof",
+"act": "talk",
+"props": [
+"person"
+],
+"mood": "tense",
+"night": false
+}
+],
+[
+"So you sit down next to him. You say a hungry person on a mountain makes stupid choices, and you just ate.",
+"SO YOU",
+12,
+{
+"set": "roof",
+"act": "sit",
+"props": [
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"Forty minutes later the helicopter comes back for two. Walter locks the station door before he climbs in.",
+"FORTY MINUTES",
+12,
+{
+"set": "roof",
+"act": "cheer",
+"props": [
+"person"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"In the spring Pip sends you a drawing. Four people, a dog and a small red cabin on a wire.",
+"IN THE",
+40,
+{
+"set": "house",
+"act": "talk",
+"props": [
+"person",
+"phone",
+"dog"
+],
+"mood": "calm",
+"night": false
+}
+],
+[
+"On the back she has written that the lift camera still works. Last night the cabin moved by itself.",
+"ON THE",
+40,
+{
+"set": "house",
+"act": "look",
+"props": [
+"person",
+"window"
+],
+"mood": "tense",
+"night": true
+}
+]
+]
+}
