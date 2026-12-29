@@ -1,13 +1,24 @@
 {
- "updated": "2026-12-29T03:15:17.295Z",
+ "updated": "2026-12-29T12:18:26.376Z",
  "videos": [
+  {
+   "id": "w-0DFHCdltY",
+   "title": "POV: you laughed at the WRONG moment 😂",
+   "published": "2026-12-29T11:00:07Z",
+   "privacy": "public",
+   "duration": "PT40S",
+   "views": 8,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-24-v20261229-joke-A.json"
+  },
   {
    "id": "ARcZc1Qt2WI",
    "title": "POV: they weren't waving at you 👋",
    "published": "2026-12-28T21:00:01Z",
    "privacy": "public",
    "duration": "PT42S",
-   "views": 1065,
+   "views": 1086,
    "likes": 11,
    "comments": 0,
    "script": "done/2026-12-28-toy-vink.json"
@@ -18,7 +29,7 @@
    "published": "2026-12-28T19:00:27Z",
    "privacy": "public",
    "duration": "PT44S",
-   "views": 122,
+   "views": 153,
    "likes": 4,
    "comments": 0,
    "script": "done/2026-12-28-toy-kage.json"
@@ -29,9 +40,9 @@
    "published": "2026-12-28T14:55:25Z",
    "privacy": "public",
    "duration": "PT55S",
-   "views": 1065,
+   "views": 1071,
    "likes": 19,
-   "comments": 1,
+   "comments": 2,
    "script": "done/2026-12-28-toy-goldfish.json"
   },
   {
@@ -51,7 +62,7 @@
    "published": "2026-12-27T21:00:34Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 70,
+   "views": 71,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-h-hospital-1.json"
@@ -3319,7 +3330,7 @@
    "published": "2026-12-20T09:19:05Z",
    "privacy": "public",
    "duration": "PT1M2S",
-   "views": 1224,
+   "views": 1225,
    "likes": 15,
    "comments": 0,
    "avgViewSec": 29,
@@ -3952,9 +3963,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "6637",
-  "subscriberCount": "12",
+  "viewCount": "7832",
+  "subscriberCount": "11",
   "hiddenSubscriberCount": false,
-  "videoCount": "66"
+  "videoCount": "67"
  }
 }
