@@ -1,14 +1,36 @@
 {
- "updated": "2026-12-29T12:18:33.864Z",
+ "updated": "2026-12-29T18:18:32.798Z",
  "videos": [
+  {
+   "id": "GGNPYj_Nm6s",
+   "title": "My Grandpa Flips When He LIES! 🙃",
+   "published": "2026-12-29T19:00:00Z",
+   "privacy": "private",
+   "duration": "PT41S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-24-v20261228-grandpa-flips-A.json"
+  },
+  {
+   "id": "A4DtqrwFm-8",
+   "title": "Grandpa Knew Why Her Hair Was BLUE 💙",
+   "published": "2026-12-29T17:00:02Z",
+   "privacy": "public",
+   "duration": "PT43S",
+   "views": 149,
+   "likes": 4,
+   "comments": 0,
+   "script": "done/2026-12-24-v20261228-blue-hair-B.json"
+  },
   {
    "id": "Bjv3_PWaJ9E",
    "title": "In This Town, Missing Someone Turns Your Hair Blue 💙",
    "published": "2026-12-29T11:00:25Z",
    "privacy": "public",
    "duration": "PT36S",
-   "views": 71,
-   "likes": 2,
+   "views": 1067,
+   "likes": 11,
    "comments": 0,
    "script": "done/2026-12-24-a5-white-hair.json"
   },
@@ -18,8 +40,8 @@
    "published": "2026-12-29T09:00:09Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 695,
-   "likes": 9,
+   "views": 976,
+   "likes": 11,
    "comments": 0,
    "script": "done/2026-12-24-a4-snow-sneeze.json"
   },
@@ -29,8 +51,8 @@
    "published": "2026-12-28T23:00:31Z",
    "privacy": "public",
    "duration": "PT40S",
-   "views": 215,
-   "likes": 6,
+   "views": 373,
+   "likes": 8,
    "comments": 0,
    "script": "done/2026-12-24-a3-glass-dad.json"
   },
@@ -50,8 +72,8 @@
    "published": "2026-12-28T19:00:22Z",
    "privacy": "public",
    "duration": "PT40S",
-   "views": 497,
-   "likes": 11,
+   "views": 720,
+   "likes": 16,
    "comments": 0,
    "script": "done/2026-12-24-a2-puppy-again.json"
   },
@@ -61,7 +83,7 @@
    "published": "2026-12-28T17:00:30Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 1342,
+   "views": 1321,
    "likes": 12,
    "comments": 0,
    "script": "done/2026-12-24-a0c-dog-moon.json"
@@ -72,7 +94,7 @@
    "published": "2026-12-28T11:00:13Z",
    "privacy": "public",
    "duration": "PT47S",
-   "views": 908,
+   "views": 909,
    "likes": 13,
    "comments": 0,
    "script": "done/2026-12-24-a0b-grandma-soup.json"
@@ -83,7 +105,7 @@
    "published": "2026-12-28T09:00:13Z",
    "privacy": "public",
    "duration": "PT54S",
-   "views": 1282,
+   "views": 1283,
    "likes": 19,
    "comments": 0,
    "script": "done/2026-12-24-a0a-grandpa-nope.json"
@@ -94,7 +116,7 @@
    "published": "2026-12-27T23:00:16Z",
    "privacy": "public",
    "duration": "PT41S",
-   "views": 3,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-24-a1-small-mom.json"
@@ -115,7 +137,7 @@
    "published": "2026-12-27T21:00:22Z",
    "privacy": "public",
    "duration": "PT52S",
-   "views": 1027,
+   "views": 1028,
    "likes": 13,
    "comments": 0,
    "script": "done/2026-12-25-24-z02-ten-words.json"
@@ -148,7 +170,7 @@
    "published": "2026-12-27T17:00:09Z",
    "privacy": "public",
    "duration": "PT57S",
-   "views": 978,
+   "views": 1050,
    "likes": 12,
    "comments": 0,
    "script": "done/2026-12-25-24-coin-rain.json"
@@ -170,7 +192,7 @@
    "published": "2026-12-27T15:00:02Z",
    "privacy": "public",
    "duration": "PT59S",
-   "views": 1223,
+   "views": 1219,
    "likes": 12,
    "comments": 4,
    "script": "done/2026-12-25-22-thoughts.json"
@@ -181,7 +203,7 @@
    "published": "2026-12-27T13:00:02Z",
    "privacy": "public",
    "duration": "PT57S",
-   "views": 1247,
+   "views": 1246,
    "likes": 9,
    "comments": 0,
    "script": "done/2026-12-25-21-giants.json"
@@ -192,7 +214,7 @@
    "published": "2026-12-27T11:00:19Z",
    "privacy": "public",
    "duration": "PT54S",
-   "views": 1228,
+   "views": 1229,
    "likes": 13,
    "comments": 0,
    "script": "done/2026-12-25-20-no-goodbyes.json"
@@ -203,7 +225,7 @@
    "published": "2026-12-27T09:19:36Z",
    "privacy": "public",
    "duration": "PT5M49S",
-   "views": 19,
+   "views": 20,
    "likes": 1,
    "comments": 0
   },
@@ -213,7 +235,7 @@
    "published": "2026-12-27T09:00:12Z",
    "privacy": "public",
    "duration": "PT54S",
-   "views": 501,
+   "views": 502,
    "likes": 7,
    "comments": 0,
    "script": "done/2026-12-25-00-hjulet-3.json"
@@ -711,7 +733,7 @@
    "published": "2026-12-26T18:00:28Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 1202,
+   "views": 1203,
    "likes": 15,
    "comments": 0,
    "avgViewSec": 45,
@@ -4329,9 +4351,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "56727",
-  "subscriberCount": "90",
+  "viewCount": "58200",
+  "subscriberCount": "91",
   "hiddenSubscriberCount": false,
-  "videoCount": "81"
+  "videoCount": "82"
  }
 }
