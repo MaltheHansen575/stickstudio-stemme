@@ -1,0 +1,369 @@
+{
+ "st": "toy",
+ "ti": "Never open chips at night",
+ "yt": {
+  "title": "POV: you opened chips at 2 A.M. 🤫",
+  "description": "One quiet snack. That was the whole plan.\n\n#shorts #animation #pov",
+  "tags": [
+   "animation",
+   "3d animation",
+   "pov",
+   "funny",
+   "awkward moments",
+   "comedy",
+   "shorts"
+  ],
+  "categoryId": "23"
+ },
+ "b": [
+  [
+   "Never open a snack bag when the whole house is ASLEEP!",
+   {
+    "set": "kitchen",
+    "max": "hold",
+    "night": 1,
+    "props": [
+     "cracker@max"
+    ],
+    "cam": [
+     "wide",
+     "max!@ASLEEP"
+    ],
+    "fx": [
+     "zoom"
+    ],
+    "sfx": [
+     "ding"
+    ],
+    "speed": 1.22
+   }
+  ],
+  [
+   "Because that bag is louder than a TRUCK.",
+   {
+    "max": "shock",
+    "night": 1,
+    "cam": "max!",
+    "fx": [
+     "shake",
+     "!"
+    ],
+    "sfx": [
+     "boom@TRUCK"
+    ],
+    "pause": 0.2,
+    "speed": 1.1
+   }
+  ],
+  [
+   "So you open it slowly. One. Tiny. Millimeter.",
+   {
+    "max": "suspicious",
+    "night": 1,
+    "quiet": 1,
+    "cam": [
+     "prop!",
+     "max!@Tiny"
+    ],
+    "pause": 0.35,
+    "speed": 1.0
+   }
+  ],
+  [
+   "CRACK!",
+   {
+    "max": "panic",
+    "night": 1,
+    "cam": "max!",
+    "fx": [
+     "shake",
+     "zoom",
+     "!"
+    ],
+    "sfx": [
+     "boom"
+    ],
+    "pause": 0.3
+   }
+  ],
+  [
+   "Bruno wakes up and yells, \"WHO IS EATING?!\"",
+   {
+    "bruno": "angry",
+    "max": "shock",
+    "who": "bruno",
+    "night": 1,
+    "cam": [
+     "bruno!",
+     "max!@EATING"
+    ],
+    "fx": [
+     "tilt"
+    ]
+   }
+  ],
+  [
+   "You go, \"Nobody! I am a DREAM!\"",
+   {
+    "max": "shrug",
+    "bruno": "suspicious",
+    "who": "max",
+    "night": 1,
+    "cam": [
+     "max!",
+     "bruno!@DREAM"
+    ],
+    "fx": [
+     "sweat"
+    ]
+   }
+  ],
+  [
+   "Now you have to float like a dream.",
+   {
+    "max": "wave",
+    "bruno": "stare",
+    "night": 1,
+    "cam": [
+     "wide",
+     "max!@float"
+    ],
+    "sfx": [
+     "whoosh"
+    ]
+   }
+  ],
+  [
+   "Bruno goes, \"Then why do you smell like BARBECUE?\"",
+   {
+    "bruno": "suspicious",
+    "max": "shock",
+    "who": "bruno",
+    "night": 1,
+    "cam": [
+     "bruno!",
+     "max!@BARBECUE"
+    ],
+    "fx": [
+     "zoom"
+    ],
+    "speed": 1.15
+   }
+  ],
+  [
+   "\"Dreams have flavors! You would not KNOW!\"",
+   {
+    "max": "proud",
+    "bruno": "think",
+    "who": "max",
+    "night": 1,
+    "cam": [
+     "max!",
+     "bruno!@KNOW"
+    ],
+    "fx": [
+     "sweat"
+    ]
+   }
+  ],
+  [
+   "He believes you. He starts crying. He has never had a FLAVORED dream.",
+   {
+    "bruno": "cry",
+    "max": "stare",
+    "night": 1,
+    "cam": [
+     "bruno!",
+     "max!",
+     "bruno!@FLAVORED"
+    ],
+    "quiet": 1,
+    "pause": 0.3,
+    "speed": 1.1
+   }
+  ],
+  [
+   "So you have to give him a chip to cheer him up.",
+   {
+    "max": "offer",
+    "bruno": "sad",
+    "night": 1,
+    "props": [
+     "cracker@max"
+    ],
+    "cam": [
+     "two",
+     "prop!@chip"
+    ],
+    "sfx": [
+     "pop"
+    ]
+   }
+  ],
+  [
+   "You knock over a mug, a present and one very surprised duck.",
+   {
+    "max": "panic",
+    "night": 1,
+    "props": [
+     "mug@table",
+     "present@floor",
+     "duck@floor"
+    ],
+    "cam": [
+     "max!",
+     "prop!@mug",
+     "prop!@duck"
+    ],
+    "sfx": [
+     "pop@mug",
+     "boom@duck"
+    ],
+    "fx": [
+     "shake"
+    ],
+    "speed": 1.28
+   }
+  ],
+  [
+   "Dee calls. \"Is that CHIPS? I am coming!\"",
+   {
+    "set": "living",
+    "dee": "proud",
+    "max": "shock",
+    "who": "dee",
+    "night": 1,
+    "props": [
+     "phone@max"
+    ],
+    "cam": [
+     "prop!@CHIPS",
+     "dee!",
+     "max!@coming"
+    ],
+    "sfx": [
+     "ding"
+    ]
+   }
+  ],
+  [
+   "Now it is a party. Fifty people. At two in the morning.",
+   {
+    "dee": "cheer",
+    "bruno": "sing",
+    "max": "cry",
+    "night": 1,
+    "cam": [
+     "wide",
+     "dee!@Fifty",
+     "max!@morning"
+    ],
+    "fx": [
+     "shake",
+     "zoom"
+    ],
+    "sfx": [
+     "riser"
+    ],
+    "speed": 1.25
+   }
+  ],
+  [
+   "Bruno takes your bag, looks inside, and goes, \"It is EMPTY.\"",
+   {
+    "set": "kitchen",
+    "bruno": "sad",
+    "max": "stare",
+    "who": "bruno",
+    "night": 1,
+    "props": [
+     "cracker@bruno"
+    ],
+    "cam": [
+     "bruno!",
+     "prop!@inside",
+     "max!@EMPTY"
+    ],
+    "quiet": 1,
+    "pause": 0.35,
+    "speed": 1.05
+   }
+  ],
+  [
+   "So now you all have to sneak out and buy more.",
+   {
+    "set": "street",
+    "max": "think",
+    "bruno": "nod",
+    "dee": "happy",
+    "night": 1,
+    "cam": [
+     "wide",
+     "max!@sneak"
+    ],
+    "speed": 1.15
+   }
+  ],
+  [
+   "Very. Quietly. With a TRUMPET.",
+   {
+    "dee": "sing",
+    "max": "panic",
+    "night": 1,
+    "cam": [
+     "max!",
+     "dee!@TRUMPET"
+    ],
+    "fx": [
+     "shake",
+     "!"
+    ],
+    "sfx": [
+     "boom@TRUMPET"
+    ]
+   }
+  ],
+  [
+   "The whole street wakes up and yells, \"WHO IS EATING?!\"",
+   {
+    "set": "street",
+    "bruno": "angry",
+    "dee": "shock",
+    "max": "panic",
+    "who": "bruno",
+    "night": 1,
+    "cam": [
+     "wide",
+     "bruno!@EATING",
+     "max!"
+    ],
+    "fx": [
+     "shake",
+     "tilt",
+     "!"
+    ],
+    "sfx": [
+     "boom@WHO"
+    ]
+   }
+  ],
+  [
+   "And you point at BRUNO.",
+   {
+    "max": "point",
+    "bruno": "shock",
+    "dee": "stare",
+    "night": 1,
+    "cam": [
+     "max!",
+     "bruno!@BRUNO"
+    ],
+    "sfx": [
+     "ding"
+    ],
+    "pause": 0.3,
+    "speed": 1.05
+   }
+  ]
+ ]
+}

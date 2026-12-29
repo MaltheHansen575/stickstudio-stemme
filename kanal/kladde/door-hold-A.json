@@ -1,0 +1,315 @@
+{
+ "st": "toy",
+ "ti": "Never hold the door for someone far away",
+ "yt": {
+  "title": "POV: you held the door too early 🚪",
+  "description": "You held the door. They were still really far away.\nNow nobody can stop.\n\n#shorts #animation #pov",
+  "tags": [
+   "animation",
+   "3d animation",
+   "pov",
+   "funny",
+   "awkward moments",
+   "comedy",
+   "shorts"
+  ],
+  "categoryId": "23"
+ },
+ "b": [
+  [
+   "Never hold the door for someone who is still REALLY far away!",
+   {
+    "set": "door",
+    "max": "hold",
+    "dee": "wave",
+    "cam": [
+     "two",
+     "dee!@REALLY",
+     "max!@far"
+    ],
+    "fx": [
+     "zoom"
+    ],
+    "sfx": [
+     "ding"
+    ],
+    "speed": 1.22
+   }
+  ],
+  [
+   "Because now you are holding it.",
+   {
+    "max": "shock",
+    "cam": "max!",
+    "fx": [
+     "shake",
+     "!"
+    ],
+    "pause": 0.2,
+    "speed": 1.1
+   }
+  ],
+  [
+   "And she is walking. Very. Slowly.",
+   {
+    "set": "street",
+    "dee": "stare",
+    "cam": [
+     "dee!",
+     "wide@Slowly"
+    ],
+    "quiet": 1,
+    "pause": 0.35,
+    "speed": 1.05
+   }
+  ],
+  [
+   "She goes, \"Aww, you did NOT have to!\"",
+   {
+    "dee": "happy",
+    "who": "dee",
+    "cam": [
+     "dee!",
+     "max!@NOT"
+    ]
+   }
+  ],
+  [
+   "So you go, \"No no, I LOVE doors!\"",
+   {
+    "set": "door",
+    "max": "proud",
+    "dee": "suspicious",
+    "who": "max",
+    "cam": [
+     "max!",
+     "dee!@doors"
+    ],
+    "fx": [
+     "sweat"
+    ]
+   }
+  ],
+  [
+   "Now she feels bad, so she starts to RUN.",
+   {
+    "set": "street",
+    "dee": "panic",
+    "cam": [
+     "dee!",
+     "wide@RUN"
+    ],
+    "fx": [
+     "shake"
+    ],
+    "sfx": [
+     "whoosh@RUN"
+    ],
+    "speed": 1.25
+   }
+  ],
+  [
+   "Now you feel bad that she is running.",
+   {
+    "set": "door",
+    "max": "cry",
+    "cam": "max!",
+    "sfx": [
+     "huh"
+    ]
+   }
+  ],
+  [
+   "She trips, loses a shoe, and goes BACK for it.",
+   {
+    "set": "street",
+    "dee": "panic",
+    "cam": [
+     "wide",
+     "dee!@shoe",
+     "dee!@BACK"
+    ],
+    "sfx": [
+     "pop@shoe"
+    ],
+    "fx": [
+     "shake"
+    ]
+   }
+  ],
+  [
+   "Your arm is now shaking like a wet DOG.",
+   {
+    "set": "door",
+    "max": "panic",
+    "cam": [
+     "max!",
+     "max!@DOG"
+    ],
+    "fx": [
+     "shake",
+     "sweat"
+    ],
+    "speed": 1.2
+   }
+  ],
+  [
+   "Bruno goes, \"Just let GO!\" And you go, \"I CAN'T! She is LOOKING!\"",
+   {
+    "bruno": "point",
+    "max": "cry",
+    "who": [
+     "bruno",
+     "max"
+    ],
+    "cam": [
+     "bruno!",
+     "max!@CAN'T",
+     "dee!@LOOKING"
+    ],
+    "fx": [
+     "zoom"
+    ]
+   }
+  ],
+  [
+   "So you yell, \"TAKE YOUR TIME! I LIVE HERE NOW!\"",
+   {
+    "max": "cheer",
+    "who": "max",
+    "cam": [
+     "max!",
+     "two@LIVE"
+    ],
+    "fx": [
+     "zoom",
+     "!"
+    ],
+    "speed": 1.25
+   }
+  ],
+  [
+   "Bruno walks out with a pizza and says, \"Since you live here.\"",
+   {
+    "bruno": "offer",
+    "max": "shock",
+    "who": "bruno",
+    "props": [
+     "pizza@bruno"
+    ],
+    "cam": [
+     "bruno!",
+     "prop!@pizza",
+     "max!@live"
+    ],
+    "sfx": [
+     "pop"
+    ]
+   }
+  ],
+  [
+   "Then he hands you the rent.",
+   {
+    "bruno": "point",
+    "max": "panic",
+    "cam": [
+     "two",
+     "max!@rent"
+    ],
+    "sfx": [
+     "record"
+    ],
+    "fx": [
+     "zoom"
+    ],
+    "quiet": 1,
+    "pause": 0.35,
+    "speed": 1.05
+   }
+  ],
+  [
+   "By midnight you have a bed, a cat and a doorbell.",
+   {
+    "max": "sleep",
+    "night": 1,
+    "cam": [
+     "wide",
+     "max!@bed",
+     "bruno!@doorbell"
+    ],
+    "sfx": [
+     "snore@bed",
+     "ding@doorbell"
+    ]
+   }
+  ],
+  [
+   "And she is still on the stairs, waving, \"Almost THERE!\"",
+   {
+    "set": "street",
+    "dee": "wave",
+    "who": "dee",
+    "night": 1,
+    "cam": [
+     "wide",
+     "dee!@Almost"
+    ],
+    "fx": [
+     "shake"
+    ],
+    "pause": 0.3
+   }
+  ],
+  [
+   "People are lining up. They all think this is your JOB.",
+   {
+    "set": "door",
+    "bruno": "happy",
+    "max": "hold",
+    "cam": [
+     "wide",
+     "max!@JOB"
+    ],
+    "fx": [
+     "zoom"
+    ]
+   }
+  ],
+  [
+   "Someone tips you one single SANDWICH.",
+   {
+    "max": "shock",
+    "props": [
+     "sandwich@max"
+    ],
+    "cam": [
+     "prop!@SANDWICH",
+     "max!"
+    ],
+    "sfx": [
+     "ding@SANDWICH"
+    ],
+    "pause": 0.25
+   }
+  ],
+  [
+   "Then she finally arrives, looks at the door, and says, \"Oh. I'm not going in.\"",
+   {
+    "dee": "shrug",
+    "max": "shock",
+    "who": "dee",
+    "cam": [
+     "two",
+     "dee!@Oh",
+     "max!@in"
+    ],
+    "sfx": [
+     "record@Oh"
+    ],
+    "quiet": 1,
+    "pause": 0.35,
+    "speed": 1.05
+   }
+  ]
+ ]
+}

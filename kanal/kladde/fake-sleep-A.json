@@ -1,0 +1,334 @@
+{
+ "st": "toy",
+ "ti": "Never pretend to be asleep",
+ "yt": {
+  "title": "POV: you fake slept to skip the dishes 😴",
+  "description": "You just closed your eyes. It got out of hand fast.\n\n#shorts #animation #pov",
+  "tags": [
+   "animation",
+   "3d animation",
+   "pov",
+   "funny",
+   "awkward moments",
+   "comedy",
+   "shorts"
+  ],
+  "categoryId": "23"
+ },
+ "b": [
+  [
+   "Never pretend to be asleep to skip the DISHES!",
+   {
+    "set": "living",
+    "max": "sleep",
+    "dee": "point",
+    "props": [
+     "mug@table"
+    ],
+    "cam": [
+     "two",
+     "max!@asleep",
+     "prop!@DISHES"
+    ],
+    "fx": [
+     "zoom"
+    ],
+    "sfx": [
+     "snore"
+    ],
+    "speed": 1.22
+   }
+  ],
+  [
+   "Because now you are not allowed to move.",
+   {
+    "max": "sleep",
+    "cam": "max!",
+    "fx": [
+     "!"
+    ],
+    "pause": 0.2,
+    "speed": 1.1
+   }
+  ],
+  [
+   "Dee pokes your nose. You do nothing.",
+   {
+    "dee": "reach",
+    "max": "sleep",
+    "cam": [
+     "dee!",
+     "max!@nose"
+    ],
+    "quiet": 1,
+    "sfx": [
+     "pop@nose"
+    ],
+    "pause": 0.3
+   }
+  ],
+  [
+   "She puts a sandwich on your face. Still nothing.",
+   {
+    "dee": "think",
+    "max": "sleep",
+    "props": [
+     "sandwich@max"
+    ],
+    "cam": [
+     "prop!",
+     "max!@Still"
+    ],
+    "sfx": [
+     "pop"
+    ]
+   }
+  ],
+  [
+   "She draws a mustache on you with a marker. A BIG one.",
+   {
+    "dee": "proud",
+    "max": "sleep",
+    "cam": [
+     "dee!",
+     "max!@mustache",
+     "max!@BIG"
+    ],
+    "sfx": [
+     "pop@marker"
+    ],
+    "speed": 1.15
+   }
+  ],
+  [
+   "She takes forty selfies and sends them to your BOSS.",
+   {
+    "dee": "hold",
+    "max": "sleep",
+    "props": [
+     "phone@dee"
+    ],
+    "cam": [
+     "prop!@selfies",
+     "dee!",
+     "max!@BOSS"
+    ],
+    "sfx": [
+     "ding@sends"
+    ],
+    "fx": [
+     "shake"
+    ]
+   }
+  ],
+  [
+   "Your boss calls. She answers and says, \"Yes, he does this at work too.\"",
+   {
+    "dee": "talk",
+    "max": "sleep",
+    "who": "dee",
+    "props": [
+     "phone@dee"
+    ],
+    "cam": [
+     "dee!",
+     "max!@work"
+    ],
+    "sfx": [
+     "ding"
+    ],
+    "pause": 0.25
+   }
+  ],
+  [
+   "She goes, \"Wow. He is REALLY asleep.\"",
+   {
+    "dee": "shock",
+    "who": "dee",
+    "cam": [
+     "dee!",
+     "max!@REALLY"
+    ],
+    "speed": 1.1
+   }
+  ],
+  [
+   "\"Then I can eat his birthday cake.\"",
+   {
+    "dee": "happy",
+    "who": "dee",
+    "props": [
+     "cake@table"
+    ],
+    "cam": [
+     "prop!@cake",
+     "dee!"
+    ],
+    "sfx": [
+     "record"
+    ],
+    "pause": 0.3,
+    "speed": 1.05
+   }
+  ],
+  [
+   "Inside your head you are SCREAMING.",
+   {
+    "max": "sleep",
+    "cam": "max!",
+    "fx": [
+     "shake",
+     "tilt",
+     "!"
+    ],
+    "sfx": [
+     "riser"
+    ],
+    "speed": 1.25
+   }
+  ],
+  [
+   "So you sleepwalk. Straight to the cake.",
+   {
+    "set": "kitchen",
+    "max": "reach",
+    "dee": "stare",
+    "props": [
+     "cake@table"
+    ],
+    "cam": [
+     "wide",
+     "max!@Straight",
+     "prop!@cake"
+    ],
+    "sfx": [
+     "whoosh"
+    ]
+   }
+  ],
+  [
+   "She yells, \"BRUNO! He is sleep eating!\"",
+   {
+    "dee": "panic",
+    "max": "happy",
+    "who": "dee",
+    "cam": [
+     "dee!",
+     "max!@eating"
+    ],
+    "fx": [
+     "shake"
+    ],
+    "speed": 1.25
+   }
+  ],
+  [
+   "Bruno runs in and says, \"NEVER wake a sleepwalker!\"",
+   {
+    "bruno": "no",
+    "dee": "shock",
+    "max": "happy",
+    "who": "bruno",
+    "cam": [
+     "bruno!",
+     "max!@wake"
+    ],
+    "fx": [
+     "zoom"
+    ]
+   }
+  ],
+  [
+   "\"Just let him do the DISHES.\"",
+   {
+    "bruno": "proud",
+    "max": "shock",
+    "who": "bruno",
+    "cam": [
+     "bruno!",
+     "max!@DISHES"
+    ],
+    "sfx": [
+     "ding"
+    ],
+    "quiet": 1,
+    "pause": 0.35,
+    "speed": 1.05
+   }
+  ],
+  [
+   "You wash forty plates, two ducks and one very confused PIZZA.",
+   {
+    "set": "kitchen",
+    "max": "hold",
+    "props": [
+     "duck@table",
+     "pizza@table"
+    ],
+    "cam": [
+     "max!",
+     "prop!@ducks",
+     "prop!@PIZZA"
+    ],
+    "sfx": [
+     "boom@PIZZA"
+    ],
+    "fx": [
+     "shake"
+    ],
+    "speed": 1.25
+   }
+  ],
+  [
+   "Bruno starts clapping. Now the neighbors want you to do THEIRS.",
+   {
+    "bruno": "cheer",
+    "max": "shock",
+    "cam": [
+     "bruno!",
+     "wide@neighbors",
+     "max!@THEIRS"
+    ],
+    "fx": [
+     "zoom"
+    ],
+    "sfx": [
+     "riser"
+    ]
+   }
+  ],
+  [
+   "So now it is four in the morning.",
+   {
+    "set": "kitchen",
+    "max": "cry",
+    "night": 1,
+    "props": [
+     "mug@table"
+    ],
+    "cam": [
+     "wide",
+     "max!@four"
+    ]
+   }
+  ],
+  [
+   "And you are washing a stranger's plates. With your eyes closed.",
+   {
+    "set": "street",
+    "max": "sleep",
+    "bruno": "wave",
+    "night": 1,
+    "cam": [
+     "max!",
+     "bruno!@plates",
+     "wide@closed"
+    ],
+    "fx": [
+     "sweat"
+    ],
+    "pause": 0.25
+   }
+  ]
+ ]
+}
