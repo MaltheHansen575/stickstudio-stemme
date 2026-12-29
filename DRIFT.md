@@ -61,6 +61,7 @@ En del af den daglige runde, for hver kanal der kører. Følg `.claude/skills/yt
 Ændringer i videomotoren, workflows og `config.json` kræver Malthes ja.
 
 ## Fælles læring
+- 29. dec: en lille hverdagsfejl, alle kender (vinke tilbage til en, der ikke vinkede til dig), gav Stickmind 30 gange de normale visninger. Prøv den slags som idé på begge kanaler.
 - Ideen og det genkendelige format betyder mest, ikke antal uploads eller tidspunkt.
 - Første billede skal vise det mærkeligste øjeblik, også uden lyd.
 - Billedet skal vise det, der bliver sagt. Nævnes en hund, skal man se en hund.

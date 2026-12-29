@@ -3,6 +3,7 @@
 ## 28. dec 2026: ny stil
 Stickman og zombier er stoppet på Stickmind. Nu: 3D-figurer og overdreven POV-komedie (`LÆSMIG.md`). Rådene herunder om zombier, byer og stickman gælder ikke længere for YouTube.
 Mål nu: se de første 10-20 film, før noget dømmes. Kig efter, om folk falder fra i beat 3-6.
+- 29. dec: de første 3D-film får 1.065 (vinke tilbage), 1.065 (guldfisken) og 122 (løgn om at være bager, kun 8 timer gammel) mod før 1-70. Gentag: en lille, kendt fejl, der fanger dig i første sætning. Stop: intet endnu.
 
 
 Den natlige opgave læser `stats.json`, sammenligner videoerne og skriver her, hvad der virker. Næste manus bygger på det.
