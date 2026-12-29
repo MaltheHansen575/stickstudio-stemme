@@ -14,7 +14,7 @@
 ["WHY did you say that?!", {"max": "panic", "cam": "max!", "fx": ["shake", "tilt"], "sfx": ["boom"], "pause": 0.2, "speed": 1.28}],
 ["Now he calls you \"son\".", {"set": "living", "bruno": "proud", "max": "tired", "who": "bruno", "cam": ["two", "bruno!@son"], "sfx": ["whoosh"]}],
 ["He does your laundry. He cuts your food.", {"set": "kitchen", "bruno": "show", "max": "stare", "props": ["sandwich@table"], "cam": ["two", "prop!@food"], "speed": 1.25}],
-["He showed up at your dentist appointment!", {"set": "shop", "bruno": "cheer", "max": "shock", "cam": ["max!", "bruno!@dentist"], "fx": ["?"], "speed": 1.25}],
+["He showed up at your dentist appointment!", {"set": "street", "bruno": "cheer", "max": "shock", "cam": ["max!", "bruno!@dentist"], "fx": ["?"], "speed": 1.25}],
 ["So you finally tell him the truth. \"It was for my MOM!\"", {"set": "door", "max": "sad", "bruno": "idle", "who": "max", "cam": ["max!", "bruno!@MOM"], "quiet": 1, "pause": 0.4, "speed": 1.05}],
 ["He stares. For a really long time.", {"bruno": "stare", "max": "cry", "quiet": 1, "cam": ["bruno!", "max!@long"], "pause": 0.5, "speed": 1.0}],
 ["\"Great,\" he says. \"I'll call her. She is going to LOVE her new husband.\"", {"bruno": "happy", "max": "shock", "who": "bruno", "cam": ["bruno!", "max!@husband"], "sfx": ["riser"], "fx": ["zoom"], "speed": 1.15, "pause": 0.25}],

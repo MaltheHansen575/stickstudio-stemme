@@ -23,7 +23,7 @@ Forbillederne er instagram.com/dannyissodrunk og /lil.timmy6769. Lån opbygninge
 **Manus:** `{st:"toy", ti, yt:{title, description, tags, categoryId}, b:[[tale, {...}], ...]}`. Forbillede: `done/` eller `queue/2026-12-28-toy-goldfish.json`.
 | Felt | Muligheder |
 |---|---|
-| `set` (sted, gælder til næste `set`) | door, living, kitchen, bath, street, shop |
+| `set` (sted, gælder til næste `set`) | door, living, kitchen, bath, street, shop (`shop` er en dyrehandel med skilte: brug den ikke som andet sted; restaurant = kitchen) |
 | `max`, `bruno`, `dee` (udtryk) | idle, tired, yawn, sleep, shock, panic, cry, happy, proud, sad, angry, suspicious, think, nod, no, point, shrug, wave, sing, offer, show, hold, reach, cheer, stare, talk |
 | `cam` (liste, deler beatet; `@ord` klipper på ordet) | max, bruno, dee, two, wide, fish, prop, bell, clock, tap. `max!` er tæt på |
 | `fx` | zoom, shake, tilt, !, ?, sweat |

@@ -8,7 +8,7 @@
  "hook": "EVERY HOUR|BECOMES A COIN|dad's jar is empty",
  "b": [
   [
-   "In this town, every hour of work drops a coin in your jar. Dad works all night. His jar is empty. Huss, huss, huss.",
+   "In this town, every hour of work drops a coin in your jar. Dad works all night. His jar is empty.",
    "EMPTY",
    "",
    {
