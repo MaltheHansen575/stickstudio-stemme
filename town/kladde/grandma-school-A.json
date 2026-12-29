@@ -1,0 +1,248 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "My Grandma Has to Go to KINDERGARTEN! 🎒",
+ "world": "town",
+ "landmark": "clocktower",
+ "b": [
+  [
+   "In this town, my grandma got sent to kindergarten this morning. She is eighty one.",
+   "KINDERGARTEN",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:sad+hold=bag+at=0+face=sad",
+     "hero:point+at=1.2+face=shock",
+     "mayor:point+at=-1.2+face=smug"
+    ],
+    "shots": [
+     "drop",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Mayor Pickle made everybody take a test. Grandma wrote soup on every question.",
+   "SOUP TEST",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:look+hold=letter+at=-.6+face=smug",
+     "mayor:panic+at=.9+face=angry"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ]
+   }
+  ],
+  [
+   "So now she sits on a tiny chair between two five year olds.",
+   "TINY CHAIR",
+   "",
+   {
+    "set": "school",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:sit+at=0+face=sad",
+     "girl:laugh+at=-1+face=laugh",
+     "kevin:look+at=1+face=smile"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ],
+    "props": [
+     "table@0,.7"
+    ]
+   }
+  ],
+  [
+   "She can't run. She can't nap. She has to ask to use the bathroom.",
+   "ASK",
+   "",
+   {
+    "set": "school",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:sad+at=-.4+face=sad",
+     "teacher:point+at=1+face=angry"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ],
+    "props": [
+     "table@.9,.3"
+    ]
+   }
+  ],
+  [
+   "On day two she brought her pot, and the whole class stopped crying.",
+   "POT",
+   "",
+   {
+    "set": "school",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+hold=soup+at=0+face=smile",
+     "girl:cheer+at=-1+face=laugh",
+     "kevin:cheer+at=1+face=laugh"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Mayor Pickle was furious. School is not for being happy.",
+   "FURIOUS",
+   "",
+   {
+    "set": "school",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mayor:panic+at=0+face=angry"
+    ],
+    "shots": [
+     "close",
+     "low",
+     "react"
+    ],
+    "props": [
+     "table@-1.2,.4",
+     "bench@1.3,.2"
+    ]
+   }
+  ],
+  [
+   "But something was weird. He stayed by the door at lunch, every single day.",
+   "DOOR",
+   "",
+   {
+    "set": "school",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:hide+at=1.2+face=sad",
+     "hero:look+at=-.9+face=shock"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "I asked why. He never got to finish kindergarten. He moved away on day three.",
+   "NEVER FINISHED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:sad+at=.5+face=cry",
+     "hero:talk+at=-.7+face=sad"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "Grandma didn't say a word. She pulled out the tiny chair next to hers.",
+   "CHAIR",
+   "",
+   {
+    "set": "school",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+at=-.5+face=smile",
+     "mayor:sit+at=.8+face=cry"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "They graduate on Friday. Grandpa is very proud.",
+   "PROUD",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:cheer+at=-.8+face=laugh",
+     "mayor:cheer+at=.6+face=laugh",
+     "grandpa:look+at=1.9+face=cry"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ],
+    "crowd": {
+     "n": 7,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "Is he crying? Nope.",
+   "NOPE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:look+face=cry+say=Nope"
+    ],
+    "shots": [
+     "close"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Grandma Has to Go to KINDERGARTEN! 🎒",
+  "description": "Mayor Pickle says everybody must pass a new test. Grandma failed.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "grandma",
+   "school"
+  ]
+ }
+}

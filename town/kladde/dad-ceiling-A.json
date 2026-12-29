@@ -1,0 +1,243 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "My Dad Is STUCK on the Ceiling! 😂",
+ "world": "spring",
+ "landmark": "bigtree",
+ "b": [
+  [
+   "In this town, every laugh lifts you higher. My dad just heard the best joke ever.",
+   "LAUGH HIGHER",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "dad:laugh+float=2.2+face=laugh",
+     "hero:panic+at=1.3+face=shock",
+     "biscuit:look+at=-1.3"
+    ],
+    "shots": [
+     "drop",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "He floated past the bedroom window, past the roof, and kept giggling.",
+   "GIGGLING",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "dad:laugh+float=3.4+face=laugh",
+     "hero:point+at=1+face=scared"
+    ],
+    "shots": [
+     "low",
+     "close",
+     "wide"
+    ]
+   }
+  ],
+  [
+   "Grandma tried soup. He laughed at the soup.",
+   "SOUP",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+hold=soup+at=-.8+face=neutral",
+     "dad:laugh+float=1.9+at=.8+face=laugh"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "I tried being very serious. Then Biscuit sneezed, and Dad went up again.",
+   "SNEEZED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:sneeze+sneeze=snow+at=-1",
+     "hero:sad+at=0+face=neutral",
+     "dad:laugh+float=3+at=1.1+face=laugh"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "Mayor Pickle wanted a dad balloon for his parade. He tied a rope to his foot.",
+   "BALLOON",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:point+at=-.9+face=smug",
+     "dad:laugh+float=2.4+tether+at=.7+face=laugh"
+    ],
+    "shots": [
+     "medium",
+     "low",
+     "close"
+    ]
+   }
+  ],
+  [
+   "The whole town came to see him, and the whole town started laughing too.",
+   "TOWN LAUGHING",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "baker:laugh+float=1.4+at=-1.1+face=laugh",
+     "mailman:laugh+float=2+at=1.1+face=laugh"
+    ],
+    "shots": [
+     "wide",
+     "low",
+     "react"
+    ],
+    "crowd": {
+     "n": 8,
+     "act": "laugh"
+    }
+   }
+  ],
+  [
+   "But something was weird. Dad wasn't laughing anymore. He was still going up.",
+   "STILL UP",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "dad:panic+float=3.6+face=scared",
+     "hero:reach+at=.8+face=shock"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "low"
+    ]
+   }
+  ],
+  [
+   "The wind had him, and he was heading straight for the clouds.",
+   "CLOUDS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "dad:panic+float=4.6+blow+face=cry",
+     "hero:run+at=-1+face=scared"
+    ],
+    "shots": [
+     "low",
+     "close",
+     "wide"
+    ],
+    "wind": true
+   }
+  ],
+  [
+   "So I climbed the big tree and told him Mom's saddest story, about our old goldfish.",
+   "SADDEST",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+float=2.4+at=-.7+face=sad",
+     "dad:sad+float=2.4+at=.7+face=cry"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ],
+    "props": [
+     "tree@-1.6,-.4"
+    ]
+   }
+  ],
+  [
+   "He sank like a rock, right into my arms. I didn't let go.",
+   "DIDN'T LET GO",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "dad:reach+at=-.3+face=smile",
+     "hero:reach+at=.4+face=cry"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Then Grandpa told a joke. Nope, said Dad.",
+   "NOPE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:talk+at=.8+face=smug",
+     "dad:panic+at=-.6+face=shock"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Dad Is STUCK on the Ceiling! 😂",
+  "description": "Every laugh lifts you higher. My dad heard a very good joke.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "dad",
+   "floating"
+  ]
+ }
+}

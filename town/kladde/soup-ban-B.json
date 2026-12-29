@@ -1,0 +1,276 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "My Grandma Is Cooking in SECRET 🤫",
+ "world": "autumn",
+ "landmark": "clocktower",
+ "b": [
+  [
+   "In this town, my grandma could go to jail for what is in this pot.",
+   "JAIL POT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+at=-.3+face=smug",
+     "hero:look+hold=candle+at=1+face=scared"
+    ],
+    "shots": [
+     "drop",
+     "close",
+     "react"
+    ],
+    "props": [
+     "pot@.2,.5"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "It's soup. The mayor banned it, and he was standing right outside.",
+   "SOUP",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:point+at=.6+face=angry",
+     "guard:stand+at=-.9+face=angry"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "low"
+    ],
+    "night": true,
+    "props": [
+     "pot@-1,.5",
+     "pot@1,.5"
+    ]
+   }
+  ],
+  [
+   "Mayor Pickle said it smelled too happy. So he took every pot in town.",
+   "EVERY POT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:carry+hold=soup+at=0+face=angry"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "low"
+    ],
+    "props": [
+     "pot@-1,.5",
+     "pot@1,.5",
+     "pot@1.6,0"
+    ]
+   }
+  ],
+  [
+   "The baker cried into his bread. The mailman sneezed all over the mail.",
+   "CRIED SNEEZED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "baker:sad+hold=bread+at=-.9+face=cry",
+     "mailman:sneeze+sneeze=wet+at=.9"
+    ],
+    "shots": [
+     "react",
+     "medium",
+     "close"
+    ]
+   }
+  ],
+  [
+   "Grandpa looked at his empty bowl for three whole days. Nope.",
+   "EMPTY",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+at=0+face=sad+say=Nope"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ]
+   }
+  ],
+  [
+   "So Grandma cooked at night, in the shed, with one tiny candle.",
+   "ONE CANDLE",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+at=-.4+face=smug",
+     "hero:look+hold=candle+at=.8+face=scared"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ],
+    "props": [
+     "pot@0,.5"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "Biscuit kept watch. Then he ate the carrots, and fell asleep.",
+   "CARROTS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:sleep+at=0"
+    ],
+    "shots": [
+     "close",
+     "low",
+     "medium"
+    ],
+    "props": [
+     "crates@1,.2"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "But something was weird. Someone outside was sniffing. It was the mayor.",
+   "SNIFFING",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mayor:hide+at=.8+face=scared",
+     "hero:look+at=-.9+face=shock"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "His nose was bright red. He was shaking. He had caught the biggest cold ever.",
+   "COLD",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:sneeze+sneeze=wet+at=0+face=cry"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "low"
+    ],
+    "weather": "snow"
+   }
+  ],
+  [
+   "I thought Grandma would slam the door. She pulled out a chair instead.",
+   "CHAIR",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+at=-.6+face=smile",
+     "mayor:sad+at=.8+face=cry",
+     "hero:look+at=1.9+face=shock"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "He cried into the bowl and said nobody had cooked for him since he was little.",
+   "NOBODY",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:sit+at=.4+face=cry",
+     "grandma:look+at=-.8+face=sad"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ],
+    "props": [
+     "pot@0,.6"
+    ]
+   }
+  ],
+  [
+   "Soup is legal again. Needs salt.",
+   "SALT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:point+hold=soup+at=.5+face=smile",
+     "grandma:look+at=-.7+face=angry"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Grandma Is Cooking in SECRET 🤫",
+  "description": "Soup is illegal now. Then Mayor Pickle caught a cold.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "grandma",
+   "soup"
+  ]
+ }
+}

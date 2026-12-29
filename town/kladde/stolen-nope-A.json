@@ -1,0 +1,253 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "My Dog STOLE Grandpa's Only Word! 🐶",
+ "world": "town",
+ "landmark": "clocktower",
+ "b": [
+  [
+   "In this town, my dog stole my grandpa's only word. Now he can't say nope.",
+   "STOLE NOPE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:panic+at=-.7+face=shock",
+     "biscuit:run+at=.6+face=smile+say=Nope",
+     "hero:point+at=1.7+face=shock"
+    ],
+    "shots": [
+     "drop",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Biscuit ran down the street barking nope at everybody.",
+   "BARKING NOPE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:run+at=0+say=Nope",
+     "baker:sad+hold=bread+at=-1.2+face=sad",
+     "mailman:sad+at=1.2+face=sad"
+    ],
+    "shots": [
+     "medium",
+     "react",
+     "low"
+    ],
+    "crowd": {
+     "n": 5,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Mayor Pickle saw his chance. He knocked on our door with a very long list.",
+   "LIST",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:point+hold=letter+at=.7+face=smug",
+     "grandpa:look+at=-.7+face=scared"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "low"
+    ]
+   }
+  ],
+  [
+   "Can I have your chair? Grandpa opened his mouth. Nothing came out.",
+   "NOTHING",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mayor:reach+at=.8+face=smug",
+     "grandpa:panic+at=-.7+face=shock"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ],
+    "props": [
+     "fence@0,-.8"
+    ]
+   }
+  ],
+  [
+   "So the mayor took the chair. Then his hat. Then Grandma's soup pot.",
+   "CHAIR POT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:carry+hold=soup+at=0+face=laugh",
+     "grandpa:sad+at=-1.4+face=cry",
+     "grandma:panic+at=1.4+face=shock"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ],
+    "props": [
+     "box@.8,.5"
+    ]
+   }
+  ],
+  [
+   "I chased Biscuit past the fountain, under the bridge and up the hill.",
+   "CHASED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:run+at=.9+say=Nope",
+     "hero:run+at=-.8+face=angry"
+    ],
+    "shots": [
+     "low",
+     "wide",
+     "medium"
+    ],
+    "props": [
+     "tree@-1.8,-.5"
+    ]
+   }
+  ],
+  [
+   "But something was weird. Biscuit wasn't playing. He was taking the word somewhere.",
+   "SOMEWHERE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "biscuit:walk+at=.4+face=sad",
+     "hero:look+at=-.9+face=shock"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "He sat down under Grandma's window. She had a cold, and she could not say no.",
+   "COLD",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:sad+at=-.6+face=sad",
+     "biscuit:sit+at=.6+say=Nope"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ],
+    "props": [
+     "pot@1.2,.4"
+    ]
+   }
+  ],
+  [
+   "The mayor was already there, asking to marry her soup recipe.",
+   "RECIPE",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mayor:reach+at=.8+face=smug",
+     "grandma:sad+at=-.7+face=shock",
+     "biscuit:look+at=0"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Biscuit barked one time. Nope.",
+   "NOPE",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:cheer+at=0+say=Nope+face=angry",
+     "mayor:fall+at=1.3+face=shock"
+    ],
+    "shots": [
+     "close",
+     "low"
+    ]
+   }
+  ],
+  [
+   "Grandpa got his word back that night. He thought hard about it. Good dog.",
+   "GOOD DOG",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:talk+at=-.5+face=smile",
+     "biscuit:sit+at=.6+face=smile"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ],
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Dog STOLE Grandpa's Only Word! 🐶",
+  "description": "Biscuit ran off with Grandpa's nope. Mayor Pickle noticed right away.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "dog",
+   "grandpa"
+  ]
+ }
+}

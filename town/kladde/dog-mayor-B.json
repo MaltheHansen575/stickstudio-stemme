@@ -1,0 +1,250 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "Our New Mayor Took Every SHOE! 👟",
+ "world": "harbor",
+ "landmark": "lighthouse",
+ "b": [
+  [
+   "In this town, everybody walks in socks, because my dog took every shoe.",
+   "SOCKS SHOE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:sit+at=0+face=smile",
+     "baker:sad+at=-1.2+face=cry",
+     "mailman:sad+at=1.2+face=sad"
+    ],
+    "shots": [
+     "drop",
+     "close",
+     "react"
+    ],
+    "props": [
+     "box@.6,.6"
+    ]
+   }
+  ],
+  [
+   "He won the election this morning by one vote. Mine.",
+   "ONE VOTE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:cheer+at=.4",
+     "hero:sad+at=-.9+face=shock"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ],
+    "props": [
+     "podium@.4,.1"
+    ]
+   }
+  ],
+  [
+   "Law number two, the mailman has to throw a ball, all day long.",
+   "BALL",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mailman:carry+hold=ball+at=-.8+face=cry",
+     "biscuit:run+at=.8"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Mayor Pickle lost his job, so he tried being a dog.",
+   "TRIED DOG",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:sit+at=.6+face=sad",
+     "biscuit:look+at=-.8+face=smug"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "low"
+    ],
+    "props": [
+     "podium@-1.4,-.3"
+    ]
+   }
+  ],
+  [
+   "Grandma loved it. Soup was now served on the floor.",
+   "FLOOR",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+hold=soup+at=-.7+face=laugh",
+     "biscuit:sit+at=.7"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Grandpa was ordered to sit. Nope.",
+   "NOPE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:look+at=-.6+face=angry+say=Nope",
+     "biscuit:point+at=.8+face=angry"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "But something was weird. At night Biscuit sat alone at the big desk, staring at the door.",
+   "ALONE",
+   "",
+   {
+    "set": "room",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "biscuit:sit+at=0+face=sad"
+    ],
+    "shots": [
+     "close",
+     "low",
+     "medium"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "He had guards, a tall hat and every shoe in town. Nobody came to play.",
+   "NOBODY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:sad+at=0+face=sad",
+     "guard:stand+at=1.3+face=neutral",
+     "guard:stand+at=-1.3+face=neutral"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "react"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "You can't pet the mayor. It's the law. He made it himself.",
+   "CAN'T PET",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:reach+at=-.9+face=sad",
+     "biscuit:look+at=.5+face=cry",
+     "guard:point+at=1.7+face=angry"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "So I threw my own shoe as far as I could, and yelled his name.",
+   "SHOE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:point+at=-.6+face=smile",
+     "biscuit:run+at=.8+face=smile"
+    ],
+    "shots": [
+     "low",
+     "close",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "He quit on the spot. Mayor Pickle is back. He kept the shoes.",
+   "SHOES",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:laugh+at=.6+face=smug",
+     "hero:cheer+at=-.8+face=laugh",
+     "biscuit:cheer+at=0"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ],
+    "props": [
+     "box@1.4,.4"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "Our New Mayor Took Every SHOE! 👟",
+  "description": "Biscuit won the election by one vote. Guess whose.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "dog",
+   "mayor"
+  ]
+ }
+}
