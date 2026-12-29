@@ -1,0 +1,22 @@
+{"st": "toy", "ti": "Never say you too to a waiter", "yt": {"title": "POV: you said \"you too\" to the waiter 🍕", "description": "He said enjoy your meal. You said you too. Big mistake.\nNow he will not leave your table.\n\n#shorts #animation #pov", "tags": ["animation", "3d animation", "pov", "funny", "comedy", "shorts", "waiter", "awkward moments"], "categoryId": "23"},
+"b": [
+["Never say \"you too\" to a WAITER!", {"set": "shop", "bruno": "offer", "max": "happy", "props": ["pizza@bruno"], "cam": ["two", "bruno!@WAITER"], "fx": ["zoom"], "sfx": ["ding"], "speed": 1.2}],
+["He goes, \"Enjoy your pizza!\"", {"bruno": "proud", "props": ["pizza@table"], "who": "bruno", "cam": ["bruno!", "prop!@pizza"], "speed": 1.2}],
+["And you go, \"YOU TOO!\"", {"max": "cheer", "who": "max", "cam": "max!", "fx": ["shake", "!"], "sfx": ["record"], "pause": 0.35}],
+["He is not eating a pizza.", {"bruno": "stare", "max": "stare", "quiet": 1, "cam": ["bruno!", "max!@pizza"], "pause": 0.4, "speed": 1.05}],
+["And then his lip starts shaking.", {"bruno": "sad", "max": "shock", "quiet": 1, "cam": ["bruno!", "max!@shaking"], "fx": ["zoom"], "pause": 0.25, "speed": 1.1}],
+["\"Nobody has EVER wished me a good pizza!\"", {"bruno": "cry", "who": "bruno", "cam": ["bruno!", "two@pizza"], "fx": ["shake"], "speed": 1.25}],
+["He takes off his apron. He sits down.", {"bruno": "happy", "max": "stare", "cam": ["two", "max!@sits"], "sfx": ["plop@sits"], "speed": 1.2}],
+["He takes YOUR slice.", {"bruno": "show", "max": "angry", "props": ["pizza@bruno"], "cam": ["prop!", "max!@slice"], "sfx": ["boom@YOUR"], "pause": 0.25}],
+["You try to fix it. \"I did not mean it!\"", {"max": "panic", "bruno": "idle", "who": "max", "cam": ["max!", "bruno!@mean"], "fx": ["sweat"], "speed": 1.22}],
+["He goes, \"So you do NOT want me to be happy?!\"", {"bruno": "cry", "max": "shock", "who": "bruno", "cam": ["bruno!", "max!@happy"], "fx": ["zoom"], "speed": 1.22}],
+["The whole restaurant looks at you.", {"dee": "suspicious", "max": "panic", "bruno": "cry", "cam": ["wide", "dee!@looks", "max!@you"], "quiet": 1, "pause": 0.25, "speed": 1.1}],
+["So now you are singing to him.", {"max": "sing", "bruno": "happy", "cam": ["max!", "bruno!@him"], "sfx": ["riser"], "speed": 1.2}],
+["You are cutting his food. You are doing his TAXES!", {"set": "kitchen", "max": "tired", "bruno": "point", "props": ["pizza@table"], "cam": ["two", "max!@TAXES"], "sfx": ["whoosh"], "speed": 1.28}],
+["Four hours later, he finally stands up.", {"set": "shop", "bruno": "proud", "max": "tired", "night": 1, "cam": ["clock", "bruno!@stands"], "speed": 1.15}],
+["He wipes a tear. He hands you a paper.", {"bruno": "offer", "max": "happy", "cam": ["bruno!", "max!@paper"], "quiet": 1, "pause": 0.3, "speed": 1.05}],
+["It is the bill. Nine hundred dollars.", {"max": "shock", "cam": ["max!", "two@Nine"], "sfx": ["boom@Nine"], "fx": ["zoom", "!"], "pause": 0.35, "speed": 1.05}],
+["\"Have a good night,\" he says.", {"bruno": "wave", "max": "cry", "who": "bruno", "cam": "bruno!", "quiet": 1, "pause": 0.4, "speed": 1.05}],
+["And you go, \"YOU TOO!\"", {"max": "cheer", "who": "max", "cam": ["max!", "bruno!@TOO"], "fx": ["shake", "tilt"], "sfx": ["record"], "pause": 0.25}],
+["He is sitting down again.", {"bruno": "cry", "max": "panic", "cam": ["bruno!", "max!@again"], "sfx": ["boom"], "speed": 1.1}]
+]}

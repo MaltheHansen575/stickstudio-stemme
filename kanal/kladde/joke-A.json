@@ -1,0 +1,22 @@
+{"st": "toy", "ti": "Never laugh at a story you did not hear", "yt": {"title": "POV: you laughed at the WRONG moment 😂", "description": "You were not listening. So you laughed. She was talking about her hamster.\n\n#shorts #animation #pov", "tags": ["animation", "3d animation", "pov", "funny", "comedy", "shorts", "awkward moments", "hamster"], "categoryId": "23"},
+"b": [
+["Never laugh if you were NOT listening!", {"set": "living", "dee": "talk", "max": "tired", "cam": ["two", "max!@NOT"], "fx": ["zoom"], "sfx": ["ding"], "speed": 1.2}],
+["Dee has been talking for forty minutes.", {"dee": "talk", "max": "stare", "cam": ["dee!", "clock!@forty"], "speed": 1.2}],
+["You are thinking about sandwiches.", {"max": "think", "props": ["sandwich@table"], "cam": ["max!", "prop!@sandwiches"], "sfx": ["pop@sandwiches"], "speed": 1.2}],
+["She stops. She looks at you. Your turn.", {"dee": "stare", "max": "stare", "quiet": 1, "cam": ["dee!", "max!@turn"], "pause": 0.35, "speed": 1.05}],
+["And you go, \"HA! That is HILARIOUS!\"", {"max": "cheer", "who": "max", "cam": ["max!", "dee!@HILARIOUS"], "fx": ["shake"], "speed": 1.25}],
+["Her hamster is in the HOSPITAL.", {"dee": "sad", "max": "shock", "quiet": 1, "cam": ["dee!", "max!@HOSPITAL"], "sfx": ["record"], "fx": ["zoom"], "pause": 0.45, "speed": 1.0}],
+["Now you have to make the laugh make sense.", {"max": "panic", "dee": "suspicious", "cam": ["max!", "dee!@sense"], "fx": ["sweat"], "speed": 1.18}],
+["So you keep laughing!", {"max": "cheer", "dee": "angry", "cam": ["max!", "dee!@laughing"], "speed": 1.28}],
+["\"Sorry! I laugh when I am SAD!\"", {"max": "cry", "who": "max", "cam": ["max!", "dee!@SAD"], "speed": 1.25}],
+["And she goes, \"Then you will LOVE the funeral.\"", {"dee": "offer", "max": "shock", "who": "dee", "cam": ["dee!", "max!@funeral"], "sfx": ["boom@funeral"], "pause": 0.3, "speed": 1.1}],
+["The hamster is not even dead yet!", {"max": "panic", "cam": ["max!", "dee!@dead"], "fx": ["shake", "?"], "speed": 1.25}],
+["\"Good,\" she says. \"Then you can practice.\"", {"dee": "nod", "max": "stare", "who": "dee", "cam": ["dee!", "max!@practice"], "quiet": 1, "pause": 0.3, "speed": 1.08}],
+["So it is midnight, and you are giving a speech to a sandwich.", {"set": "kitchen", "night": 1, "max": "talk", "dee": "cry", "props": ["sandwich@table"], "cam": ["wide", "prop!@sandwich", "max!@speech"], "sfx": ["whoosh"], "speed": 1.2}],
+["\"He was small! He ran in circles! He was my BROTHER!\"", {"max": "cry", "dee": "cry", "who": "max", "cam": ["max!", "dee!@BROTHER"], "fx": ["zoom"], "sfx": ["riser"], "speed": 1.25}],
+["Dee is sobbing. You are sobbing. The neighbor is sobbing.", {"dee": "cry", "bruno": "cry", "max": "cry", "cam": ["dee!", "max!@You", "bruno!@neighbor"], "speed": 1.2}],
+["Then her phone buzzes.", {"dee": "stare", "max": "cry", "props": ["phone@dee"], "quiet": 1, "cam": ["prop!", "dee!@buzzes"], "sfx": ["ding@buzzes"], "pause": 0.3}],
+["\"Oh! It was not HIS hospital. He just WORKS there.\"", {"dee": "happy", "max": "shock", "who": "dee", "cam": ["dee!", "max!@WORKS"], "fx": ["?", "!"], "pause": 0.35, "speed": 1.1}],
+["The hamster has a JOB?!", {"max": "panic", "who": "max", "cam": ["max!", "dee!@JOB"], "fx": ["shake", "tilt"], "sfx": ["boom"], "pause": 0.25, "speed": 1.2}],
+["And you do NOT.", {"dee": "point", "max": "sad", "who": "dee", "cam": "max!", "quiet": 1, "sfx": ["record"], "speed": 1.0}]
+]}

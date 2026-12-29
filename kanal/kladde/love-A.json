@@ -1,0 +1,22 @@
+{"st": "toy", "ti": "Never text your boss at 3 AM", "yt": {"title": "POV: you texted your boss \"love you\" 📱", "description": "You meant to send it to your mom. Your boss read it.\nNow he is at your door with a cake.\n\n#shorts #animation #pov", "tags": ["animation", "3d animation", "pov", "funny", "comedy", "shorts", "awkward text", "boss"], "categoryId": "23"},
+"b": [
+["Never text your mom when you are half ASLEEP!", {"set": "living", "night": 1, "max": "tired", "props": ["phone@max"], "cam": ["wide", "max!@ASLEEP"], "fx": ["zoom"], "sfx": ["ding"], "speed": 1.22}],
+["Because you just sent \"LOVE YOU\" to your BOSS.", {"max": "shock", "who": "max", "cam": ["max!", "prop!@LOVE", "max!@BOSS"], "fx": ["shake", "!"], "sfx": ["record"], "pause": 0.25, "speed": 1.12}],
+["Delete it! DELETE IT!", {"max": "panic", "cam": ["prop!", "max!@DELETE"], "fx": ["sweat"], "sfx": ["tap@DELETE"], "speed": 1.3}],
+["Too late. He is typing.", {"max": "stare", "quiet": 1, "cam": ["prop!", "max!@typing"], "pause": 0.45, "speed": 1.0}],
+["Still typing.", {"max": "stare", "quiet": 1, "cam": "max!", "fx": ["zoom"], "pause": 0.4, "speed": 1.0}],
+["You throw the phone in the toilet. You move to the bathtub.", {"set": "bath", "max": "panic", "cam": ["wide", "max!@move"], "sfx": ["plop@toilet"], "speed": 1.3}],
+["This is your home now.", {"max": "sad", "cam": "max!", "quiet": 1, "pause": 0.3, "speed": 1.05}],
+["Ding dong!", {"set": "door", "bruno": "wave", "max": "shock", "cam": ["bell!", "max!@dong"], "sfx": ["ding"], "fx": ["!"], "pause": 0.2}],
+["It is your boss. With a CAKE.", {"bruno": "offer", "props": ["cake@bruno"], "max": "shock", "cam": ["bruno!", "prop!@CAKE"], "sfx": ["boom@CAKE"], "fx": ["zoom"], "pause": 0.3}],
+["He is sobbing. \"Nobody has EVER said that to me!\"", {"bruno": "cry", "props": ["cake@bruno"], "who": "bruno", "cam": ["bruno!", "max!@EVER"], "fx": ["shake"], "speed": 1.22}],
+["And you go, \"Oh. Yeah. I, uh, meant every word!\"", {"max": "nod", "bruno": "happy", "who": "max", "cam": ["max!", "bruno!@word"], "fx": ["sweat"], "speed": 1.2}],
+["WHY did you say that?!", {"max": "panic", "cam": "max!", "fx": ["shake", "tilt"], "sfx": ["boom"], "pause": 0.2, "speed": 1.28}],
+["Now he calls you \"son\".", {"set": "living", "bruno": "proud", "max": "tired", "who": "bruno", "cam": ["two", "bruno!@son"], "sfx": ["whoosh"]}],
+["He does your laundry. He cuts your food.", {"set": "kitchen", "bruno": "show", "max": "stare", "props": ["sandwich@table"], "cam": ["two", "prop!@food"], "speed": 1.25}],
+["He showed up at your dentist appointment!", {"set": "shop", "bruno": "cheer", "max": "shock", "cam": ["max!", "bruno!@dentist"], "fx": ["?"], "speed": 1.25}],
+["So you finally tell him the truth. \"It was for my MOM!\"", {"set": "door", "max": "sad", "bruno": "idle", "who": "max", "cam": ["max!", "bruno!@MOM"], "quiet": 1, "pause": 0.4, "speed": 1.05}],
+["He stares. For a really long time.", {"bruno": "stare", "max": "cry", "quiet": 1, "cam": ["bruno!", "max!@long"], "pause": 0.5, "speed": 1.0}],
+["\"Great,\" he says. \"I'll call her. She is going to LOVE her new husband.\"", {"bruno": "happy", "max": "shock", "who": "bruno", "cam": ["bruno!", "max!@husband"], "sfx": ["riser"], "fx": ["zoom"], "speed": 1.15, "pause": 0.25}],
+["MOM, DO NOT PICK UP!", {"set": "living", "max": "panic", "props": ["phone@max"], "cam": ["max!", "prop!@PICK"], "fx": ["shake", "!", "tilt"], "sfx": ["boom"], "speed": 1.3}]
+]}
