@@ -1,7 +1,7 @@
 {
  "v": "am_puck",
  "l": "en",
- "st": "cine",
+ "st": "cine", "runde": 2,
  "sg": "red cap",
  "rate": 1.2,
  "ti": "My Dog STOLE Grandpa's Only Word! 🐶",
@@ -17,8 +17,8 @@
     "act": "look",
     "mood": "calm",
     "cast": [
-     "grandpa:panic+at=-.7+face=shock",
-     "biscuit:run+at=.6+face=smile+say=Nope",
+     "grandpa:panic+at=-1+face=shock",
+     "biscuit:sit+at=0+face=smile+say=Nope",
      "hero:point+at=1.7+face=shock"
     ],
     "shots": [
