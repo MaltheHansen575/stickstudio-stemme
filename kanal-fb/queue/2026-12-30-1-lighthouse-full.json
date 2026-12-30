@@ -1,0 +1,1461 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "a": "16:9",
+ "sg": "red scarf",
+ "ti": "30 Days in a Lighthouse While the Sea Rises (Full Story)",
+ "b": [
+  [
+   "The sirens say the sea wall broke nine minutes ago, and the only high thing left on your side of town is a lighthouse.",
+   "THE SIRENS",
+   1,
+   {
+    "set": "city",
+    "act": "run",
+    "props": [
+     "water",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You run with a school bag on your back and salt water around your knees. Cars float past you with their lights still on.",
+   "YOU RUN",
+   1,
+   {
+    "set": "city",
+    "act": "talk",
+    "props": [
+     "water",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "An old woman is standing on a bus roof, holding a birdcage. You stop, even though the water is now at your waist.",
+   "AN OLD",
+   1,
+   {
+    "set": "city",
+    "act": "think",
+    "props": [
+     "rain",
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Her name is Agnes, she is seventy eight, and the bird is called Sergeant. You carry the cage and she carries her own shoes.",
+   "HER NAME",
+   1,
+   {
+    "set": "room",
+    "act": "carry",
+    "props": [
+     "door",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You push the lighthouse door shut behind you. The sea hits it so hard that the hinges scream.",
+   "YOU PUSH",
+   1,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "door",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "There are one hundred and twelve steps to the lamp room. Agnes counts every single one out loud.",
+   "THERE ARE",
+   1,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "water",
+     "door"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The keeper's cupboard holds eleven cans of food, two bags of oats and a jar of honey.",
+   "THE KEEPER'S",
+   1,
+   {
+    "set": "room",
+    "act": "count",
+    "props": [
+     "cans",
+     "shelf",
+     "water"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You find twenty liters of clean water. For two people and a bird, that is about eight days if nobody gets greedy.",
+   "YOU FIND",
+   1,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "cans",
+     "shelf",
+     "water"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Agnes writes the rule on the wall with a pencil. One cup in the morning, one cup at night, and no exceptions.",
+   "AGNES WRITES",
+   1,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "water",
+     "shelf",
+     "cans"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You ask how long until someone comes. She looks out of the window and does not answer right away.",
+   "YOU ASK",
+   1,
+   {
+    "set": "room",
+    "act": "count",
+    "props": [
+     "cans",
+     "shelf",
+     "water"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "In the morning the town is gone. You see roofs, the top of a church and a red crane sticking out of grey water.",
+   "IN THE",
+   2,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "window",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You mark the water on the steps with chalk. It stands at step nineteen.",
+   "YOU MARK",
+   2,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "water",
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The radio on the desk still has a little power. A voice says boats will reach the coast towns in thirty days.",
+   "THE RADIO",
+   2,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "radio",
+     "window",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Thirty. You count the cans again, very slowly, as if there might suddenly be more.",
+   "THIRTY. YOU",
+   2,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "window",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Agnes taught school for forty one years, so she makes a timetable. Water, chalk mark, lessons, lunch, lamp.",
+   "AGNES TAUGHT",
+   3,
+   {
+    "set": "room",
+    "act": "point",
+    "props": [
+     "map",
+     "cans"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You think lessons are a joke until she teaches you to catch rain with a shower curtain and a cooking pot.",
+   "YOU THINK",
+   3,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "cans",
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You also learn never to drink sea water. It takes more water to get rid of the salt than you just swallowed.",
+   "YOU ALSO",
+   3,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "cans",
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The first rain comes on day four. You stretch the curtain over the railing and tie it down with your shoelaces.",
+   "THE FIRST",
+   4,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "water",
+     "rain"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "By night you have nine new liters. Agnes allows you a third cup, and it tastes better than anything you remember.",
+   "BY NIGHT",
+   4,
+   {
+    "set": "roof",
+    "act": "reach",
+    "props": [
+     "rain",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Sergeant sings for the first time since the bus roof. You both stop talking to listen.",
+   "SERGEANT SINGS",
+   4,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "rain",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "The chalk says step thirty one. The water did not drop after the flood. It is still coming.",
+   "THE CHALK",
+   5,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "water",
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Agnes studies the church roof through the glass and says the dam up the valley must be leaking.",
+   "AGNES STUDIES",
+   5,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "window",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "If it breaks all at once, the sea and the river will meet right here, against your door.",
+   "IF IT",
+   5,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "window",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "In the middle of the night, something knocks three times at the bottom of the stairs.",
+   "IN THE",
+   6,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You take the poker from the stove and walk down step by step. The knocking comes again, lower this time.",
+   "YOU TAKE",
+   6,
+   {
+    "set": "room",
+    "act": "knock",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You open the small hatch, and a boy about your own age stares up at you from a floating wardrobe door.",
+   "YOU OPEN",
+   6,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "His name is Jonah. His lips are blue and he has not eaten in two days.",
+   "HIS NAME",
+   6,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "lamp",
+     "fire",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Agnes wraps him in her own coat and gives him the honey, one spoon at a time.",
+   "AGNES WRAPS",
+   6,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "person",
+     "fire",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Three people now. The cupboard that would last until day fifteen will run out on day eleven, and everybody in the room knows it.",
+   "THREE PEOPLE",
+   6,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "person",
+     "fire",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Jonah says he can fish. You say you have no rod, no hooks and no bait.",
+   "JONAH SAYS",
+   7,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "He takes the safety pin from Agnes's brooch, a thread from the curtain and one single oat rolled into paste.",
+   "HE TAKES",
+   7,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "person",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You wait five hours on the gallery with the wind cutting through your shirt.",
+   "YOU WAIT",
+   7,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "person",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Then the thread jumps. He pulls up a fish as long as your arm, and you scream so loudly that Sergeant falls off the perch.",
+   "THEN THE",
+   7,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You cook it in the stove with the leg of a broken chair. Nobody speaks until there are only bones left.",
+   "YOU COOK",
+   7,
+   {
+    "set": "roof",
+    "act": "cheer",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Agnes saves the bones. She says bait is worth more than gold now.",
+   "AGNES SAVES",
+   7,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "At night Jonah finally tells you why he was alone. His father put him on the wardrobe door and went back for the dog.",
+   "AT NIGHT",
+   9,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "lamp",
+     "dog"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "He says it without crying, looking at the floor the whole time.",
+   "HE SAYS",
+   9,
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "You want to say his father is fine. Agnes shakes her head, very slightly, and you just sit next to him instead.",
+   "YOU WANT",
+   9,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "The chalk says step fifty eight. Half of the lighthouse is now under water.",
+   "THE CHALK",
+   11,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "water",
+     "window"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The lower door groans all day. If it gives way, the sea fills the stairs, but the walls will hold better.",
+   "THE LOWER",
+   11,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "window",
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Agnes wants to open it on purpose. You think that is the worst idea you have ever heard.",
+   "AGNES WANTS",
+   11,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "window",
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "She draws it for you. Water pushing from one side breaks things. Water on both sides just stands there.",
+   "SHE DRAWS",
+   11,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "water",
+     "door"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "You tie the rope around your middle, wade down into the black cold and pull the iron bolt.",
+   "YOU TIE",
+   11,
+   {
+    "set": "room",
+    "act": "defend",
+    "props": [
+     "door",
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The door flies open and the sea throws you against the steps. Jonah pulls on the rope until his hands bleed, and you come up coughing.",
+   "THE DOOR",
+   11,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "door",
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The tower stops groaning. For the first time in a week, you sleep through the whole night.",
+   "THE TOWER",
+   12,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "bed"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Agnes does not. You wake once and see her writing in a small brown book by the window.",
+   "AGNES DOES",
+   12,
+   {
+    "set": "room",
+    "act": "sleep",
+    "props": [
+     "bed"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "On day fourteen the radio speaks again. Boats have found the coast towns, but they are only searching where they see light.",
+   "ON DAY",
+   14,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Then the battery dies in the middle of a sentence.",
+   "THEN THE",
+   14,
+   {
+    "set": "room",
+    "act": "point",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You look up at the great glass lamp above your heads. It has not turned since before you were born.",
+   "YOU LOOK",
+   14,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "radio"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The lamp once ran on oil. The tank is dry, and the wick has turned to dust.",
+   "THE LAMP",
+   15,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Jonah says the flooded boat shed below has a fuel can hanging on the wall. He saw it from the wardrobe door.",
+   "JONAH SAYS",
+   15,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "It is nine meters down, in water so cold that your fingers stop working after a minute.",
+   "IT IS",
+   15,
+   {
+    "set": "roof",
+    "act": "point",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You argue about it for a whole day. Jonah says he is the better swimmer. Agnes says neither of you is going.",
+   "YOU ARGUE",
+   16,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "person",
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Then she takes out the last photograph from her handbag. It shows a lighthouse keeper with a huge grey mustache.",
+   "THEN SHE",
+   16,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "box",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "That was her father. She grew up in this tower, and she knows there is a second oil store under the lamp floor.",
+   "THAT WAS",
+   16,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "person",
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You lift the boards with the poker. Under them are two tins of lamp oil and a box of new wicks.",
+   "YOU LIFT",
+   17,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "box",
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "There is also a tin of hard biscuits from long ago. Jonah bites one and nearly loses a tooth.",
+   "THERE IS",
+   17,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "lamp",
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You laugh until your stomach hurts. It is the first time any of you has laughed like that.",
+   "YOU LAUGH",
+   17,
+   {
+    "set": "room",
+    "act": "reach",
+    "props": [
+     "box",
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "At nine in the evening you strike the match. The wick catches, the old lenses wake up, and a beam sweeps across the drowned town.",
+   "AT NINE",
+   18,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "lamp",
+     "fire"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "You turn the lamp by hand with a crank, ten minutes each, all night long.",
+   "YOU TURN",
+   18,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "fire",
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Far out, one small light blinks back. Then it goes out.",
+   "FAR OUT",
+   18,
+   {
+    "set": "roof",
+    "act": "cheer",
+    "props": [
+     "lamp",
+     "fire"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "The next night the small light blinks again, from the direction of the church.",
+   "THE NEXT",
+   19,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "window",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Jonah counts the flashes. Three short, two long. He grabs your arm so hard that it hurts.",
+   "JONAH COUNTS",
+   19,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "person",
+     "window"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "That is how his father called him in from the garden when dinner was ready.",
+   "THAT IS",
+   19,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "window",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You answer with the lamp, using a blanket to cover the glass. Three short, two long.",
+   "YOU ANSWER",
+   20,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The light on the church answers at once. He is alive, he is on the roof, and he is about four hundred meters away.",
+   "THE LIGHT",
+   20,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "He has no boat, and after nineteen days he cannot have much food left.",
+   "HE HAS",
+   20,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You build a raft from two doors, six empty water jugs and every piece of rope in the tower.",
+   "YOU BUILD",
+   21,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "door",
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Agnes gives you half of the biscuits and one fish. She does not ask you to stay.",
+   "AGNES GIVES",
+   21,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "box",
+     "door"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "She only ties the knots again, all of them, with her stiff old fingers.",
+   "SHE ONLY",
+   21,
+   {
+    "set": "room",
+    "act": "carry",
+    "props": [
+     "door",
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The current is faster than it looks. It drags you past the crane, and the raft spins like a leaf.",
+   "THE CURRENT",
+   22,
+   {
+    "set": "city",
+    "act": "talk",
+    "props": [
+     "water",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Jonah paddles with a frying pan while you push off a floating truck with the poker.",
+   "JONAH PADDLES",
+   22,
+   {
+    "set": "city",
+    "act": "think",
+    "props": [
+     "rain",
+     "water"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "A rope on your left side snaps. One jug shoots away, and the corner dips under the water.",
+   "A ROPE",
+   22,
+   {
+    "set": "city",
+    "act": "defend",
+    "props": [
+     "water",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The man on the church is so thin that you hardly believe he can stand. He has a dog inside his jacket.",
+   "THE MAN",
+   22,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "dog",
+     "person",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Jonah does not say a word. He just walks into his father's arms and stays there.",
+   "JONAH DOES",
+   22,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You look at the sky, which is turning black over the valley, and you say that you have to leave now.",
+   "YOU LOOK",
+   22,
+   {
+    "set": "roof",
+    "act": "reach",
+    "props": [
+     "person",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The dam breaks while you are halfway home. You hear it before you see it, a long low roar from the hills.",
+   "THE DAM",
+   23,
+   {
+    "set": "city",
+    "act": "talk",
+    "props": [
+     "water",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The only thing you can steer by is the beam from the lighthouse, going round and round.",
+   "THE ONLY",
+   23,
+   {
+    "set": "city",
+    "act": "think",
+    "props": [
+     "rain",
+     "water"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Agnes has been turning that crank alone for five hours.",
+   "AGNES HAS",
+   23,
+   {
+    "set": "city",
+    "act": "run",
+    "props": [
+     "water",
+     "rain"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You crash into the gallery as the wave hits. The whole tower shakes, the glass cracks and the lamp goes dark.",
+   "YOU CRASH",
+   23,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You find Agnes on the floor beside the crank. Her hands are raw and her breathing is very small.",
+   "YOU FIND",
+   23,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "lamp",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Jonah's father was a nurse. He lays her on the coats and tells you to keep her warm and talking.",
+   "JONAH'S FATHER",
+   23,
+   {
+    "set": "room",
+    "act": "panic",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "For two nights you talk. You tell her about your school, your mother and the bike you never fixed.",
+   "FOR TWO",
+   25,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "bed",
+     "window"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "She corrects your grammar twice with her eyes closed. That is how you know she is coming back.",
+   "SHE CORRECTS",
+   25,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "window",
+     "bed"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "When she finally sits up, she asks whether anybody has fed Sergeant.",
+   "WHEN SHE",
+   25,
+   {
+    "set": "room",
+    "act": "sit",
+    "props": [
+     "bed",
+     "window"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "The wave took the oil tins, and the big glass is broken. There is no more beam.",
+   "THE WAVE",
+   27,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Five mouths and a dog are now looking at three biscuits.",
+   "FIVE MOUTHS",
+   27,
+   {
+    "set": "roof",
+    "act": "point",
+    "props": [
+     "lamp",
+     "dog"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Agnes opens her brown book. She has written down every day, every name and every chalk mark since the first night.",
+   "AGNES OPENS",
+   27,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "She tears out the empty pages, and you fold them into boats. On each one you write five people in the lighthouse.",
+   "SHE TEARS",
+   28,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "water",
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You float forty boats on the morning tide. Most of them sink before they pass the crane.",
+   "YOU FLOAT",
+   28,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "box",
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "On day thirty you hear an engine. An orange boat comes around the church, and the woman at the front is holding one of your paper boats.",
+   "ON DAY",
+   30,
+   {
+    "set": "roof",
+    "act": "cheer",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You wave until your shoulder cramps. Jonah's dog barks, and Sergeant screams back.",
+   "YOU WAVE",
+   30,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "dog",
+     "water",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Agnes will not leave before she has made one last chalk mark. Step forty four. The water is finally going down.",
+   "AGNES WILL",
+   30,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "person",
+     "water"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "As the boat pulls away, she presses the brown book into your hands and tells you to finish it.",
+   "AS THE",
+   30,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "map",
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "You open the first page on the way to shore. It was written on day one, before she even knew your name.",
+   "YOU OPEN",
+   30,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "map",
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "It says, a child stopped for me today, so I think we are going to be all right.",
+   "IT SAYS",
+   30,
+   {
+    "set": "room",
+    "act": "think",
+    "props": [
+     "lamp",
+     "map"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ]
+ ],
+ "yt": {
+  "title": "30 Days in a Lighthouse While the Sea Rises (Full Story)",
+  "description": "The sea wall breaks and you reach the old lighthouse with a stranger, her bird and eight days of water. Rescue is thirty days away.\n\nThen someone knocks from below.",
+  "tags": [
+   "survival",
+   "flood",
+   "lighthouse",
+   "stickman",
+   "full story"
+  ]
+ },
+ "fb": {
+  "title": "30 Days in a Lighthouse While the Sea Rises (Full Story)",
+  "description": "The sea wall breaks and you reach the old lighthouse with a stranger, her bird and eight days of water. Rescue is thirty days away.\n\nThen someone knocks from below.",
+  "tags": [
+   "survival",
+   "flood",
+   "lighthouse",
+   "stickman",
+   "full story"
+  ]
+ }
+}
