@@ -1,0 +1,1342 @@
+{
+ "v": "am_fenrir",
+ "l": "en",
+ "st": "cine",
+ "a": "16:9",
+ "sg": "red scarf",
+ "ti": "21 Days in a Hospital Full of the Dead (Full Story)",
+ "b": [
+  [
+   "The clock says three, the calendar says you have slept for nine days, and something is scratching at your hospital door.",
+   "THE CLOCK",
+   1,
+   {
+    "set": "hospital",
+    "act": "sleep",
+    "props": [
+     "clock",
+     "door",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You pull the needle out of your arm. The drip bag above you is half full, and you do not wonder why.",
+   "YOU PULL",
+   1,
+   {
+    "set": "hospital",
+    "act": "reach",
+    "props": [
+     "bed",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Your phone has two percent left and one message from your sister Maya. Do not use the stairs. I am on the roof.",
+   "YOUR PHONE",
+   1,
+   {
+    "set": "hospital",
+    "act": "look",
+    "props": [
+     "phone",
+     "bed"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Through the little window in your door you see the hallway. It is full of zombies, standing very still in the dark.",
+   "THROUGH THE",
+   1,
+   {
+    "set": "hospital",
+    "act": "look",
+    "props": [
+     "window",
+     "door",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Right outside stands a nurse with her face against the wall. Her name tag says Rosa, and her keys hang from her belt.",
+   "RIGHT OUTSIDE",
+   1,
+   {
+    "set": "hospital",
+    "act": "look",
+    "props": [
+     "person",
+     "door",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The roof door is always locked, so you need those keys. You take off your socks, because bare feet make no sound.",
+   "THE ROOF",
+   1,
+   {
+    "set": "hospital",
+    "act": "think",
+    "props": [
+     "door"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "One step. Two. You can hear her breathing, and your fingers close around the cold metal ring.",
+   "ONE STEP",
+   1,
+   {
+    "set": "hospital",
+    "act": "reach",
+    "props": [
+     "zombie",
+     "person"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Then your phone lights up in your pocket. She turns her head, and the whole hallway turns with her.",
+   "THEN YOUR",
+   1,
+   {
+    "set": "hospital",
+    "act": "panic",
+    "props": [
+     "phone",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You run. You slide into room four, slam the door and wedge a chair under the handle.",
+   "YOU RUN",
+   1,
+   {
+    "set": "hospital",
+    "act": "run",
+    "props": [
+     "door",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "A voice behind you says, quietly, turn that stupid phone off before you kill us both.",
+   "A VOICE",
+   1,
+   {
+    "set": "hospital",
+    "act": "talk",
+    "props": [
+     "phone",
+     "person",
+     "bed"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "He is eighty years old, in a wheelchair, with a blanket over his knees and a pipe wrench in his lap.",
+   "HE IS",
+   1,
+   {
+    "set": "hospital",
+    "act": "look",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "His name is Abel. He fixed the pipes in this building for thirty three years, and last week he came in with a broken hip.",
+   "HIS NAME",
+   1,
+   {
+    "set": "hospital",
+    "act": "talk",
+    "props": [
+     "person",
+     "bed"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Abel has one rule. The dead follow light and noise, so after sunset there is neither.",
+   "ABEL HAS",
+   1,
+   {
+    "set": "hospital",
+    "act": "point",
+    "props": [
+     "person",
+     "window"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "He also tells you something strange. The nurse does a round every night at exactly three, as if she is still working.",
+   "HE ALSO",
+   1,
+   {
+    "set": "hospital",
+    "act": "talk",
+    "props": [
+     "person",
+     "clock"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The army radio on his table repeats one message. Evacuation flights leave from hospital roofs on day twenty one.",
+   "THE ARMY",
+   1,
+   {
+    "set": "hospital",
+    "act": "think",
+    "props": [
+     "radio",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "You count what room four has. Two bottles of water, five crackers, one cup of pudding and a jar of hard candy.",
+   "YOU COUNT",
+   2,
+   {
+    "set": "hospital",
+    "act": "count",
+    "props": [
+     "cans",
+     "shelf",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The sink still runs, but Abel says the roof tank is all there is. When the pump stops, that water is finished.",
+   "THE SINK",
+   2,
+   {
+    "set": "hospital",
+    "act": "think",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "So you fill everything that holds water. Vases, gloves tied like balloons, and two bedpans you wash three times.",
+   "SO YOU",
+   2,
+   {
+    "set": "hospital",
+    "act": "reach",
+    "props": [
+     "water",
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Real trick: a clean hospital glove holds more than a liter, and you can hang it from a drip stand.",
+   "REAL TRICK",
+   2,
+   {
+    "set": "hospital",
+    "act": "point",
+    "props": [
+     "water",
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "To reach the sixth floor you have to pass the nurses' desk, and the stairs behind it are packed with the dead.",
+   "TO REACH",
+   2,
+   {
+    "set": "hospital",
+    "act": "look",
+    "props": [
+     "zombie",
+     "window"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Abel draws the building on the back of a chart. The laundry chute, the service lift and a pipe shaft behind the showers.",
+   "ABEL DRAWS",
+   2,
+   {
+    "set": "hospital",
+    "act": "point",
+    "props": [
+     "map",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The service lift runs on the emergency generator. It has fuel for about two weeks, he says, if nobody wastes it.",
+   "THE SERVICE",
+   2,
+   {
+    "set": "cellar",
+    "act": "think",
+    "props": [
+     "map",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You leave at midday, when the hallway is bright and the dead are slow. Abel rolls behind you, wheels wrapped in towels.",
+   "YOU LEAVE",
+   2,
+   {
+    "set": "hospital",
+    "act": "walk",
+    "props": [
+     "person",
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "A man in a torn gown steps out of the linen room. You throw a bedpan down the hall and he follows the clang.",
+   "A MAN",
+   2,
+   {
+    "set": "hospital",
+    "act": "defend",
+    "props": [
+     "zombie",
+     "door"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Inside the lift the light flickers, and between the fourth and fifth floor it stops completely.",
+   "INSIDE THE",
+   2,
+   {
+    "set": "elevator",
+    "act": "panic",
+    "props": [
+     "door",
+     "lamp",
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Something is standing on top of the cabin. You can hear fingernails dragging across the hatch right above your head.",
+   "SOMETHING IS",
+   2,
+   {
+    "set": "elevator",
+    "act": "look",
+    "props": [
+     "door",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "Abel does not look up. He hits the wall panel twice with his wrench, and the lift starts climbing again.",
+   "ABEL DOES",
+   2,
+   {
+    "set": "elevator",
+    "act": "think",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The roof door opens before you can knock. Maya is there with a red extinguisher raised over her head.",
+   "THE ROOF",
+   4,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "door",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "She is seventeen, she has not slept in three days, and she hugs you so hard that your arm starts bleeding again.",
+   "SHE IS",
+   4,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "She has built a camp between the air vents. A tarp, two stolen blankets and a bag of saline from the storage room.",
+   "SHE HAS",
+   4,
+   {
+    "set": "roof",
+    "act": "sit",
+    "props": [
+     "tent",
+     "person",
+     "backpack"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Abel reads the label and nods. Saline is salt water, he says, good for cleaning a cut and terrible for drinking.",
+   "ABEL READS",
+   4,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "person",
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Maya paints HELP in huge letters across the roof with the orange paint from a maintenance shed.",
+   "MAYA PAINTS",
+   4,
+   {
+    "set": "roof",
+    "act": "point",
+    "props": [
+     "box",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "That night you watch the city. There are no cars, no trains and only one lit window, far across the river.",
+   "THAT NIGHT",
+   4,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "window",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Day five. The crackers are gone and the pudding was gone before that. Someone has to go down again.",
+   "DAY FIVE",
+   5,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "cans",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The cafeteria is on the ground floor, which is impossible, but Abel remembers the vending machines on floor five.",
+   "THE CAFETERIA",
+   5,
+   {
+    "set": "roof",
+    "act": "point",
+    "props": [
+     "map",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You go alone with an empty backpack. Halfway there you hear the soft squeak of rubber shoes behind you.",
+   "YOU GO",
+   5,
+   {
+    "set": "hospital",
+    "act": "walk",
+    "props": [
+     "backpack",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "It is Rosa. You press yourself flat behind a laundry cart and hold your breath until your chest burns.",
+   "IT IS",
+   5,
+   {
+    "set": "hospital",
+    "act": "hide",
+    "props": [
+     "zombie",
+     "box"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "She stops right beside you. She straightens a blanket on an empty bed, checks a chart, and walks on.",
+   "SHE STOPS",
+   5,
+   {
+    "set": "hospital",
+    "act": "hide",
+    "props": [
+     "bed",
+     "zombie",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You break the vending machine glass with the wrench. Forty chocolate bars, nine bags of nuts and six orange sodas.",
+   "YOU BREAK",
+   5,
+   {
+    "set": "hospital",
+    "act": "reach",
+    "props": [
+     "cans",
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "On your way back you pass your old room. The door is closed, and you are certain that you left it open.",
+   "ON YOUR",
+   5,
+   {
+    "set": "hospital",
+    "act": "look",
+    "props": [
+     "door",
+     "bed"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day eight. Maya keeps a tally on the air vent with a marker, and she lets Abel cross off each morning.",
+   "DAY EIGHT",
+   8,
+   {
+    "set": "roof",
+    "act": "count",
+    "props": [
+     "tally",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Abel tells you about his wife, June, who worked in this hospital kitchen and saved him the corner piece of every cake.",
+   "ABEL TELLS",
+   8,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "person",
+     "fire"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "He has not said her name out loud since she died. Maya gives him the first chocolate bar and says it is a corner piece.",
+   "HE HAS",
+   8,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "person",
+     "fire"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Then the pump stops. You turn the tap on the roof and it coughs, spits brown and gives you nothing.",
+   "THEN THE",
+   8,
+   {
+    "set": "roof",
+    "act": "reach",
+    "props": [
+     "water"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You count the gloves on the drip stands. Twelve liters for three people and thirteen days to go.",
+   "YOU COUNT",
+   8,
+   {
+    "set": "roof",
+    "act": "count",
+    "props": [
+     "water",
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "It rains in the night. You spread the tarp between two vents and funnel every drop into the bedpans.",
+   "IT RAINS",
+   8,
+   {
+    "set": "roof",
+    "act": "carry",
+    "props": [
+     "rain",
+     "water"
+    ],
+    "mood": "calm",
+    "night": true
+   }
+  ],
+  [
+   "Day ten. Maya's hand is hot and swollen where she cut it on the vending glass she picked out of your shirt.",
+   "DAY TEN",
+   10,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "By evening a red line runs from her palm toward her elbow, and she is talking to people who are not there.",
+   "BY EVENING",
+   10,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "person",
+     "bed"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Abel says it plainly. That is a blood infection, and without antibiotics she will not last until the flights.",
+   "ABEL SAYS",
+   10,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The pharmacy is in the basement, seven floors down, behind a steel door that needs a staff card.",
+   "THE PHARMACY",
+   10,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "map",
+     "door"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "There is only one staff card you know of, and it is hanging around Rosa's neck.",
+   "THERE IS",
+   10,
+   {
+    "set": "roof",
+    "act": "think",
+    "props": [
+     "person",
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "At five to three you lie under a bed on the third floor with a loop of bandage tied to a broom handle.",
+   "AT FIVE",
+   10,
+   {
+    "set": "hospital",
+    "act": "hide",
+    "props": [
+     "bed",
+     "clock"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Squeak. Squeak. Her shoes stop by the bed, and you can see her ankles, grey and swollen.",
+   "SQUEAK. SQUEAK",
+   10,
+   {
+    "set": "hospital",
+    "act": "hide",
+    "props": [
+     "zombie",
+     "bed"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You hook the card as she bends to fix the pillow. The cord snaps, and she looks straight under the bed.",
+   "YOU HOOK",
+   10,
+   {
+    "set": "hospital",
+    "act": "panic",
+    "props": [
+     "zombie",
+     "bed"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "She looks at you for a very long time. Then she puts one finger to her lips and walks away.",
+   "SHE LOOKS",
+   10,
+   {
+    "set": "hospital",
+    "act": "look",
+    "props": [
+     "person",
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Your legs do not work for a full minute. You tell yourself it was a twitch, only a twitch.",
+   "YOUR LEGS",
+   10,
+   {
+    "set": "hospital",
+    "act": "think",
+    "props": [
+     "bed"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The basement is black. Your flashlight finds shelves, broken bottles and a floor covered in pill boxes.",
+   "THE BASEMENT",
+   10,
+   {
+    "set": "cellar",
+    "act": "walk",
+    "props": [
+     "flashlight",
+     "shelf",
+     "box"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You read every label with your lips moving until you find the one Abel wrote on your arm.",
+   "YOU READ",
+   10,
+   {
+    "set": "cellar",
+    "act": "look",
+    "props": [
+     "flashlight",
+     "shelf"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "The generator coughs beside you and dies. Every light in the building goes out at once, and the dead start to move.",
+   "THE GENERATOR",
+   10,
+   {
+    "set": "cellar",
+    "act": "panic",
+    "props": [
+     "flashlight",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "You cannot use the lift. It is seven floors of stairs, and Maya told you never to use the stairs.",
+   "YOU CANNOT",
+   11,
+   {
+    "set": "cellar",
+    "act": "think",
+    "props": [
+     "flashlight",
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "Then, far above you, a pipe starts to ring. Clang, clang, clang, the sound of a wrench against metal.",
+   "THEN, FAR",
+   11,
+   {
+    "set": "cellar",
+    "act": "look",
+    "props": [
+     "flashlight"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "It is Abel. He has rolled to the far end of the building and he is calling every one of them to him.",
+   "IT IS",
+   11,
+   {
+    "set": "hospital",
+    "act": "defend",
+    "props": [
+     "person",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "The stairs empty in front of you. You climb with the pills in your fist and your lungs burning.",
+   "THE STAIRS",
+   11,
+   {
+    "set": "hospital",
+    "act": "run",
+    "props": [
+     "zombie",
+     "door"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "By the time you reach the roof the ringing has stopped. You wait by the door until the sun comes up.",
+   "BY THE",
+   11,
+   {
+    "set": "roof",
+    "act": "sit",
+    "props": [
+     "door",
+     "person"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ],
+  [
+   "Real trick: with antibiotics you finish every pill, even when the fever is gone, or the infection comes back stronger.",
+   "REAL TRICK",
+   11,
+   {
+    "set": "roof",
+    "act": "point",
+    "props": [
+     "person",
+     "box"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Maya's fever breaks on day fourteen. The first thing she asks is where Abel is, and you cannot answer.",
+   "MAYA'S FEVER",
+   14,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "person",
+     "bed"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You find his wheelchair by the laundry chute, empty, with the blanket folded neatly on the seat.",
+   "YOU FIND",
+   14,
+   {
+    "set": "hospital",
+    "act": "look",
+    "props": [
+     "person",
+     "door"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Abel never folded anything in his life. Someone else did that.",
+   "ABEL NEVER",
+   14,
+   {
+    "set": "hospital",
+    "act": "think",
+    "props": [
+     "bed"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Three taps come up through the pipe by your foot. Abel is in the boiler room, alive, with a sprained wrist.",
+   "THREE TAPS",
+   14,
+   {
+    "set": "cellar",
+    "act": "knock",
+    "props": [
+     "lamp",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "He says he slid down the chute into the dirty sheets. And somebody shut the boiler room door behind him, from outside.",
+   "HE SAYS",
+   14,
+   {
+    "set": "cellar",
+    "act": "talk",
+    "props": [
+     "person",
+     "door",
+     "lamp"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Day seventeen. You start sleeping in shifts, and on your watch you hear rubber shoes on the roof stairs.",
+   "DAY SEVENTEEN",
+   17,
+   {
+    "set": "roof",
+    "act": "sit",
+    "props": [
+     "door",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": true
+   }
+  ],
+  [
+   "In the morning there is a bag of saline outside the roof door, and a clean roll of bandage on top of it.",
+   "IN THE",
+   17,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "door",
+     "box"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "Maya thinks it was a soldier. Abel says nothing for a long while, and then he asks what was on your chart.",
+   "MAYA THINKS",
+   17,
+   {
+    "set": "roof",
+    "act": "talk",
+    "props": [
+     "person",
+     "map"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "You never looked. You go back down to room nine at noon and take the clipboard from the foot of your bed.",
+   "YOU NEVER",
+   17,
+   {
+    "set": "hospital",
+    "act": "walk",
+    "props": [
+     "bed",
+     "door"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The first page is dated the night of the outbreak. Patient asleep. Keep the door shut.",
+   "THE FIRST",
+   17,
+   {
+    "set": "hospital",
+    "act": "look",
+    "props": [
+     "bed",
+     "window"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "There is an entry for every night after that. Drip changed at three. Patient stable. Keep the door shut.",
+   "THERE IS",
+   17,
+   {
+    "set": "hospital",
+    "act": "think",
+    "props": [
+     "bed",
+     "clock"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The handwriting gets worse each day. The last line is only two words, pressed so hard the paper tore. Stay shut.",
+   "THE HANDWRITING",
+   17,
+   {
+    "set": "hospital",
+    "act": "look",
+    "props": [
+     "bed",
+     "door"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "She was bitten on the first night. Every night since, she came back and kept you alive for nine days.",
+   "SHE WAS",
+   17,
+   {
+    "set": "hospital",
+    "act": "sit",
+    "props": [
+     "bed",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "Day twenty one. You hear the rotors before you see them, and so does every dead thing in the city.",
+   "DAY TWENTY",
+   21,
+   {
+    "set": "roof",
+    "act": "cheer",
+    "props": [
+     "person",
+     "radio"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "The noise pulls them up the stairs in a flood. The roof door bends, and the lock starts to give.",
+   "THE NOISE",
+   21,
+   {
+    "set": "roof",
+    "act": "panic",
+    "props": [
+     "door",
+     "zombie"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The helicopter drops a rope ladder. Maya goes first, then you strap Abel into the rescue straps.",
+   "THE HELICOPTER",
+   21,
+   {
+    "set": "roof",
+    "act": "carry",
+    "props": [
+     "person",
+     "backpack"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "The door bursts open, and Rosa steps out in front of all of them, in her torn blue uniform.",
+   "THE DOOR",
+   21,
+   {
+    "set": "roof",
+    "act": "look",
+    "props": [
+     "door",
+     "zombie",
+     "person"
+    ],
+    "mood": "danger",
+    "night": false
+   }
+  ],
+  [
+   "She turns her back on you. She pulls the door shut from the inside and locks it with her own keys.",
+   "SHE TURNS",
+   21,
+   {
+    "set": "roof",
+    "act": "stand",
+    "props": [
+     "door",
+     "zombie"
+    ],
+    "mood": "tense",
+    "night": false
+   }
+  ],
+  [
+   "From the air you watch the roof get small. You still have her staff card in your pocket.",
+   "FROM THE",
+   21,
+   {
+    "set": "car",
+    "act": "look",
+    "props": [
+     "window",
+     "person"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "incar"
+   }
+  ],
+  [
+   "Abel takes your hand and says what she would have said. You are stable. You can go home now.",
+   "ABEL TAKES",
+   21,
+   {
+    "set": "car",
+    "act": "talk",
+    "props": [
+     "person",
+     "window"
+    ],
+    "mood": "calm",
+    "night": false,
+    "look": "incar"
+   }
+  ],
+  [
+   "At the camp a doctor reads your wristband and asks how anyone survives nine days asleep. You tell her a nurse stayed.",
+   "AT THE",
+   21,
+   {
+    "set": "room",
+    "act": "talk",
+    "props": [
+     "person",
+     "lamp"
+    ],
+    "mood": "calm",
+    "night": false
+   }
+  ],
+  [
+   "She asks for a name to put on the list. Rosa, you say, and when you look up, the clock says three.",
+   "SHE ASKS",
+   21,
+   {
+    "set": "room",
+    "act": "look",
+    "props": [
+     "clock",
+     "window"
+    ],
+    "mood": "tense",
+    "night": true
+   }
+  ]
+ ],
+ "yt": {
+  "title": "21 Days in a Hospital Full of the Dead (Full Story)",
+  "description": "You wake up after nine days asleep. Your sister is on the roof, the hallway is full of the dead, and a nurse still does her round at three.\n\nSo who has been changing your drip?",
+  "tags": [
+   "zombie survival",
+   "hospital",
+   "stickman",
+   "survival story",
+   "full story"
+  ]
+ },
+ "fb": {
+  "title": "21 Days in a Hospital Full of the Dead (Full Story)",
+  "description": "You wake up after nine days asleep. Your sister is on the roof, the hallway is full of the dead, and a nurse still does her round at three.\n\nSo who has been changing your drip?",
+  "tags": [
+   "zombie survival",
+   "hospital",
+   "stickman",
+   "survival story",
+   "full story"
+  ]
+ }
+}
