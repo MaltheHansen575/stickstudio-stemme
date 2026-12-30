@@ -121,6 +121,40 @@
    }
   ],
   [
+   "He opens his arms and you have nowhere to RUN.",
+   {
+    "bruno": "reach",
+    "max": "panic",
+    "sfx": [
+     "riser"
+    ],
+    "fx": [
+     "zoom"
+    ],
+    "cam": [
+     "two",
+     "bruno!@arms",
+     "max!@RUN"
+    ]
+   }
+  ],
+  [
+   "By noon he has a tiny jacket ready, and he wants you to WEAR it.",
+   {
+    "set": "living",
+    "bruno": "offer",
+    "max": "sad",
+    "sfx": [
+     "huh"
+    ],
+    "cam": [
+     "max!",
+     "bruno!@jacket",
+     "max!@WEAR"
+    ]
+   }
+  ],
+  [
    "Next thing you know, he's cutting your sandwich into STARS.",
    {
     "set": "kitchen",
@@ -184,6 +218,21 @@
      "bruno!",
      "dee!@play",
      "max!@GROUNDED"
+    ]
+   }
+  ],
+  [
+   "Dee says, \"Are you OKAY?\" And you whisper, \"I'm not allowed outside.\"",
+   {
+    "dee": "suspicious",
+    "max": "cry",
+    "who": [
+     "dee",
+     "max"
+    ],
+    "cam": [
+     "dee!",
+     "max!@whisper"
     ]
    }
   ],

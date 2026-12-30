@@ -52,6 +52,40 @@
    }
   ],
   [
+   "You look at the cake. There are thirty candles, and they're MELTING.",
+   {
+    "max": "suspicious",
+    "props": [
+     "cake@table"
+    ],
+    "fx": [
+     "shake"
+    ],
+    "sfx": [
+     "huh"
+    ],
+    "cam": [
+     "prop!@cake",
+     "max!@MELTING"
+    ]
+   }
+  ],
+  [
+   "Your face is doing a smile you have never done BEFORE.",
+   {
+    "max": "happy",
+    "fx": [
+     "zoom",
+     "sweat"
+    ],
+    "pause": 0.25,
+    "cam": [
+     "max!",
+     "max!@BEFORE"
+    ]
+   }
+  ],
+  [
    "Where do your HANDS go?",
    {
     "max": "shrug",
@@ -138,6 +172,37 @@
     "cam": [
      "bruno!",
      "max!@VERSE"
+    ]
+   }
+  ],
+  [
+   "Dee climbs on the TABLE and starts doing harmonies.",
+   {
+    "dee": "cheer",
+    "max": "shock",
+    "fx": [
+     "shake"
+    ],
+    "sfx": [
+     "boom@TABLE"
+    ],
+    "cam": [
+     "dee!",
+     "max!@TABLE"
+    ]
+   }
+  ],
+  [
+   "Then the neighbors walk in, and they know all the words.",
+   {
+    "bruno": "cheer",
+    "max": "panic",
+    "sfx": [
+     "pop"
+    ],
+    "cam": [
+     "wide",
+     "max!@words"
     ]
    }
   ],

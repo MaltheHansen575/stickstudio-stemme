@@ -132,6 +132,40 @@
    }
   ],
   [
+   "He says, \"She is your daughter now. Be GENTLE with her.\"",
+   {
+    "bruno": "happy",
+    "who": "bruno",
+    "sfx": [
+     "ding"
+    ],
+    "cam": [
+     "bruno!",
+     "max!@daughter"
+    ]
+   }
+  ],
+  [
+   "You try to give it back, but the duck is already holding your FINGER.",
+   {
+    "max": "panic",
+    "props": [
+     "duck@max"
+    ],
+    "fx": [
+     "shake"
+    ],
+    "sfx": [
+     "pop@FINGER"
+    ],
+    "cam": [
+     "max!",
+     "prop!@duck",
+     "max!@FINGER"
+    ]
+   }
+  ],
+  [
    "Okay. A duck. You can handle one duck.",
    {
     "set": "kitchen",
@@ -158,6 +192,21 @@
     "cam": [
      "bruno!",
      "max!@FOUR"
+    ]
+   }
+  ],
+  [
+   "And she likes a SONG, a warm towel, and no eye contact.",
+   {
+    "bruno": "sing",
+    "max": "sad",
+    "who": "bruno",
+    "sfx": [
+     "riser"
+    ],
+    "cam": [
+     "bruno!",
+     "max!@SONG"
     ]
    }
   ],
