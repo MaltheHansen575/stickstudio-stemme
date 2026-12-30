@@ -1,14 +1,25 @@
 {
- "updated": "2026-12-30T12:18:21.212Z",
+ "updated": "2026-12-30T18:18:12.036Z",
  "videos": [
+  {
+   "id": "T21Pox_RBW0",
+   "title": "POV: you called your neighbor MOM 😳",
+   "published": "2026-12-30T19:00:00Z",
+   "privacy": "private",
+   "duration": "PT42S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-24-v20261230-1-called-mom-A.json"
+  },
   {
    "id": "yMEKBEgdXtY",
    "title": "POV: you held the door too early 🚪",
    "published": "2026-12-30T11:00:09Z",
    "privacy": "public",
    "duration": "PT47S",
-   "views": 6,
-   "likes": 0,
+   "views": 106,
+   "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-1-door-hold-A.json"
   },
@@ -29,7 +40,7 @@
    "published": "2026-12-29T19:00:12Z",
    "privacy": "public",
    "duration": "PT39S",
-   "views": 1092,
+   "views": 1095,
    "likes": 5,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-love-A.json"
@@ -40,7 +51,7 @@
    "published": "2026-12-29T11:00:07Z",
    "privacy": "public",
    "duration": "PT40S",
-   "views": 95,
+   "views": 97,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-joke-A.json"
@@ -62,7 +73,7 @@
    "published": "2026-12-28T19:00:27Z",
    "privacy": "public",
    "duration": "PT44S",
-   "views": 186,
+   "views": 190,
    "likes": 5,
    "comments": 0,
    "script": "done/2026-12-28-toy-kage.json"
@@ -151,7 +162,7 @@
    "published": "2026-12-27T15:00:23Z",
    "privacy": "public",
    "duration": "PT47S",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 0,
@@ -676,7 +687,7 @@
    "published": "2026-12-22T17:51:31Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 107,
+   "views": 106,
    "likes": 1,
    "comments": 0,
    "avgViewSec": 31,
@@ -4032,7 +4043,7 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "9847",
+  "viewCount": "11006",
   "subscriberCount": "13",
   "hiddenSubscriberCount": false,
   "videoCount": "70"
