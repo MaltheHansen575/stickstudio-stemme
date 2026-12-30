@@ -1,0 +1,252 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "My Grandpa Refused to Save the MAYOR! 🙅",
+ "world": "spring",
+ "landmark": "bigtree",
+ "b": [
+  [
+   "In this town, the mayor is hanging on a wall, screaming, and my grandpa owns the only ladder.",
+   "SCREAMING LADDER",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:panic+wall=L2.6+face=shock",
+     "grandpa:sit+at=.6+face=smug+say=Nope"
+    ],
+    "shots": [
+     "drop",
+     "close",
+     "react"
+    ],
+    "props": [
+     "ladder@1.4,-.3"
+    ]
+   }
+  ],
+  [
+   "It started right after his new rule. Nobody is allowed to say please.",
+   "PLEASE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:panic+wall=L2.6+face=shock",
+     "guard:point+at=.8+face=angry"
+    ],
+    "shots": [
+     "low",
+     "react"
+    ]
+   }
+  ],
+  [
+   "He tried to hold a speech. His hat kept falling on the baker.",
+   "SPEECH",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:panic+wall=L2.6+face=shock",
+     "baker:sad+at=.4+face=angry"
+    ],
+    "shots": [
+     "wide",
+     "low",
+     "react"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Grandma fed him soup with a very long spoon.",
+   "LONG SPOON",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:sit+wall=L2.4+face=cry",
+     "grandma:reach+hold=soup+at=-.6+face=smile"
+    ],
+    "shots": [
+     "medium",
+     "low",
+     "close"
+    ]
+   }
+  ],
+  [
+   "Grandpa was asked to pull him down. Nope.",
+   "NOPE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+at=0+face=smug+say=Nope",
+     "mayor:panic+wall=L2.6+face=shock"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ],
+    "props": [
+     "bench@0,-.2"
+    ]
+   }
+  ],
+  [
+   "Then Biscuit found the mayor's shoe and ran off with it.",
+   "SHOE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:run+at=.4+face=smile",
+     "mayor:panic+wall=L2.6+face=shock"
+    ],
+    "shots": [
+     "low",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "The whole town enjoyed it. No new rules for three whole days.",
+   "NO RULES",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+at=0+face=laugh",
+     "baker:cheer+at=-1.2+face=laugh",
+     "mailman:cheer+at=1.2+face=laugh"
+    ],
+    "shots": [
+     "wide",
+     "medium",
+     "react"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "But something was weird. At night he whispered sorry, and slid down a little.",
+   "SORRY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mayor:sad+wall=L1.8+face=cry",
+     "hero:look+at=.6+face=shock"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "So there was the trick. One sorry for every bad rule.",
+   "ONE SORRY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+at=.5+face=smile",
+     "mayor:look+wall=L1.8+face=shock"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "He said sorry for the socks, the soup and the bench.",
+   "SORRY SOCKS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:talk+wall=L.8+face=sad",
+     "grandma:look+at=-.3+face=smug",
+     "grandpa:look+at=1.2+face=smug"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Then Grandpa got the ladder. For apples.",
+   "APPLES",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:carry+at=0+face=smile",
+     "mayor:look+at=-1.4+face=shock"
+    ],
+    "shots": [
+     "medium",
+     "close"
+    ],
+    "props": [
+     "ladder@.8,-.2"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Grandpa Refused to Save the MAYOR! 🙅",
+  "description": "One man is on a wall. One man has a ladder.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "grandpa",
+   "mayor"
+  ]
+ }
+}

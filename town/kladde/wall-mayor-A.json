@@ -1,0 +1,228 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "The Mayor Is STUCK on the Wall! 🧱",
+ "world": "desert",
+ "landmark": "clocktower",
+ "b": [
+  [
+   "In this town, the mayor is stuck on the side of our house. He made one rule too many.",
+   "STUCK RULE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:panic+wall=L2.6+face=shock",
+     "hero:point+at=.8+face=laugh"
+    ],
+    "shots": [
+     "drop",
+     "low",
+     "close"
+    ]
+   }
+  ],
+  [
+   "He tried to hold a speech. His hat kept falling on the baker.",
+   "SPEECH",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:panic+wall=L2.6+face=shock",
+     "baker:sad+at=.4+face=angry"
+    ],
+    "shots": [
+     "wide",
+     "low",
+     "react"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "Grandma fed him soup with a very long spoon.",
+   "LONG SPOON",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:sit+wall=L2.4+face=cry",
+     "grandma:reach+hold=soup+at=-.6+face=smile"
+    ],
+    "shots": [
+     "medium",
+     "low",
+     "close"
+    ]
+   }
+  ],
+  [
+   "Grandpa was asked to pull him down. Nope.",
+   "NOPE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+at=0+face=smug+say=Nope",
+     "mayor:panic+wall=L2.6+face=shock"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ],
+    "props": [
+     "bench@0,-.2"
+    ]
+   }
+  ],
+  [
+   "Then Biscuit found the mayor's shoe and ran off with it.",
+   "SHOE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:run+at=.4+face=smile",
+     "mayor:panic+wall=L2.6+face=shock"
+    ],
+    "shots": [
+     "low",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "The whole town enjoyed it. No new rules for three whole days.",
+   "NO RULES",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:cheer+at=0+face=laugh",
+     "baker:cheer+at=-1.2+face=laugh",
+     "mailman:cheer+at=1.2+face=laugh"
+    ],
+    "shots": [
+     "wide",
+     "medium",
+     "react"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "cheer"
+    }
+   }
+  ],
+  [
+   "But something was weird. At night he whispered sorry, and slid down a little.",
+   "SORRY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "mayor:sad+wall=L1.8+face=cry",
+     "hero:look+at=.6+face=shock"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "So there was the trick. One sorry for every bad rule.",
+   "ONE SORRY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+at=.5+face=smile",
+     "mayor:look+wall=L1.8+face=shock"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "He said sorry for the socks, the soup and the bench.",
+   "SORRY SOCKS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:talk+wall=L.8+face=sad",
+     "grandma:look+at=-.3+face=smug",
+     "grandpa:look+at=1.2+face=smug"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Down he came. Then he made a rule against walls.",
+   "WALLS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:point+at=0+face=smug",
+     "hero:sad+at=-1.2+face=sad"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Mayor Is STUCK on the Wall! 🧱",
+  "description": "Three days up there. Best week the town ever had.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "mayor",
+   "rules"
+  ]
+ }
+}

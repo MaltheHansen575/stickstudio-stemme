@@ -1,0 +1,246 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "My Dog Is BIGGER Than Our House! 🐶",
+ "world": "town",
+ "landmark": "clocktower",
+ "b": [
+  [
+   "In this town, I woke up and my dog was bigger than our house. He still wanted to sit on my lap.",
+   "BIGGER LAP",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:sit+scale=2.8+at=.6+face=smile",
+     "hero:panic+at=-1.6+face=shock",
+     "mailman:panic+at=2.4+face=scared"
+    ],
+    "shots": [
+     "drop",
+     "low",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Grandma just cooked him a bigger pot of soup. The biggest pot ever.",
+   "BIGGER POT",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:carry+hold=soup+at=-1+face=laugh",
+     "biscuit:sit+scale=2.6+at=.9+face=smile"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ],
+    "props": [
+     "pot@0,.6"
+    ]
+   }
+  ],
+  [
+   "Grandpa was ordered to move his bench out of the way. Nope.",
+   "NOPE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+at=0+face=smug+say=Nope",
+     "biscuit:look+scale=2.6+at=1.6"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ],
+    "props": [
+     "bench@0,-.1"
+    ]
+   }
+  ],
+  [
+   "Mayor Pickle wanted him gone, so he threw a ball out of town.",
+   "BALL",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:point+hold=ball+at=-1+face=smug",
+     "biscuit:look+scale=2.6+at=1"
+    ],
+    "shots": [
+     "low",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Biscuit brought it back. With the mayor's car still under it.",
+   "CAR",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:cheer+scale=2.6+at=0+face=smile",
+     "mayor:panic+at=-1.8+face=shock"
+    ],
+    "shots": [
+     "medium",
+     "low",
+     "close"
+    ],
+    "props": [
+     "drivecar@1.6,-1"
+    ]
+   }
+  ],
+  [
+   "But something was weird. Every night Biscuit got bigger, and he looked sadder.",
+   "SADDER",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "biscuit:sad+scale=3+at=0+face=sad",
+     "hero:look+at=-2+face=scared"
+    ],
+    "shots": [
+     "low",
+     "close",
+     "react"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "He couldn't fit through our door. He slept outside, in the snow.",
+   "OUTSIDE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:sleep+scale=3+at=0"
+    ],
+    "shots": [
+     "wide",
+     "low",
+     "medium"
+    ],
+    "night": true,
+    "weather": "snow"
+   }
+  ],
+  [
+   "I remembered something. Nobody had scratched his ears since Monday.",
+   "EARS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:think+at=-1.8+face=sad",
+     "biscuit:sad+scale=3+at=.8+face=cry"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "So I took a ladder, climbed up, and scratched as hard as I could.",
+   "SCRATCHED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:reach+float=1.8+at=-.8+face=smile",
+     "biscuit:sit+scale=3+at=.8+face=smile"
+    ],
+    "shots": [
+     "low",
+     "medium",
+     "close"
+    ],
+    "props": [
+     "ladder@-1,-.3"
+    ]
+   }
+  ],
+  [
+   "He shrank right back into my arms. Tiny. Then he sneezed.",
+   "TINY SNEEZED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:carry+at=-.4+face=laugh",
+     "biscuit:sit+scale=.6+at=.4+face=smile"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Now he's a little bit big again.",
+   "BIG",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "biscuit:sit+scale=1.8+at=.3+face=smile",
+     "hero:look+at=-1.3+face=shock"
+    ],
+    "shots": [
+     "medium",
+     "close"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Dog Is BIGGER Than Our House! 🐶",
+  "description": "Biscuit woke up huge. Grandma made more soup.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "dog",
+   "giant"
+  ]
+ }
+}

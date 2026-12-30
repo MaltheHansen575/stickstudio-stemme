@@ -1,0 +1,230 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "My Grandma Is As Small As a SPOON! 🥄",
+ "world": "autumn",
+ "landmark": "clocktower",
+ "b": [
+  [
+   "In this town, my grandma is now as small as a spoon. I almost stirred the tea with her.",
+   "SPOON TEA",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:panic+scale=.3+at=0+face=angry",
+     "hero:panic+at=-1.2+face=shock"
+    ],
+    "shots": [
+     "drop",
+     "close",
+     "react"
+    ],
+    "props": [
+     "bench@0,-.2"
+    ]
+   }
+  ],
+  [
+   "She still tried to make soup. It took her all day to lift one pea.",
+   "ONE PEA",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:carry+scale=.35+at=0+face=angry"
+    ],
+    "shots": [
+     "close",
+     "medium",
+     "low"
+    ],
+    "props": [
+     "pot@.8,.2"
+    ]
+   }
+  ],
+  [
+   "Grandpa was told to help her cook. Nope.",
+   "NOPE",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+at=-.8+face=smug+say=Nope",
+     "grandma:point+scale=.35+at=.7+face=angry"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Then Mayor Pickle heard. No soup meant no one could stop him.",
+   "NO SOUP",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:laugh+at=0+face=smug"
+    ],
+    "shots": [
+     "low",
+     "close",
+     "medium"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "He took the bread. He took the benches. He even took Grandpa's chair.",
+   "CHAIR",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:carry+at=0+face=laugh",
+     "grandpa:sad+at=-1.4+face=cry",
+     "baker:sad+at=1.4+face=cry"
+    ],
+    "shots": [
+     "medium",
+     "react",
+     "low"
+    ],
+    "props": [
+     "box@.8,.4"
+    ]
+   }
+  ],
+  [
+   "But something was weird. Every time somebody was mean, Grandma got smaller.",
+   "SMALLER",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "grandma:sad+scale=.25+at=0+face=sad",
+     "hero:look+at=-1+face=shock"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "So I asked the whole town to say one nice thing to her.",
+   "ONE NICE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:talk+at=0+face=smile",
+     "grandma:look+scale=.25+at=.8"
+    ],
+    "shots": [
+     "medium",
+     "wide",
+     "close"
+    ],
+    "crowd": {
+     "n": 6,
+     "act": "look"
+    }
+   }
+  ],
+  [
+   "The baker said thank you. The mailman said she smelled like Sunday.",
+   "SUNDAY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "baker:talk+hold=bread+at=-.9+face=smile",
+     "mailman:talk+at=.9+face=smile",
+     "grandma:look+scale=.6+at=0+face=smile"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "Grandpa looked at her for a very long time. Stay, he said.",
+   "STAY",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:talk+at=-.6+face=cry",
+     "grandma:look+scale=.8+at=.6+face=smile"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "And she grew back. All the way, plus one inch.",
+   "ONE INCH",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:cheer+scale=1.15+at=0+face=laugh",
+     "hero:cheer+at=-1.3+face=laugh"
+    ],
+    "shots": [
+     "low",
+     "close"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Grandma Is As Small As a SPOON! 🥄",
+  "description": "One mean word and Grandma got smaller.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "grandma",
+   "tiny"
+  ]
+ }
+}

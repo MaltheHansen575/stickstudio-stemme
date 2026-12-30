@@ -1,0 +1,236 @@
+{
+ "v": "am_puck",
+ "l": "en",
+ "st": "cine",
+ "sg": "red cap",
+ "rate": 1.2,
+ "ti": "The Mayor ARRESTED My Mom's Sneeze! 🤧",
+ "world": "snow",
+ "landmark": "clocktower",
+ "b": [
+  [
+   "In this town, the mayor is trying to arrest my mom for one sneeze. He is covered in glitter.",
+   "ARREST SNEEZE",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:point+at=-.8+face=angry",
+     "mom:sneeze+sneeze=glitter+at=.8+face=shock",
+     "guard:stand+at=2+face=neutral"
+    ],
+    "shots": [
+     "drop",
+     "close",
+     "react"
+    ],
+    "weather": "confetti"
+   }
+  ],
+  [
+   "It was not a normal sneeze. It turned his whole town hall gold.",
+   "GOLD",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:panic+at=0+face=shock",
+     "mom:sad+at=1.3+face=sad"
+    ],
+    "shots": [
+     "low",
+     "react",
+     "medium"
+    ],
+    "weather": "confetti"
+   }
+  ],
+  [
+   "The first sneeze covered the cat food, the sofa and my homework.",
+   "HOMEWORK",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mom:sneeze+sneeze=glitter+at=.5+face=shock",
+     "hero:sad+at=-.9+face=sad"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "The second one hit Grandpa. He sparkled. He did not like it. Nope.",
+   "SPARKLED",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandpa:sit+at=0+face=angry+say=Nope",
+     "mom:sneeze+sneeze=glitter+at=1.4"
+    ],
+    "shots": [
+     "close",
+     "react"
+    ]
+   }
+  ],
+  [
+   "Grandma put a soup pot on Mom's head. Now it just came out her ears.",
+   "SOUP POT",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "grandma:reach+hold=soup+at=-.8+face=smug",
+     "mom:sneeze+sneeze=stars+at=.7+face=sad"
+    ],
+    "shots": [
+     "medium",
+     "close",
+     "low"
+    ]
+   }
+  ],
+  [
+   "Mayor Pickle said sparkle was illegal and gave her a ticket.",
+   "TICKET",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:point+hold=letter+at=-.8+face=angry",
+     "mom:sad+at=.8+face=sad"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "But something was weird. She only sneezed when someone said the word tired.",
+   "TIRED",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "tense",
+    "cast": [
+     "hero:think+at=-.8+face=shock",
+     "mom:look+at=.8+face=sad"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ]
+   }
+  ],
+  [
+   "She said she was fine. She had said that every day for a year.",
+   "FINE",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mom:sit+at=0+face=cry",
+     "hero:look+at=-1.4+face=sad"
+    ],
+    "shots": [
+     "close",
+     "react",
+     "medium"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "So I did the dishes, fed the dog and told her to sit down.",
+   "SIT DOWN",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "hero:carry+at=-.8+face=smile",
+     "mom:sit+at=.8+face=shock",
+     "biscuit:look+at=1.8"
+    ],
+    "shots": [
+     "medium",
+     "react",
+     "close"
+    ]
+   }
+  ],
+  [
+   "She sat. She fell asleep. Not one sparkle came out.",
+   "ASLEEP",
+   "",
+   {
+    "set": "house",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mom:sleep+at=0",
+     "hero:look+at=-1.6+face=smile"
+    ],
+    "shots": [
+     "close",
+     "medium"
+    ],
+    "night": true
+   }
+  ],
+  [
+   "The mayor kept one sparkle. For Sundays.",
+   "SUNDAYS",
+   "",
+   {
+    "set": "street",
+    "act": "look",
+    "mood": "calm",
+    "cast": [
+     "mayor:point+at=0+face=smile"
+    ],
+    "shots": [
+     "close",
+     "low"
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "The Mayor ARRESTED My Mom's Sneeze! 🤧",
+  "description": "Sparkle is now illegal in this town.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town.\n#inthistown #animation #story",
+  "tags": [
+   "in this town",
+   "animation",
+   "story",
+   "shorts",
+   "family",
+   "mom",
+   "mayor"
+  ]
+ }
+}
