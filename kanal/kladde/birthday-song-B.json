@@ -1,0 +1,262 @@
+{
+ "st": "toy",
+ "ti": "You clapped at your own birthday",
+ "yt": {
+  "title": "POV: you clapped at your OWN birthday 👏",
+  "description": "The song was for you.\nYou did not handle it well.\n\n#shorts #animation #pov",
+  "tags": [
+   "animation",
+   "3d animation",
+   "pov",
+   "funny",
+   "awkward moments",
+   "comedy",
+   "shorts"
+  ],
+  "categoryId": "23"
+ },
+ "b": [
+  [
+   "You're clapping at your OWN birthday song, and everyone saw!",
+   {
+    "set": "kitchen",
+    "max": "cheer",
+    "dee": "suspicious",
+    "bruno": "stare",
+    "props": [
+     "cake@table"
+    ],
+    "fx": [
+     "zoom",
+     "!"
+    ],
+    "sfx": [
+     "record"
+    ],
+    "speed": 1.2,
+    "cam": [
+     "max!",
+     "dee!@saw"
+    ]
+   }
+  ],
+  [
+   "You didn't know what else to do. They just kept LOOKING.",
+   {
+    "max": "panic",
+    "dee": "stare",
+    "cam": [
+     "max!",
+     "dee!@LOOKING"
+    ]
+   }
+  ],
+  [
+   "Where do your HANDS go?",
+   {
+    "max": "shrug",
+    "fx": [
+     "?",
+     "sweat"
+    ],
+    "sfx": [
+     "huh"
+    ],
+    "cam": [
+     "max!",
+     "max!@HANDS"
+    ]
+   }
+  ],
+  [
+   "So you clap. You're clapping for YOURSELF.",
+   {
+    "max": "cheer",
+    "dee": "stare",
+    "bruno": "suspicious",
+    "fx": [
+     "shake"
+    ],
+    "cam": [
+     "wide",
+     "max!@YOURSELF"
+    ]
+   }
+  ],
+  [
+   "Dee goes, \"Wow. Okay.\"",
+   {
+    "dee": "suspicious",
+    "max": "sad",
+    "who": "dee",
+    "quiet": 1,
+    "pause": 0.35,
+    "speed": 1.05,
+    "cam": [
+     "dee!",
+     "max!@Okay"
+    ]
+   }
+  ],
+  [
+   "So you stop, and sing along.",
+   {
+    "max": "sing",
+    "sfx": [
+     "pop"
+    ],
+    "cam": "max!"
+   }
+  ],
+  [
+   "Worse. MUCH worse.",
+   {
+    "dee": "shock",
+    "bruno": "shock",
+    "fx": [
+     "zoom",
+     "!"
+    ],
+    "sfx": [
+     "record"
+    ],
+    "cam": [
+     "dee!",
+     "bruno!@MUCH"
+    ]
+   }
+  ],
+  [
+   "Then Bruno goes, \"Second VERSE!\"",
+   {
+    "bruno": "sing",
+    "max": "panic",
+    "who": "bruno",
+    "fx": [
+     "zoom"
+    ],
+    "cam": [
+     "bruno!",
+     "max!@VERSE"
+    ]
+   }
+  ],
+  [
+   "There IS no second verse. He's making it up.",
+   {
+    "bruno": "sing",
+    "max": "cry",
+    "sfx": [
+     "riser"
+    ],
+    "cam": [
+     "max!",
+     "bruno!@making"
+    ]
+   }
+  ],
+  [
+   "Verse seven is about his KNEE.",
+   {
+    "bruno": "cry",
+    "max": "tired",
+    "sfx": [
+     "ding@KNEE"
+    ],
+    "fx": [
+     "shake"
+    ],
+    "cam": [
+     "bruno!",
+     "max!@KNEE"
+    ]
+   }
+  ],
+  [
+   "The candles are gone. The cake is on FIRE.",
+   {
+    "max": "panic",
+    "props": [
+     "cake@table"
+    ],
+    "fx": [
+     "shake",
+     "!"
+    ],
+    "sfx": [
+     "boom@FIRE"
+    ],
+    "speed": 1.25,
+    "cam": [
+     "prop!@cake",
+     "max!@FIRE"
+    ]
+   }
+  ],
+  [
+   "Nobody stops. They're holding HANDS now.",
+   {
+    "dee": "sing",
+    "bruno": "sing",
+    "max": "panic",
+    "fx": [
+     "zoom"
+    ],
+    "cam": [
+     "wide",
+     "dee!@HANDS"
+    ]
+   }
+  ],
+  [
+   "By Tuesday, you have a beard and they're on verse NINETY.",
+   {
+    "max": "sleep",
+    "bruno": "sing",
+    "night": 1,
+    "sfx": [
+     "snore"
+    ],
+    "pause": 0.3,
+    "cam": [
+     "max!",
+     "bruno!@NINETY"
+    ]
+   }
+  ],
+  [
+   "Finally, the song ends. Total silence.",
+   {
+    "max": "happy",
+    "dee": "stare",
+    "bruno": "stare",
+    "quiet": 1,
+    "pause": 0.35,
+    "speed": 1.05,
+    "cam": [
+     "wide",
+     "max!@silence"
+    ]
+   }
+  ],
+  [
+   "And Bruno goes, \"Wait. Is it TODAY?\"",
+   {
+    "bruno": "think",
+    "max": "shock",
+    "who": "bruno",
+    "fx": [
+     "zoom"
+    ],
+    "sfx": [
+     "record@TODAY"
+    ],
+    "pause": 0.3,
+    "cam": [
+     "bruno!",
+     "max!@TODAY"
+    ]
+   }
+  ]
+ ]
+}

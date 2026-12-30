@@ -1,0 +1,298 @@
+{
+ "st": "toy",
+ "ti": "The yes that got you a duck",
+ "yt": {
+  "title": "POV: you just nodded… now you own a duck 🦆",
+  "description": "You didn't hear a single word.\nYou nodded anyway.\n\n#shorts #animation #pov",
+  "tags": [
+   "animation",
+   "3d animation",
+   "pov",
+   "funny",
+   "awkward moments",
+   "comedy",
+   "shorts"
+  ],
+  "categoryId": "23"
+ },
+ "b": [
+  [
+   "You just nodded, and now you have a DUCK for life!",
+   {
+    "set": "door",
+    "max": "shock",
+    "bruno": "happy",
+    "props": [
+     "duck@max"
+    ],
+    "fx": [
+     "zoom",
+     "!"
+    ],
+    "sfx": [
+     "pop"
+    ],
+    "speed": 1.2,
+    "cam": [
+     "prop!@DUCK",
+     "max!"
+    ]
+   }
+  ],
+  [
+   "It was one tiny nod. Bruno was mumbling, and you had asked \"What?\" three times.",
+   {
+    "bruno": "talk",
+    "max": "nod",
+    "who": "max",
+    "cam": [
+     "max!",
+     "bruno!@mumbling",
+     "max!@three"
+    ]
+   }
+  ],
+  [
+   "So you do the worst thing. You smile and go, \"YES!\"",
+   {
+    "max": "happy",
+    "who": "max",
+    "fx": [
+     "zoom",
+     "!"
+    ],
+    "sfx": [
+     "ding@YES"
+    ],
+    "cam": [
+     "max!",
+     "bruno!@YES"
+    ]
+   }
+  ],
+  [
+   "Bruno starts CRYING with joy.",
+   {
+    "bruno": "cry",
+    "max": "suspicious",
+    "fx": [
+     "shake"
+    ],
+    "pause": 0.3,
+    "cam": [
+     "bruno!",
+     "max!@joy"
+    ]
+   }
+  ],
+  [
+   "He goes, \"Nobody has EVER said yes!\"",
+   {
+    "bruno": "cheer",
+    "who": "bruno",
+    "fx": [
+     "zoom"
+    ],
+    "cam": "bruno!"
+   }
+  ],
+  [
+   "Yes to WHAT?",
+   {
+    "max": "panic",
+    "fx": [
+     "sweat",
+     "?"
+    ],
+    "sfx": [
+     "huh"
+    ],
+    "quiet": 1,
+    "pause": 0.35,
+    "speed": 1.05,
+    "cam": "max!"
+   }
+  ],
+  [
+   "He hands you a DUCK.",
+   {
+    "bruno": "offer",
+    "max": "shock",
+    "props": [
+     "duck@bruno"
+    ],
+    "sfx": [
+     "pop@DUCK"
+    ],
+    "cam": [
+     "bruno!",
+     "prop!@DUCK",
+     "max!"
+    ]
+   }
+  ],
+  [
+   "Okay. A duck. You can handle one duck.",
+   {
+    "set": "kitchen",
+    "max": "think",
+    "bruno": "happy",
+    "props": [
+     "duck@table"
+    ],
+    "speed": 1.15,
+    "cam": [
+     "max!",
+     "prop!@duck"
+    ]
+   }
+  ],
+  [
+   "Then he goes, \"She likes her bath at FOUR in the morning.\"",
+   {
+    "bruno": "point",
+    "who": "bruno",
+    "fx": [
+     "zoom"
+    ],
+    "cam": [
+     "bruno!",
+     "max!@FOUR"
+    ]
+   }
+  ],
+  [
+   "So it's four in the morning.",
+   {
+    "set": "bath",
+    "max": "tired",
+    "night": 1,
+    "props": [
+     "duck@bath"
+    ],
+    "sfx": [
+     "snore"
+    ],
+    "cam": [
+     "wide",
+     "max!@four"
+    ]
+   }
+  ],
+  [
+   "You're singing. The duck wants it LOUDER.",
+   {
+    "max": "sing",
+    "night": 1,
+    "props": [
+     "duck@bath"
+    ],
+    "fx": [
+     "shake"
+    ],
+    "sfx": [
+     "pop@LOUDER"
+    ],
+    "cam": [
+     "max!",
+     "prop!@duck",
+     "max!@LOUDER"
+    ]
+   }
+  ],
+  [
+   "Dee walks in and goes, \"Are you MARRIED to that duck?!\"",
+   {
+    "dee": "shock",
+    "max": "panic",
+    "who": "dee",
+    "night": 1,
+    "fx": [
+     "zoom",
+     "!"
+    ],
+    "sfx": [
+     "record@MARRIED"
+    ],
+    "cam": [
+     "dee!",
+     "max!@MARRIED"
+    ]
+   }
+  ],
+  [
+   "And you're so tired, you go, \"What?\"",
+   {
+    "max": "yawn",
+    "who": "max",
+    "night": 1,
+    "pause": 0.3,
+    "cam": [
+     "max!",
+     "dee!@What"
+    ]
+   }
+  ],
+  [
+   "And then, again, \"YES!\"",
+   {
+    "max": "happy",
+    "who": "max",
+    "fx": [
+     "zoom"
+    ],
+    "night": 1,
+    "quiet": 1,
+    "pause": 0.35,
+    "speed": 1.05,
+    "cam": [
+     "max!",
+     "dee!@YES"
+    ]
+   }
+  ],
+  [
+   "Now Dee is crying too. She already called your MOM.",
+   {
+    "dee": "cry",
+    "max": "shock",
+    "props": [
+     "phone@dee"
+    ],
+    "sfx": [
+     "ding@MOM"
+    ],
+    "fx": [
+     "shake"
+    ],
+    "night": 1,
+    "cam": [
+     "dee!",
+     "prop!@MOM",
+     "max!"
+    ]
+   }
+  ],
+  [
+   "The wedding is Friday. The duck is wearing your ONLY nice tie.",
+   {
+    "set": "living",
+    "max": "cry",
+    "bruno": "cheer",
+    "dee": "happy",
+    "props": [
+     "duck@table",
+     "cake@table"
+    ],
+    "sfx": [
+     "ding@Friday"
+    ],
+    "cam": [
+     "wide",
+     "prop!@duck",
+     "max!@tie"
+    ]
+   }
+  ]
+ ]
+}

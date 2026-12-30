@@ -1,0 +1,262 @@
+{
+ "st": "toy",
+ "ti": "Your neighbor adopted you",
+ "yt": {
+  "title": "POV: your neighbor thinks he's your MOM now 🥪",
+  "description": "It started with one wrong word.\nThe sandwich was shaped like stars.\n\n#shorts #animation #pov",
+  "tags": [
+   "animation",
+   "3d animation",
+   "pov",
+   "funny",
+   "awkward moments",
+   "comedy",
+   "shorts"
+  ],
+  "categoryId": "23"
+ },
+ "b": [
+  [
+   "Your old neighbor is making you a lunch box, and you did this to YOURSELF!",
+   {
+    "set": "kitchen",
+    "bruno": "happy",
+    "max": "cry",
+    "props": [
+     "sandwich@table"
+    ],
+    "fx": [
+     "zoom",
+     "!"
+    ],
+    "sfx": [
+     "pop"
+    ],
+    "speed": 1.2,
+    "cam": [
+     "bruno!",
+     "max!@YOURSELF"
+    ]
+   }
+  ],
+  [
+   "This morning you waved at him and said, \"Bye, MOM!\"",
+   {
+    "set": "door",
+    "max": "wave",
+    "who": "max",
+    "sfx": [
+     "record@MOM"
+    ],
+    "cam": [
+     "two",
+     "max!@MOM"
+    ]
+   }
+  ],
+  [
+   "The whole street goes QUIET.",
+   {
+    "set": "street",
+    "max": "shock",
+    "quiet": 1,
+    "pause": 0.35,
+    "speed": 1.05,
+    "cam": [
+     "wide",
+     "max!@QUIET"
+    ]
+   }
+  ],
+  [
+   "He slowly takes off his glasses and goes, \"What did you call me?\"",
+   {
+    "bruno": "stare",
+    "who": "bruno",
+    "cam": [
+     "bruno!",
+     "max!@call"
+    ]
+   }
+  ],
+  [
+   "So you go, \"BOB! I said BOB!\"",
+   {
+    "max": "panic",
+    "who": "max",
+    "fx": [
+     "sweat",
+     "zoom"
+    ],
+    "cam": [
+     "max!",
+     "bruno!@BOB"
+    ]
+   }
+  ],
+  [
+   "His name is not BOB.",
+   {
+    "bruno": "angry",
+    "fx": [
+     "shake"
+    ],
+    "sfx": [
+     "record"
+    ],
+    "quiet": 1,
+    "pause": 0.35,
+    "speed": 1.05,
+    "cam": "bruno!"
+   }
+  ],
+  [
+   "Then he sniffs and goes, \"I always wanted a SON.\"",
+   {
+    "bruno": "cry",
+    "max": "shock",
+    "who": "bruno",
+    "pause": 0.3,
+    "cam": [
+     "bruno!",
+     "max!@SON"
+    ]
+   }
+  ],
+  [
+   "Next thing you know, he's cutting your sandwich into STARS.",
+   {
+    "set": "kitchen",
+    "bruno": "happy",
+    "max": "sad",
+    "props": [
+     "sandwich@table"
+    ],
+    "sfx": [
+     "pop@STARS"
+    ],
+    "cam": [
+     "prop!@sandwich",
+     "bruno!",
+     "max!@STARS"
+    ]
+   }
+  ],
+  [
+   "He goes, \"Finish your milk, sweetie.\"",
+   {
+    "bruno": "offer",
+    "max": "suspicious",
+    "who": "bruno",
+    "props": [
+     "mug@bruno"
+    ],
+    "cam": [
+     "bruno!",
+     "max!@sweetie"
+    ]
+   }
+  ],
+  [
+   "You're thirty years OLD.",
+   {
+    "max": "cry",
+    "fx": [
+     "zoom",
+     "!"
+    ],
+    "speed": 1.25,
+    "cam": "max!"
+   }
+  ],
+  [
+   "Dee knocks and he yells, \"He can't play, he's GROUNDED!\"",
+   {
+    "set": "door",
+    "bruno": "point",
+    "dee": "shock",
+    "max": "panic",
+    "who": "bruno",
+    "sfx": [
+     "boom@GROUNDED"
+    ],
+    "fx": [
+     "shake"
+    ],
+    "cam": [
+     "bruno!",
+     "dee!@play",
+     "max!@GROUNDED"
+    ]
+   }
+  ],
+  [
+   "Bedtime is seven. He sings.",
+   {
+    "set": "living",
+    "bruno": "sing",
+    "max": "tired",
+    "night": 1,
+    "cam": [
+     "bruno!",
+     "max!@sings"
+    ]
+   }
+  ],
+  [
+   "It's actually a really good song.",
+   {
+    "max": "sleep",
+    "night": 1,
+    "sfx": [
+     "snore"
+    ],
+    "quiet": 1,
+    "pause": 0.35,
+    "speed": 1.05,
+    "cam": "max!"
+   }
+  ],
+  [
+   "So now your real mom is calling.",
+   {
+    "max": "shock",
+    "props": [
+     "phone@max"
+    ],
+    "sfx": [
+     "ding@calling"
+    ],
+    "night": 1,
+    "fx": [
+     "!"
+    ],
+    "cam": [
+     "prop!@mom",
+     "max!"
+    ]
+   }
+  ],
+  [
+   "And Bruno picks up and says, \"Who is THIS?\"",
+   {
+    "bruno": "angry",
+    "max": "panic",
+    "who": "bruno",
+    "props": [
+     "phone@bruno"
+    ],
+    "night": 1,
+    "fx": [
+     "zoom",
+     "shake"
+    ],
+    "pause": 0.3,
+    "cam": [
+     "bruno!",
+     "max!@THIS"
+    ]
+   }
+  ]
+ ]
+}
