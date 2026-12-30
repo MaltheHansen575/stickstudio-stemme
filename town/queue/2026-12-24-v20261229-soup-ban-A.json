@@ -4,21 +4,21 @@
  "st": "cine",
  "sg": "red cap",
  "rate": 1.2,
- "ti": "The Mayor BANNED Grandma's Soup! 🍲",
+ "ti": "The Mayor STOLE Grandma's Soup! 🍲",
  "world": "autumn",
  "landmark": "clocktower",
  "b": [
   [
-   "In this town, my grandma's soup is illegal now. She was making it anyway.",
-   "SOUP ILLEGAL",
+   "In this town, the mayor just stole my grandma's soup. Pot and all.",
+   "STOLE SOUP",
    "",
    {
     "set": "street",
     "act": "look",
     "mood": "calm",
     "cast": [
-     "grandma:carry+hold=soup+at=0+face=smug",
-     "guard:point+at=1.3+face=angry",
+     "mayor:carry+hold=soup+at=0+face=smug",
+     "grandma:panic+at=1.3+face=angry",
      "hero:panic+at=-1.3+face=shock"
     ],
     "shots": [
@@ -29,7 +29,7 @@
    }
   ],
   [
-   "Mayor Pickle said it smelled too happy. So he took every pot in town.",
+   "He said it smelled too happy, so soup is illegal now. Then he took every pot.",
    "EVERY POT",
    "",
    {
@@ -234,7 +234,7 @@
   ]
  ],
  "yt": {
-  "title": "The Mayor BANNED Grandma's Soup! 🍲",
+  "title": "The Mayor STOLE Grandma's Soup! 🍲",
   "description": "Soup is illegal now. Then Mayor Pickle caught a cold.\n\nMeet Red, Grandpa, Grandma, Biscuit and Mayor Pickle. New story from the same strange town.\n#inthistown #animation #story",
   "tags": [
    "in this town",

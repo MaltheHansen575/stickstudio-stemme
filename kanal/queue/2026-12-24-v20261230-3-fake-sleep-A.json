@@ -17,7 +17,7 @@
  },
  "b": [
   [
-   "Never pretend to be asleep to skip the DISHES!",
+   "You just faked being asleep, and now you are NOT allowed to move!",
    {
     "set": "living",
     "max": "sleep",
@@ -28,7 +28,7 @@
     "cam": [
      "two",
      "max!@asleep",
-     "prop!@DISHES"
+     "dee!@move"
     ],
     "fx": [
      "zoom"
@@ -40,15 +40,21 @@
    }
   ],
   [
-   "Because now you are not allowed to move.",
+   "All because you did not want to do the DISHES.",
    {
     "max": "sleep",
-    "cam": "max!",
+    "cam": [
+     "max!",
+     "prop!@DISHES"
+    ],
     "fx": [
      "!"
     ],
     "pause": 0.2,
-    "speed": 1.1
+    "speed": 1.1,
+    "props": [
+     "mug@table"
+    ]
    }
   ],
   [
