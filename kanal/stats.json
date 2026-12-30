@@ -1,14 +1,25 @@
 {
- "updated": "2026-12-30T02:17:27.729Z",
+ "updated": "2026-12-30T12:18:21.212Z",
  "videos": [
+  {
+   "id": "yMEKBEgdXtY",
+   "title": "POV: you held the door too early 🚪",
+   "published": "2026-12-30T11:00:09Z",
+   "privacy": "public",
+   "duration": "PT47S",
+   "views": 6,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-24-v20261230-1-door-hold-A.json"
+  },
   {
    "id": "ILR7XfYhjmM",
    "title": "POV: you said \"you too\" to the waiter 🍕",
    "published": "2026-12-29T21:00:04Z",
    "privacy": "public",
    "duration": "PT35S",
-   "views": 613,
-   "likes": 13,
+   "views": 784,
+   "likes": 8,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-youtoo-A.json"
   },
@@ -18,8 +29,8 @@
    "published": "2026-12-29T19:00:12Z",
    "privacy": "public",
    "duration": "PT39S",
-   "views": 1056,
-   "likes": 7,
+   "views": 1092,
+   "likes": 5,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-love-A.json"
   },
@@ -29,7 +40,7 @@
    "published": "2026-12-29T11:00:07Z",
    "privacy": "public",
    "duration": "PT40S",
-   "views": 79,
+   "views": 95,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-joke-A.json"
@@ -51,7 +62,7 @@
    "published": "2026-12-28T19:00:27Z",
    "privacy": "public",
    "duration": "PT44S",
-   "views": 165,
+   "views": 186,
    "likes": 5,
    "comments": 0,
    "script": "done/2026-12-28-toy-kage.json"
@@ -62,7 +73,7 @@
    "published": "2026-12-28T14:55:25Z",
    "privacy": "public",
    "duration": "PT55S",
-   "views": 1067,
+   "views": 1070,
    "likes": 19,
    "comments": 2,
    "script": "done/2026-12-28-toy-goldfish.json"
@@ -665,7 +676,7 @@
    "published": "2026-12-22T17:51:31Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 103,
+   "views": 107,
    "likes": 1,
    "comments": 0,
    "avgViewSec": 31,
@@ -4024,6 +4035,6 @@
   "viewCount": "9847",
   "subscriberCount": "13",
   "hiddenSubscriberCount": false,
-  "videoCount": "69"
+  "videoCount": "70"
  }
 }
