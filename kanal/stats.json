@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-29T20:09:55.264Z",
+ "updated": "2026-12-30T02:17:27.729Z",
  "videos": [
   {
    "id": "ILR7XfYhjmM",
    "title": "POV: you said \"you too\" to the waiter 🍕",
-   "published": "2026-12-29T21:00:00Z",
-   "privacy": "private",
+   "published": "2026-12-29T21:00:04Z",
+   "privacy": "public",
    "duration": "PT35S",
-   "views": 0,
-   "likes": 0,
+   "views": 613,
+   "likes": 13,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-youtoo-A.json"
   },
@@ -18,8 +18,8 @@
    "published": "2026-12-29T19:00:12Z",
    "privacy": "public",
    "duration": "PT39S",
-   "views": 24,
-   "likes": 2,
+   "views": 1056,
+   "likes": 7,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-love-A.json"
   },
@@ -29,7 +29,7 @@
    "published": "2026-12-29T11:00:07Z",
    "privacy": "public",
    "duration": "PT40S",
-   "views": 67,
+   "views": 79,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-joke-A.json"
@@ -40,7 +40,7 @@
    "published": "2026-12-28T21:00:01Z",
    "privacy": "public",
    "duration": "PT42S",
-   "views": 1086,
+   "views": 1090,
    "likes": 11,
    "comments": 0,
    "script": "done/2026-12-28-toy-vink.json"
@@ -51,8 +51,8 @@
    "published": "2026-12-28T19:00:27Z",
    "privacy": "public",
    "duration": "PT44S",
-   "views": 160,
-   "likes": 4,
+   "views": 165,
+   "likes": 5,
    "comments": 0,
    "script": "done/2026-12-28-toy-kage.json"
   },
@@ -62,7 +62,7 @@
    "published": "2026-12-28T14:55:25Z",
    "privacy": "public",
    "duration": "PT55S",
-   "views": 1066,
+   "views": 1067,
    "likes": 19,
    "comments": 2,
    "script": "done/2026-12-28-toy-goldfish.json"
@@ -200,7 +200,7 @@
    "published": "2026-12-27T09:00:08Z",
    "privacy": "public",
    "duration": "PT52S",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 0,
@@ -350,7 +350,7 @@
    "published": "2026-12-26T09:00:09Z",
    "privacy": "public",
    "duration": "PT53S",
-   "views": 3,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 0,
@@ -1142,7 +1142,7 @@
    "published": "2026-12-21T07:30:36Z",
    "privacy": "public",
    "duration": "PT1M6S",
-   "views": 909,
+   "views": 910,
    "likes": 12,
    "comments": 0,
    "avgViewSec": 33,
@@ -4021,9 +4021,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "8992",
-  "subscriberCount": "11",
+  "viewCount": "9847",
+  "subscriberCount": "13",
   "hiddenSubscriberCount": false,
-  "videoCount": "68"
+  "videoCount": "69"
  }
 }
