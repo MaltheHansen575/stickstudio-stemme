@@ -1,14 +1,25 @@
 {
- "updated": "2026-12-31T12:18:29.282Z",
+ "updated": "2026-12-31T18:20:05.045Z",
  "videos": [
+  {
+   "id": "fevLz4LGGwM",
+   "title": "POV: you just nodded… now you own a duck 🦆",
+   "published": "2026-12-31T19:00:00Z",
+   "privacy": "private",
+   "duration": "PT47S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-24-v20261230-4-say-yes-B.json"
+  },
   {
    "id": "gQnD4W1UnnQ",
    "title": "POV: you fake slept to skip the dishes 😴",
    "published": "2026-12-31T11:00:35Z",
    "privacy": "public",
    "duration": "PT44S",
-   "views": 21,
-   "likes": 0,
+   "views": 320,
+   "likes": 4,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-3-fake-sleep-A.json"
   },
@@ -18,7 +29,7 @@
    "published": "2026-12-30T21:00:03Z",
    "privacy": "public",
    "duration": "PT48S",
-   "views": 969,
+   "views": 958,
    "likes": 9,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-2-chips-night-A.json"
@@ -29,7 +40,7 @@
    "published": "2026-12-30T19:00:35Z",
    "privacy": "public",
    "duration": "PT42S",
-   "views": 1218,
+   "views": 1214,
    "likes": 11,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-1-called-mom-A.json"
@@ -40,7 +51,7 @@
    "published": "2026-12-30T11:00:09Z",
    "privacy": "public",
    "duration": "PT47S",
-   "views": 184,
+   "views": 186,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-1-door-hold-A.json"
@@ -73,7 +84,7 @@
    "published": "2026-12-29T11:00:07Z",
    "privacy": "public",
    "duration": "PT40S",
-   "views": 145,
+   "views": 146,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-joke-A.json"
@@ -948,7 +959,7 @@
    "published": "2026-12-27T21:00:34Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 76,
+   "views": 77,
    "likes": 1,
    "comments": 0,
    "avgViewSec": 21,
@@ -1233,7 +1244,7 @@
    "published": "2026-12-26T07:00:32Z",
    "privacy": "public",
    "duration": "PT51S",
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "comments": 0,
    "avgViewSec": 6,
@@ -3438,7 +3449,7 @@
    "published": "2026-12-20T10:00:07Z",
    "privacy": "public",
    "duration": "PT1M4S",
-   "views": 1022,
+   "views": 1023,
    "likes": 6,
    "comments": 0,
    "avgViewSec": 66,
@@ -4281,7 +4292,7 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "12334",
+  "viewCount": "13477",
   "subscriberCount": "13",
   "hiddenSubscriberCount": false,
   "videoCount": "73"
