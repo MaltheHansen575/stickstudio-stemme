@@ -55,7 +55,14 @@
   "2026-12-24-a5-white-hair.json",
   "2026-12-24-v20261228-blue-hair-B.json",
   "2026-12-24-v20261228-grandpa-flips-A.json",
-  "2026-12-24-v20261228-no-hugs-A.json"
+  "2026-12-24-v20261228-no-hugs-A.json",
+  "2026-12-24-v20261229-dad-ceiling-A.json",
+  "2026-12-24-v20261229-dog-mayor-A.json",
+  "2026-12-24-v20261229-giant-salon.json",
+  "2026-12-24-v20261229-grandma-school-A.json",
+  "2026-12-24-v20261229-soup-ban-A.json",
+  "2026-12-24-v20261230-stolen-nope-A.json",
+  "2026-12-24-v20261230-z1-giant-dog-B.json"
  ],
  "uploads": [
   {
@@ -160,6 +167,19 @@
     "2026-12-24-v20261228-blue-hair-B.json",
     "2026-12-24-v20261228-grandpa-flips-A.json",
     "2026-12-24-v20261228-no-hugs-A.json"
+   ]
+  },
+  {
+   "id": "moRHxi9JdS8",
+   "at": "2026-12-31T13:02:51.720Z",
+   "from": [
+    "2026-12-24-v20261229-dad-ceiling-A.json",
+    "2026-12-24-v20261229-dog-mayor-A.json",
+    "2026-12-24-v20261229-giant-salon.json",
+    "2026-12-24-v20261229-grandma-school-A.json",
+    "2026-12-24-v20261229-soup-ban-A.json",
+    "2026-12-24-v20261230-stolen-nope-A.json",
+    "2026-12-24-v20261230-z1-giant-dog-B.json"
    ]
   }
  ]
