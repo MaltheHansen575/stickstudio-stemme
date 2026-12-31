@@ -6,7 +6,7 @@ Den daglige opgave følger denne fil. Ret her, ikke i opgavens egen tekst, så a
 |---|---|---|---|
 | In This Town (YouTube) | `town/` | kører | 9:16, 3D (`town3d/`), ny byregel hver gang |
 | Stickmind (YouTube) | `kanal/` | kører | 9:16 Shorts, 3D-figurfilm (`film/`, `"st": "toy"`): overdreven POV-komedie. Ingen stickman og ingen zombier (Malthe 28. dec 2026) |
-| Facebook (Stickmind689) | `kanal-fb/` | kører | Stickmind-film på 8-10 min, 16:9, 2 om dagen kl. 13 og 21 (færre og bedre, 27. dec 2026) |
+| Facebook (Stickmind689) | `kanal-fb/` | pause (Malthe 31. dec 2026: skriv ingen nye film) | Stickmind-film på 8-10 min, 16:9, 2 om dagen kl. 13 og 21 (færre og bedre, 27. dec 2026) |
 | Instagram (@inthistownredcap) | ingen, bruger `town/` | kører | Præcis de samme korte videoer som In This Town, på samme tid (Malthes valg 22. dec 2026). `instagram.yml` + `auto/upload-ig.cjs`. Skal ikke have egne manus |
 
 Kun kanaler med status "kører" får nye manus.
