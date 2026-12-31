@@ -1,14 +1,36 @@
 {
- "updated": "2026-12-31T02:28:05.123Z",
+ "updated": "2026-12-31T12:18:30.901Z",
  "videos": [
+  {
+   "id": "7gyUmbYdh08",
+   "title": "My Puppy Licked the WHOLE Mayor! 👅",
+   "published": "2026-12-31T11:00:15Z",
+   "privacy": "public",
+   "duration": "PT39S",
+   "views": 16,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-24-v20261230-z1-giant-dog-B.json"
+  },
+  {
+   "id": "UJUuXit7q_A",
+   "title": "My Dog STOLE Grandpa's Only Word! 🐶",
+   "published": "2026-12-31T09:00:00Z",
+   "privacy": "public",
+   "duration": "PT38S",
+   "views": 8,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-24-v20261230-stolen-nope-A.json"
+  },
   {
    "id": "SyL7_dfbmwE",
    "title": "The Mayor STOLE Grandma's Soup! 🍲",
    "published": "2026-12-30T23:00:08Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 70,
-   "likes": 1,
+   "views": 204,
+   "likes": 3,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-soup-ban-A.json"
   },
@@ -18,8 +40,8 @@
    "published": "2026-12-30T19:00:16Z",
    "privacy": "public",
    "duration": "PT38S",
-   "views": 1054,
-   "likes": 8,
+   "views": 1060,
+   "likes": 7,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-grandma-school-A.json"
   },
@@ -29,9 +51,9 @@
    "published": "2026-12-30T17:00:18Z",
    "privacy": "public",
    "duration": "PT48S",
-   "views": 1006,
+   "views": 1013,
    "likes": 6,
-   "comments": 2,
+   "comments": 3,
    "script": "done/2026-12-24-v20261229-giant-salon.json"
   },
   {
@@ -40,7 +62,7 @@
    "published": "2026-12-30T11:00:14Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 647,
+   "views": 868,
    "likes": 11,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-dog-mayor-A.json"
@@ -61,7 +83,7 @@
    "published": "2026-12-30T09:00:13Z",
    "privacy": "public",
    "duration": "PT39S",
-   "views": 803,
+   "views": 876,
    "likes": 6,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-dad-ceiling-A.json"
@@ -72,7 +94,7 @@
    "published": "2026-12-29T23:00:04Z",
    "privacy": "public",
    "duration": "PT40S",
-   "views": 1072,
+   "views": 1084,
    "likes": 6,
    "comments": 0,
    "script": "done/2026-12-24-v20261228-no-hugs-A.json"
@@ -83,7 +105,7 @@
    "published": "2026-12-29T19:00:37Z",
    "privacy": "public",
    "duration": "PT41S",
-   "views": 945,
+   "views": 1001,
    "likes": 9,
    "comments": 0,
    "script": "done/2026-12-24-v20261228-grandpa-flips-A.json"
@@ -94,7 +116,7 @@
    "published": "2026-12-29T17:00:02Z",
    "privacy": "public",
    "duration": "PT43S",
-   "views": 1040,
+   "views": 1140,
    "likes": 15,
    "comments": 0,
    "script": "done/2026-12-24-v20261228-blue-hair-B.json"
@@ -105,7 +127,7 @@
    "published": "2026-12-29T11:00:25Z",
    "privacy": "public",
    "duration": "PT36S",
-   "views": 1109,
+   "views": 1110,
    "likes": 10,
    "comments": 0,
    "script": "done/2026-12-24-a5-white-hair.json"
@@ -156,7 +178,7 @@
    "published": "2026-12-28T19:00:22Z",
    "privacy": "public",
    "duration": "PT40S",
-   "views": 937,
+   "views": 943,
    "likes": 17,
    "comments": 0,
    "avgViewSec": 33,
@@ -171,7 +193,7 @@
    "published": "2026-12-28T17:00:30Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 1328,
+   "views": 1329,
    "likes": 12,
    "comments": 0,
    "avgViewSec": 36,
@@ -915,7 +937,7 @@
    "published": "2026-12-26T16:00:35Z",
    "privacy": "public",
    "duration": "PT51S",
-   "views": 1333,
+   "views": 1334,
    "likes": 24,
    "comments": 0,
    "avgViewSec": 36,
@@ -2682,21 +2704,6 @@
    "script": "done/2026-12-25-04-dad-shrinks.json"
   },
   {
-   "id": "TdZtBnJ0HtE",
-   "title": "In This Town, You Disappear if Nobody Says Your Name 🫥",
-   "published": "2026-12-25T18:01:44Z",
-   "privacy": "public",
-   "duration": "PT55S",
-   "views": 1057,
-   "likes": 14,
-   "comments": 0,
-   "avgViewSec": 40,
-   "avgViewPct": 73.45,
-   "subsGained": 2,
-   "shares": 0,
-   "script": "done/2026-12-25-06-nobody-says-your-name.json"
-  },
-  {
    "id": "EzR6AjU6F-g",
    "title": "In This Town, Money Grows in Every Garden Except Mine 💵",
    "published": "2026-12-25T17:00:09Z",
@@ -3209,7 +3216,7 @@
    "privacy": "public",
    "duration": "PT55S",
    "views": 1311,
-   "likes": 12,
+   "likes": 11,
    "comments": 0,
    "avgViewSec": 27,
    "avgViewPct": 49.87,
@@ -4503,9 +4510,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "64279",
-  "subscriberCount": "94",
+  "viewCount": "67830",
+  "subscriberCount": "93",
   "hiddenSubscriberCount": false,
-  "videoCount": "90"
+  "videoCount": "92"
  }
 }
