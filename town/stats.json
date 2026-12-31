@@ -1,14 +1,25 @@
 {
- "updated": "2026-12-30T18:18:33.413Z",
+ "updated": "2026-12-31T02:28:05.123Z",
  "videos": [
+  {
+   "id": "SyL7_dfbmwE",
+   "title": "The Mayor STOLE Grandma's Soup! 🍲",
+   "published": "2026-12-30T23:00:08Z",
+   "privacy": "public",
+   "duration": "PT37S",
+   "views": 70,
+   "likes": 1,
+   "comments": 0,
+   "script": "done/2026-12-24-v20261229-soup-ban-A.json"
+  },
   {
    "id": "25VxFLnCBn4",
    "title": "My Grandma Has to Go to KINDERGARTEN! 🎒",
-   "published": "2026-12-30T19:00:00Z",
-   "privacy": "private",
+   "published": "2026-12-30T19:00:16Z",
+   "privacy": "public",
    "duration": "PT38S",
-   "views": 0,
-   "likes": 0,
+   "views": 1054,
+   "likes": 8,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-grandma-school-A.json"
   },
@@ -18,9 +29,9 @@
    "published": "2026-12-30T17:00:18Z",
    "privacy": "public",
    "duration": "PT48S",
-   "views": 136,
-   "likes": 0,
-   "comments": 0,
+   "views": 1006,
+   "likes": 6,
+   "comments": 2,
    "script": "done/2026-12-24-v20261229-giant-salon.json"
   },
   {
@@ -29,8 +40,8 @@
    "published": "2026-12-30T11:00:14Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 180,
-   "likes": 3,
+   "views": 647,
+   "likes": 11,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-dog-mayor-A.json"
   },
@@ -40,7 +51,7 @@
    "published": "2026-12-30T09:14:45Z",
    "privacy": "public",
    "duration": "PT3M32S",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0
   },
@@ -50,8 +61,8 @@
    "published": "2026-12-30T09:00:13Z",
    "privacy": "public",
    "duration": "PT39S",
-   "views": 341,
-   "likes": 3,
+   "views": 803,
+   "likes": 6,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-dad-ceiling-A.json"
   },
@@ -61,8 +72,8 @@
    "published": "2026-12-29T23:00:04Z",
    "privacy": "public",
    "duration": "PT40S",
-   "views": 1049,
-   "likes": 5,
+   "views": 1072,
+   "likes": 6,
    "comments": 0,
    "script": "done/2026-12-24-v20261228-no-hugs-A.json"
   },
@@ -72,7 +83,7 @@
    "published": "2026-12-29T19:00:37Z",
    "privacy": "public",
    "duration": "PT41S",
-   "views": 936,
+   "views": 945,
    "likes": 9,
    "comments": 0,
    "script": "done/2026-12-24-v20261228-grandpa-flips-A.json"
@@ -83,8 +94,8 @@
    "published": "2026-12-29T17:00:02Z",
    "privacy": "public",
    "duration": "PT43S",
-   "views": 944,
-   "likes": 16,
+   "views": 1040,
+   "likes": 15,
    "comments": 0,
    "script": "done/2026-12-24-v20261228-blue-hair-B.json"
   },
@@ -94,7 +105,7 @@
    "published": "2026-12-29T11:00:25Z",
    "privacy": "public",
    "duration": "PT36S",
-   "views": 1107,
+   "views": 1109,
    "likes": 10,
    "comments": 0,
    "script": "done/2026-12-24-a5-white-hair.json"
@@ -105,7 +116,7 @@
    "published": "2026-12-29T09:00:09Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 1001,
+   "views": 1002,
    "likes": 10,
    "comments": 0,
    "script": "done/2026-12-24-a4-snow-sneeze.json"
@@ -116,9 +127,13 @@
    "published": "2026-12-28T23:00:31Z",
    "privacy": "public",
    "duration": "PT40S",
-   "views": 896,
+   "views": 892,
    "likes": 14,
    "comments": 0,
+   "avgViewSec": 39,
+   "avgViewPct": 97.72,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-24-a3-glass-dad.json"
   },
   {
@@ -129,7 +144,11 @@
    "duration": "PT4M15S",
    "views": 3,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "avgViewSec": 151,
+   "avgViewPct": 59.489999999999995,
+   "subsGained": 0,
+   "shares": 0
   },
   {
    "id": "WFQABVfnLaw",
@@ -137,9 +156,13 @@
    "published": "2026-12-28T19:00:22Z",
    "privacy": "public",
    "duration": "PT40S",
-   "views": 939,
+   "views": 937,
    "likes": 17,
    "comments": 0,
+   "avgViewSec": 33,
+   "avgViewPct": 83.16,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-24-a2-puppy-again.json"
   },
   {
@@ -148,9 +171,415 @@
    "published": "2026-12-28T17:00:30Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 1326,
+   "views": 1328,
    "likes": 12,
    "comments": 0,
+   "avgViewSec": 36,
+   "avgViewPct": 73.06,
+   "subsGained": 1,
+   "shares": 0,
+   "curve": [
+    [
+     0.01,
+     1.4450999999999998
+    ],
+    [
+     0.02,
+     1.4376
+    ],
+    [
+     0.03,
+     1.4199000000000002
+    ],
+    [
+     0.04,
+     1.4022999999999999
+    ],
+    [
+     0.05,
+     1.3984999999999999
+    ],
+    [
+     0.06,
+     1.3834
+    ],
+    [
+     0.07,
+     1.3769999999999998
+    ],
+    [
+     0.08,
+     1.3707
+    ],
+    [
+     0.09,
+     1.3594
+    ],
+    [
+     0.1,
+     1.3178
+    ],
+    [
+     0.11,
+     1.2863
+    ],
+    [
+     0.12,
+     1.2459
+    ],
+    [
+     0.13,
+     1.2168999999999999
+    ],
+    [
+     0.14,
+     1.1753
+    ],
+    [
+     0.15,
+     1.1387
+    ],
+    [
+     0.16,
+     1.0908
+    ],
+    [
+     0.17,
+     1.0479
+    ],
+    [
+     0.18,
+     1.0126
+    ],
+    [
+     0.19,
+     1.0025
+    ],
+    [
+     0.2,
+     0.9734999999999999
+    ],
+    [
+     0.21,
+     0.9470000000000001
+    ],
+    [
+     0.22,
+     0.9294
+    ],
+    [
+     0.23,
+     0.9042
+    ],
+    [
+     0.24,
+     0.8928
+    ],
+    [
+     0.25,
+     0.8789
+    ],
+    [
+     0.26,
+     0.8663
+    ],
+    [
+     0.27,
+     0.8575
+    ],
+    [
+     0.28,
+     0.8436
+    ],
+    [
+     0.29,
+     0.8247
+    ],
+    [
+     0.3,
+     0.8045
+    ],
+    [
+     0.31,
+     0.7844
+    ],
+    [
+     0.32,
+     0.7768
+    ],
+    [
+     0.33,
+     0.7642
+    ],
+    [
+     0.34,
+     0.7503
+    ],
+    [
+     0.35,
+     0.7314
+    ],
+    [
+     0.36,
+     0.7238
+    ],
+    [
+     0.37,
+     0.715
+    ],
+    [
+     0.38,
+     0.6999
+    ],
+    [
+     0.39,
+     0.691
+    ],
+    [
+     0.4,
+     0.6884999999999999
+    ],
+    [
+     0.41,
+     0.6873
+    ],
+    [
+     0.42,
+     0.6784
+    ],
+    [
+     0.43,
+     0.6747
+    ],
+    [
+     0.44,
+     0.6670999999999999
+    ],
+    [
+     0.45,
+     0.6583
+    ],
+    [
+     0.46,
+     0.652
+    ],
+    [
+     0.47,
+     0.6481999999999999
+    ],
+    [
+     0.48,
+     0.6356
+    ],
+    [
+     0.49,
+     0.6255
+    ],
+    [
+     0.5,
+     0.6154
+    ],
+    [
+     0.51,
+     0.6103000000000001
+    ],
+    [
+     0.52,
+     0.6065999999999999
+    ],
+    [
+     0.53,
+     0.6028
+    ],
+    [
+     0.54,
+     0.5965
+    ],
+    [
+     0.55,
+     0.5939
+    ],
+    [
+     0.56,
+     0.5889
+    ],
+    [
+     0.57,
+     0.5813
+    ],
+    [
+     0.58,
+     0.575
+    ],
+    [
+     0.59,
+     0.5738
+    ],
+    [
+     0.6,
+     0.5675
+    ],
+    [
+     0.61,
+     0.5637
+    ],
+    [
+     0.62,
+     0.5624
+    ],
+    [
+     0.63,
+     0.5624
+    ],
+    [
+     0.64,
+     0.5599000000000001
+    ],
+    [
+     0.65,
+     0.5599000000000001
+    ],
+    [
+     0.66,
+     0.5599000000000001
+    ],
+    [
+     0.67,
+     0.5536
+    ],
+    [
+     0.68,
+     0.5498
+    ],
+    [
+     0.69,
+     0.5473
+    ],
+    [
+     0.7,
+     0.5435
+    ],
+    [
+     0.71,
+     0.5385
+    ],
+    [
+     0.72,
+     0.5385
+    ],
+    [
+     0.73,
+     0.5372
+    ],
+    [
+     0.74,
+     0.5347
+    ],
+    [
+     0.75,
+     0.5334
+    ],
+    [
+     0.76,
+     0.5334
+    ],
+    [
+     0.77,
+     0.5322
+    ],
+    [
+     0.78,
+     0.5309
+    ],
+    [
+     0.79,
+     0.5284
+    ],
+    [
+     0.8,
+     0.5246
+    ],
+    [
+     0.81,
+     0.5246
+    ],
+    [
+     0.82,
+     0.5246
+    ],
+    [
+     0.83,
+     0.5158
+    ],
+    [
+     0.84,
+     0.5132
+    ],
+    [
+     0.85,
+     0.5082
+    ],
+    [
+     0.86,
+     0.5032
+    ],
+    [
+     0.87,
+     0.5019
+    ],
+    [
+     0.88,
+     0.49810000000000004
+    ],
+    [
+     0.89,
+     0.4893
+    ],
+    [
+     0.9,
+     0.4842
+    ],
+    [
+     0.91,
+     0.4779
+    ],
+    [
+     0.92,
+     0.47409999999999997
+    ],
+    [
+     0.93,
+     0.46909999999999996
+    ],
+    [
+     0.94,
+     0.4678
+    ],
+    [
+     0.95,
+     0.46659999999999996
+    ],
+    [
+     0.96,
+     0.46659999999999996
+    ],
+    [
+     0.97,
+     0.4603
+    ],
+    [
+     0.98,
+     0.4578
+    ],
+    [
+     0.99,
+     0.45399999999999996
+    ],
+    [
+     1,
+     0.45399999999999996
+    ]
+   ],
    "script": "done/2026-12-24-a0c-dog-moon.json"
   },
   {
@@ -162,6 +591,10 @@
    "views": 1011,
    "likes": 15,
    "comments": 0,
+   "avgViewSec": 30,
+   "avgViewPct": 65.94,
+   "subsGained": 1,
+   "shares": 0,
    "script": "done/2026-12-24-a0b-grandma-soup.json"
   },
   {
@@ -170,9 +603,13 @@
    "published": "2026-12-28T09:00:13Z",
    "privacy": "public",
    "duration": "PT54S",
-   "views": 1276,
+   "views": 1278,
    "likes": 19,
    "comments": 0,
+   "avgViewSec": 31,
+   "avgViewPct": 58.24,
+   "subsGained": 2,
+   "shares": 0,
    "script": "done/2026-12-24-a0a-grandpa-nope.json"
   },
   {
@@ -184,6 +621,10 @@
    "views": 5,
    "likes": 0,
    "comments": 0,
+   "avgViewSec": 0,
+   "avgViewPct": 0,
+   "subsGained": 0,
+   "shares": 0,
    "script": "done/2026-12-24-a1-small-mom.json"
   },
   {
@@ -206,11 +647,11 @@
    "published": "2026-12-27T21:00:22Z",
    "privacy": "public",
    "duration": "PT52S",
-   "views": 1034,
+   "views": 1035,
    "likes": 13,
    "comments": 0,
    "avgViewSec": 28,
-   "avgViewPct": 55.11000000000001,
+   "avgViewPct": 55.05,
    "subsGained": 2,
    "shares": 0,
    "script": "done/2026-12-25-24-z02-ten-words.json"
@@ -225,8 +666,8 @@
    "likes": 10,
    "comments": 0,
    "avgViewSec": 24,
-   "avgViewPct": 47.86,
-   "subsGained": 3,
+   "avgViewPct": 48.59,
+   "subsGained": 4,
    "shares": 0,
    "script": "done/2026-12-25-24-z01-scared-freeze.json"
   },
@@ -236,12 +677,12 @@
    "published": "2026-12-27T18:00:05Z",
    "privacy": "public",
    "duration": "PT57S",
-   "views": 940,
+   "views": 938,
    "likes": 18,
    "comments": 2,
-   "avgViewSec": 33,
-   "avgViewPct": 58.37,
-   "subsGained": 2,
+   "avgViewSec": 50,
+   "avgViewPct": 89.45,
+   "subsGained": 3,
    "shares": 0,
    "script": "done/2026-12-25-25-sleepwalk.json"
   },
@@ -254,8 +695,8 @@
    "views": 1054,
    "likes": 12,
    "comments": 0,
-   "avgViewSec": 33,
-   "avgViewPct": 58.040000000000006,
+   "avgViewSec": 32,
+   "avgViewPct": 57.02,
    "subsGained": 1,
    "shares": 0,
    "script": "done/2026-12-25-24-coin-rain.json"
@@ -284,8 +725,8 @@
    "views": 1222,
    "likes": 12,
    "comments": 4,
-   "avgViewSec": 33,
-   "avgViewPct": 56.879999999999995,
+   "avgViewSec": 32,
+   "avgViewPct": 55.730000000000004,
    "subsGained": 3,
    "shares": 0,
    "script": "done/2026-12-25-22-thoughts.json"
@@ -300,7 +741,7 @@
    "likes": 9,
    "comments": 0,
    "avgViewSec": 30,
-   "avgViewPct": 53.349999999999994,
+   "avgViewPct": 53.44,
    "subsGained": 3,
    "shares": 0,
    "script": "done/2026-12-25-21-giants.json"
@@ -311,11 +752,11 @@
    "published": "2026-12-27T11:00:19Z",
    "privacy": "public",
    "duration": "PT54S",
-   "views": 1230,
+   "views": 1227,
    "likes": 13,
    "comments": 0,
-   "avgViewSec": 45,
-   "avgViewPct": 84.55,
+   "avgViewSec": 43,
+   "avgViewPct": 79.79,
    "subsGained": 1,
    "shares": 0,
    "script": "done/2026-12-25-20-no-goodbyes.json"
@@ -329,8 +770,8 @@
    "views": 20,
    "likes": 1,
    "comments": 0,
-   "avgViewSec": 133,
-   "avgViewPct": 38.23,
+   "avgViewSec": 62,
+   "avgViewPct": 17.89,
    "subsGained": 0,
    "shares": 0
   },
@@ -344,7 +785,7 @@
    "likes": 7,
    "comments": 0,
    "avgViewSec": 21,
-   "avgViewPct": 40.6,
+   "avgViewPct": 40.5,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-25-00-hjulet-3.json"
@@ -355,11 +796,11 @@
    "published": "2026-12-27T07:00:23Z",
    "privacy": "public",
    "duration": "PT57S",
-   "views": 1017,
+   "views": 1019,
    "likes": 11,
    "comments": 0,
    "avgViewSec": 34,
-   "avgViewPct": 60.03000000000001,
+   "avgViewPct": 60.23,
    "subsGained": 2,
    "shares": 0,
    "script": "done/2026-12-25-00-hjulet-2.json"
@@ -373,8 +814,8 @@
    "views": 3,
    "likes": 0,
    "comments": 0,
-   "avgViewSec": 0,
-   "avgViewPct": 0,
+   "avgViewSec": 9,
+   "avgViewPct": 17.62,
    "subsGained": 0,
    "shares": 0,
    "script": "done/2026-12-25-00-hjulet-1.json"
@@ -418,7 +859,7 @@
    "likes": 17,
    "comments": 0,
    "avgViewSec": 46,
-   "avgViewPct": 91.65,
+   "avgViewPct": 91.66,
    "subsGained": 3,
    "shares": 0,
    "script": "done/2026-12-25-18-grandma-candle.json"
@@ -433,7 +874,7 @@
    "likes": 18,
    "comments": 2,
    "avgViewSec": 44,
-   "avgViewPct": 73.37,
+   "avgViewPct": 73.4,
    "subsGained": 3,
    "shares": 0,
    "script": "done/2026-12-25-17-year-birthday.json"
@@ -444,7 +885,7 @@
    "published": "2026-12-26T18:00:28Z",
    "privacy": "public",
    "duration": "PT50S",
-   "views": 1203,
+   "views": 1204,
    "likes": 15,
    "comments": 0,
    "avgViewSec": 44,
@@ -459,12 +900,12 @@
    "published": "2026-12-26T17:00:22Z",
    "privacy": "public",
    "duration": "PT58S",
-   "views": 1299,
+   "views": 1300,
    "likes": 13,
    "comments": 0,
    "avgViewSec": 42,
-   "avgViewPct": 73.44,
-   "subsGained": 2,
+   "avgViewPct": 73.47,
+   "subsGained": 3,
    "shares": 0,
    "script": "done/2026-12-25-15-walls.json"
   },
@@ -910,7 +1351,7 @@
    "likes": 13,
    "comments": 1,
    "avgViewSec": 30,
-   "avgViewPct": 64.42,
+   "avgViewPct": 64.47,
    "subsGained": 3,
    "shares": 1,
    "script": "done/2026-12-25-12-dog-bus-stop.json"
@@ -1342,7 +1783,7 @@
    "likes": 23,
    "comments": 0,
    "avgViewSec": 38,
-   "avgViewPct": 76.53,
+   "avgViewPct": 76.52,
    "subsGained": 1,
    "shares": 0,
    "script": "done/2026-12-25-10-cry-money.json"
@@ -1788,8 +2229,8 @@
    "views": 91,
    "likes": 1,
    "comments": 0,
-   "avgViewSec": 42,
-   "avgViewPct": 10.75,
+   "avgViewSec": 38,
+   "avgViewPct": 9.78,
    "subsGained": 0,
    "shares": 0
   },
@@ -1817,8 +2258,8 @@
    "views": 1018,
    "likes": 17,
    "comments": 0,
-   "avgViewSec": 34,
-   "avgViewPct": 61.92999999999999,
+   "avgViewSec": 33,
+   "avgViewPct": 61.75999999999999,
    "subsGained": 6,
    "shares": 0,
    "script": "done/2026-12-25-07-pause.json"
@@ -2246,7 +2687,7 @@
    "published": "2026-12-25T18:01:44Z",
    "privacy": "public",
    "duration": "PT55S",
-   "views": 1055,
+   "views": 1057,
    "likes": 14,
    "comments": 0,
    "avgViewSec": 40,
@@ -2261,7 +2702,7 @@
    "published": "2026-12-25T17:00:09Z",
    "privacy": "public",
    "duration": "PT1M9S",
-   "views": 1045,
+   "views": 1046,
    "likes": 16,
    "comments": 0,
    "avgViewSec": 41,
@@ -2294,8 +2735,8 @@
    "views": 1142,
    "likes": 16,
    "comments": 0,
-   "avgViewSec": 43,
-   "avgViewPct": 58.9,
+   "avgViewSec": 42,
+   "avgViewPct": 58.77,
    "subsGained": 2,
    "shares": 1,
    "script": "done/2026-12-22-h-invisible.json"
@@ -2306,7 +2747,7 @@
    "published": "2026-12-25T13:52:16Z",
    "privacy": "public",
    "duration": "PT1M11S",
-   "views": 1418,
+   "views": 1419,
    "likes": 21,
    "comments": 2,
    "avgViewSec": 46,
@@ -2757,7 +3198,7 @@
    "likes": 1,
    "comments": 0,
    "avgViewSec": 35,
-   "avgViewPct": 11,
+   "avgViewPct": 10.95,
    "subsGained": 0,
    "shares": 0
   },
@@ -2812,7 +3253,7 @@
    "published": "2026-12-22T17:57:06Z",
    "privacy": "public",
    "duration": "PT1M14S",
-   "views": 1349,
+   "views": 1350,
    "likes": 21,
    "comments": 0,
    "avgViewSec": 54,
@@ -3236,408 +3677,6 @@
    "avgViewPct": 66.63,
    "subsGained": 2,
    "shares": 0,
-   "curve": [
-    [
-     0.01,
-     1.3463
-    ],
-    [
-     0.02,
-     1.3405
-    ],
-    [
-     0.03,
-     1.3319
-    ],
-    [
-     0.04,
-     1.3305
-    ],
-    [
-     0.05,
-     1.3204
-    ],
-    [
-     0.06,
-     1.3118
-    ],
-    [
-     0.07,
-     1.306
-    ],
-    [
-     0.08,
-     1.3032
-    ],
-    [
-     0.09,
-     1.2716
-    ],
-    [
-     0.1,
-     1.2055
-    ],
-    [
-     0.11,
-     1.1552
-    ],
-    [
-     0.12,
-     1.1149
-    ],
-    [
-     0.13,
-     1.0776000000000001
-    ],
-    [
-     0.14,
-     1.0417
-    ],
-    [
-     0.15,
-     1.0057
-    ],
-    [
-     0.16,
-     0.9511
-    ],
-    [
-     0.17,
-     0.9095
-    ],
-    [
-     0.18,
-     0.8806999999999999
-    ],
-    [
-     0.19,
-     0.8606
-    ],
-    [
-     0.2,
-     0.8391
-    ],
-    [
-     0.21,
-     0.8204
-    ],
-    [
-     0.22,
-     0.7974
-    ],
-    [
-     0.23,
-     0.7672
-    ],
-    [
-     0.24,
-     0.7585999999999999
-    ],
-    [
-     0.25,
-     0.7443000000000001
-    ],
-    [
-     0.26,
-     0.7342
-    ],
-    [
-     0.27,
-     0.727
-    ],
-    [
-     0.28,
-     0.7184
-    ],
-    [
-     0.29,
-     0.7112
-    ],
-    [
-     0.3,
-     0.6997
-    ],
-    [
-     0.31,
-     0.6925
-    ],
-    [
-     0.32,
-     0.6825
-    ],
-    [
-     0.33,
-     0.6753
-    ],
-    [
-     0.34,
-     0.6652
-    ],
-    [
-     0.35,
-     0.6537000000000001
-    ],
-    [
-     0.36,
-     0.6422
-    ],
-    [
-     0.37,
-     0.6351
-    ],
-    [
-     0.38,
-     0.6279
-    ],
-    [
-     0.39,
-     0.625
-    ],
-    [
-     0.4,
-     0.6221
-    ],
-    [
-     0.41,
-     0.6193
-    ],
-    [
-     0.42,
-     0.6193
-    ],
-    [
-     0.43,
-     0.6106
-    ],
-    [
-     0.44,
-     0.6063000000000001
-    ],
-    [
-     0.45,
-     0.6034
-    ],
-    [
-     0.46,
-     0.6034
-    ],
-    [
-     0.47,
-     0.5991
-    ],
-    [
-     0.48,
-     0.5920000000000001
-    ],
-    [
-     0.49,
-     0.5832999999999999
-    ],
-    [
-     0.5,
-     0.5761
-    ],
-    [
-     0.51,
-     0.5704
-    ],
-    [
-     0.52,
-     0.5661
-    ],
-    [
-     0.53,
-     0.5632
-    ],
-    [
-     0.54,
-     0.5546
-    ],
-    [
-     0.55,
-     0.5517
-    ],
-    [
-     0.56,
-     0.546
-    ],
-    [
-     0.57,
-     0.5445
-    ],
-    [
-     0.58,
-     0.5402
-    ],
-    [
-     0.59,
-     0.5388000000000001
-    ],
-    [
-     0.6,
-     0.5359
-    ],
-    [
-     0.61,
-     0.5302
-    ],
-    [
-     0.62,
-     0.5287
-    ],
-    [
-     0.63,
-     0.5287
-    ],
-    [
-     0.64,
-     0.5244
-    ],
-    [
-     0.65,
-     0.5172
-    ],
-    [
-     0.66,
-     0.5158
-    ],
-    [
-     0.67,
-     0.5085999999999999
-    ],
-    [
-     0.68,
-     0.5057
-    ],
-    [
-     0.69,
-     0.5029
-    ],
-    [
-     0.7,
-     0.5029
-    ],
-    [
-     0.71,
-     0.5029
-    ],
-    [
-     0.72,
-     0.5029
-    ],
-    [
-     0.73,
-     0.4971
-    ],
-    [
-     0.74,
-     0.4943
-    ],
-    [
-     0.75,
-     0.4928
-    ],
-    [
-     0.76,
-     0.48560000000000003
-    ],
-    [
-     0.77,
-     0.4828
-    ],
-    [
-     0.78,
-     0.4799
-    ],
-    [
-     0.79,
-     0.4799
-    ],
-    [
-     0.8,
-     0.4756
-    ],
-    [
-     0.81,
-     0.47409999999999997
-    ],
-    [
-     0.82,
-     0.47409999999999997
-    ],
-    [
-     0.83,
-     0.47409999999999997
-    ],
-    [
-     0.84,
-     0.4698
-    ],
-    [
-     0.85,
-     0.46840000000000004
-    ],
-    [
-     0.86,
-     0.46840000000000004
-    ],
-    [
-     0.87,
-     0.46549999999999997
-    ],
-    [
-     0.88,
-     0.46549999999999997
-    ],
-    [
-     0.89,
-     0.46549999999999997
-    ],
-    [
-     0.9,
-     0.46549999999999997
-    ],
-    [
-     0.91,
-     0.46549999999999997
-    ],
-    [
-     0.92,
-     0.46549999999999997
-    ],
-    [
-     0.93,
-     0.46549999999999997
-    ],
-    [
-     0.94,
-     0.46409999999999996
-    ],
-    [
-     0.95,
-     0.4612
-    ],
-    [
-     0.96,
-     0.45549999999999996
-    ],
-    [
-     0.97,
-     0.4339
-    ],
-    [
-     0.98,
-     0.408
-    ],
-    [
-     0.99,
-     0.38789999999999997
-    ],
-    [
-     1,
-     0.38789999999999997
-    ]
-   ],
    "script": "done/2026-12-20-h-gaming.json"
   },
   {
@@ -4465,8 +4504,8 @@
  "errors": [],
  "channel": {
   "viewCount": "64279",
-  "subscriberCount": "93",
+  "subscriberCount": "94",
   "hiddenSubscriberCount": false,
-  "videoCount": "88"
+  "videoCount": "90"
  }
 }
