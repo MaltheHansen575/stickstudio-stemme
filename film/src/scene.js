@@ -265,7 +265,7 @@ const act=(p,t,off,sit)=>{const q={};for(const key in DEF)q[key]=sample(p,key,t)
 const prop=fn=>{const g=G(scene);fn(g);g.visible=false;return g};
 const THINGS={sandwich,cracker,stroller,
   mug:prop(g=>{cyl(g,.22,.2,.46,'#e8574a',0,.23,0);const h=mesh(new THREE.TorusGeometry(.13,.04,10,24),'#e8574a',g,.25,.24,0);cyl(g,.19,.19,.02,'#5a3218',0,.455,0)}),
-  phone:prop(g=>{box(g,.34,.64,.07,'#20222c',0,.32,0,.05);box(g,.29,.54,.02,'#8fd4ff',0,.33,.04,.02,{emissive:'#3a86c8',emissiveIntensity:.8})}),
+  phone:prop(g=>{box(g,.34,.64,.07,'#20222c',0,.32,0,.05);box(g,.29,.54,.02,'#8fd4ff',0,.33,.04,.02,{emissive:'#3a86c8',emissiveIntensity:.8});for(const[x,y,w,c]of[[-.04,.48,.17,'#ffffff'],[.04,.37,.17,'#34c759'],[-.05,.26,.14,'#ffffff']])box(g,w,.07,.02,c,x,y,.055,.01)}),
   pizza:prop(g=>{box(g,1.0,.1,1.0,'#d9a15c',0,.05,0,.02);cyl(g,.42,.42,.05,'#ffd23a',0,.13,0);for(let i=0;i<7;i++)cyl(g,.07,.07,.03,'#d8432f',Math.cos(i*.9)*.25,.17,Math.sin(i*.9)*.25)}),
   present:prop(g=>{box(g,.7,.6,.7,'#2f8fd0',0,.3,0,.04);box(g,.12,.62,.72,'#ffd23a',0,.3,0,.02);box(g,.72,.62,.12,'#ffd23a',0,.3,0,.02);for(const s of[-1,1])ball(g,.13,'#ffd23a',s*.12,.66,0,1.2,.7,.7)}),
   cake:prop(g=>{cyl(g,.45,.45,.34,'#f4a9c0',0,.17,0);cyl(g,.46,.46,.08,'#fbf7ef',0,.36,0);for(let i=-1;i<2;i++){cyl(g,.025,.025,.2,'#4aa8ff',i*.18,.5,0);ball(g,.045,'#ffb020',i*.18,.63,0,1,1.4,1,{emissive:'#ff9010',emissiveIntensity:1.6})}}),
@@ -329,8 +329,9 @@ return t=>{
     if(name==='stroller'){put(o,.2,0,.4);main=[.2,1.2,.4];continue}
     let pos;if(where==='table'){useTable();pos=[tx+(S.props.some(p=>p.startsWith('fish'))?.95:0),.74,tz+.15]}
       else if(where==='floor')pos=[.3,.02,.9];else if(where==='bowl'){pos=[fishPos[0],fishPos[1]+.5,fishPos[2]]}
-      else{if(!has(where))continue;const h=holder(where);pos=[h[0],h[1]-.15,h[2]]}
-    put(o,pos[0],pos[1]+(1-g)*1.2+Math.sin(g*3.14)*.2,pos[2]);if(name==='sandwich')o.children.slice(-2).forEach(c=>c.visible=S.props.some(p=>p.startsWith('fish')));if(name==='cracker')o.rotation.y=(1-g)*12;o.rotation.z=Math.sin(t*4)*.02;o.scale.setScalar((name==='sandwich'?.85:1)*(.4+.6*g));main=[pos[0],pos[1]+.25,pos[2]]}
+      else{if(!has(where))continue;const h=holder(where);pos=name==='phone'?[h[0]+.4,h[1]-.5,h[2]]:[h[0],h[1]-.15,h[2]]}
+    const held=name==='phone'&&where!=='table'&&where!=='floor'; // telefonen holdes under ansigtet og falder ikke ind forbi det
+    put(o,pos[0],pos[1]+(held?0:(1-g)*1.2+Math.sin(g*3.14)*.2),pos[2]);if(name==='sandwich')o.children.slice(-2).forEach(c=>c.visible=S.props.some(p=>p.startsWith('fish')));if(name==='cracker')o.rotation.y=(1-g)*12;o.rotation.z=Math.sin(t*4)*.02;o.scale.setScalar((name==='sandwich'?.85:1)*(.4+.6*g));main=[pos[0],pos[1]+.25,pos[2]]}
   if(S.props.some(p=>p.startsWith('fish'))&&S.fish==='asleep')Zs.forEach((m,k)=>{const d=(t*.8+k/3)%1;m.visible=true;m.position.set(fishPos[0]+.3+d*.6+Math.sin(d*6)*.08,fishPos[1]+.55+d*.9,fishPos[2]+.45);m.material.opacity=Math.sin(d*3.14);m.scale.setScalar(.6+d*.6)});
   if(Object.values(S.cast).includes('sing')){const p=PEOPLE[Object.keys(S.cast).find(n=>S.cast[n]==='sing')];notes.forEach((m,k)=>{const d=(t*1.1+k/3)%1;m.visible=true;m.position.set(p.g.position.x-.8+k*.8+Math.sin(d*8)*.1,p.g.position.y+2.6+d*1.1,p.g.position.z+.5);m.material.opacity=Math.sin(d*3.14)})}
   // kamera: et ryk ind ved hvert klip, derefter stille og roligt tættere på
