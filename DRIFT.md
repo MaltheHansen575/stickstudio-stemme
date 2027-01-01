@@ -78,3 +78,4 @@ En del af den daglige runde, for hver kanal der kører. Følg `.claude/skills/yt
 4. Lav en prøvevideo uden upload, vis Malthe den, og slå først kanalen til efter et ja. Sæt den så til "kører" i tabellen øverst.
 
 Instagram kræver en professionel konto, der er koblet til Facebook-siden, før videoer kan lægges op automatisk.
+- 1. jan: på begge kanaler vinder det, man kan se ske med en selv eller én man holder af, over en ting eller regel, der forsvinder.
