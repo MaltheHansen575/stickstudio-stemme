@@ -62,7 +62,14 @@
   "2026-12-24-v20261229-grandma-school-A.json",
   "2026-12-24-v20261229-soup-ban-A.json",
   "2026-12-24-v20261230-stolen-nope-A.json",
-  "2026-12-24-v20261230-z1-giant-dog-B.json"
+  "2026-12-24-v20261230-z1-giant-dog-B.json",
+  "2026-12-24-v20261230-z2-vanish-grandpa-A.json",
+  "2026-12-24-v20261230-z3-glitter-mom-B.json",
+  "2026-12-24-v20261231-dad-gold-A.json",
+  "2026-12-24-v20261231-two-moms-A.json",
+  "2026-12-24-v20261231-wall-mayor-A.json",
+  "2026-12-24-v20261231-z-dad-copy-B.json",
+  "2026-12-24-v20270101-blown-dad-A.json"
  ],
  "uploads": [
   {
@@ -180,6 +187,19 @@
     "2026-12-24-v20261229-soup-ban-A.json",
     "2026-12-24-v20261230-stolen-nope-A.json",
     "2026-12-24-v20261230-z1-giant-dog-B.json"
+   ]
+  },
+  {
+   "id": "n8kaw_nugnk",
+   "at": "2027-01-01T21:06:59.187Z",
+   "from": [
+    "2026-12-24-v20261230-z2-vanish-grandpa-A.json",
+    "2026-12-24-v20261230-z3-glitter-mom-B.json",
+    "2026-12-24-v20261231-dad-gold-A.json",
+    "2026-12-24-v20261231-two-moms-A.json",
+    "2026-12-24-v20261231-wall-mayor-A.json",
+    "2026-12-24-v20261231-z-dad-copy-B.json",
+    "2026-12-24-v20270101-blown-dad-A.json"
    ]
   }
  ]
