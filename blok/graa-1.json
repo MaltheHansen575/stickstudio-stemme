@@ -1,0 +1,162 @@
+{
+ "v": "am_michael",
+ "l": "en",
+ "st": "blok",
+ "rate": 1.08,
+ "speed": 1,
+ "music": "In This Town Lanterns",
+ "ti": "In This Town You Lose Your Color When Your Heart Breaks (Part 1)",
+ "world": "town",
+ "b": [
+  [
+   "In this town, when somebody breaks your heart, you lose your color.",
+   "heart color",
+   "",
+   {}
+  ],
+  [
+   "The baker lost his for a week.",
+   "baker",
+   "",
+   {}
+  ],
+  [
+   "Then his wife came home, and he turned so pink we thought he was sick.",
+   "pink",
+   "",
+   {}
+  ],
+  [
+   "It always comes back.",
+   "always",
+   "",
+   {}
+  ],
+  [
+   "Mine never did.",
+   "never",
+   "",
+   {}
+  ],
+  [
+   "I've been gray for four years.",
+   "gray four",
+   "",
+   {}
+  ],
+  [
+   "Her name was Mara. She left on a Sunday, and the red went first.",
+   "Mara red",
+   "",
+   {}
+  ],
+  [
+   "Then the blue. Then everything.",
+   "blue everything",
+   "",
+   {}
+  ],
+  [
+   "People stopped looking at me. Nobody looks at gray things.",
+   "gray",
+   "",
+   {}
+  ],
+  [
+   "So every evening, I sat on the same bench, and watched a sunset I couldn't feel.",
+   "bench sunset",
+   "",
+   {}
+  ],
+  [
+   "Until someone sat down next to me.",
+   "someone",
+   "",
+   {}
+  ],
+  [
+   "Is this seat taken?",
+   "",
+   "",
+   {
+    "voice": "af_heart",
+    "who": "Ivy"
+   }
+  ],
+  [
+   "She had the brightest yellow sweater I had ever seen.",
+   "yellow",
+   "",
+   {}
+  ],
+  [
+   "She talked about clouds. And soup. And a goose she hated.",
+   "clouds soup goose",
+   "",
+   {}
+  ],
+  [
+   "She never once asked why I was gray.",
+   "gray",
+   "",
+   {}
+  ],
+  [
+   "She came back the next day. And the next.",
+   "next",
+   "",
+   {}
+  ],
+  [
+   "Then one evening, I laughed.",
+   "laughed",
+   "",
+   {}
+  ],
+  [
+   "And she stopped talking.",
+   "stopped",
+   "",
+   {}
+  ],
+  [
+   "Noah. Your hand.",
+   "hand",
+   "",
+   {
+    "voice": "af_heart",
+    "who": "Ivy"
+   }
+  ],
+  [
+   "I looked down. One finger had its color back.",
+   "finger color",
+   "",
+   {}
+  ],
+  [
+   "I was so happy, I almost didn't see it.",
+   "happy",
+   "",
+   {}
+  ],
+  [
+   "Hers had just turned gray.",
+   "gray",
+   "",
+   {}
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Heartbreak Turns You GRAY 💔 (Part 1)",
+  "description": "In this town, when somebody breaks your heart, you lose your color. Noah has been gray for four years.\n\nPart 2 is next.\n#inthistown #lovestory #animation",
+  "tags": [
+   "in this town",
+   "love story",
+   "animation",
+   "shorts",
+   "sad story"
+  ],
+  "categoryId": "1"
+ }
+}
