@@ -1,14 +1,14 @@
 {
- "updated": "2027-01-01T11:00:00.982Z",
+ "updated": "2027-01-01T12:18:08.727Z",
  "videos": [
   {
    "id": "Mk7BY5SJCNU",
    "title": "POV: you forgot her name after 6 YEARS 😳",
-   "published": "2027-01-01T11:00:00Z",
-   "privacy": "private",
+   "published": "2027-01-01T11:00:38Z",
+   "privacy": "public",
    "duration": "PT40S",
-   "views": 0,
-   "likes": 0,
+   "views": 34,
+   "likes": 2,
    "comments": 0,
    "script": "done/2026-12-24-v20261231-1-forgot-name-A.json"
   },
@@ -18,7 +18,7 @@
    "published": "2026-12-31T21:00:39Z",
    "privacy": "public",
    "duration": "PT41S",
-   "views": 313,
+   "views": 331,
    "likes": 5,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-5-birthday-song-B.json"
@@ -40,7 +40,7 @@
    "published": "2026-12-31T11:00:35Z",
    "privacy": "public",
    "duration": "PT44S",
-   "views": 640,
+   "views": 642,
    "likes": 7,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-3-fake-sleep-A.json"
@@ -73,7 +73,7 @@
    "published": "2026-12-30T11:00:09Z",
    "privacy": "public",
    "duration": "PT47S",
-   "views": 205,
+   "views": 206,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-1-door-hold-A.json"
@@ -4395,8 +4395,8 @@
  "errors": [],
  "channel": {
   "viewCount": "14333",
-  "subscriberCount": "14",
+  "subscriberCount": "15",
   "hiddenSubscriberCount": false,
-  "videoCount": "75"
+  "videoCount": "76"
  }
 }
