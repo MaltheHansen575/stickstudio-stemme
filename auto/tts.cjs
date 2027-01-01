@@ -6,7 +6,7 @@ if (max) d.b = d.b.slice(0, +max);
 // Byens regel og skiltet i første billede følger med scenerne videre til town3d
 // Hver video har sin egen verden (world.cjs)
 const worldOf = require('./world.cjs'), worlds = d.b.map(x => worldOf(d, x));
-d.b.forEach((x, i) => { x[3] = { world: worlds[i], ...(d.landmark ? { landmark: d.landmark } : {}), ...(d.rule ? { rule: d.rule } : {}), ...(i === 0 && d.hook ? { hook: d.hook } : {}), ...(x[3] || {}) } });
+d.b.forEach((x, i) => { x[3] = { world: worlds[i], ...(d.landmark ? { landmark: d.landmark } : {}), ...(d.rule ? { rule: d.rule } : {}), ...(d.style ? { style: d.style } : {}), ...(i === 0 && d.hook ? { hook: d.hook } : {}), ...(x[3] || {}) } });
 const rate = Math.max(.5, Math.min(2, +d.rate || 1));
 const CH = 18;
 async function chunk(browser, bb) {
@@ -14,7 +14,8 @@ async function chunk(browser, bb) {
   const p = await browser.newPage();
   await p.goto('http://localhost:8765/stemme.html#p=' + hash); await p.waitForSelector('#make');
   const r = await p.evaluate(async ([v, bb, rate, speed]) => {
-    const beats = bb.map(x => ({ say: x[0], onscreen: x[1], day: x[2], scene: x[3] })); const res = await AI.say(v, beats.map(b => b.say), speed, () => {}); const t = VM.voiceTrack(res, beats);
+    const beats = bb.map(x => ({ say: x[0], onscreen: x[1], day: x[2], scene: x[3] })); const res = []; for (const id of new Set(beats.map(b => b.scene.voice || v))) { const ix = beats.map((b, i) => i).filter(i => (beats[i].scene.voice || v) === id); (await AI.say(id, ix.map(i => beats[i].say), speed, () => {})).forEach((r, k) => { res[ix[k]] = r }) } // scene.voice = en anden stemme i den scene
+     const t = VM.voiceTrack(res, beats);
     if (rate !== 1) {
       const n = Math.floor(t.pcm.length / rate), pcm = new Float32Array(n);
       for (let j = 0; j < n; j++) { const x = j * rate, a = Math.floor(x), f = x - a; pcm[j] = t.pcm[a] * (1 - f) + (t.pcm[a + 1] || 0) * f }

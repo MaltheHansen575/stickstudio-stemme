@@ -318,5 +318,17 @@
    "town"
   ],
   "gain": 0.17
+ },
+ {
+  "title": "In This Town Lanterns",
+  "file": "In_This_Town_Lanterns.flac",
+  "mood": [
+   "calm"
+  ],
+  "use": [
+   "love"
+  ],
+  "gain": 0.17,
+  "original": true
  }
 ]

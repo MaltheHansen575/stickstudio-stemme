@@ -200,7 +200,7 @@ export function makeWorlds(THREE) {
     const st = []; for (let k = 0; k < 260; k++) { const a = R() * 6.28, e = .12 + R() * 1.2; st.push([Math.cos(a) * Math.cos(e) * 190, Math.sin(e) * 190, Math.sin(a) * Math.cos(e) * 190]) } w.stars = pts(st, '#cfe0ff', 2.4); g.add(w.stars);
     const moon = new THREE.Mesh(new THREE.SphereGeometry(7, 24, 16), new THREE.MeshBasicMaterial({ color: '#fffbe6', fog: false })); moon.position.set(-34, 74, -150); const halo = pts([[-34, 74, -148]], '#9fc0ff', 90); w.moon = [moon, halo]; g.add(moon, halo);
     w.glow = pts(glow.length ? glow : [[0, -50, 0]], '#ffb347', 4.2); g.add(w.glow);
-    w.wins = wins; w.day = skyTex(...t.sky); w.nightSky = skyTex('#07124a', '#2f55b5'); w.danger = skyTex('#3a1550', '#e8684a'); w.grey = skyTex('#6f8296', '#c8d2dc'); w.height = (x, z) => height(t, x, z);
+    w.wins = wins; w.day = skyTex(...t.sky); w.nightSky = skyTex('#07124a', '#2f55b5'); w.danger = skyTex('#3a1550', '#e8684a'); w.grey = skyTex('#6f8296', '#c8d2dc'); w.dusk = skyTex('#7a4fc0', '#ffb079'); w.height = (x, z) => height(t, x, z);
     return w;
   }
 
@@ -210,9 +210,9 @@ export function makeWorlds(THREE) {
     show(scene, name, { night, mood, sky, landmark: lm, x = 0, eyes, near, nomoon }) {
       if (!cache[name]) { cache[name] = build(name); scene.add(cache[name].g) } Object.values(cache).forEach(c => { c.g.visible = c === cache[name] });
       cur = cache[name]; const t = cur.t, dark = !!(night || t.night), dang = mood === 'danger' && !dark;
-      scene.background = dark ? cur.nightSky : dang ? cur.danger : sky === 'grey' ? cur.grey : cur.day; scene.fog = new THREE.Fog(dark ? '#1c3a94' : dang ? '#c06058' : sky === 'grey' ? '#b8c4d0' : t.sky[1], dark ? 60 : 75, dark ? 260 : 300);
+      scene.background = dark ? cur.nightSky : dang ? cur.danger : sky === 'grey' ? cur.grey : sky === 'dusk' ? cur.dusk : cur.day; scene.fog = new THREE.Fog(dark ? '#1c3a94' : dang ? '#c06058' : sky === 'grey' ? '#b8c4d0' : sky === 'dusk' ? '#ffb48c' : t.sky[1], dark ? 60 : 75, dark ? 260 : 300);
       cur.wins.forEach((m, i) => { m.emissive.set(dark && i % 4 ? '#ffae3c' : '#000000'); m.color.set(dark ? '#5a4a3a' : '#8fd4ff') }); if (cur.lampM) cur.lampM.emissive.set(dark ? '#ffc861' : '#000000');
-      cur.glow.visible = cur.stars.visible = dark; cur.moon.forEach(m => { m.visible = dark && !nomoon; }); cur.cloudM.color.set(dark ? '#2c4080' : dang ? '#ff9a80' : '#ffffff'); cur.cloudM.emissive.set(dark ? '#101c4a' : dang ? '#803040' : '#9fb8d8');
+      cur.glow.visible = cur.stars.visible = dark; cur.moon.forEach(m => { m.visible = dark && !nomoon; }); cur.cloudM.color.set(dark ? '#2c4080' : dang ? '#ff9a80' : sky === 'dusk' ? '#ffb0c0' : '#ffffff'); cur.cloudM.emissive.set(dark ? '#101c4a' : dang ? '#803040' : '#9fb8d8');
       Object.values(marks).forEach(m => { m.g.visible = false }); const k = lm || t.mark, key = k + '|' + name; mark = null;
       if (k !== 'none') { if (!marks[key]) { marks[key] = landmark(k, t.bare ? T.harbor : t); marks[key].top = new THREE.Group(); marks[key].top.add(marks[key].g); scene.add(marks[key].top) } mark = marks[key]; mark.g.visible = true; mark.winM.emissive.set(dark ? '#ffb84a' : k === 'volcano' ? '#ff5a10' : '#000000'); if (k === 'volcano') mark.winM.color.set('#ff8a2a'); if (mark.g.userData.eyes) mark.g.userData.eyes.visible = !!eyes;
         if (t.bare) cur.houses.forEach(h => { h.visible = k !== 'wave' }); if (k === 'lighthouse' && t.sea) mark.top.position.set(x - 1, -.8, 27); else if (k === 'ship') mark.top.position.set(x + 3, 3.2, -30); else if (k === 'wave') (mark.top.position.set(x, -1, near ? -30 : -44), mark.g.scale.y = near ? .52 : .56, mark.g.userData.eyes.scale.y = 1 / .52); else { const z = t.tall ? -52 : -40; mark.top.position.set(x + (k === 'volcano' ? 6 : 7), height(t, 0, z) - 1, z) } mark.pos = mark.top.position }

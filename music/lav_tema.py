@@ -53,7 +53,10 @@ if V==6:
 if V==7:
     Cm,Ab,Eb,Bb,Fm,Gn=(48,(58,60,63,67)),(44,(56,60,63,67)),(39,(58,62,63,67)),(46,(58,62,65,70)),(41,(56,60,63,65)),(43,(58,62,65,67))
     A=[Cm,Ab,Eb,Bb,Fm,Cm,Ab,Gn];B=[Ab,Bb,Gn,Cm,Ab,Bb,Eb,Eb]
-form=A+A+B; arp={1:(0,1,2,3,2,1,3,2),2:(0,2,3,2,1,2,3,1),3:(0,2,1,3,0,2,3,1),4:(3,1,2,0,3,1,2,1),5:(0,2,1,3,2,1,3,1),6:(0,1,3,2,0,3,1,2),7:(0,3,2,1,0,2,3,2)}[V]
+if V==8:                                     # Lanterns: blød og romantisk, uden trommer
+    A=[(41,(57,60,64,67)),(43,(55,59,62,67)),(40,(55,59,62,64)),(45,(55,60,64,67)),(38,(57,60,62,65)),(43,(55,59,62,65)),(48,(55,59,64,67)),(45,(57,60,64,67))]
+    B=[(38,(57,60,65,69)),(40,(55,59,64,67)),(41,(57,60,64,69)),(43,(59,62,65,67))]*2
+form=A+A+B; arp={8:(0,2,1,3,2,3,1,2),1:(0,1,2,3,2,1,3,2),2:(0,2,3,2,1,2,3,1),3:(0,2,1,3,0,2,3,1),4:(3,1,2,0,3,1,2,1),5:(0,2,1,3,2,1,3,1),6:(0,1,3,2,0,3,1,2),7:(0,3,2,1,0,2,3,2)}[V]
 for i,(r,ch) in enumerate(form):
     t0=i*4*b
     for k,(st,s) in enumerate(zip(arp,(0,.5,1,1.5,2,2.5,3,3.5))):
@@ -67,7 +70,7 @@ for i,(r,ch) in enumerate(form):
         x=rng.normal(0,1,int(d*SR));
         for _ in range(hp):x=np.diff(x,prepend=0)
         return x*np.exp(-np.arange(len(x))/SR*dec)
-    if i>=0:
+    if V!=8:
         for s in(0,2.5):add('drum',t0+s*b,kick(),.75)
         for s in(1,3):
             t=np.arange(int(.16*SR))/SR;add('drum',t0+s*b+.008,np.sin(2*np.pi*196*t)*np.exp(-t*30),.3);add('drum',t0+s*b+.008,nz(.16,26,1),.16)
@@ -100,14 +103,18 @@ if V==7:
     m1=[(75,.5),(74,.5),(72,1),(67,2),(75,.5),(74,.5),(72,1),(68,2),(70,1),(75,1),(79,2),(77,1.5),(74,.5),(70,2)]
     m2=[(80,1),(77,1),(72,2),(79,1),(75,1),(72,2),(72,1),(75,1),(79,1),(80,1),(77,1),(74,3)]
     m3=[(75,1.5),(72,1.5),(0,1),(74,1.5),(70,1.5),(0,1),(74,1),(79,1),(77,2),(75,2),(79,1),(0,1)]
+if V==8:
+    m1=[(76,2),(72,1),(0,1),(74,1.5),(71,.5),(67,2),(71,1),(74,1),(79,1.5),(0,.5),(76,3),(0,1)]
+    m2=[(77,1.5),(76,.5),(74,2),(71,1),(74,1),(77,1),(0,1),(76,2),(79,2),(72,3),(0,1)]
+    m3=[(81,2),(77,1),(74,1),(79,2),(76,2),(77,1),(76,1),(72,2),(74,2.5),(0,1.5)]
 def spil(t,m):                               # melodien på guitar i stedet for synth
     for n,d in m:
         if n:add('lead',t*b,pluck(n,min(2.6,d*b+.9),.35),.6);add('lead',t*b+.011,pluck(n+12,.8,.6),.12)
         t+=d
 assert all(sum(d for _,d in m)==16 for m in(m1,m2,m3))
 for i,m in enumerate((m1,m2,m1,m2,m3,m3)):
-    if V in(5,7):spil(16*i,m)
-    if V!=5:add('lead',16*i*b,lead(m),(.14 if V==7 else .30)*(.9 if i==5 else 1))
+    if V in(5,7,8):spil(16*i,m)
+    if V!=5:add('lead',16*i*b,lead(m),(.14 if V in(7,8) else .30)*(.9 if i==5 else 1))
 ix=np.arange(N)
 def chorus(x,depth=.0022,rate=.6,mix=.55):
     o=x.copy()
@@ -121,11 +128,11 @@ def verb(x,g):
 rms=lambda x:np.sqrt(np.mean(x**2))
 mix=.0
 for k,(g,lo,hi,c,v) in dict(gtr=(.100,170,5200,1,.45),keys=(.085,200,3000,1,.4),lead=(.085,250,4200,1,.5),bass=(.095,45,1400,0,0),drum=(.060,40,7000,0,.12)).items():
-    x=filt(bus[k],lo,hi);x=chorus(x) if c else x;x=verb(x,v) if v else x;mix=mix+x/rms(x)*g
+    x=filt(bus[k],lo,hi);x=chorus(x) if c else x;x=verb(x,v) if v else x;mix=mix+x/(rms(x) or 1)*g
 # båndoptager: langsom tone-vaklen og blød mætning
 q=ix+.0009*SR*np.sin(2*np.pi*round(.55*N/SR)*ix/N)+.00012*SR*np.sin(2*np.pi*round(6*N/SR)*ix/N);f=np.floor(q).astype(int);w=q-f;mix=mix[f%N]*(1-w)+mix[(f+1)%N]*w
 SLOW={1:75,2:70,3:82,4:94}.get(V,75)/92; M=int(round(N/SLOW)); q=np.arange(M)*N/M; f=np.floor(q).astype(int); w=q-f; mix=mix[f%N]*(1-w)+mix[(f+1)%N]*w; N=M
-if V<5:mix=filt(mix,170,2600 if V==4 else 1500)                       # dæmpet og varm: ingen dyb bas og ingen skarpe toner
+if V<5 or V==8:mix=filt(mix,120,3800) if V==8 else filt(mix,170,2600 if V==4 else 1500)                       # dæmpet og varm: ingen dyb bas og ingen skarpe toner
 else:                                        # "slowed + reverb": stort rum og en smal, telefon-agtig klang (kun klangen er målt på forbilledet)
     mix=verb(mix,.55)
     maal={71:-34,100:-27,141:-15.9,200:-11.3,283:-5.5,400:-6.5,566:-4.4,800:-17,1131:-20,1600:-19.3,2263:-20,3200:-24.6,4525:-38,6400:-52,9051:-62}
