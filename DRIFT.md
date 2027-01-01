@@ -70,6 +70,7 @@ En del af den daglige runde, for hver kanal der kører. Følg `.claude/skills/yt
 - Første billede skal vise det mærkeligste øjeblik, også uden lyd.
 - Billedet skal vise det, der bliver sagt. Nævnes en hund, skal man se en hund.
 - Tal 25. dec 2026 for korte videoer: In This Town har 203 visninger på en typisk video, Stickmind 36 (med den gamle stickman-stil). Fra 28. dec 2026 er Stickmind i den nye 3D-stil; sammenlign kun nye videoer med hinanden.
+- 1. jan: på begge kanaler vinder det, man kan se ske med en selv eller én man holder af, over en ting eller regel, der forsvinder.
 
 ## Når en ny kanal skal på
 1. Lav en mappe med `config.json` (`"paused": true` fra start), `queue/`, `done/`, `state.json`, `LÆSMIG.md` og `laering.md`.
@@ -78,4 +79,3 @@ En del af den daglige runde, for hver kanal der kører. Følg `.claude/skills/yt
 4. Lav en prøvevideo uden upload, vis Malthe den, og slå først kanalen til efter et ja. Sæt den så til "kører" i tabellen øverst.
 
 Instagram kræver en professionel konto, der er koblet til Facebook-siden, før videoer kan lægges op automatisk.
-- 1. jan: på begge kanaler vinder det, man kan se ske med en selv eller én man holder af, over en ting eller regel, der forsvinder.
