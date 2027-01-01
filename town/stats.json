@@ -1,14 +1,14 @@
 {
- "updated": "2027-01-01T10:59:43.576Z",
+ "updated": "2027-01-01T12:18:31.196Z",
  "videos": [
   {
    "id": "9GOo0caiQ8M",
    "title": "The Mayor Is STUCK on the Wall! 🧱",
-   "published": "2027-01-01T11:00:00Z",
-   "privacy": "private",
+   "published": "2027-01-01T11:00:37Z",
+   "privacy": "public",
    "duration": "PT30S",
-   "views": 0,
-   "likes": 0,
+   "views": 208,
+   "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-v20261231-wall-mayor-A.json"
   },
@@ -18,8 +18,8 @@
    "published": "2027-01-01T09:00:12Z",
    "privacy": "public",
    "duration": "PT39S",
-   "views": 81,
-   "likes": 3,
+   "views": 87,
+   "likes": 4,
    "comments": 0,
    "script": "done/2026-12-24-v20261231-two-moms-A.json"
   },
@@ -29,8 +29,8 @@
    "published": "2026-12-31T23:00:04Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 678,
-   "likes": 10,
+   "views": 711,
+   "likes": 11,
    "comments": 0,
    "script": "done/2026-12-24-v20261231-dad-gold-A.json"
   },
@@ -72,7 +72,7 @@
    "published": "2026-12-31T11:00:15Z",
    "privacy": "public",
    "duration": "PT39S",
-   "views": 265,
+   "views": 278,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-z1-giant-dog-B.json"
@@ -83,7 +83,7 @@
    "published": "2026-12-31T09:00:00Z",
    "privacy": "public",
    "duration": "PT38S",
-   "views": 312,
+   "views": 319,
    "likes": 3,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-stolen-nope-A.json"
@@ -127,7 +127,7 @@
    "published": "2026-12-30T11:00:14Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 1000,
+   "views": 1001,
    "likes": 13,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-dog-mayor-A.json"
@@ -148,7 +148,7 @@
    "published": "2026-12-30T09:00:13Z",
    "privacy": "public",
    "duration": "PT39S",
-   "views": 988,
+   "views": 992,
    "likes": 7,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-dad-ceiling-A.json"
@@ -4696,6 +4696,6 @@
   "viewCount": "70648",
   "subscriberCount": "95",
   "hiddenSubscriberCount": false,
-  "videoCount": "97"
+  "videoCount": "98"
  }
 }
