@@ -1,14 +1,36 @@
 {
- "updated": "2027-01-01T12:18:31.196Z",
+ "updated": "2027-01-01T18:18:10.393Z",
  "videos": [
+  {
+   "id": "UigPE0zeKo0",
+   "title": "My Dad Is BLOWING Away! 🌬️",
+   "published": "2027-01-01T19:00:00Z",
+   "privacy": "private",
+   "duration": "PT32S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-24-v20270101-blown-dad-A.json"
+  },
+  {
+   "id": "VZD6BxZbVa0",
+   "title": "My Dad Is STUCK Copying Me! 🪞",
+   "published": "2027-01-01T17:00:05Z",
+   "privacy": "public",
+   "duration": "PT37S",
+   "views": 761,
+   "likes": 11,
+   "comments": 0,
+   "script": "done/2026-12-24-v20261231-z-dad-copy-B.json"
+  },
   {
    "id": "9GOo0caiQ8M",
    "title": "The Mayor Is STUCK on the Wall! 🧱",
    "published": "2027-01-01T11:00:37Z",
    "privacy": "public",
    "duration": "PT30S",
-   "views": 208,
-   "likes": 1,
+   "views": 1131,
+   "likes": 5,
    "comments": 0,
    "script": "done/2026-12-24-v20261231-wall-mayor-A.json"
   },
@@ -18,8 +40,8 @@
    "published": "2027-01-01T09:00:12Z",
    "privacy": "public",
    "duration": "PT39S",
-   "views": 87,
-   "likes": 4,
+   "views": 248,
+   "likes": 7,
    "comments": 0,
    "script": "done/2026-12-24-v20261231-two-moms-A.json"
   },
@@ -29,8 +51,8 @@
    "published": "2026-12-31T23:00:04Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 711,
-   "likes": 11,
+   "views": 787,
+   "likes": 13,
    "comments": 0,
    "script": "done/2026-12-24-v20261231-dad-gold-A.json"
   },
@@ -40,7 +62,7 @@
    "published": "2026-12-31T19:00:34Z",
    "privacy": "public",
    "duration": "PT38S",
-   "views": 269,
+   "views": 267,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-z3-glitter-mom-B.json"
@@ -51,7 +73,7 @@
    "published": "2026-12-31T17:00:10Z",
    "privacy": "public",
    "duration": "PT36S",
-   "views": 1034,
+   "views": 1026,
    "likes": 4,
    "comments": 1,
    "script": "done/2026-12-24-v20261230-z2-vanish-grandpa-A.json"
@@ -62,7 +84,7 @@
    "published": "2026-12-31T13:02:41Z",
    "privacy": "public",
    "duration": "PT4M6S",
-   "views": 6,
+   "views": 4,
    "likes": 0,
    "comments": 0
   },
@@ -72,7 +94,7 @@
    "published": "2026-12-31T11:00:15Z",
    "privacy": "public",
    "duration": "PT39S",
-   "views": 278,
+   "views": 297,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-z1-giant-dog-B.json"
@@ -83,8 +105,8 @@
    "published": "2026-12-31T09:00:00Z",
    "privacy": "public",
    "duration": "PT38S",
-   "views": 319,
-   "likes": 3,
+   "views": 375,
+   "likes": 5,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-stolen-nope-A.json"
   },
@@ -94,8 +116,8 @@
    "published": "2026-12-30T23:00:08Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 622,
-   "likes": 11,
+   "views": 639,
+   "likes": 13,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-soup-ban-A.json"
   },
@@ -127,7 +149,7 @@
    "published": "2026-12-30T11:00:14Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 1001,
+   "views": 1000,
    "likes": 13,
    "comments": 0,
    "script": "done/2026-12-24-v20261229-dog-mayor-A.json"
@@ -175,7 +197,7 @@
    "published": "2026-12-29T19:00:37Z",
    "privacy": "public",
    "duration": "PT41S",
-   "views": 1001,
+   "views": 1002,
    "likes": 9,
    "comments": 0,
    "avgViewSec": 22,
@@ -191,7 +213,7 @@
    "published": "2026-12-29T17:00:02Z",
    "privacy": "public",
    "duration": "PT43S",
-   "views": 1179,
+   "views": 1178,
    "likes": 15,
    "comments": 0,
    "avgViewSec": 28,
@@ -720,7 +742,7 @@
    "published": "2026-12-28T09:00:13Z",
    "privacy": "public",
    "duration": "PT54S",
-   "views": 1279,
+   "views": 1283,
    "likes": 19,
    "comments": 0,
    "avgViewSec": 31,
@@ -926,7 +948,7 @@
    "published": "2026-12-27T07:00:23Z",
    "privacy": "public",
    "duration": "PT57S",
-   "views": 1019,
+   "views": 1020,
    "likes": 11,
    "comments": 0,
    "avgViewSec": 34,
@@ -4693,9 +4715,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "70648",
-  "subscriberCount": "95",
+  "viewCount": "72198",
+  "subscriberCount": "97",
   "hiddenSubscriberCount": false,
-  "videoCount": "98"
+  "videoCount": "99"
  }
 }
