@@ -1,0 +1,21 @@
+name: blok-test
+on: { push: { branches: [blok-test] } }
+permissions: { contents: write, actions: read }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: site }
+      - uses: actions/download-artifact@v4
+        with: { pattern: '{stemme,billeder-*}', path: dele, run-id: 53312619328, github-token: '${{ github.token }}' }
+      - run: |
+          pip install -q --break-system-packages pillow
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          cd site
+          mkdir ../billeder && for d in ../dele/billeder-*; do cp "$d"/* ../billeder/; done
+          time python3 blok/saml.py ../dele/stemme/tl.json ../billeder raw.mp4
+          node auto/mix.cjs raw.mp4 kanal/queue/2026-12-24-v20270102-graa-1.json ../video.mp4 stick
+          cd .. && node site/auto/check.cjs video.mp4 short
+          mkdir ud && cp video.mp4 video.check.jpg ud/ && cd ud && git init -q && git add -A && git -c user.name=t -c user.email=t@users.noreply.github.com commit -qm ud
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" HEAD:refs/heads/blok-test-ud
