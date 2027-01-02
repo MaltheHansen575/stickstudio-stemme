@@ -1,13 +1,35 @@
 {
- "updated": "2027-01-02T12:18:10.330Z",
+ "updated": "2027-01-02T18:18:46.849Z",
  "videos": [
+  {
+   "id": "W93SD-8w9ic",
+   "title": "Grandma's Soup FLIPPED the Mayor! 🍲",
+   "published": "2027-01-02T19:00:00Z",
+   "privacy": "private",
+   "duration": "PT31S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "script": "done/2026-12-24-v20270102-upside-mayor-B.json"
+  },
+  {
+   "id": "4A2Y4Pr9PxM",
+   "title": "My Mom Is Just a DRESS Now! 👗",
+   "published": "2027-01-02T17:00:01Z",
+   "privacy": "public",
+   "duration": "PT30S",
+   "views": 525,
+   "likes": 2,
+   "comments": 0,
+   "script": "done/2026-12-24-v20270102-invisible-mom-A.json"
+  },
   {
    "id": "t_GCIPsAimQ",
    "title": "My Grandpa Can't Stop FLYING! 🦸",
    "published": "2027-01-02T11:00:18Z",
    "privacy": "public",
    "duration": "PT36S",
-   "views": 27,
+   "views": 59,
    "likes": 1,
    "comments": 0,
    "script": "done/2026-12-24-v20270102-super-grandpa-A.json"
@@ -18,7 +40,7 @@
    "published": "2027-01-02T09:00:01Z",
    "privacy": "public",
    "duration": "PT30S",
-   "views": 46,
+   "views": 56,
    "likes": 0,
    "comments": 0,
    "script": "done/2026-12-24-v20270101-rainbow-mom-B.json"
@@ -29,7 +51,7 @@
    "published": "2027-01-01T23:00:19Z",
    "privacy": "public",
    "duration": "PT33S",
-   "views": 882,
+   "views": 887,
    "likes": 4,
    "comments": 0,
    "script": "done/2026-12-24-v20270101-giant-grandma-A.json"
@@ -50,7 +72,7 @@
    "published": "2027-01-01T19:00:22Z",
    "privacy": "public",
    "duration": "PT32S",
-   "views": 876,
+   "views": 873,
    "likes": 2,
    "comments": 0,
    "script": "done/2026-12-24-v20270101-blown-dad-A.json"
@@ -61,7 +83,7 @@
    "published": "2027-01-01T17:00:05Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 1173,
+   "views": 1164,
    "likes": 8,
    "comments": 0,
    "script": "done/2026-12-24-v20261231-z-dad-copy-B.json"
@@ -72,7 +94,7 @@
    "published": "2027-01-01T11:00:37Z",
    "privacy": "public",
    "duration": "PT30S",
-   "views": 1223,
+   "views": 1228,
    "likes": 5,
    "comments": 0,
    "script": "done/2026-12-24-v20261231-wall-mayor-A.json"
@@ -83,7 +105,7 @@
    "published": "2027-01-01T09:00:12Z",
    "privacy": "public",
    "duration": "PT39S",
-   "views": 868,
+   "views": 864,
    "likes": 12,
    "comments": 0,
    "script": "done/2026-12-24-v20261231-two-moms-A.json"
@@ -94,7 +116,7 @@
    "published": "2026-12-31T23:00:04Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 1095,
+   "views": 1094,
    "likes": 16,
    "comments": 0,
    "script": "done/2026-12-24-v20261231-dad-gold-A.json"
@@ -137,7 +159,7 @@
    "published": "2026-12-31T11:00:15Z",
    "privacy": "public",
    "duration": "PT39S",
-   "views": 513,
+   "views": 529,
    "likes": 3,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-z1-giant-dog-B.json"
@@ -149,7 +171,7 @@
    "privacy": "public",
    "duration": "PT38S",
    "views": 720,
-   "likes": 9,
+   "likes": 10,
    "comments": 0,
    "script": "done/2026-12-24-v20261230-stolen-nope-A.json"
   },
@@ -159,7 +181,7 @@
    "published": "2026-12-30T23:00:08Z",
    "privacy": "public",
    "duration": "PT37S",
-   "views": 822,
+   "views": 813,
    "likes": 17,
    "comments": 3,
    "avgViewSec": 22,
@@ -191,7 +213,7 @@
    "published": "2026-12-30T17:00:18Z",
    "privacy": "public",
    "duration": "PT48S",
-   "views": 1009,
+   "views": 1010,
    "likes": 6,
    "comments": 3,
    "avgViewSec": 29,
@@ -270,7 +292,7 @@
    "published": "2026-12-29T19:00:37Z",
    "privacy": "public",
    "duration": "PT41S",
-   "views": 1004,
+   "views": 1009,
    "likes": 9,
    "comments": 0,
    "avgViewSec": 22,
@@ -2979,7 +3001,7 @@
    "published": "2026-12-25T15:06:23Z",
    "privacy": "public",
    "duration": "PT1M13S",
-   "views": 1143,
+   "views": 1146,
    "likes": 16,
    "comments": 0,
    "avgViewSec": 42,
@@ -3989,7 +4011,7 @@
    "published": "2026-12-20T21:21:34Z",
    "privacy": "public",
    "duration": "PT55S",
-   "views": 1182,
+   "views": 1184,
    "likes": 12,
    "comments": 0,
    "avgViewSec": 29,
@@ -4788,9 +4810,9 @@
  ],
  "errors": [],
  "channel": {
-  "viewCount": "76535",
-  "subscriberCount": "99",
+  "viewCount": "78477",
+  "subscriberCount": "100",
   "hiddenSubscriberCount": false,
-  "videoCount": "104"
+  "videoCount": "105"
  }
 }
