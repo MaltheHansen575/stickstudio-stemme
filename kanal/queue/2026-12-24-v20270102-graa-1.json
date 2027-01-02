@@ -1,0 +1,490 @@
+{
+ "v": "am_michael",
+ "l": "en",
+ "st": "blok",
+ "rate": 1.08,
+ "speed": 1,
+ "music": "In This Town Lanterns",
+ "ti": "In This Town You Lose Your Color When Your Heart Breaks (Part 1)",
+ "cast": {
+  "noah": "jax",
+  "ivy": "mia",
+  "mara": "nora",
+  "baker": "lunchlady",
+  "wife": "mom"
+ },
+ "b": [
+  [
+   "In this town, when somebody breaks your heart, you lose your color.",
+   "heart color",
+   "",
+   {
+    "at": "street",
+    "shots": [
+     {
+      "cam": "fly",
+      "w": 0.55,
+      "who": {
+       "baker": "x=1.3 y=18",
+       "wife": "x=-1.4 y=18"
+      },
+      "crowd": 1
+     },
+     {
+      "cam": "close",
+      "w": 0.45,
+      "who": {
+       "kai": "gray=0>1 face=smile>sad>cry nod=0>10"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "The baker lost his for a week.",
+   "baker",
+   "",
+   {
+    "at": "bakery",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": {
+       "baker": "gray=1 face=sad arm=hold nod=8"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Then his wife came home, and he turned so pink we thought he was sick.",
+   "pink",
+   "",
+   {
+    "at": "bakery",
+    "shots": [
+     {
+      "cam": "two",
+      "w": 0.55,
+      "who": {
+       "baker": "x=-1.3 turn=58 gray=1>0 face=shock>love arm=hug",
+       "wife": "x=3>1.3 turn=-58 face=laugh arm=hug"
+      }
+     },
+     {
+      "cam": "close:baker",
+      "w": 0.45,
+      "who": {
+       "baker": "face=love"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "It always comes back.",
+   "always",
+   "",
+   {
+    "at": "street",
+    "shots": [
+     {
+      "cam": "two",
+      "who": {
+       "pizza_guy": "x=-2 armL=wave face=laugh turn=10",
+       "grandma": "x=2 turn=-10"
+      },
+      "crowd": 1
+     }
+    ]
+   }
+  ],
+  [
+   "Mine never did.",
+   "never",
+   "",
+   {
+    "at": "street",
+    "shots": [
+     {
+      "cam": "close",
+      "who": {
+       "noah": "gray=1 face=sad"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "I've been gray for four years.",
+   "gray four",
+   "",
+   {
+    "at": "kitchen",
+    "shots": [
+     {
+      "cam": "wide",
+      "w": 0.55,
+      "who": {
+       "noah": "sit gray=1 face=sad arm=hold nod=10"
+      }
+     },
+     {
+      "cam": "medium",
+      "w": 0.45,
+      "who": {
+       "noah": "sit gray=1 face=sad>blink nod=8"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Her name was Mara. She left on a Sunday, and the red went first.",
+   "Mara red",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "close",
+      "w": 0.3,
+      "who": {
+       "mara": "turn=6 face=love>smile"
+      }
+     },
+     {
+      "cam": "wide:noah",
+      "w": 0.4,
+      "who": {
+       "noah": "x=-1.8 turn=150 face=sad armR=reach",
+       "mara": "x=2.6 y=0>6 turn=170 walk hold=suitcase"
+      }
+     },
+     {
+      "cam": "close",
+      "w": 0.3,
+      "who": {
+       "noah": "face=sad gray=0>.45"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Then the blue. Then everything.",
+   "blue everything",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "close",
+      "who": {
+       "noah": "face=sad>cry gray=.45>1"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "People stopped looking at me. Nobody looks at gray things.",
+   "gray",
+   "",
+   {
+    "at": "street",
+    "shots": [
+     {
+      "cam": "high",
+      "w": 0.55,
+      "who": {
+       "noah": "gray=1 face=sad"
+      },
+      "crowd": 1
+     },
+     {
+      "cam": "low",
+      "w": 0.45,
+      "who": {
+       "noah": "gray=1 face=sad"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "So every evening, I sat on the same bench, and watched a sunset I couldn't feel.",
+   "bench sunset",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "back",
+      "w": 0.5,
+      "who": {
+       "noah": "sit x=-2.05 gray=1 face=sad"
+      }
+     },
+     {
+      "cam": "close",
+      "w": 0.5,
+      "who": {
+       "noah": "sit x=-2.05 gray=1 face=sad"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Until someone sat down next to me.",
+   "someone",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "two",
+      "who": {
+       "noah": "sit x=-2.05 gray=1 face=sad>shock look=0>28",
+       "ivy": "x=6>2.3 y=-2.6>-1.6 turn=-60>-10 walk"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Is this seat taken?",
+   "",
+   "",
+   {
+    "at": "park",
+    "voice": "af_heart",
+    "who": "Ivy",
+    "shots": [
+     {
+      "cam": "close",
+      "who": {
+       "ivy": "face=smile talk armL=reach"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "She had the brightest yellow sweater I had ever seen.",
+   "yellow",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "close:ivy",
+      "w": 0.5,
+      "who": {
+       "noah": "sit x=-2.05 gray=1",
+       "ivy": "sit x=2.05 face=smile>laugh look=-10"
+      }
+     },
+     {
+      "cam": "low:ivy",
+      "w": 0.5,
+      "who": {
+       "noah": "sit x=-2.05 gray=1",
+       "ivy": "sit x=2.05 arm=up face=laugh"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "She talked about clouds. And soup. And a goose she hated.",
+   "clouds soup goose",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "two",
+      "w": 0.6,
+      "who": {
+       "noah": "sit x=-2.05 gray=1 face=neutral look=18",
+       "ivy": "sit x=2.05 talk armR=talk look=-22"
+      }
+     },
+     {
+      "cam": "goose",
+      "w": 0.4
+     }
+    ]
+   }
+  ],
+  [
+   "She never once asked why I was gray.",
+   "gray",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "close:noah",
+      "who": {
+       "noah": "sit x=-2.05 gray=1 face=neutral>smile look=0>25",
+       "ivy": "sit x=2.05"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "She came back the next day. And the next.",
+   "next",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "two",
+      "w": 0.5,
+      "who": {
+       "noah": "sit x=-2.05 gray=1 hold=mug look=12",
+       "ivy": "sit x=2.05 holdL=mug talk look=-12"
+      }
+     },
+     {
+      "cam": "back",
+      "w": 0.5,
+      "who": {
+       "noah": "sit x=-2.05 gray=1 tilt=8",
+       "ivy": "sit x=2.05 tilt=-10"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Then one evening, I laughed.",
+   "laughed",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "close:noah",
+      "who": {
+       "noah": "sit x=-2.05 gray=1 face=laugh",
+       "ivy": "sit x=2.05"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "And she stopped talking.",
+   "stopped",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "close:ivy",
+      "who": {
+       "noah": "sit x=-2.05 gray=1",
+       "ivy": "sit x=2.05 face=shock look=-18"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Noah. Your hand.",
+   "hand",
+   "",
+   {
+    "at": "park",
+    "voice": "af_heart",
+    "who": "Ivy",
+    "shots": [
+     {
+      "cam": "two",
+      "who": {
+       "noah": "sit x=-2.05 gray=1 handR=1 look=20 face=neutral armR=see",
+       "ivy": "sit x=2.05 talk face=shock armL=point look=-22"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "I looked down. My hand had its color back.",
+   "hand color",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "hand",
+      "who": {
+       "noah": "sit x=-2.05 gray=1 handR=0>1 armR=see face=shock nod=14"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "I was so happy, I almost didn't see it.",
+   "happy",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "close:noah",
+      "who": {
+       "noah": "sit x=-2.05 gray=1 handR=1 armR=up face=love>laugh",
+       "ivy": "sit x=2.05"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Hers had just turned gray.",
+   "gray",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "hand",
+      "w": 0.5,
+      "who": {
+       "ivy": "sit x=2.05 handL=1>0 armL=see face=sad nod=14"
+      }
+     },
+     {
+      "cam": "close:ivy",
+      "w": 0.5,
+      "who": {
+       "ivy": "sit x=2.05 handL=0 armL=see face=sad>cry"
+      }
+     }
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "In This Town, Heartbreak Turns You GRAY 💔 (Part 1)",
+  "description": "In this town, when somebody breaks your heart, you lose your color. Noah has been gray for four years, until a girl in a yellow sweater sits down next to him.\n\nA love story in three parts. Part 2 is on the channel.\n#inthistown #lovestory #animation",
+  "tags": [
+   "in this town",
+   "love story",
+   "sad love story",
+   "animated story",
+   "animation",
+   "shorts",
+   "roblox story"
+  ],
+  "categoryId": "1"
+ }
+}

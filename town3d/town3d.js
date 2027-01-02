@@ -24,7 +24,6 @@ const hemi = new THREE.HemisphereLight(0xdfefff, 0x7a9a5a, 1.6); scene.add(hemi)
 const sun = new THREE.DirectionalLight(0xfff2dd, 2.6); sun.castShadow = true;
 sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -22, right: 22, top: 22, bottom: -22, near: 1, far: 140 });
 sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.03; scene.add(sun, sun.target);
-const lan = new THREE.PointLight(0xffc28a, 0, 9, 1.5); scene.add(lan); // lyset fra en tændt lanterne
 const spot = new THREE.PointLight(0xffd59a, 0, 14, 1.6); scene.add(spot);
 
 const M = {}; const mat = (c, o = {}) => M[c + JSON.stringify(o)] ||= new THREE.MeshStandardMaterial({ color: c, roughness: .7, metalness: 0, ...o });
@@ -49,7 +48,6 @@ function faceTex(kind, skin, x = '') {
   const el = (x, y, rx, ry, col) => { g.fillStyle = col; g.beginPath(); g.ellipse(x, y, rx, ry, 0, 0, 7); g.fill() };
   g.globalAlpha = .28; el(46, 168, 24, 15, '#ff5a4a'); el(210, 168, 24, 15, '#ff5a4a'); g.globalAlpha = 1;
   if (x === 'fregner') [[36, 158], [50, 166], [62, 156], [194, 156], [206, 166], [220, 158]].forEach(([a, b]) => el(a, b, 3.4, 3.4, '#b8693c'));
-  if (x === 'vipper') [[54, 104], [202, 152]].forEach(([a, b]) => { const q = a < b ? -1 : 1; line(7, '#2a1710', a + q * 2, 116, a + q * 15, 104); line(7, '#2a1710', a - q * 6, 101, a + q * 7, 86) });
   if (x === 'rynker') { g.globalAlpha = .45; line(4, '#8a5a40', 70, 40, 128, 32, 186, 40); line(4, '#8a5a40', 80, 56, 128, 49, 176, 56); line(4, '#8a5a40', 32, 134, 24, 142, 20, 152); line(4, '#8a5a40', 224, 134, 232, 142, 236, 152); g.globalAlpha = 1 }
   const eyes = (r = 1, iris = '#5a3418') => [80, 176].forEach(x => { el(x, 122, 21 * r, 25 * r, '#ffffff'); el(x, 124, 14, 17, iris); el(x, 125, 8, 10, '#0d0d0d'); el(x + 5, 117, 4.5, 5, '#ffffff') });
   const brows = (a, b, y = 84) => { line(10, '#3a2214', 54, y + a, 104, y + b); line(10, '#3a2214', 202, y + a, 152, y + b) };
@@ -86,9 +84,6 @@ const shade = (c, k) => '#' + new THREE.Color(c).multiplyScalar(k).getHexString(
 // små pynteting uden skygge, så de er billige at tegne
 const bit = (w, h, d, c, r = 0) => { const m = box(w, h, d, c, r); m.castShadow = false; return m };
 function tag(txt, w, h, bg, fg) { const c = document.createElement('canvas'); c.width = 256; c.height = Math.round(256 * h / w); const g = c.getContext('2d'); if (bg) { g.fillStyle = bg; g.fillRect(0, 0, 256, c.height) } let z = c.height * .8; do g.font = `800 ${z}px Cap`; while (g.measureText(txt).width > 236 && (z -= 2) > 8); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = fg; g.fillText(txt, 128, c.height * .54); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshStandardMaterial({ map: t, roughness: .8, transparent: !bg })) }
-// papskilt med håndskrevet tekst, | er linjeskift
-function signBoard(txt) { const c = document.createElement('canvas'); c.width = 768; c.height = 448; const g = c.getContext('2d'), L = txt.replace(/_/g, ' ').split('|'); g.fillStyle = '#fff6df'; g.fillRect(0, 0, 768, 448); let z = L.length > 1 ? 170 : 220; do g.font = `800 ${z}px Cap`; while (L.some(l => g.measureText(l).width > 700) && (z -= 4) > 20);
-  g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#23202b'; L.forEach((l, i) => g.fillText(l, 384, 234 + (i - (L.length - 1) / 2) * z * 1.1)); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; const f = new THREE.Mesh(new THREE.PlaneGeometry(1.5, .875), new THREE.MeshStandardMaterial({ map: t, roughness: .9, emissive: '#ffffff', emissiveMap: t, emissiveIntensity: .25 })), o = new THREE.Group(); o.add(box(1.58, .95, .05, '#b98a55', .02), at(f, 0, 0, .03)); return o }
 function makeChar(kind0, seed, mods = {}, lite = false) {
   const who = PEOPLE[kind0], kind = who ? who.base : kind0, skinM = [], hairM = [];
   // navngivne personer har altid samme tøj og hår; kun tilfældige folk skifter
@@ -113,7 +108,7 @@ function makeChar(kind0, seed, mods = {}, lite = false) {
   [armL, armR].forEach((g, i) => { g.position.set((i ? 1 : -1) * (tw / 2 + .22), lh + th - .08, 0); const a = at(box(.42, .9, .42, L.coat ? '#ffffff' : L.shirt), 0, -.37, 0); g.add(a); const hand = at(box(.4, .2, .4, L.skin), 0, -.78, 0); skinM.push(hand); g.add(hand); g.add(at(box(.46, .1, .46, L.cuff || (L.coat ? '#dfe5ea' : inner || L.shirt), .03), 0, -.66, 0)); body.add(g) });
   neck.position.set(0, lh + th, 0); neck.scale.setScalar(1.3); body.add(neck);
   const hs = .56, head = box(hs, hs, hs, L.skin, .1); head.position.y = hs / 2 + .02; neck.add(head);
-  const fx = kind === 'hero' ? 'fregner' : kind === 'old' ? 'rynker' : L.lash ? 'vipper' : '';
+  const fx = kind === 'hero' ? 'fregner' : kind === 'old' ? 'rynker' : '';
   const face = new THREE.Mesh(new THREE.PlaneGeometry(hs * .86, hs * .86), new THREE.MeshStandardMaterial({ map: faceTex('smile', L.skin, fx), roughness: .8 }));
   face.position.set(0, hs / 2 + .02, hs / 2 + .002); neck.add(face); skinM.push(head, face);
   const hy = hs + .02;
@@ -160,9 +155,7 @@ function makeChar(kind0, seed, mods = {}, lite = false) {
   if (mods.glass) [...skinM, ...hairM].forEach(m => m.visible = false);
   if (mods.bald) { hairM.forEach(m => m.visible = false); neck.children.filter(m => m.position.y >= hy - .03).forEach(m => m.visible = false); neck.add(at(box(hs + .01, .1, hs + .01, L.skin, .05), 0, hy - .02, 0)) }
   // bighair: en kæmpe manke og et skæg af totter. =cut: totterne klippes af én efter én og falder til jorden. =short: allerede klippet
-  let locks = null, lantern = null;
-  if (mods.sign) body.add(at(signBoard(String(mods.sign)), 0, lh + th * .55, 1.08));
-  if (mods.frosting) [[-.17, .42, .12], [.2, .2, .14], [-.02, .5, .16], [.14, .44, .08], [-.2, .14, .1]].forEach(([x, y, w], k) => neck.add(at(bit(w, w * .8, .06, k % 2 ? '#ff9fc4' : '#ffffff', .03), x, y, hs / 2 + .02)));
+  let locks = null;
   if (mods.bighair) { hairM.forEach(m => m.visible = false); locks = []; const v = mods.bighair, H = rnd(seed + 77);
     const lock = (w, h, d, x, y, z, keep) => { if (v === 'short' && !keep) return; const m = box(w, h, d, H() < .3 ? shade(L.hairC, 1.18) : L.hairC, .08); m.position.set(x + (H() - .5) * .05, y, z); m.rotation.set((H() - .5) * .3, H() * .6, (H() - .5) * .4); neck.add(m); if (!keep) locks.push({ m, y, r: m.rotation.z, o: H() }) };
     for (let k = 0; k < 9; k++) lock(.24, .14, .24, -.2 + (k % 3) * .2, hy + .03, -.2 + Math.floor(k / 3) * .2, true);
@@ -174,9 +167,9 @@ function makeChar(kind0, seed, mods = {}, lite = false) {
   if (mods.cape) { legL.visible = legR.visible = false; const hh = lh + th - .45, cy = .45 + hh / 2, c = new THREE.Mesh(new THREE.CylinderGeometry(.34, 1.1, hh, 16), mat('#f4f6f8')); c.position.y = cy; c.scale.z = .62; body.add(c); for (let k = 0; k < 8; k++) { const st = new THREE.Mesh(new THREE.CylinderGeometry(.345, 1.115, hh, 4, 1, true, k * Math.PI / 4, .2), mat('#e3311b')); st.position.y = cy; st.scale.z = .62; body.add(st) } }
   if (mods.pack) { body.add(at(box(.7, .85, .4, '#8b5a2b', .08), 0, lh + th * .55, -d / 2 - .2)); [[-.15, .5], [.16, .56], [0, .7]].forEach(([x, y]) => body.add(at(box(.3, .26, .3, '#8f979e', .08), x, lh + th * .55 + y, -d / 2 - .2))) }
   if (mods.hold && KIT.holds[mods.hold]) { const o = KIT.holds[mods.hold]();
-    if (BIG.includes(mods.hold)) body.add(at(o, 0, lh + th * (mods.hold === 'cake' ? .08 : .5), .72)); else { o.rotation.x = Math.PI / 2; armR.add(at(o, 0, -.92, .1)); if (o.userData.lit) lantern = o } }
+    if (BIG.includes(mods.hold)) body.add(at(o, 0, lh + th * .5, .72)); else { o.rotation.x = Math.PI / 2; armR.add(at(o, 0, -.92, .1)) } }
   root.scale.setScalar(s);
-  return { root, body, legL, legR, armL, armR, neck, face, L, kid, kind, mane, locks, lantern, s, expr: 'smile', setFace(k) { if (k !== this.expr) { this.expr = k; face.material.map = faceTex(k, L.skin, fx); face.material.needsUpdate = true } } };
+  return { root, body, legL, legR, armL, armR, neck, face, L, kid, kind, mane, locks, s, expr: 'smile', setFace(k) { if (k !== this.expr) { this.expr = k; face.material.map = faceTex(k, L.skin, fx); face.material.needsUpdate = true } } };
 }
 function makeDog(seed, mods = {}, biscuit) {
   const R = rnd(seed + 5), c = biscuit ? '#e8a04a' : ['#c8874a', '#f2e2c4', '#3b2a20', '#9a9a9a'][Math.floor(R() * 4)];
@@ -287,7 +280,6 @@ function setEnv(sc, P) {
   WORLD.show(scene, w, { night: sc.night, mood: sc.mood, sky: sc.sky, landmark: sc.landmark, nomoon: sc.nomoon, eyes: sc.eyes, near: sc.near, x: P.x > 200 ? 0 : P.x });
   hemi.intensity = night ? 1.7 : danger ? 1.5 : 2; hemi.color.set(night ? 0x6f8cff : danger ? 0xffb0a0 : 0xe6f2ff); hemi.groundColor.set(night ? 0x2a2f5a : theme(w).ground);
   sun.intensity = night ? 1.3 : danger ? 2 : 3; sun.color.set(night ? 0x9fb8ff : danger ? 0xffa27a : 0xfff0d2);
-  if (sc.sky === 'dusk' && !night) { hemi.intensity = 2.3; hemi.color.set(0xffd6dc); hemi.groundColor.set(0xd99a86); sun.intensity = 2.8; sun.color.set(0xff9f5c) }
   roomWin.material.color.set(night ? 0x1c2f78 : 0x7cc8ff);
 }
 
@@ -366,15 +358,13 @@ function actorFrame(c, b, t) {
   r.position.copy(c.base); r.rotation.set(0, c.ry, 0);
   if (moving) { r.position.x += (m.frozen ? .5 : 2.5) - pdt * (c.act === 'run' ? 3.2 : 1.3); r.rotation.y = -.85 }
   let face = pose(ch, c.act, pt, c.ph); if (ch.dog) { if (m.say) ch.body.position.y += Math.abs(Math.sin(t * 9)) * .06 } else {
-    if (m.sign) ch.armL.rotation.set(-1.2, 0, .1), ch.armR.rotation.set(-1.2, 0, -.1); else if (m.hold) { if (BIG.includes(m.hold)) ch.armL.rotation.set(-1.15, 0, .12), ch.armR.rotation.set(-1.15, 0, -.12); else if (!['cheer', 'panic', 'point'].includes(c.act)) ch.armR.rotation.set(-1.25 + Math.sin(pt * 3) * .12, 0, .05) }
+    if (m.hold) { if (BIG.includes(m.hold)) ch.armL.rotation.set(-1.15, 0, .12), ch.armR.rotation.set(-1.15, 0, -.12); else if (!['cheer', 'panic', 'point'].includes(c.act)) ch.armR.rotation.set(-1.25 + Math.sin(pt * 3) * .12, 0, .05) }
     if (m.float && m.ladder) r.position.y = c.base.y + +m.float; else if (m.float) { const h = +m.float || 1; r.position.y = c.base.y + h + Math.sin(pt * 2.1 + c.ph) * .1; if (!['walk', 'run', 'sit'].includes(c.act)) { ch.legL.rotation.x = Math.sin(pt * 2.6 + c.ph) * .3 + .15; ch.legR.rotation.x = Math.sin(pt * 2.6 + c.ph + 1.6) * .3 + .15 } if (!m.blow) r.rotation.z = Math.sin(pt * 1.5 + c.ph) * .07 }
     if (m.upside) { r.rotation.z = Math.PI; r.position.y += 2.5 * ch.s }
     if (m.blow) { const u = ease(dt / .5); r.rotation.z = -.55 * u + Math.sin(t * 9 + c.ph) * .12; r.position.x += u * .5 + dt * (+m.blow || .5) }
     if (m.wall) { const w = String(m.wall), L = w[0] !== 'R', h = parseFloat(w.slice(1)) || 2.6, go = c.act === 'walk' ? dt * .45 : c.act === 'run' ? dt * 1.3 : 0; r.position.set(b.P.x + (L ? -1 : 1) * WALLX, h + go, b.P.z + .55); r.rotation.set(0, 0, (L ? -1 : 1) * Math.PI / 2) }
     if (ch.mane) { const v = String(m.hair); ch.mane.forEach((mm, k) => { if (v === 'rainbow') HC.setHSL((k / 5 + t * .35) % 1, .9, .55); else if (v === 'mood' || v === 'true') HC.setHSL(MOOD[Math.floor((t - b.start) * 1.1 + c.ph * 1.7) % 6], .9, .52); else if (v === 'gold') HC.set(Math.sin(t * 9) > 0 ? '#ffd21f' : '#b8860b'); else if (v === 'turnblue') HC.set('#e8a13a').lerp(new THREE.Color('#2f7bff'), ease((dt / b.dur - .3 - (c.ph % 1.3) * .2) * 4)); else HC.set(v); mm.color.copy(HC) }) }
   }
-  // lit = tændt hele scenen, lit=0.5 tændes midt i, lit=-0.5 slukkes midt i
-  if (ch.lantern) { const v = +m.lit, u = dt / b.dur, k = m.lit == null ? 0 : m.lit === true ? 1 : v > 0 ? ease((u - v) * 7) : 1 - ease((u + v) * 7); const kk = k * (.92 + Math.sin(t * 7 + c.ph) * .08); ch.lantern.userData.lit(kk); if (kk > .02) { r.updateMatrixWorld(true); ch.lantern.getWorldPosition(HV); if (kk * 8 > lan.intensity) { lan.intensity = kk * 8; lan.position.set(HV.x, HV.y + .1, HV.z + .5) } } }
   if (ch.locks && m.bighair === 'cut') { r.updateMatrixWorld(true); const ny = ch.neck.getWorldPosition(HV).y, u = r.scale.y * 1.3; ch.locks.forEach(l => { const q = Math.max(0, dt - l.o * b.dur * .8), fall = 7 * q * q / u; l.m.position.y = Math.max(l.y - fall, (.12 - ny) / u); l.m.rotation.z = l.r + Math.min(q, 1.2) * (l.o - .5) * 7 }) }
   // ingen smil midt i en fare
   if (face === 'smile' && ['tense', 'danger'].includes(b.scene.mood)) face = b.scene.mood === 'danger' || c.act === 'run' ? 'scared' : 'neutral';
@@ -509,7 +499,7 @@ function camFor(b, k, t) {
   const H = hp.y + .3, people = cast.filter(c => !c.ch.dog);
   const xs = people.map(c => c.ch.root.position.x), gx = xs.length ? (Math.min(...xs) + Math.max(...xs)) / 2 : b.focus.x, spread = xs.length ? Math.max(...xs) - Math.min(...xs) : 0;
   const gz = b.focus.z, zMax = b.inside ? 6 : 7.4; let cp, look;
-  if (b.shot === 'close' && lead && (lead.mods.wall || lead.mods.float || lead.mods.upside || lead.mods.mirror || lead.mods.say || lead.mods.frozen || lead.mods.sign || BIG.includes(lead.mods.hold))) b.shot = 'medium';
+  if (b.shot === 'close' && lead && (lead.mods.wall || lead.mods.float || lead.mods.upside || lead.mods.mirror || lead.mods.say || lead.mods.frozen || BIG.includes(lead.mods.hold))) b.shot = 'medium';
   if (b.shot === 'close' && lead && !(lead.mods.scale >= 2.5) && ['fall', 'sleep', 'sit', 'hide', 'walk', 'run', 'carry'].includes(lead.act)) b.shot = 'medium';
   switch (b.shot) {
     case 'aerial': cp = [gx, lerp(34, 10, e), gz + lerp(22, 9, e)]; look = [gx, 1, gz]; break;
@@ -548,19 +538,7 @@ function wordAt(t) {
   for (const b of beats) { if (t < b.start || t >= b.start + b.dur) continue; let cur = b === beats[0] ? b.words[0] || null : null; for (const w of b.words) if (t >= b.start + w.s - .02) cur = w; if (cur && t < b.start + cur.e + .35) return { w: cur.w, key: isKey(b, cur.w), since: t - b.start - cur.s }; return cur ? { w: cur.w, key: isKey(b, cur.w), since: t - b.start - cur.s } : null }
   return null;
 }
-// Kærlighedsstilen: hvid tekst, to korte ord ad gangen, nøgleord i gult og navnet på den, der taler
-function loveCaption(t, b) {
-  const g = []; b.words.forEach((w, i) => { const l = g[g.length - 1]; if (l && l.length < 2 && !/[.,!?]["”]?$/.test(l[0].w) && (l[0].w + w.w).length < 13) l.push(w); else g.push([w]) });
-  let cur = null; for (const q of g) if (t >= b.start + q[0].s - .02) cur = q; if (!cur) return;
-  const S = Math.min(W, H) / 1080, size = 74 * S, since = t - b.start - cur[0].s, pop = since < .1 ? .85 + Math.max(0, since) * 1.5 : 1;
-  ctx.save(); ctx.translate(W / 2, H * (W > H ? .84 : .72)); ctx.scale(pop, pop); ctx.font = `800 ${size}px Cap`; ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.lineJoin = 'round'; ctx.lineWidth = size * .24; ctx.strokeStyle = '#120d10';
-  const sp = size * .26, ws = cur.map(w => ctx.measureText(w.w).width); let x = -(ws.reduce((a, q) => a + q, 0) + sp * (ws.length - 1)) / 2; const xs = ws.map(w => { const v = x; x += w + sp; return v });
-  ctx.shadowColor = 'rgba(0,0,0,.5)'; ctx.shadowBlur = 12 * S; ctx.shadowOffsetY = 5 * S; cur.forEach((w, i) => ctx.strokeText(w.w, xs[i], 0)); ctx.shadowColor = 'transparent'; cur.forEach((w, i) => { ctx.fillStyle = isKey(b, w.w) ? '#ffd24a' : '#ffffff'; ctx.fillText(w.w, xs[i], 0) });
-  if (b.scene.who) { ctx.font = `800 ${38 * S}px Cap`; ctx.textAlign = 'center'; const n = b.scene.who.toUpperCase(), w = ctx.measureText(n).width + 34 * S; ctx.fillStyle = b.scene.whoC || '#d8435a'; ctx.strokeStyle = '#120d10'; ctx.lineWidth = 7 * S; ctx.beginPath(); ctx.roundRect(-w / 2, -size - 32 * S, w, 56 * S, 28 * S); ctx.stroke(); ctx.fill(); ctx.fillStyle = '#ffffff'; ctx.fillText(n, 0, -size - 2 * S) }
-  ctx.restore();
-}
 function caption(t) {
-  const lb = beats.find(b => t >= b.start && t < b.start + b.dur); if (lb && lb.scene.style === 'love') return loveCaption(t, lb);
   const c = wordAt(t); if (!c) return;
   const word = c.w.replace(/^["“(]+|["”).,!?;:…]+$/g, ''), pop = c.since >= 0 && c.since < .08 ? .8 + c.since / .08 * .2 : 1; if (!word) return;
   const S0 = Math.min(W, H) / 1080; let size = Math.round((word.length > 5 ? 108 : word.length > 3 ? 94 : 82) * S0); ctx.font = `800 ${size}px Cap`; while (ctx.measureText(word).width > W * .8 && size > 40 * S0) { size -= 4; ctx.font = `800 ${size}px Cap` }
@@ -583,8 +561,8 @@ window.FRAME = (f, q = .9) => {
   const t = f / FPS; let i = beats.findIndex(b => t >= b.start && t < b.start + b.dur); if (i < 0) i = beats.length - 1;
   if (i !== curBeat) { setupBeat(i); curBeat = i }
   const b = beats[i], k = (t - b.start) / b.dur, sc = b.scene;
-  lan.intensity = 0; cast.forEach(c => actorFrame(c, b, t)); crowd.forEach(c => actorFrame(c, b, t)); updBurst(b, t); updBirds(b, t);
-  propObjs.forEach(o => { if (o.userData.train) o.position.x = b.P.x + 9 - (t - b.start) * 13; if (o.userData.drive) o.position.x = b.P.x + 5 - ((t - b.start) * 4.2 % 11) });
+  cast.forEach(c => actorFrame(c, b, t)); crowd.forEach(c => actorFrame(c, b, t)); updBurst(b, t); updBirds(b, t);
+  propObjs.forEach(o => { if (o.userData.drive) o.position.x = b.P.x + 5 - ((t - b.start) * 4.2 % 11) });
   extras.forEach(e => { e.ch.root.position.x = e.x0 + e.dir * e.sp * (t - b.start); e.ch.root.visible = Math.abs(e.ch.root.position.x - b.focus.x) > 2.5; pose(e.ch, 'walk', t * .8, e.ph); if (e.mods.float) e.ch.root.position.y = (+e.mods.float || 1) + Math.sin(t * 2 + e.ph) * .1; if (e.ch.mane) e.ch.mane.forEach(m => m.color.setHSL(MOOD[Math.floor(e.ph)], .9, .52)); if (e.mods.frozen) e.ch.root.position.x = e.x0; if (((t + e.ph) % 3.7) < .12) e.ch.setFace('blink'); else e.ch.setFace('smile') });
   propObjs.forEach(o => o.userData.flame && o.userData.flame.forEach((f, j) => { f.scale.set(1 + Math.sin(t * 20 + j) * .12, 1 + Math.sin(t * 13 + j * 2) * .2, 1) }));
   if ((sc.props || []).includes('fire')) { spot.intensity = 25 + Math.sin(t * 17) * 6; spot.color.set(0xff9a3a) } else spot.color.set(b.dark ? 0xffa850 : 0xffd59a);

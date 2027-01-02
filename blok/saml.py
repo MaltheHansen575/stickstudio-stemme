@@ -1,13 +1,16 @@
-# Sætter billederne sammen: python3 blok/saml.py tl.json billedmappe manus.json raw.mp4   (derefter auto/mix.cjs)
-# 15 -> 30 billeder/sek. pr. klip, blødt skær om lyse ting, tekst på to korte ord og navn på den, der taler.
-import sys, json, os, glob, subprocess, re, tempfile
+# Sætter billederne sammen: python3 blok/saml.py tl.json billedmappe raw.mp4   (derefter auto/mix.cjs)
+# Under 30 billeder/sek. gøres glat (ikke når nogen taler, for så sløres munden). Blødt skær om lyse ting, tekst på to korte ord og navn på den, der taler.
+import sys, json, math, os, glob, subprocess, re, tempfile
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-tl, fr, man, out = sys.argv[1:5]; HERE = os.path.dirname(os.path.abspath(__file__)); D = json.load(open(tl)); W, H = 1080, 1920; F = HERE + '/../town3d/fonts/Poppins-Bold.ttf'
-tmp = tempfile.mkdtemp(); J = json.load(open(fr + '/klip.json')); run = lambda *a: subprocess.run(['ffmpeg', '-v', 'error', '-y', *a], check=True)
-parts = []; n0 = 0; t_end = 0
+tl, fr, out = sys.argv[1:4]; HERE = os.path.dirname(os.path.abspath(__file__)); D = json.load(open(tl)); W, H = 1080, 1920; F = HERE + '/../town3d/fonts/Poppins-Bold.ttf'
+tmp = tempfile.mkdtemp(); K = json.load(open(fr + '/klip.json')); J, FPS = K['klip'], K['fps']; TAL = [any(' talk' in ' ' + a for a in k.get('who', {}).values()) for b in D['tl'] for k in b['scene']['shots']]; run = lambda *a: subprocess.run(['ffmpeg', '-v', 'error', '-y', *a], check=True)
+parts = []; n0 = 0
+for n, (a, d) in enumerate(J):
+    need = math.ceil((a + d) * FPS - 1e-6) - math.ceil(a * FPS - 1e-6); have = len(glob.glob(f'{fr}/{n:02d}_*.jpg'))
+    if have != need: sys.exit(f'klip {n}: {have} billeder, skal være {need}')
 for n, (a, d) in enumerate(J):
     f1 = round((a + d) * 30); k = f1 - n0; n0 = f1; p = f'{tmp}/{n:02d}.mp4'
-    run('-framerate', os.environ.get('FPS', '15'), '-i', f'{fr}/{n:02d}_%03d.jpg', '-vf', ('fps=30,' if n in (18, 21, 24, 28) else 'minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=none,') + "tpad=stop_mode=clone:stop_duration=1,scale=1080:1920:flags=lanczos,unsharp=5:5:.5,format=gbrp,split[a][b];[b]scale=270:-2,curves=all='0/0 .72/0 1/.75',gblur=14,scale=1080:1920[c];[a][c]blend=all_mode=screen:all_opacity=.35,eq=saturation=1.08:contrast=1.04,format=yuv420p", '-frames:v', str(k), '-c:v', 'libx264', '-crf', '15', '-preset', 'fast', p); parts.append(p)
+    run('-framerate', str(FPS), '-i', f'{fr}/{n:02d}_%03d.jpg', '-vf', ('fps=30,' if FPS == 30 or TAL[n] else 'minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=none,') + "tpad=stop_mode=clone:stop_duration=1,scale=1080:1920:flags=lanczos,unsharp=5:5:.5,format=gbrp,split[a][b];[b]scale=270:-2,curves=all='0/0 .72/0 1/.75',gblur=14,scale=1080:1920[c];[a][c]blend=all_mode=screen:all_opacity=.35,eq=saturation=1.08:contrast=1.04,format=yuv420p", '-frames:v', str(k), '-c:v', 'libx264', '-crf', '15', '-preset', 'fast', p); parts.append(p)
 open(tmp + '/l.txt', 'w').write(''.join(f"file '{p}'\n" for p in parts))
 # ---------- tekst ----------
 bare = lambda w: re.sub(r"[^a-z0-9']", '', w.lower()); f = ImageFont.truetype(F, 90); fs = ImageFont.truetype(F, 40); evs = []

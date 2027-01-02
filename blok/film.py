@@ -1,169 +1,187 @@
-# Laver filmen "graa-1": python3 blok/film.py tl.json udmappe [--stills] [--part=1/2]
-# Hvert klip er (beat, andel, sted, kamera fra, kamera til, linse, blænde, funktion). Billeder gemmes som <klip>_<nr>.jpg i 15 billeder/sek.
+# Laver billederne til en film ud fra et manus: python3 blok/film.py tl.json udmappe [--stills] [--part=1/8] [--only=0,5]
+# tl.json kommer fra auto/tts.cjs. Alt, der ses, står i manusets "shots" (se blok/LÆSMIG.md og blok/ord.json). Billeder gemmes som <klip>_<nr>.jpg
 import sys, os, json, math, time; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import *; import lib
-A = sys.argv; TL = json.load(open(A[1]))['tl']; OUT = A[2]; os.makedirs(OUT, exist_ok=True); STILL = '--stills' in A
+A = sys.argv; D = json.load(open(A[1])); TL = D['tl']; OUT = A[2]; os.makedirs(OUT, exist_ok=True); STILL = '--stills' in A
 part = next((a[7:] for a in A if a.startswith('--part=')), '1/1'); pi, pn = map(int, part.split('/')); only = next((a[7:].split(',') for a in A if a.startswith('--only=')), None)
-W = int(os.environ.get('W', 540)); s = start(W, W * 16 // 9, int(os.environ.get('SPP', 14))); FPS = int(os.environ.get('FPS', 15))
+W = int(os.environ.get('W', 540)); s = start(W, W * 16 // 9, int(os.environ.get('SPP', 14))); FPS = int(os.environ.get('FPS', 15)); PI = math.pi; V3 = Vector
+ORD = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ord.json')))
 ease = lambda x: 0 if x < 0 else 1 if x > 1 else x * x * (3 - 2 * x)
-SETS = {}
-def newset(n): SETS[n] = coll(n)
+from steder import *; from steder import SETS
+
+# ---------- klip: [beat, start, længde, manus-klip] ----------
+SH = []
+for b, x in enumerate(TL):
+    q = x['scene']['shots']; w = sum(k.get('w', 1) for k in q); t = x['start']
+    for k in q: d = x['dur'] * k.get('w', 1) / w; SH.append((b, t, d, k)); t += d
+json.dump({'klip': [[round(a, 3), round(d, 3)] for _, a, d, _ in SH], 'fps': FPS}, open(OUT + '/klip.json', 'w'))
 
 # ---------- figurer ----------
-cast = coll('cast'); from rbx import Rbx
-noah, ivy, mara, baker, wife = Rbx('jax'), Rbx('mia', True, freckle=True), Rbx('nora', True), Rbx('lunchlady'), Rbx('mom', True)
-N = [Rbx('kai'), Rbx('pizza_guy'), Rbx('tess', True), Rbx('fogg'), Rbx('grandma', True)]
-ALL = [noah, ivy, mara, baker, wife] + N
-mg = mat('#f2f4f6', .3); mR = mug(noah.aR, (.0, -.72, -1.3), mg); mL = mug(ivy.aL, (.0, -.72, -1.3), mat('#ff7d92', .3))
+coll('cast'); from rbx import Rbx
+CAST = TL[0]['scene'].get('cast') or {}; FEM = ORD['kvinder']; used = {n for *_, k in SH for n in k.get('who', {})}
+C = {n: Rbx(CAST.get(n, n), CAST.get(n, n) in FEM, freckle=CAST.get(n, n) == 'mia') for n in sorted(used)}
+N = [Rbx(a, a in FEM) for a in [a for a in ('kai', 'pizza_guy', 'tess', 'fogg', 'grandma', 'zoe', 'teacher') if a not in {CAST.get(n, n) for n in used}][:5]] if any(k.get('crowd') for *_, k in SH) else []
 
-# ---------- steder ----------
-newset('street')
-box(600, 600, .2, (0, 0, -.35), mat('#78b04a', .9, 'grass'), 0); box(15, 340, .2, (0, 60, -.15), mat('#6a666e', .85, 'asphalt'), 0)
-for q in (-1, 1):
-    box(7, 340, .5, (q * 11, 60, -.05), mat('#cfc4b8', .85, 'stone', scale=.6), .08); box(.22, 340, .03, (q * 6.9, 60, -.03), mat('#f2efe8', .7), 0)
-    for k in range(9): lamp((q * 8.3, -14 + k * 17, .2))
-for k in range(34): box(.32, 3.2, .03, (0, -70 + k * 6.2, -.03), mat('#f6c530', .7), 0)
-for k in range(7): box(1.25, 4, .03, (-6 + k * 2, -24, -.02), mat('#f6f3ec', .7), 0)
-PAL = [('#8fc3e8', '#39455e', '#f2f2f2', '#d8433a'), ('#f3c86a', '#5a3a34', '#2f6f78', '#2f6f78'), ('#ef8f86', '#44404e', '#ffffff', '#3b6fb0'), ('#a9d9b2', '#39455e', '#c0453a', '#8a4fb0'), ('#c9b3e8', '#4b3a44', '#ffffff', '#e0a02e'), ('#f6e7cf', '#6a3f38', '#3f7a5c', '#c0392b')]
-for k in range(9):
-    for q in (-1, 1): p = PAL[(k * 2 + (q > 0) * 3) % 6]; house((q * 22.5, -12 + k * 13.5, 0), q * -math.pi / 2, p[0], p[1], p[2], p[3])
-for k in range(8):
-    for q in (-1, 1): tree((q * 14.2, -5 + k * 13.5, 0), ['#5cab3c', '#6fbb45', '#4f9c3a'][(k + (q > 0)) % 3], .72, k * 3 + q)
-ws = mat('#efe6d6', .7, 'stone'); wt = mat('#faf6ee', .6); g = empty(loc=(0, 150, 0)); box(46, 14, 17, (0, 0, 8.5), ws, .2, g); box(50, 17, 2, (0, 0, 17.5), wt, .2, g); [cyl(1, .9, 14, (-18 + k * 5.15, -9, 8.5), wt, g, n=18) for k in range(8)]; box(44, 6, 1.6, (0, -9, .8), wt, .1, g); box(12, 12, 26, (0, 2, 30), ws, .2, g); box(13.4, 13.4, 1.4, (0, 2, 43), wt, .2, g); cyl(9.4, .2, 14, (0, 2, 50.5), mat('#4f7f8c', .5), g, (0, 0, .785), n=4); cyl(4.4, 4.4, .5, (0, -4.2, 35), wt, g, (1.571, 0, 0), n=36); [box(.35, .2, 1, (math.sin(a) * 3.7, -4.6, 35 + math.cos(a) * 3.7), mat('#2a2529'), 0, g, (0, a, 0)) for a in [k * .5236 for k in range(12)]]; box(.45, .2, 3.2, (.9, -4.6, 36.1), mat('#2a2529'), 0, g, (0, .7, 0)); box(.5, .2, 2.4, (-.9, -4.6, 35.5), mat('#2a2529'), 0, g, (0, -1.1, 0)); box(5, .5, 9, (0, -7.1, 5), mat('#7a4c2e', .5, 'wood'), .1, g)
-car((3.6, 26, 0), 0, '#3b82d8'); car((-3.8, 62, 0), math.pi, '#e8b32e'); cyl(.5, .42, 1.6, (-8.6, -9, 1), mat('#d8342c', .35), n=16); ball(.45, (-8.6, -9, 1.85), mat('#d8342c', .35))
-sun((.72, .22, -.55), 3.3, '#fff0da')
+# ---------- ting i hånden: samme størrelse som kruset, bunden nede ved hånden ----------
+def heart(p, r, m, loc=(0, 0, 0)): g = empty(p, loc); [ball(r, (q * r * .62, 0, r * .55), m, g) for q in (-1, 1)]; cyl(.02, r * 1.52, r * 1.9, (0, 0, -r * .62), m, g, n=32).scale = (1, .7, 1); return g
+RED = mat('#e0283c', .35)
+def ting(k, p):
+    g = empty(p)
+    if k == 'mug': mug(g, (0, 0, 0), mat('#f2f4f6', .3))
+    elif k == 'flower':
+        tube([[(0, 0, -.5, .05), (.03, 0, .3, .05), (0, 0, 1.1, .05)]], mat('#3f8f3a', .6), g); [ball(.2, (math.cos(a) * .24, 0, 1.3 + math.sin(a) * .24), mat('#ff5f8f', .5), g, n=2) for a in np.linspace(0, 6.28, 7)[:-1]]; ball(.18, (0, -.1, 1.3), mat('#ffd23f', .5), g, n=2)
+    elif k == 'letter': box(1.5, .07, 1, (0, 0, .2), mat('#fff6e4', .7), .02, g); [box(.95, .03, .05, (0, -.045, .1 - q * .0 + .0), mat('#d9c9ae', .7), 0, g, (0, e * .62, 0)).__setattr__('location', (e * .38, -.045, .42)) for q, e in ((0, 1), (0, -1))]; heart(g, .13, RED, (0, -.1, .22))
+    elif k == 'phone': box(.62, .09, 1.15, (0, 0, .25), mat('#1d1f26', .25), .08, g); box(.52, .03, .98, (0, .05, .27), mat('#9fd4ff', .2, emit=1.5), .04, g); box(.52, .03, .98, (0, -.05, .27), mat('#9fd4ff', .2, emit=1.5), .04, g)
+    elif k == 'gift': box(1, 1, .9, (0, 0, .35), mat('#ff6f91', .4), .05, g); box(1.03, .22, .93, (0, 0, .35), mat('#fff3d6', .4), .02, g); box(.22, 1.03, .93, (0, 0, .35), mat('#fff3d6', .4), .02, g); [ball(.2, (q * .2, 0, .95), mat('#fff3d6', .4), g, (1.2, .6, .8)) for q in (-1, 1)]
+    elif k == 'ring': box(.72, .62, .4, (0, 0, 0), mat('#7a1f3a', .5), .08, g); box(.72, .12, .6, (0, .3, .42), mat('#7a1f3a', .5), .05, g, (-.25, 0, 0)); tube([[(math.cos(a) * .17, -.05, .36 + math.sin(a) * .17, .04) for a in np.linspace(0, 6.28, 13)[:-1]]], mat('#ffcf40', .2, metal=1), g, close=True); ball(.1, (0, -.05, .6), mat('#d8f4ff', .05, emit=.8), g, n=1)
+    elif k == 'heart': heart(g, .36, mat('#ff2f55', .25, emit=.35), (0, 0, .4))
+    elif k == 'umbrella': cyl(.05, .05, 4.6, (0, 0, 1.9), mat('#3a2a24', .5), g); cyl(2.5, .12, 1.1, (0, 0, 4.3), mat('#e0283c', .5, 'cloth'), g, n=10); ball(.1, (0, 0, 4.95), mat('#3a2a24'), g, n=1)
+    elif k == 'balloon': tube([[(0, 0, 0, .025), (.1, 0, 1.6, .025), (0, 0, 3.2, .025)]], mat('#ffffff', .6), g); ball(.85, (0, 0, 4.1), mat('#ff4f6d', .2), g, (1, 1, 1.18))
+    elif k == 'suitcase': box(1.7, .7, 1.5, (0, 0, -.95), mat('#a5652f', .5, 'wood'), .15, g); box(.7, .16, .2, (0, 0, -.1), mat('#3a2a24', .5), .06, g); [box(.16, .74, 1.52, (q * .5, 0, -.95), mat('#6a3b1c', .5), .03, g) for q in (-1, 1)]
+    elif k == 'photo': box(1.1, .06, 1.3, (0, 0, .3), mat('#ffffff', .6), .02, g); box(.9, .03, .85, (0, -.035, .42), mat('#ffb07a', .6), 0, g); [ball(.14, (q * .16, -.05, .42), mat(c, .6), g, (1, .2, 1), n=2) for q, c in ((-1, '#5a86d8'), (1, '#ffe06a'))]; [box(.24, .02, .22, (q * .16, -.06, .17), mat(c, .6), 0, g) for q, c in ((-1, '#5a86d8'), (1, '#ffe06a'))]
+    elif k == 'key': tube([[(math.cos(a) * .2, 0, .7 + math.sin(a) * .2, .06) for a in np.linspace(0, 6.28, 13)[:-1]]], mat('#ffcf40', .2, metal=1), g, close=True); box(.1, .1, .8, (0, 0, .15), mat('#ffcf40', .2, metal=1), .03, g); [box(.25, .1, .1, (.14, 0, z), mat('#ffcf40', .2, metal=1), .02, g) for z in (-.15, .08)]
+    elif k == 'candle': cyl(.2, .2, .7, (0, 0, .2), mat('#fff3e2', .5), g); ball(.13, (0, 0, .75), mat('#ffb640', .5, emit=8), g, (1, 1, 1.8), n=2)
+    elif k == 'jar': cyl(.45, .45, .95, (0, 0, .3), mat('#cfe9f5', .08), g, bev=.08); cyl(.4, .4, .16, (0, 0, .85), mat('#b98f63', .7), g); ball(.3, (0, -.2, .3), mat('#ffd84a', .3, emit=5), g, n=2)
+    return g
+HOLD = {}   # (figur, arm) -> {ting: gruppe}
+for *_, k in SH:
+    for n, a in k.get('who', {}).items():
+        for w in a.split():
+            if w.startswith(('hold=', 'holdL=')): arm = 'L' if w[4] == 'L' else 'R'; v = w.split('=')[1]; h = HOLD.setdefault((n, arm), {}); v in h or h.update({v: ting(v, empty(C[n].aL if arm == 'L' else C[n].aR, (0, 0, -1.35)))})
 
-newset('park')
-box(300, 60, .4, (0, 22, -.2), mat('#7dbb3f', .9, 'grass'), 0); box(300, 60, .2, (0, -36, -.75), mat('#5b6fa8', .07, 'grass', scale=.35), 0); box(300, 1.6, .8, (0, -7.4, -.3), mat('#b98f63', .9, 'stone'), .3); box(400, 200, .4, (0, -165, -.2), mat('#6f9c45', .9, 'grass'), 0)
-bench((0, 0, 0)); R = random.Random(4)
-for k in range(8): box(3.4 + R.random(), 2.4, .22, (R.random() * 1 - .5, 4.2 + k * 2.7, .05), mat(['#dcb488', '#cfa67c'][k % 2], .85, 'stone'), .12, rot=(0, 0, R.random() * .2 - .1))
-for k in range(26): pine((-95 + k * 7.6 + R.random() * 3, -70 - R.random() * 16, 0), 1.1 + R.random() * .5, ['#4b7d3c', '#3f6e3a', '#5a8a42'][k % 3])
-for x, y, c, z in ((-15, 9, '#6fb83d', 1), (14, 14, '#f08fb4', .95), (-24, -3, '#f08fb4', .8), (24, -2, '#6fb83d', .9), (-11, 26, '#5cab3c', 1), (9, 30, '#6fb83d', .9)): tree((x, y, 0), c, z, int(x + 50))
-for k, (x, y) in enumerate(((-24, 34), (-9, 42), (7, 42), (23, 35), (38, 26), (-39, 26))): p = PAL[(k * 5 + 1) % 6]; house((x, y, 0), 0, p[0], p[1], p[2], p[3])
-lamp((-7.2, 1.5, 0)); lamp((7.4, 1.5, 0)); gs = goose((5.6, -3.2, 0), -.6)
-for k in range(70): a, b = R.uniform(-14, 14), R.uniform(-6, 18); (abs(a) > 4 or b < -2) and ball(.16, (a, b, .32), mat(['#ffffff', '#ff8fb0', '#ffd23f', '#c98fff'][k % 4], .6), n=1)
-ball(17, (9, -210, 25), mat('#fff2c0', 1, emit=3.2), n=4)
-sun((1.08, 0, -.42), 2.7, '#ffe6cf', .12); area((3, 15, 11), (0, 0, 4), 1500, 9, '#ffc8a8')
+# ---------- det, reglerne kan gøre ved en figur ud over grå ----------
+font = bpy.data.fonts.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../town3d/fonts/Poppins-Bold.ttf')); SIGN = {}; THREAD = {}
+def sign(n, txt, col):
+    if n not in SIGN:
+        g = empty(C[n].root, (0, 0, 7)); cu = bpy.data.curves.new('s', 'FONT'); cu.font = font; cu.align_x = 'CENTER'; cu.align_y = 'CENTER'; cu.size = 1.35; cu.extrude = .1; cu.bevel_depth = .03; o = obj('s', cu, g, (0, 0, 0), None, (1.571, 0, 0)); h = heart(g, .55, mat('#ff2f55', .3, emit=1.2)); SIGN[n] = (g, o, h)
+    g, o, h = SIGN[n]; g['on'] = 1; c = C[n].root.rotation_euler.z; g.rotation_euler.z = -c; isH = txt == 'heart'; o.hide_render = isH
+    for z in h.children: z.hide_render = not isH
+    if not isH and o.data.body != txt: o.data.body = txt
+    o.data.materials.clear(); o.data.materials.append(mat(col, .4, emit=2.2)); return g
+def ghost(c, k):   # 1 = helt væk
+    for o in c.root.children_recursive:
+        if o.type not in ('MESH', 'CURVE') or not o.data.materials: continue
+        m = o.data.materials[0]; p = next((x for x in m.node_tree.nodes if x.type == 'BSDF_PRINCIPLED'), None)
+        if not p or 'mx' in m and m['mx'] == -1: continue
+        if 'mx' not in m:
+            if not k or not m.name.startswith(c.name): continue
+            N_, L = m.node_tree.nodes, m.node_tree.links; out = next(x for x in N_ if x.type == 'OUTPUT_MATERIAL'); src = out.inputs[0].links[0].from_socket; mx = N_.new('ShaderNodeMixShader'); tr = N_.new('ShaderNodeBsdfTransparent'); mx.name = 'GHOST'; L.new(src, mx.inputs[1]); L.new(tr.outputs[0], mx.inputs[2]); L.new(mx.outputs[0], out.inputs[0]); m['mx'] = 1
+        m.node_tree.nodes['GHOST'].inputs[0].default_value = k
 
-newset('kitchen')
-box(40, 40, .2, (0, 0, -.1), mat('#d9cdb8', .5), 0)
-for i in range(10):
-    for j in range(8): (i + j) % 2 and box(2, 2, .02, (-10 + i * 2.05, -6 + j * 2.05, .01), mat('#8f9a8a', .4), 0)
-wl = mat('#f0cf7c', .8); box(13, .4, 16, (-8.1, 7.2, 8), wl, 0); box(13, .4, 16, (9.9, 7.2, 8), wl, 0); box(5.2, .4, 5.4, (.9, 7.2, 2.7), wl, 0); box(5.2, .4, 5, (.9, 7.2, 13.4), wl, 0); box(.4, 30, 16, (-9.5, 0, 8), wl, 0)
-fr = mat('#fbf7ef', .5); [box(.4, .6, 5.9, (x, 7, 8.2), fr, .05) for x in (-1.6, .9, 3.4)]; [box(5.4, .6, .4, (.9, 7, z), fr, .05) for z in (5.4, 8.2, 10.9)]
-gn = mat('#3f7f72', .5, 'wood'); ct = mat('#e9dcc4', .4, 'stone')
-for k in range(7): box(2.5, 2.4, 3.3, (-8.2 + k * 2.6, 5.8, 1.7), gn, .08); box(1.0, .12, .16, (-8.2 + k * 2.6, 4.52, 2.7), mat('#e0b040', .25, metal=1), .05)
-box(19, 2.8, .4, (-.4, 5.7, 3.55), ct, .08)
-for k in (0, 1, 5, 6): box(2.5, 1.5, 3.6, (-8.2 + k * 2.6, 6.3, 10.2), gn, .08); box(.14, .1, .9, (-7.3 + k * 2.6, 5.5, 9.2), mat('#e0b040', .25, metal=1), .03)
-box(9, 4.6, .34, (0, -2.6, 2.9), mat('#b8672e', .35, 'wood'), .12); [box(.5, .5, 2.8, (x, y, 1.4), mat('#8f4f24', .5, 'wood'), .06) for x in (-4, 4) for y in (-4.4, -.8)]
-cyl(1.15, 1.15, .1, (0, -3, 3.12), mat('#ffffff', .2), n=40); cyl(.95, .95, .8, (0, -3, 3.55), mat('#fff3e2', .5), n=40, bev=.12); cyl(1.0, 1.0, .22, (0, -3, 3.98), mat('#ff7fa8', .35), n=40, bev=.1)
-FL = []
-for k in range(4): x = -.45 + k * .3; cyl(.06, .06, .5, (x, -3 + (k % 2) * .2, 4.3), mat(['#4fb0e8', '#ffd23f'][k % 2], .5), n=12); FL.append(ball(.1, (x, -3 + (k % 2) * .2, 4.68), mat('#ffb640', .5, emit=6), scale=(1, 1, 1.7), n=2))
-cyl(.9, .5, .6, (-2.9, -2.6, 3.4), mat('#e88a34', .4), n=10); [ball(.36, (-2.9 + math.cos(a) * .42, -2.6 + math.sin(a) * .42, 3.85), mat(c, .35)) for a, c in ((0, '#d8342c'), (1.6, '#7dbb3f'), (3.1, '#ffc81f'), (4.7, '#d8342c'))]
-cyl(1.5, .5, 1, (0, -1.6, 10.6), mat('#d8502f', .4), n=28); cyl(.05, .05, 6, (0, -1.6, 14), mat('#222222'))
-l = bpy.data.lights.new('p', 'POINT'); l.energy = 800; l.shadow_soft_size = .5; l.color = rgb('#ffe9cf')[:3]; obj('p', l, loc=(0, -2.2, 9.6)); area((-5, -11, 10), (0, 0, 4), 620, 5, '#e4e8ff')
+# ---------- vejr: ét net, der falder i ring ----------
+WX = {}
+def weather(kind):
+    R = random.Random(7); g = []
+    m = {'rain': mat('#cfe2ff', .2, emit=.55), 'snow': mat('#ffffff', .8, emit=.5), 'petals': mat('#ff9fc0', .7, emit=.2)}[kind]; w, h = {'rain': (.012, .8), 'snow': (.06, .11), 'petals': (.17, .12)}[kind]; v, f = [], []
+    for _ in range({'rain': 420, 'snow': 420, 'petals': 130}[kind]):
+        x, y, z = R.uniform(-11, 11), R.uniform(-10, 12), R.uniform(0, 20); i = len(v); a = R.random() * 3 if kind != 'rain' else 0; dx, dy = math.cos(a) * w, math.sin(a) * w
+        v += [(x - dx, y - dy, z), (x + dx, y + dy, z), (x + dx, y + dy, z + h), (x - dx, y - dy, z + h)]; f.append((i, i + 1, i + 2, i + 3))
+    me = bpy.data.meshes.new('wx'); me.from_pydata(v, [], f)
+    for z in (0, 20): o = obj('wx', me, None, (0, 0, z), m); o.visible_shadow = False; g.append(o)
+    return g
+for k in {k.get('weather') for *_, k in SH} - {None}: coll('wx_' + k); WX[k] = (lib.COL, weather(k))
 
-newset('bakery')
-box(40, 40, .2, (0, 0, -.1), mat('#c98f58', .5, 'wood'), 0); box(40, .4, 18, (0, 6, 9), mat('#f4dfae', .8), 0); box(40, .5, 5.2, (0, 5.8, 2.6), mat('#fbf4e6', .5, 'siding', scale=1.2), 0)
-sh = mat('#8f4f24', .5, 'wood'); br = mat('#d98b2e', .5, 'leaf', scale=.15); cs = [mat(c, .4) for c in ('#ff8fb4', '#8fe0c4', '#fff3d6', '#7a4326')]
-for z in (6, 8.9, 11.8):
-    box(22, 1.7, .3, (0, 5, z), sh, .06); x = -9.5; k = int(z)
-    while x < 9.5:
-        k += 1
-        if k % 3 == 0: [(cyl(.3, .4, .55, (x + q * .95, 4.8, z + .42), mat('#fff3e2', .6), n=16), ball(.42, (x + q * .95, 4.8, z + .85), cs[(k + q) % 4]), ball(.13, (x + q * .95, 4.75, z + 1.3), mat('#d8202c', .25), n=2)) for q in (0, 1)]; x += 2.2
-        elif k % 3 == 1: box(2, .95, 1, (x + .7, 4.8, z + .62), br, .36, seg=5); x += 2.6
-        else: [ball(.42, (x + j * .5, 4.8, z + .48), br, scale=(1, .9, .8)) for j in range(5)]; x += 2.9
-box(20, 3, 3.1, (0, -2.6, 1.55), mat('#d9924c', .5, 'wood'), .1); box(20.6, 3.5, .34, (0, -2.6, 3.25), mat('#f0cf94', .3, 'wood'), .1)
-for j in range(4): box(1.5, .9, .9, (-7.2 + j * 1.9 + (j > 1) * 6.8, -3.1, 3.85), br, .35, seg=5)
-area((-6, -9, 13), (0, 0, 4), 1700, 6, '#fff0d6'); area((7, -8, 9), (0, 2, 4), 700, 6, '#ffd6a0')
+coll('kamera'); WD = {k: sky(k) for k in ('day', 'dusk', 'night')}
+cd = bpy.data.cameras.new('c'); cam = obj('c', cd); s.camera = cam; cd.dof.use_dof = True; cd.clip_end = 900
 
-WD = {k: sky(k) for k in ('day', 'dusk', 'night')}; WORLD = dict(street='day', park='dusk', kitchen='night', bakery='day')
-cd = bpy.data.cameras.new('c'); cam = bpy.data.objects.new('c', cd); s.collection.objects.link(cam); s.camera = cam; cd.dof.use_dof = True; cd.clip_end = 900
+# ---------- handlinger ----------
+def num(v, u):   # "1>0" glider fra 1 til 0 gennem klippet
+    p = [float(x) for x in v.split('>')]
+    return p[0] if len(p) == 1 else p[0] + (p[1] - p[0]) * ease(u * 1.25)
+def pick(v, u): p = v.split('>'); return p[min(len(p) - 1, int(u * len(p)))]
+def arms(c, k, t, kv, arm):
+    L, R = c.aL.rotation_euler, c.aR.rotation_euler; q = ('L', 'R') if arm is None else (arm,); S = lambda r, e, x, y: setattr(r, 'x', x) or setattr(r, 'y', e * y)
+    for a in q:
+        r, e = (L, 1) if a == 'L' else (R, -1)
+        if k == 'wave': r.x, r.y = 0, e * (2.5 + math.sin(t * 9) * .3)
+        elif k == 'hold': S(r, e, -1.3 - .06 * math.sin(t * 2), .05)
+        elif k == 'reach': S(r, e, -1.45, -.1)
+        elif k == 'up': S(r, e, -2.9 + math.sin(t * 7) * .12, .15)
+        elif k == 'point': S(r, e, -1.55, -.05)
+        elif k == 'hug': S(r, e, -1.35, -.42)
+        elif k == 'see': S(r, e, -2.1, -.45)     # kigger på sin hånd
+        elif k == 'cry': S(r, e, -2.45, -.5)     # hænder for ansigtet
+        elif k == 'talk': S(r, e, -1.1 + math.sin(t * 6 + (a == 'L')) * .35, .1)
+        elif k == 'down': S(r, e, 0, .07)
+def act(n, a, t, u, st):
+    c = C[n] if isinstance(n, str) else n; fl, kv = set(), {}
+    for w in a.split(): k, _, v = w.partition('='); kv.update({k: v}) if v else fl.add(k)
+    g = lambda k, d=0: num(kv[k], u) if k in kv else d
+    base = .5 if st == 'bakery' else 0; sit = 'sit' in fl; z = (SIT[st] if sit else base) + g('float') + (.25 * math.sin(t * 1.8) if 'float' in kv else 0)
+    dy = -2.5 if st == 'park' and not sit else 0   # bænken står ved y=0
+    c.reset((g('x'), g('y', dy), z), math.radians(g('turn'))); c.on = True; c.at = V3((g('x'), g('y', dy), z)); c.turn = math.radians(g('turn')); c.size = g('size', 1); c.root.scale = (c.size,) * 3
+    sit and c.sit()
+    if fl & {'walk', 'run'}: c.walk(t, *((11, .95) if 'run' in fl else (6.5, .6)))
+    if 'lie' in fl: c.root.rotation_euler.x = -1.5; c.root.location.z = z + .6; c.at = V3((g('x'), g('y') + 3.6, z - 3.6)) if st != 'room' else V3((g('x'), g('y') + 3.6, z - 1.5)); c.root.location.z = z + (2.7 if st == 'room' else .6)
+    if 'kneel' in fl: c.lL.rotation_euler.x = -1.5; c.lR.rotation_euler.x = .2; c.root.location.z = z - .9; c.at.z -= .9
+    c.breathe(t, len(c.name))
+    for k, arm in (('arm', None), ('armL', 'L'), ('armR', 'R')):
+        if k in kv: arms(c, pick(kv[k], u), t, kv, arm)
+    for k, arm in (('hold', 'R'), ('holdL', 'L')):
+        if k in kv:
+            if not ({'arm', 'arm' + arm} & set(kv)) and kv[k] != 'suitcase': arms(c, 'hold', t, kv, arm)
+            p = HOLD[(n, arm)][kv[k]]; r = (c.aR if arm == 'R' else c.aL).rotation_euler; p['on'] = 1; p.parent.location = (0, -.62 if kv[k] != 'suitcase' else 0, -1.3); p.rotation_euler = (-r.x, 0, 0) if kv[k] != 'suitcase' else (0, 0, 0)
+    f = pick(kv.get('face', 'smile'), u)
+    if 'talk' in fl: m = ['talk', 'talk2', 'talk', 'neutral' if f != 'laugh' else 'laugh', 'talk2']; f = m[int(t * 7.5) % 5]
+    if f in ('smile', 'neutral', 'sad', 'think') and (t + len(c.name) * .7) % 2.9 < .12: f = 'blink'
+    c.face(f); c.head.rotation_euler.z += math.radians(g('look')); c.head.rotation_euler.x += math.radians(g('nod')); c.head.rotation_euler.y += math.radians(g('tilt'))
+    if f == 'laugh' and 'talk' not in fl: c.head.rotation_euler.x += math.sin(t * 16) * .05 - .08; c.torso.rotation_euler.x += math.sin(t * 16) * .03
+    if f == 'cry': c.head.rotation_euler.x += .1; c.torso.rotation_euler.x += math.sin(t * 11) * .012
+    c.gray(g('gray'))
+    for arm in 'LR':
+        if 'hand' + arm in kv: c.hand(arm, g('hand' + arm))     # 1 = farver i hånden, 0 = grå
+    ghost(c, g('ghost'))
+    if 'sign' in kv: v = pick(kv['sign'], u).replace('_', ' '); sign(n, v, kv.get('signcol', '#ffd84a')).location.z = 6.45 + .1 * math.sin(t * 2.4)
+def crowd(t):
+    for i, (c, (x, y, d)) in enumerate(zip(N, ((-10.6, 6, 1), (10.8, 2, -1), (-11.6, 20, -1), (11.4, 16, 1), (9.8, 32, -1)))):
+        act(c, f'x={x} y={y - d * t * 2.6} turn={0 if d > 0 else 180} face=smile walk', t + i, 0, 'street')
 
-# ---------- klip ----------
-PI = math.pi
-def put(c, x=0, y=0, yaw=0, face='smile', gray=0, sit=False, z=0): c.reset((x, y, z + (.4 if sit else 0)), yaw); c.face(face); c.gray(gray); sit and c.sit(); c.on = True
-def talk(c, t, a='talk', b='talk2'): c.face([a, b, a, 'neutral' if int(t * 1.7) % 3 == 2 else b][int(t * 7.5) % 4])
-def crowd(t, sp=1, skip=()):
-    for i, (c, x, y, d) in enumerate(((N[0], -10.6, 6, 1), (N[1], 10.8, 2, -1), (N[2], -11.6, 20, -1), (N[3], 11.4, 16, 1), (N[4], 9.8, 32, -1))):
-        if i in skip: continue
-        put(c, x, y - d * t * 2.6 * sp, 0 if d > 0 else PI, 'smile'); c.walk(t * sp + i)
-def duo(t, fn='smile', fi='smile', g=1): put(noah, -2.05, 0, 0, fn, g, True); put(ivy, 2.05, 0, 0, fi, 0, True); noah.breathe(t); ivy.breathe(t, 2)
-def s1(t, u): crowd(t); put(mara, 1.3, 18, 0, 'smile'); put(N[0], -1.4, 18, 0, 'smile')
-def s2(t, u): put(N[0], -.6, 0, .15, 'smile' if u < .25 else 'sad' if u < .7 else 'cry', ease((u - .25) * 2.2)); put(N[2], 3.4, 3 + t * 2.6, PI - .3, 'neutral'); N[2].walk(t); N[0].breathe(t); N[0].head.rotation_euler.x += .16 * ease(u * 2)
-def s3(t, u): put(baker, 0, .4, 0, 'sad', 1, z=.5); baker.breathe(t); baker.head.rotation_euler.x = .1; baker.aL.rotation_euler.x = baker.aR.rotation_euler.x = -.75
-def s4(t, u): put(baker, -1.25, .6, PI / 2 - .55, 'shock' if u < .35 else 'love', 1 - ease((u - .2) * 2.5), z=.5); put(wife, 1.35 + 1.4 * (1 - ease(u * 3)), .6, -PI / 2 + .55, 'laugh', z=.5); [setattr(c.aL.rotation_euler, 'x', -1.3) or setattr(c.aR.rotation_euler, 'x', -1.3) for c in (baker, wife)]; baker.breathe(t); wife.breathe(t, 1)
-def s5(t, u): put(baker, 0, .4, 0, 'love', z=.3); baker.breathe(t * 2); baker.head.rotation_euler.y = math.sin(t * 5) * .08
-def s6(t, u): crowd(t, skip=(0, 1)); put(N[1], -2.2, 0, .2, 'laugh'); put(N[4], 2.2, .6, -.2, 'smile'); N[1].aL.rotation_euler = (0, 2.5 + math.sin(t * 9) * .3, 0); N[1].breathe(t); N[4].breathe(t, 1)
-def s7(t, u): put(noah, 0, 0, 0, 'sad', 1); noah.breathe(t)
-def s8(t, u): put(noah, 0, 0, 0, 'sad', 1, True, .55); noah.aL.rotation_euler.x = noah.aR.rotation_euler.x = -.9; noah.breathe(t); noah.head.rotation_euler.x += .14
-def s8b(t, u): s8(t, u); noah.face('sad' if u < .6 else 'blink')
-def s9(t, u): put(mara, 0, 0, .1, 'love' if u < .6 else 'smile'); mara.breathe(t); mara.head.rotation_euler.y = .08
-def s10(t, u): put(noah, -1.8, -2.6, PI * .8, 'sad', .0); put(mara, 3.4 + t * .4, 2.6 + t * 2.6, PI - .2, 'neutral'); mara.walk(t); noah.breathe(t); noah.root.rotation_euler.z = PI - .25; noah.aR.rotation_euler.x = -1.1
-def s11(t, u): put(noah, 0, -2.5, 0, 'sad', .45 * ease(u * 1.5)); noah.breathe(t)
-def s12(t, u): put(noah, 0, -2.5, 0, 'sad' if u < .35 else 'cry', .45 + .55 * ease(u * 1.6)); noah.breathe(t); noah.head.rotation_euler.x += .1
-def s13(t, u):
-    put(noah, 0, 0, 0, 'sad', 1); noah.breathe(t)
-    for i, (c, x, d) in enumerate(((N[0], -4.1, 1), (N[1], 4.2, -1), (N[2], -7.2, -1), (N[3], 6.9, 1), (N[4], 3.6, 1))): put(c, x, (5 if d > 0 else -5) - d * t * 3.2 + i * 1.6, 0 if d > 0 else PI, 'smile'); c.walk(t + i)
-def s14(t, u): put(noah, 0, 0, 0, 'sad', 1, True); noah.breathe(t)
-def s15(t, u): s14(t, u); noah.root.location.x = -2.05
-def s16(t, u): put(noah, -2.05, 0, 0, 'sad', 1, True); k = ease(u * 1.4); put(ivy, 2.05 + (1 - k) * 4, -1.9 * (1 - k), -.9 * (1 - k), 'smile', 0, u > .68); u <= .68 and ivy.walk(t); noah.breathe(t); noah.head.rotation_euler.z = .5 * k; noah.face('sad' if u < .4 else 'shock')
-def s17(t, u): put(ivy, 0, -2.5, -.15, 'smile'); talk(ivy, t, 'laugh', 'talk2'); ivy.breathe(t); ivy.aL.rotation_euler = (-2.2, -.3, 0); ivy.head.rotation_euler.y = .1
-def s18(t, u): duo(t); noah.root.location.z = -50; ivy.face('smile' if u < .4 else 'laugh'); ivy.head.rotation_euler.z = -.2
-def s19(t, u): duo(t, 'neutral'); talk(ivy, t); ivy.aR.rotation_euler = (-1.9 + math.sin(t * 6) * .35, -.2, 0); ivy.head.rotation_euler.z = -.45; noah.head.rotation_euler.z = .3
-def s20(t, u): gs.rotation_euler.z = -.2 + math.sin(t * 5) * .25; gs.location.z = abs(math.sin(t * 7)) * .2
-def s21(t, u): duo(t, 'neutral'); ivy.root.location.z = -50; noah.head.rotation_euler.z = .5 * ease(u * 1.5); u > .55 and noah.face('smile')
-def s22(t, u): duo(t, 'smile', 'smile'); mug_on(); noah.aR.rotation_euler.x = ivy.aL.rotation_euler.x = -1.35 - .1 * math.sin(t * 2); talk(ivy, t)
-def s23(t, u): duo(t); noah.head.rotation_euler.y = .16; ivy.head.rotation_euler.y = -.2; ivy.torso.rotation_euler.y = -.06
-def s24(t, u): duo(t, 'laugh'); ivy.root.location.z = -50; noah.head.rotation_euler.x = -.14 + math.sin(t * 16) * .05; noah.torso.rotation_euler.x = math.sin(t * 16) * .03
-def s25(t, u): duo(t, 'laugh', 'shock'); noah.root.location.z = -50; ivy.head.rotation_euler.z = -.3
-def s26(t, u): duo(t, 'neutral', 'shock'); talk(ivy, t, 'talk2', 'shock'); ivy.aL.rotation_euler = (-1.25, .15, 0); ivy.head.rotation_euler.z = -.4; ivy.head.rotation_euler.x = .15
-def hand(c, t): put(c, 0, 0, 0, 'neutral', 1, True); c.aR.rotation_euler = (-1.5, 0, 0)
-def s27(t, u): duo(t, 'shock'); ivy.root.location.z = -50; noah.aR.rotation_euler = (-2.05, .5, 0); finger(ease(u * 2)); noah.head.rotation_euler.x = .25
-def s28(t, u): duo(t, 'love' if u < .55 else 'laugh'); ivy.root.location.z = -50; finger(1); noah.breathe(t * 3); noah.aR.rotation_euler = (-2.3, .35, 0)
-def s29(t, u): duo(t, 'smile', 'sad'); finger(1); noah.root.location.z = -50; ivy.aL.rotation_euler = (-2.05, -.5, 0); ivyhand(ease(u * 1.8)); ivy.head.rotation_euler.x = .25; ivy.head.rotation_euler.z = -.15
-def s30(t, u): s29(t, 1); ivy.face('sad' if u < .5 else 'cry'); ivy.head.rotation_euler.x = .05
-def finger(k): noah.hand('R', k)
-def ivyhand(k): ivy.hand('L', 1 - k)
-MUG = [False]
-def mug_on(): MUG[0] = True
-V3 = Vector
-SH = [  # beat, andel, sted, (kamera, mål) start, slut, linse, blænde
- (0, .62, 'street', (0, -74, 30), (0, 40, 8), (0, -40, 9), (0, 40, 13), 34, 9, s1), (0, .38, 'street', (1.6, -9.5, 5), (0, 0, 4.1), (1.1, -7.6, 5), (-.4, 0, 4.4), 42, .5, s2),
- (1, 1, 'bakery', (2.4, -11, 6.2), (0, 0, 4.6), (1.2, -9.6, 6), (0, 0, 4.7), 42, 1, s3), (2, .55, 'bakery', (0, -14.5, 6), (0, 0, 4.7), (0, -12.5, 5.8), (0, 0, 4.7), 44, 1, s4), (2, .45, 'bakery', (.8, -6.6, 5.5), (0, 0, 5.1), (.3, -5.6, 5.4), (0, 0, 5.2), 45, .6, s5),
- (3, 1, 'street', (0, -16, 5), (0, 4, 4.2), (0, -14.5, 5), (0, 4, 4.2), 40, 1.6, s6), (4, 1, 'street', (.9, -7.2, 4.9), (0, 0, 4.5), (.4, -5.8, 4.9), (0, 0, 4.7), 46, .45, s7),
- (5, .55, 'kitchen', (3.4, -13.5, 7.4), (0, 0, 4.4), (2.2, -12, 7), (0, 0, 4.5), 40, 1.6, s8), (5, .45, 'kitchen', (.3, -8.2, 5.7), (0, 0, 5), (.1, -7.2, 5.5), (0, 0, 5), 46, .7, s8b),
- (6, .3, 'park', (.7, -7.2, 5), (0, 0, 4.7), (.3, -6.2, 5), (0, 0, 4.8), 45, .5, s9), (6, .4, 'park', (-2.6, -14.5, 5.8), (.6, 2, 3.9), (-2.2, -13.5, 5.6), (.8, 3, 4), 40, 1.6, s10), (6, .3, 'park', (.5, -9.3, 4.9), (0, -2.5, 4.5), (.3, -8.5, 4.9), (0, -2.5, 4.7), 45, .5, s11),
- (7, 1, 'park', (-.5, -8.7, 4.9), (0, -2.5, 4.7), (-.2, -7.2, 4.9), (0, -2.5, 4.8), 47, .45, s12), (8, .55, 'street', (4, -17, 11), (0, 0, 3), (2.5, -14.5, 9.5), (0, 0, 3.2), 40, 2, s13), (8, .45, 'street', (-.8, -8, 4.6), (0, 0, 4.4), (-.4, -6.6, 4.7), (0, 0, 4.6), 45, .5, s13),
- (9, .5, 'park', (-2.2, 17, 7.6), (1, -30, 5.6), (-1.2, 12.5, 6.4), (1, -30, 6), 36, 4, s15), (9, .5, 'park', (-4, -9.6, 4.9), (-2.05, 0, 4.4), (-3.2, -7.8, 4.9), (-2.05, 0, 4.7), 44, .6, s15),
- (10, 1, 'park', (0, -17, 5.6), (0, 0, 3.7), (0, -15.8, 5.4), (0, 0, 3.8), 42, 1.6, s16), (11, 1, 'park', (-.9, -8.9, 4.7), (0, -2.5, 4.7), (-.5, -8.2, 4.7), (0, -2.5, 4.8), 44, .5, s17), (12, .5, 'park', (1, -7.6, 4.9), (2.05, 0, 4.3), (1.3, -6.4, 4.9), (2.05, 0, 4.9), 44, .5, s18), (12, .5, 'park', (3, -6, 4.3), (2.05, 0, 3.7), (2.7, -5.6, 5.2), (2.05, 0, 5), 44, .6, s18),
- (13, .6, 'park', (0, -16, 5.4), (0, 0, 3.9), (0, -14.6, 5.3), (0, 0, 4), 44, 1.4, s19), (13, .4, 'park', (8.2, -9.4, 2.4), (5.6, -3.2, 1.7), (7.6, -8.4, 2.3), (5.6, -3.2, 1.9), 44, .6, s20), (14, 1, 'park', (-.9, -7.2, 4.9), (-2.05, 0, 4.7), (-1.2, -6, 4.9), (-2.05, 0, 4.9), 45, .5, s21),
- (15, .5, 'park', (0, -15.4, 5.2), (0, 0, 4), (0, -14.2, 5.2), (0, 0, 4.1), 44, 1.4, s22), (15, .5, 'park', (0, 12.5, 6.2), (2, -30, 5.8), (0, 15, 6.8), (2, -30, 5.8), 37, 4, s23), (16, 1, 'park', (-1.3, -6.8, 4.8), (-2.05, 0, 4.8), (-1.6, -5.9, 4.9), (-2.05, 0, 5), 45, .5, s24), (17, 1, 'park', (1.2, -6.8, 4.9), (2.05, 0, 4.8), (1.5, -5.6, 4.9), (2.05, 0, 5), 46, .45, s25),
- (18, 1, 'park', (-.3, -14, 5), (.5, 0, 4.1), (.3, -12.4, 5), (.8, 0, 4.2), 44, 1, s26), (19, 1, 'park', (-1, -9.6, 5.3), (-1.4, -1, 4.6), (-.95, -6.6, 5.4), (-1.1, -1.3, 4.65), 46, .8, s27), (20, 1, 'park', (-1.6, -7.4, 4.9), (-1.9, 0, 4.7), (-1.6, -6.3, 4.9), (-1.9, 0, 4.8), 45, .6, s28),
- (21, .5, 'park', (1, -9.2, 5.3), (1.4, -1, 4.6), (.95, -6.6, 5.4), (1.1, -1.3, 4.65), 46, .8, s29), (21, .5, 'park', (1.4, -7, 4.9), (2, 0, 4.7), (1.7, -5.6, 4.9), (2.05, 0, 4.9), 46, .5, s30)]
-cur = {}; J = []
-for n, x in enumerate(SH):
-    b = TL[x[0]]; st = b['start'] + cur.get(x[0], 0) * b['dur']; cur[x[0]] = cur.get(x[0], 0) + x[1]; J.append((st, x[1] * b['dur']))
-json.dump([[round(a, 3), round(d, 3)] for a, d in J], open(OUT + '/klip.json', 'w'))
+# ---------- kamera ----------
+def camera(k, st, u):
+    c0 = k.get('cam', 'two'); nm, _, tg = c0.partition(':'); L = [C[n] for n in k.get('who', {})]
+    if isinstance(k.get('kam'), list): p0, q0, p1, q1, lens, fs = k['kam']; return V3(p0), V3(q0), V3(p1), V3(q1), lens, fs
+    me = C[tg] if tg else L[0] if L else None; ix = (me.at.x if me else 0); h = V3((me.at.x, me.at.y, me.at.z + 4.55 * me.size)) if me else V3((0, 0, 4.4)); side = -1 if ix > 0 else 1
+    yaw = me.turn if me else 0; yaw = math.atan2(math.sin(yaw), math.cos(yaw)); d = V3((math.sin(yaw * .62 + side * .1), -math.cos(yaw * .62 + side * .1), 0))
+    xs = [c.at.x for c in L] or [0]; ys = [c.at.y for c in L] or [0]; mid = V3(((min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2, (min([c.at.z for c in L] or [0])) + 3.9)); far = max(10.5, (max(xs) - min(xs) + 2.9) / .42)
+    if nm == 'close': return h + d * 7.4 + V3((0, 0, .25)), h, h + d * 5.9 + V3((0, 0, .2)), h + V3((0, 0, .12)), 45, .5
+    if nm == 'medium': return h + d * 10.5 + V3((0, 0, .8)), h - V3((0, 0, .7)), h + d * 9.2 + V3((0, 0, .6)), h - V3((0, 0, .6)), 44, .9
+    if nm == 'low': return h + d * 7 + V3((side * .6, 0, -2.9)), h, h + d * 6 + V3((side * .3, 0, -2.7)), h + V3((0, 0, .1)), 40, .8
+    if nm == 'high': return h + d * 11 + V3((side * 1.5, 0, 8)), h - V3((0, 0, 1.6)), h + d * 9.5 + V3((0, 0, 7)), h - V3((0, 0, 1.4)), 42, 1.5
+    if nm == 'hand': q = h + V3((math.sin(yaw) * 1.6 + (-.9 if 'L=' in k['who'][tg or next(iter(k['who']))] else .9), -1.7, -.5)); return q + V3((side * .5, -7.6, 1.3)), q, q + V3((side * .2, -5.6, 1.1)), q, 46, .7
+    if nm == 'back': return mid + V3((-1.6, 15.5, 3.2)), mid + V3((.6, -30, 1.6)), mid + V3((-.8, 12.5, 2.6)), mid + V3((.6, -30, 1.9)), 36, 4
+    if nm == 'fly': return V3((0, -74, 30)), V3((0, 40, 8)), V3((0, -40, 9)), V3((0, 40, 13)), 34, 9
+    if nm == 'wide': return mid + V3((3, -far - 6.5, 5)), mid - V3((0, 0, .6)), mid + V3((1.8, -far - 4, 3.8)), mid - V3((0, 0, .3)), 40, 2
+    if nm == 'goose': q = V3((5.6, -3.2, 1.8)); return q + V3((2.6, -6.2, .6)), q, q + V3((2, -5.2, .5)), q, 44, .6
+    return mid + V3((0, -far - .9, 1.3)), mid, mid + V3((0, -far + .5, 1.2)), mid + V3((0, 0, .1)), 44, 1.3
+
 def frame(n, t, path):
-    b, _, st, c0, l0, c1, l1, lens, fs, fn = SH[n]; u = t / J[n][1]
-    for k, c in SETS.items(): c.hide_render = k != st
-    s.world = WD[WORLD[st]]; MUG[0] = False
-    for c in ALL: c.on = False
-    gs.location.z = 0; fn(t, u)
-    for c in ALL:
+    b, _, dur, k = SH[n]; u = t / dur; st = k.get('at') or TL[b]['scene'].get('at') or 'street'; tm = k.get('time') or TL[b]['scene'].get('time') or TIME[st]
+    for q, c in SETS.items(): c.hide_render = not (q == st or (st in OUT_ and q == 'L_' + tm))
+    for q, (c, g) in WX.items(): c.hide_render = q != k.get('weather'); sp = {'rain': 34, 'snow': 2.6, 'petals': 2.2}[q]; [setattr(o.location, 'z', -(t * sp) % 20 - 20 + i * 20) or setattr(o.location, 'x', 0 if q == 'rain' else math.sin(t) * .5) for i, o in enumerate(g)]
+    s.world = WD[tm]
+    for c in [*C.values(), *N]: c.on = False
+    for h in HOLD.values():
+        for g in h.values(): g['on'] = 0
+    for g, *_ in SIGN.values(): g['on'] = 0
+    gs.location.z = abs(math.sin(t * 7)) * .2 if nmcam(k) == 'goose' else 0; gs.rotation_euler.z = -.6 + (math.sin(t * 5) * .25 if nmcam(k) == 'goose' else 0)
+    TRAIN.location.x = num(str(k.get('train', 0)), u) if 'train' in k else 0
+    for m, a in k.get('who', {}).items(): act(m, a, t, u, st)
+    k.get('crowd') and crowd(t)
+    for c in [*C.values(), *N]:
         if not c.on: c.root.location.z = -60
-    for g in (mR, mL): g.scale = (1,) * 3 if MUG[0] else (.001,) * 3; g.rotation_euler.x = 1.35
-    k = ease(u) * .6 + u * .4; p = V3(c0).lerp(V3(c1), k); q = V3(l0).lerp(V3(l1), k); cam.location = p; cam.rotation_euler = (q - p).to_track_quat('-Z', 'Y').to_euler(); cd.lens = lens; cd.dof.aperture_fstop = fs; cd.dof.focus_distance = (q - p).length - .6 if fs < 3 else 60
+    for g in [g for h in HOLD.values() for g in h.values()] + [g for g, *_ in SIGN.values()]: g.scale = (1,) * 3 if g['on'] else (.001,) * 3
+    c0, l0, c1, l1, lens, fs = camera(k, st, u); e = ease(u) * .6 + u * .4; p = c0.lerp(c1, e); q = l0.lerp(l1, e)
+    cam.location = p; cam.rotation_euler = (q - p).to_track_quat('-Z', 'Y').to_euler(); cd.lens = lens; cd.dof.aperture_fstop = fs; cd.dof.focus_distance = (q - p).length - .6 if fs < 3 else 60
     s.render.filepath = path; bpy.ops.render.render(write_still=True)
+nmcam = lambda k: k.get('cam', '').split(':')[0]
 jobs = []
-for n, (a, d) in enumerate(J):
+for n, (_, a, d, k) in enumerate(SH):
     if only and str(n) not in only: continue
-    if STILL: jobs.append((n, d * .65, f'{OUT}/s{n:02d}.jpg'))
+    if STILL: jobs.append((n, d * .62, f'{OUT}/s{n:02d}.jpg'))
     else: jobs += [(n, f / FPS, f'{OUT}/{n:02d}_{f:03d}.jpg') for f in range(math.ceil((a + d) * FPS - 1e-6) - math.ceil(a * FPS - 1e-6))]
-jobs.sort(key=lambda j: (SH[j[0]][2], j[0])); m = len(jobs); jobs = jobs[m * (pi - 1) // pn:m * pi // pn]; t0 = time.time()
+m = len(jobs); jobs = jobs[m * (pi - 1) // pn:m * pi // pn]; t0 = time.time()
 for i, (n, t, p) in enumerate(jobs):
     if os.path.exists(p) and not STILL: continue
     frame(n, t, p)
-    if i % 20 == 0 or STILL: print('BILLED', i, len(jobs), SH[n][2], round(time.time() - t0), flush=True)
+    if i % 20 == 0 or STILL: print('BILLED', i, len(jobs), round(time.time() - t0), flush=True)
 print('FAERDIG', flush=True)

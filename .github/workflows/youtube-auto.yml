@@ -32,9 +32,18 @@ permissions:
   actions: write
 
 jobs:
-  video:
+  # Finder manus. Til en blokfilm (Stickminds stil siden 2. jan 2027) laves stemmen også her, så alle maskiner får samme tider.
+  find:
     runs-on: ubuntu-latest
-    timeout-minutes: 200
+    timeout-minutes: 30
+    outputs:
+      file: ${{ steps.next.outputs.file }}
+      name: ${{ steps.next.outputs.name }}
+      sub: ${{ steps.next.outputs.sub }}
+      kind: ${{ steps.next.outputs.kind }}
+      slot: ${{ steps.next.outputs.slot }}
+      publishAt: ${{ steps.next.outputs.publishAt }}
+      st: ${{ steps.style.outputs.st }}
     steps:
       - name: Hent siden
         uses: actions/checkout@v4
@@ -48,21 +57,69 @@ jobs:
           KIND: ${{ inputs.kind }}
         run: node site/auto/next.cjs site/kanal
 
-      # "st": "toy" i manus = 3D-figurfilm (film/make.py). Alt andet er de gamle stickman-film.
+      # "st" i manus: "blok" = blokfigurer i Blender (blok/), "toy" = de gamle 3D-figurer (film/). Alt andet er de gamle stickman-film.
       - name: Hvilken motor
         id: style
         if: steps.next.outputs.file
         run: echo "st=$(node -p 'require(process.argv[1]).st' "$GITHUB_WORKSPACE/${{ steps.next.outputs.file }}")" >> "$GITHUB_OUTPUT"
 
+      - name: Lav stemmen
+        if: steps.style.outputs.st == 'blok'
+        run: |
+          cd site && npm i --no-save --no-package-lock playwright@1 >/dev/null
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 2
+          node auto/tts.cjs "../${{ steps.next.outputs.file }}" ../stemme
+      - uses: actions/upload-artifact@v4
+        if: steps.style.outputs.st == 'blok'
+        with: { name: stemme, path: stemme, retention-days: 3 }
+
+  # Blokfilm: billederne deles mellem maskinerne
+  billeder:
+    needs: find
+    if: needs.find.outputs.st == 'blok'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      matrix:
+        del: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - uses: actions/cache@v4
+        with: { path: ~/tse, key: tse-709befb }
+      - run: sh blok/klar.sh ~/tse
+      - uses: actions/download-artifact@v4
+        with: { name: stemme, path: stemme }
+      - name: Lav billederne
+        env: { W: 720, SPP: 16, FPS: 30 }
+        run: TSE=~/tse python3 blok/film.py stemme/tl.json billeder --part=${{ matrix.del }}/12 | grep -E 'BILLED|FAERDIG|Error|error'
+      - uses: actions/upload-artifact@v4
+        with: { name: 'billeder-${{ matrix.del }}', path: billeder, retention-days: 1, compression-level: 0 }
+
+  video:
+    needs: [find, billeder]
+    # kører også, når billederne fejlede: så lægges manusset til side nedenfor i stedet for at blive prøvet igen og igen
+    if: ${{ !cancelled() && needs.find.outputs.file }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - name: Hent siden
+        uses: actions/checkout@v4
+        with:
+          path: site
+
       - name: Gem stemme-modellerne mellem kørsler
-        if: steps.style.outputs.st == 'toy'
+        if: needs.find.outputs.st == 'toy'
         uses: actions/cache@v4
         with:
           path: ~/models
           key: film-models-1
 
       - name: Installer til 3D-figurfilm
-        if: steps.style.outputs.st == 'toy'
+        if: needs.find.outputs.st == 'toy'
         run: |
           cd site
           sh film/models.sh ~/models
@@ -71,54 +128,69 @@ jobs:
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
 
       - name: Installer Chromium
-        if: steps.next.outputs.file && steps.style.outputs.st != 'toy'
+        if: needs.find.outputs.st != 'toy' && needs.find.outputs.st != 'blok'
         run: |
           cd site && npm i --no-save --no-package-lock playwright@1 >/dev/null
           npx playwright install --with-deps chromium
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
 
+      - uses: actions/download-artifact@v4
+        if: needs.find.outputs.st == 'blok'
+        with: { pattern: '{stemme,billeder-*}', path: dele }
+      - name: Installer til blokfilm
+        if: needs.find.outputs.st == 'blok'
+        run: |
+          pip install -q --break-system-packages pillow
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+
       - name: Lav videoen
         id: make
-        if: steps.next.outputs.file
+        if: needs.find.outputs.file
         env:
           RENDER_MIN: 180
-          ST: ${{ steps.style.outputs.st }}
+          ST: ${{ needs.find.outputs.st }}
         run: |
           cd site
+          if [ "$ST" = blok ]; then
+            mkdir ../billeder && cp ../dele/billeder-*/* ../billeder/
+            python3 blok/saml.py ../dele/stemme/tl.json ../billeder raw.mp4
+            node auto/mix.cjs raw.mp4 "../${{ needs.find.outputs.file }}" ../video.mp4 stick
+            exit 0
+          fi
           if [ "$ST" = toy ]; then
-            MODELS=~/models python3 film/make.py "../${{ steps.next.outputs.file }}" ../video.mp4
+            MODELS=~/models python3 film/make.py "../${{ needs.find.outputs.file }}" ../video.mp4
             exit 0
           fi
           python3 -m http.server 8765 >/dev/null 2>&1 &
           sleep 2
-          node auto/render.cjs "../${{ steps.next.outputs.file }}" raw.mp4
+          node auto/render.cjs "../${{ needs.find.outputs.file }}" raw.mp4
           # baggrundsmusik (duckes under stemmen) + lyd i starten; falder tilbage til den rå lyd hvis noget går galt
-          node auto/mix.cjs raw.mp4 "../${{ steps.next.outputs.file }}" ../video.mp4 stick || ffmpeg -v error -y -i raw.mp4 -c:v copy -c:a aac -b:a 192k -movflags +faststart ../video.mp4
+          node auto/mix.cjs raw.mp4 "../${{ needs.find.outputs.file }}" ../video.mp4 stick || ffmpeg -v error -y -i raw.mp4 -c:v copy -c:a aac -b:a 192k -movflags +faststart ../video.mp4
 
       - name: Tjek videoen (lyd, format, sort eller frosset billede)
         id: check
-        if: steps.next.outputs.file
-        run: node site/auto/check.cjs video.mp4 ${{ steps.next.outputs.kind }}
+        if: needs.find.outputs.file
+        run: node site/auto/check.cjs video.mp4 ${{ needs.find.outputs.kind }}
 
       - name: Upload til YouTube
         id: up
-        if: steps.next.outputs.file && !inputs.dryrun
+        if: needs.find.outputs.file && !inputs.dryrun
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           MUSIC_CREDIT: ${{ steps.make.outputs.music }}
-          PUBLISH_AT: ${{ steps.next.outputs.publishAt }}
-        run: node site/auto/upload.cjs video.mp4 "${{ steps.next.outputs.file }}"
+          PUBLISH_AT: ${{ needs.find.outputs.publishAt }}
+        run: node site/auto/upload.cjs video.mp4 "${{ needs.find.outputs.file }}"
 
       - name: Flyt manus til done
         if: steps.up.outputs.id
         run: |
           cd site
           git pull --rebase -q || true
-          node auto/done.cjs kanal "${{ steps.next.outputs.sub }}" "${{ steps.next.outputs.name }}" "${{ steps.up.outputs.id }}" "${{ steps.next.outputs.kind }}" "${{ steps.next.outputs.slot }}" "${{ steps.next.outputs.publishAt }}"
+          node auto/done.cjs kanal "${{ needs.find.outputs.sub }}" "${{ needs.find.outputs.name }}" "${{ steps.up.outputs.id }}" "${{ needs.find.outputs.kind }}" "${{ needs.find.outputs.slot }}" "${{ needs.find.outputs.publishAt }}"
           git add -A kanal
-          git -c user.name="youtube-bot" -c user.email="youtube-bot@users.noreply.github.com" commit -m "Lagt op: ${{ steps.next.outputs.name }} -> ${{ steps.up.outputs.id }}"
+          git -c user.name="youtube-bot" -c user.email="youtube-bot@users.noreply.github.com" commit -m "Lagt op: ${{ needs.find.outputs.name }} -> ${{ steps.up.outputs.id }}"
           for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" pull --rebase -q || true; done; exit 1
 
       # Et manus, der ikke kan blive til en god video, må ikke stoppe hele køen. Højst 3, så en fejl i motoren ikke tømmer køen.
@@ -129,12 +201,12 @@ jobs:
           git pull --rebase -q || true
           mkdir -p kanal/failed
           [ "$(ls kanal/failed | wc -l)" -lt 3 ] || { echo "::error::3 manus er allerede lagt til side, se på motoren"; exit 1; }
-          git mv "kanal/${{ steps.next.outputs.sub }}/${{ steps.next.outputs.name }}" kanal/failed/
-          git -c user.name="youtube-bot" -c user.email="youtube-bot@users.noreply.github.com" commit -m "Lagt til side med fejl: ${{ steps.next.outputs.name }}"
+          git mv "kanal/${{ needs.find.outputs.sub }}/${{ needs.find.outputs.name }}" kanal/failed/
+          git -c user.name="youtube-bot" -c user.email="youtube-bot@users.noreply.github.com" commit -m "Lagt til side med fejl: ${{ needs.find.outputs.name }}"
           for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*3)); git -c user.name="stickstudio-bot" -c user.email="stickstudio-bot@users.noreply.github.com" pull --rebase -q || true; done; exit 1
 
       - name: Gem videoen i 7 dage (til kontrol)
-        if: always() && steps.next.outputs.file
+        if: always() && needs.find.outputs.file
         uses: actions/upload-artifact@v4
         with:
           name: video

@@ -6,7 +6,7 @@ if (max) d.b = d.b.slice(0, +max);
 // Byens regel og skiltet i første billede følger med scenerne videre til town3d
 // Hver video har sin egen verden (world.cjs)
 const worldOf = require('./world.cjs'), worlds = d.b.map(x => worldOf(d, x));
-d.b.forEach((x, i) => { x[3] = { world: worlds[i], ...(d.landmark ? { landmark: d.landmark } : {}), ...(d.rule ? { rule: d.rule } : {}), ...(d.style ? { style: d.style } : {}), ...(i === 0 && d.hook ? { hook: d.hook } : {}), ...(x[3] || {}) } });
+d.b.forEach((x, i) => { x[3] = { world: worlds[i], ...(d.landmark ? { landmark: d.landmark } : {}), ...(d.rule ? { rule: d.rule } : {}), ...(i === 0 && d.hook ? { hook: d.hook } : {}), ...(i === 0 && d.cast ? { cast: d.cast } : {}), ...(x[3] || {}) } });
 const rate = Math.max(.5, Math.min(2, +d.rate || 1));
 const CH = 18;
 async function chunk(browser, bb) {

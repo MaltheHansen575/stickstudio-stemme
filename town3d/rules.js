@@ -17,19 +17,16 @@ export const PEOPLE = {
   zkevin: { base: 'zombie', shirt: '#c9731f', pants: '#34495e', hairC: '#b79a4e', long: false, torn: false },
   zlinda: { base: 'zombie', shirt: '#a83a70', pants: '#5d4037', hairC: '#7a4426', long: true, torn: false },
   giant: { base: 'adult', skin: '#f2c9a8', shirt: '#3a7bd5', pants: '#5d4037', hairC: '#c8641e', long: true },
-  // Kærlighedshistorierne: voksne hovedpersoner
-  theo: { base: 'adult', skin: '#c68642', shirt: '#2f7d78', pants: '#3b3f55', hairC: '#2b1a12', long: false, inner: '#f6ead2', stripe: '#f6ead2', shoe: '#f2f2f2' },
-  clara: { base: 'adult', skin: '#e8b48c', shirt: '#d8435a', pants: '#39406b', hairC: '#8a3b1e', long: true, inner: '#fff3e0', stripe: '#fff3e0', shoe: '#fff3e0', lash: true },
   driver: { base: 'adult', skin: '#c68642', shirt: '#2e6b8a', pants: '#1b1b1b', hairC: '#1b1b1b', long: false, cap: '#1b1b1b' },
 };
 export const KINDS = ['hero', 'kid', 'adult', 'mom', 'dad', 'old', 'clown', 'doctor', 'mayor', 'zombie', 'dog', 'biscuit', ...Object.keys(PEOPLE)];
 export const ACTS = ['stand', 'walk', 'run', 'talk', 'point', 'laugh', 'cheer', 'panic', 'sit', 'sad', 'think', 'look', 'hide', 'fall', 'sleep', 'reach', 'carry', 'sneeze'];
-export const MODS = ['float', 'upside', 'wall', 'glass', 'hair', 'frozen', 'mirror', 'sneeze', 'hold', 'say', 'tether', 'blow', 'at', 'face', 'scale', 'turn', 'free', 'pack', 'emo', 'bighair', 'cape', 'ladder', 'bald', 'lit', 'sign', 'frosting'];
+export const MODS = ['float', 'upside', 'wall', 'glass', 'hair', 'frozen', 'mirror', 'sneeze', 'hold', 'say', 'tether', 'blow', 'at', 'face', 'scale', 'turn', 'free', 'pack', 'emo', 'bighair', 'cape', 'ladder', 'bald'];
 // Ansigter til face= og scenens "face"
 export const FACES = ['smile', 'laugh', 'sad', 'shock', 'neutral', 'scared', 'angry', 'smug', 'cry', 'talk', 'blink'];
-export const HOLDS = ['letter', 'bread', 'duster', 'rake', 'coin', 'bill', 'can', 'umbrella', 'donut', 'chalk', 'scissors', 'goldscissors', 'ball', 'suit', 'candle', 'basket', 'moneybasket', 'present', 'presents', 'cake', 'puppy', 'book', 'bag', 'soup', 'lantern'];
+export const HOLDS = ['letter', 'bread', 'duster', 'rake', 'coin', 'bill', 'can', 'umbrella', 'donut', 'chalk', 'scissors', 'goldscissors', 'ball', 'suit', 'candle', 'basket', 'moneybasket', 'present', 'presents', 'cake', 'puppy', 'book', 'bag', 'soup'];
 export const BIG = ['basket', 'moneybasket', 'present', 'presents', 'cake', 'puppy', 'book', 'bag', 'soup', 'suit'];
-export const PROPS = ['fire', 'box', 'cans', 'tree', 'person', 'zombie', 'dog', 'rain', 'fence', 'podium', 'drivecar', 'laundry', 'chimney', 'suitstick', 'swing', 'moneytree', 'moneybush', 'dimes', 'deadtree', 'vegplot', 'crates', 'finish', 'breadair', 'table', 'cake', 'hoop', 'presents', 'porch', 'puddle', 'bunting', 'bench', 'bike', 'tower', 'lever', 'ladder', 'hole', 'pot', 'moon', 'barberpole', 'hairpile', 'station', 'train', 'trainwin'];
+export const PROPS = ['fire', 'box', 'cans', 'tree', 'person', 'zombie', 'dog', 'rain', 'fence', 'podium', 'drivecar', 'laundry', 'chimney', 'suitstick', 'swing', 'moneytree', 'moneybush', 'dimes', 'deadtree', 'vegplot', 'crates', 'finish', 'breadair', 'table', 'cake', 'hoop', 'presents', 'porch', 'puddle', 'bunting', 'bench', 'bike', 'tower', 'lever', 'ladder', 'hole', 'pot', 'moon', 'barberpole', 'hairpile'];
 export const WEATHER = ['snow', 'rain', 'confetti', 'coins', 'bills', 'papers'];
 
 // "kevin:cheer+float=2+hold=ball" -> { kind, act, mods }
@@ -51,17 +48,7 @@ export function makeKit(THREE, box, mat, at) {
   const flame = r => new THREE.Mesh(new THREE.ConeGeometry(r, r * 2.6, 7), new THREE.MeshBasicMaterial({ color: 0xffb01c }));
   const loaf = () => G(box(.55, .24, .28, '#d99a4e', .1), at(box(.06, .05, .24, '#f6d9a6', .02), -.12, .12, 0), at(box(.06, .05, .24, '#f6d9a6', .02), .1, .12, 0));
 
-  // lit(k): 0 = slukket, 1 = tændt
-  const glowTex = () => { const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'), r = g.createRadialGradient(64, 64, 0, 64, 64, 64); r.addColorStop(0, 'rgba(255,236,170,.95)'); r.addColorStop(.3, 'rgba(255,180,80,.4)'); r.addColorStop(1, 'rgba(255,140,40,0)'); g.fillStyle = r; g.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c) };
-  const lantern = () => { const glass = new THREE.Mesh(new THREE.BoxGeometry(.25, .32, .25), new THREE.MeshStandardMaterial({ color: '#6d7682', emissive: '#ffae3c', emissiveIntensity: 0, roughness: .3 })), glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex(), blending: THREE.AdditiveBlending, depthWrite: false, fog: false })), d = '#2a2d36';
-    const g = G(at(glass, 0, -.36, 0), at(box(.34, .07, .34, d, .02), 0, -.55, 0), at(box(.34, .07, .34, d, .02), 0, -.17, 0), at(box(.16, .08, .16, d, .02), 0, -.1, 0), at(box(.04, .14, .04, d, 0), 0, 0, 0), ...[[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([x, z]) => at(box(.035, .34, .035, d, 0), x * .14, -.36, z * .14)), at(glow, 0, -.36, .2)); glow.scale.setScalar(2.1);
-    g.userData.lit = k => { glass.material.emissiveIntensity = 2.4 * k; glass.material.color.set(k > .3 ? '#fff0c0' : '#6d7682'); glow.material.opacity = k; glow.visible = k > .01 }; g.userData.lit(0); return g };
-  // togvogn: vinduerne lyser
-  const WIN = () => new THREE.MeshBasicMaterial({ color: '#ffdf9a' });
-  const car = () => { const g = G(at(box(10.4, 2.5, 2.2, '#a5283a', .1), 0, 1.85, 0), at(box(10.42, .34, 2.24, '#f6e2b8', .02), 0, 1.15, 0), at(box(10.2, .3, 2, '#3a3038', .1), 0, 3.2, 0), at(box(10, .4, 1.8, '#25222b', 0), 0, .45, 0)); for (let k = 0; k < 6; k++) g.add(at(box(1.15, 1, .05, '#f6e2b8', .02), -4.1 + k * 1.64, 2.2, 1.1), at(new THREE.Mesh(new THREE.PlaneGeometry(.95, .8), WIN()), -4.1 + k * 1.64, 2.2, 1.14)); [-3.8, -2.7, 2.7, 3.8].forEach(x => { const w = cyl(.36, .36, .14, '#4a4a55'); w.rotation.x = Math.PI / 2; g.add(at(w, x, .38, 1)) }); return g };
-
   const holds = {
-    lantern,
     letter: () => G(box(.5, .34, .03, '#ffffff', .01), at(box(.09, .11, .04, '#e74c3c', .01), .16, .08, 0)),
     bread: loaf, bill, candle: () => G(box(.1, .4, .1, '#fff', .02), at(flame(.09), 0, .32, 0)),
     duster: () => G(at(box(.05, .7, .05, '#7b4a2f', 0), 0, .25, 0), at(ball(.22, '#ff6fa5'), 0, .65, 0)),
@@ -87,11 +74,6 @@ export function makeKit(THREE, box, mat, at) {
   const moneytree = dead => { const lc = dead ? '#8a8f86' : '#3f9e4d', g = G(at(box(.35, 1.8, .35, '#7b4a2f', .05), 0, .9, 0), at(ball(1.15, lc), 0, 2.5, 0));
     for (let i = 0; i < 22; i++) { const a = i * 2.4, y = 1 - (i / 21) * 1.7, r = Math.sqrt(Math.max(0, 1 - Math.min(1, y * y))) * 1.18 + .05, b = dead ? box(.5, .26, .03, '#6f7468', 0) : bill(); b.scale.setScalar(1.05); b.position.set(Math.cos(a) * r, 2.5 + y * 1.1, Math.sin(a) * r); b.rotation.set(.3 * Math.sin(i), -a + Math.PI / 2, .5 * Math.cos(i * 3)); g.add(b) } return g };
   const props = {
-    station: () => { const g = G(at(box(70, .06, 2.6, '#7d6f62', 0), 0, .03, -3.2)); [-.7, .7].forEach(z => g.add(at(box(70, .12, .1, '#b9c0c9', 0), 0, .16, -3.2 + z))); for (let k = -34; k < 35; k++) g.add(at(box(.3, .08, 2.1, '#5a3f2b', 0), k, .09, -3.2)); g.add(at(box(16, .07, .22, '#ffd23f', 0), 0, .05, -1.35));
-      [-4.6, 5].forEach(x => { const l = new THREE.Mesh(new THREE.SphereGeometry(.24, 14, 10), new THREE.MeshBasicMaterial({ color: '#ffe3a0' })); g.add(at(box(.14, 3.4, .14, '#2a2d36', .02), x, 1.7, -1.1), at(l, x, 3.5, -1.1)) }); return [g, 0, 0, 0] },
-    train: () => { const g = G(); for (let k = 0; k < 4; k++) g.add(at(car(), k * 10.9, 0, 0)); g.userData.train = true; return [g, 30, -3.2, 0] },
-    // siden af en vogn set tæt på: personen står bag vinduet
-    trainwin: () => { const r = '#a5283a', cr = '#f6e2b8', g = G(at(box(14, .95, .2, r, .02), 0, .45, 0), at(box(14, .16, .24, cr, .02), 0, .82, 0), at(box(14, 1.7, .2, r, .02), 0, 3.75, 0)); [-2.9, 0, 2.9].forEach(x => g.add(at(box(.9, 2.1, .2, r, .02), x - 1.45, 1.95, 0), at(box(.1, 2, .26, cr, .02), x - .98, 1.93, 0), at(box(.1, 2, .26, cr, .02), x + .98, 1.93, 0), at(box(2.06, .1, .26, cr, .02), x, 2.88, 0), at(box(2.06, .1, .26, cr, .02), x, .95, 0))); g.add(at(box(.9, 2.1, .2, r, .02), 4.35, 1.95, 0), at(box(14, 4.6, .1, '#e9c98f', 0), 0, 2.3, -2.5)); [-2.9, 0, 2.9].forEach(x => g.add(at(box(1.7, 1.5, .3, '#3f6f8f', .1), x, 1.1, -2.2), at(new THREE.Mesh(new THREE.BoxGeometry(1.5, .1, .2), WIN()), x, 3.3, -2.3))); return [g, 0, 1.15, 1.3] },
     fence: () => [G(...[-1.2, -.8, -.4, 0, .4, .8, 1.2].map(x => at(box(.16, .9, .08, '#ffffff', .02), x, .45, 0)), at(box(2.7, .1, .06, '#ffffff', 0), 0, .65, -.05), at(box(2.7, .1, .06, '#ffffff', 0), 0, .3, -.05)), 0, -.9, 1.2],
     lever: () => { const h = new THREE.Group(); h.add(at(box(.1, 1, .1, '#3a3f4a', .02), 0, .5, 0), at(ball(.17, '#e3311b'), 0, 1.05, 0)); h.position.y = .5; h.rotation.z = -.5; return [G(at(box(.95, .5, .7, '#5a6a8a', .05), 0, .25, 0), at(box(1.05, .1, .8, '#ffd23f', .02), 0, .5, 0), h), 1.1, .4, .6] },
     ladder: () => { const g = G(); [-1, 1].forEach(q => g.add(at(box(.1, 30, .1, '#a9713c', .02), q * .38, 15, 0))); for (let k = 0; k < 60; k++) g.add(at(box(.8, .08, .1, '#c98f48', .02), 0, .3 + k * .5, 0)); return [g, 1.4, -.8, .5] },

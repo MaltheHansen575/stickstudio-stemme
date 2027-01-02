@@ -1,0 +1,479 @@
+{
+ "v": "am_michael",
+ "l": "en",
+ "st": "blok",
+ "rate": 1.08,
+ "speed": 1,
+ "music": "In This Town Lanterns",
+ "ti": "In This Town You Lose Your Color When Your Heart Breaks (Part 3)",
+ "cast": {
+  "noah": "jax",
+  "ivy": "mia",
+  "mara": "nora",
+  "baker": "lunchlady",
+  "wife": "mom"
+ },
+ "b": [
+  [
+   "Ivy gave me all her color. So I stayed away, to save the rest.",
+   "Ivy color",
+   "",
+   {
+    "at": "park",
+    "who": "Previously",
+    "shots": [
+     {
+      "cam": "close",
+      "w": 0.5,
+      "who": {
+       "ivy": "sit x=2.05 gray=1 face=sad"
+      }
+     },
+     {
+      "cam": "back",
+      "w": 0.5,
+      "who": {
+       "ivy": "sit x=2.05 gray=1"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Then my ex came back.",
+   "ex",
+   "",
+   {
+    "at": "street",
+    "who": "Previously",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": {
+       "mara": "face=love hold=suitcase armL=wave"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "You're not gray anymore. We could start over.",
+   "over",
+   "",
+   {
+    "at": "street",
+    "voice": "af_bella",
+    "who": "Mara",
+    "shots": [
+     {
+      "cam": "two",
+      "who": {
+       "noah": "x=-2 turn=45 face=shock",
+       "mara": "x=2 turn=-45 talk face=love armL=reach"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "For four years, I had dreamed of that sentence.",
+   "dreamed",
+   "",
+   {
+    "at": "room",
+    "shots": [
+     {
+      "cam": "high",
+      "w": 0.5,
+      "who": {
+       "noah": "x=-7.4 y=-1 lie gray=1 face=sad"
+      }
+     },
+     {
+      "cam": "close",
+      "w": 0.5,
+      "who": {
+       "noah": "gray=1 hold=photo face=sad nod=12"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "And I felt nothing.",
+   "nothing",
+   "",
+   {
+    "at": "street",
+    "shots": [
+     {
+      "cam": "close",
+      "who": {
+       "noah": "face=neutral"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "She took my hand. And my color didn't move.",
+   "hand move",
+   "",
+   {
+    "at": "street",
+    "shots": [
+     {
+      "cam": "two",
+      "w": 0.5,
+      "who": {
+       "noah": "x=-1.7 turn=70 armR=reach face=neutral",
+       "mara": "x=1.7 turn=-70 armL=reach face=smile"
+      }
+     },
+     {
+      "cam": "close:noah",
+      "w": 0.5,
+      "who": {
+       "noah": "x=-1.7 turn=20 face=think nod=10",
+       "mara": "x=1.9 turn=-60 face=smile"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "That's when I got it.",
+   "got",
+   "",
+   {
+    "at": "street",
+    "shots": [
+     {
+      "cam": "low",
+      "who": {
+       "noah": "face=think>shock"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "You don't go gray from loving someone. You go gray when it only goes one way.",
+   "one way",
+   "",
+   {
+    "at": "street",
+    "shots": [
+     {
+      "cam": "hand",
+      "w": 0.45,
+      "who": {
+       "noah": "armR=see face=think nod=12"
+      }
+     },
+     {
+      "cam": "wide:ivy",
+      "w": 0.55,
+      "who": {
+       "ivy": "sit x=2.05 gray=1 face=sad"
+      },
+      "at": "park"
+     }
+    ]
+   }
+  ],
+  [
+   "And I had left her alone on that bench. For ten days.",
+   "alone ten",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "back",
+      "w": 0.5,
+      "who": {
+       "ivy": "sit x=2.05 gray=1"
+      },
+      "weather": "rain",
+      "time": "night"
+     },
+     {
+      "cam": "close",
+      "w": 0.5,
+      "who": {
+       "ivy": "sit x=2.05 gray=1 face=cry"
+      },
+      "weather": "rain",
+      "time": "night"
+     }
+    ]
+   }
+  ],
+  [
+   "So I ran.",
+   "ran",
+   "",
+   {
+    "at": "street",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": {
+       "noah": "run y=8>-3 face=shock"
+      },
+      "weather": "rain",
+      "time": "night"
+     }
+    ]
+   }
+  ],
+  [
+   "She didn't even look up. Gray things don't.",
+   "gray",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "two",
+      "who": {
+       "noah": "x=-2.2 y=-2 turn=55 face=sad",
+       "ivy": "sit x=2.05 gray=1 face=sad nod=16"
+      },
+      "weather": "rain",
+      "time": "night"
+     }
+    ]
+   }
+  ],
+  [
+   "Is this seat taken?",
+   "seat",
+   "",
+   {
+    "at": "park",
+    "who": "Noah",
+    "shots": [
+     {
+      "cam": "close:noah",
+      "who": {
+       "noah": "x=-1.2 talk face=sad hold=umbrella",
+       "ivy": "sit x=2.8 gray=1 y=1"
+      },
+      "weather": "rain",
+      "time": "night"
+     }
+    ]
+   }
+  ],
+  [
+   "I talked about clouds. And soup. And that stupid goose.",
+   "clouds soup goose",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "two",
+      "w": 0.6,
+      "who": {
+       "noah": "sit x=-2.05 talk armL=talk hold=umbrella look=18",
+       "ivy": "sit x=2.05 gray=1 face=sad look=-5"
+      },
+      "weather": "rain",
+      "time": "night"
+     },
+     {
+      "cam": "goose",
+      "w": 0.4,
+      "weather": "rain",
+      "time": "night"
+     }
+    ]
+   }
+  ],
+  [
+   "Nothing happened. So I told her the truth.",
+   "truth",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "close:ivy",
+      "who": {
+       "ivy": "sit x=2.05 gray=1 face=sad look=-20"
+      },
+      "weather": "rain",
+      "time": "night"
+     }
+    ]
+   }
+  ],
+  [
+   "I don't want my color back. I want you to sit here.",
+   "you",
+   "",
+   {
+    "at": "park",
+    "who": "Noah",
+    "shots": [
+     {
+      "cam": "close:noah",
+      "who": {
+       "noah": "sit x=-2.05 talk face=cry look=18",
+       "ivy": "sit x=2.05 gray=1"
+      },
+      "weather": "rain",
+      "time": "night"
+     }
+    ]
+   }
+  ],
+  [
+   "And her sweater turned a tiny bit yellow.",
+   "yellow",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "close:ivy",
+      "who": {
+       "ivy": "sit x=2.05 gray=1>.7 face=shock nod=0>14"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Then all of it.",
+   "all",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "low:ivy",
+      "who": {
+       "noah": "sit x=-2.05 face=love look=22",
+       "ivy": "sit x=2.05 gray=.7>0 face=shock>laugh arm=up"
+      },
+      "weather": "petals"
+     }
+    ]
+   }
+  ],
+  [
+   "I closed my eyes, and waited to go gray.",
+   "waited gray",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "close:noah",
+      "who": {
+       "noah": "sit x=-2.05 face=blink",
+       "ivy": "sit x=2.05"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Noah. Look.",
+   "look",
+   "",
+   {
+    "at": "park",
+    "voice": "af_heart",
+    "who": "Ivy",
+    "shots": [
+     {
+      "cam": "two",
+      "who": {
+       "noah": "sit x=-2.05 face=blink>shock look=0>15",
+       "ivy": "sit x=2.05 talk face=laugh armL=point look=-22"
+      },
+      "weather": "petals"
+     }
+    ]
+   }
+  ],
+  [
+   "I was still blue. She was still yellow.",
+   "blue yellow",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "two",
+      "who": {
+       "noah": "sit x=-1.6 face=love look=15 armR=reach",
+       "ivy": "sit x=1.6 face=love look=-15 armL=reach"
+      },
+      "weather": "petals"
+     }
+    ]
+   }
+  ],
+  [
+   "Turns out, if you both give it away, nobody runs out.",
+   "both",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "back",
+      "w": 0.55,
+      "who": {
+       "noah": "sit x=-1.5 tilt=9",
+       "ivy": "sit x=1.5 tilt=-11"
+      },
+      "weather": "petals"
+     },
+     {
+      "cam": "two",
+      "w": 0.45,
+      "who": {
+       "baker": "x=-1.5 turn=40 face=love arm=hug",
+       "wife": "x=1.5 turn=-40 face=laugh arm=hug"
+      },
+      "at": "bakery"
+     }
+    ]
+   }
+  ],
+  [
+   "The goose still hates us, though.",
+   "goose",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "goose"
+     }
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "My Ex Came Back The Day I Got My COLOR Back 💔 (Part 3)",
+  "description": "In this town, heartbreak turns you gray. Noah has his color back, Ivy gave him hers, and now his ex is standing at the door.\n\nThe ending of the story. Part 1 and 2 are on the channel.\n#inthistown #lovestory #animation",
+  "tags": [
+   "in this town",
+   "love story",
+   "sad love story",
+   "animated story",
+   "animation",
+   "shorts",
+   "roblox story"
+  ],
+  "categoryId": "1"
+ }
+}

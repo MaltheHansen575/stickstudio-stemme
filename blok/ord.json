@@ -1,0 +1,13 @@
+{
+ "kvinder": ["grandma", "holly", "ivy", "lily", "mia", "mom", "mrsclaus", "nora", "rosa", "skye", "teacher", "tess", "zoe"],
+ "figurer": ["ben", "dad", "dad_rain", "dex", "doctor", "doctor_suit", "fogg", "gary", "grandma", "holly", "ivy", "jax", "kai", "lily", "lunchlady", "mayor", "mia", "milo", "mom", "mrsclaus", "nora", "pip", "pizza_guy", "principal", "red", "remy", "rosa", "santa", "skye", "teacher", "tess", "theo", "zoe"],
+ "steder": ["street", "park", "kitchen", "bakery", "room", "station"],
+ "tid": ["day", "dusk", "night"],
+ "vejr": ["rain", "snow", "petals"],
+ "kamera": ["close", "medium", "low", "high", "hand", "two", "wide", "back", "fly", "goose"],
+ "ansigter": ["smile", "sad", "cry", "neutral", "think", "love", "laugh", "shock", "blink"],
+ "arme": ["wave", "hold", "reach", "up", "point", "hug", "see", "cry", "talk", "down"],
+ "ting": ["mug", "flower", "letter", "phone", "gift", "ring", "heart", "umbrella", "balloon", "suitcase", "photo", "key", "candle", "jar"],
+ "flag": ["sit", "walk", "run", "lie", "kneel", "talk"],
+ "tal": ["x", "y", "turn", "float", "size", "look", "nod", "tilt", "gray", "ghost", "handL", "handR"]
+}

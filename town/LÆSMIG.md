@@ -38,16 +38,6 @@ Kevin, mailman, baker, teacher og edna (gammel nabo) er biroller.
 **Nye ting:** `hole`, `pot`, `moon` og `"nomoon": true` (ingen måne på himlen).
 **Forbilleder:** `2026-12-24-a0a`, `a0b` og `a0c` (i `queue/` eller `done/`).
 
-## Kærlighedshistorier (prøve, 1. jan 2027, `"style": "love"`)
-Forbillede: @bloxmaker1 på Instagram (8 videoer set igennem). **Lån tempo, opbygning og teksttype. Lav egne figurer, regler, replikker og plot.**
-- **Det, der virker hos dem:** farve/kærlighed-historien fik 3,8 mio., del 2 728.000, del 3 392.000 og del 4 (gyser) 209.000. Ren uhygge fik 38.000-268.000. Vinderen er en regel om ægte kærlighed, man forstår på 3 sekunder.
-- **Opbygning:** 1) regel om kærlighed, 2) to-tre søde eksempler (mor og far, postbuddet), 3) "men ikke mig", 4) ensomhed i små hverdagsbilleder, 5) én person ændrer det, 6) tab, 7) stop midt i det, man vil vide.
-- **Klip** ca. hvert 1,5 sek.: nærbillede af ansigt, to sammen, bagfra mod solnedgang. Øjne og tårer bærer historien.
-- **Tekst:** hvid, to korte ord, nøgleord i gult. `who` viser navnet, og `voice` giver personen sin egen stemme (fx `af_heart`).
-- **Del 2 og frem** starter med 5 sek. tilbageblik. Hovedpersonerne er voksne, og det er altid uskyldigt.
-- Nyt: figurerne `theo` og `clara`, `hold=lantern` med `lit` (tændt), `lit=0.5` (tændes midt i), `lit=-0.5` (slukkes), `sign=TEKST|LINJE_2`, `frosting`, tingene `station`, `train`, `trainwin` og `"sky": "dusk"`.
-- Musik: `"music": "In This Town Lanterns"` (vores egen, CC0). Forbilledets sange må ikke bruges.
-
 ## Verdener (nyt 26. dec 2026, efter Malthes forbilleder)
 Malthe har sendt tre videoer fra @jexarioo på Instagram: **sådan skal In This Town se ud**. Lav egne historier, figurer og verdener, aldrig en kopi.
 - Hver video har sin egen by. Sæt øverst i manus: `world` = town, spring, autumn, snow, harbor (hav, strand og både), seabed (havbund om natten), desert, candy eller magic, og `landmark` = clocktower, lighthouse, volcano, bigtree, ferris, castle, ship, wave eller none. Begge kan også stå i en enkelt scene, når historien skifter sted. Mangler `world`, vælges en ud fra titlen.

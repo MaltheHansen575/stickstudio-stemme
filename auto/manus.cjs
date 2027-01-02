@@ -15,6 +15,7 @@ const fs = require('fs'), path = require('path');
     const err = [], warn = []; let d; try { d = JSON.parse(fs.readFileSync(f, 'utf8')) } catch (e) { console.log(`FEJL ${f}: ${e.message}`); bad++; continue }
     const b = d.b || [], mods = (m, n) => Object.entries(m).forEach(([k, v]) => { if (!R.MODS.includes(k)) err.push(`beat ${n}: ukendt effekt "${k}"`); if (k === 'hold' && !R.HOLDS.includes(v)) err.push(`beat ${n}: ukendt ting i hånden "${v}"`); if (k === 'face' && !R.FACES.includes(v)) err.push(`beat ${n}: ukendt ansigt "${v}"`) });
     const same = String(d.ti).toLowerCase(), done = () => { if (seen[same]) err.push('samme titel som ' + seen[same]); seen[same] = f; console.log(`${err.length ? 'FEJL' : 'ok  '} ${path.basename(f)}`); err.forEach(e => console.log('   FEJL ' + e)); warn.forEach(w => console.log('   obs  ' + w)); bad += err.length ? 1 : 0 };
+    if (d.st === 'blok') { blok(d, b, err, warn); done(); continue }
     if (d.st === 'toy') { toy(d, b, err, warn); done(); continue }
     if (!path.resolve(f).split(path.sep).includes('town')) { stickman(d, b, err, warn); done(); continue }
     if (b.length < 12 || b.length > 20) warn.push(`${b.length} beats (mål 16-20)`);
@@ -39,6 +40,33 @@ const fs = require('fs'), path = require('path');
     done();
   }
   process.exit(bad ? 1 : 0);
+
+  function blok(d, b, err, warn) {
+    const O = JSON.parse(fs.readFileSync(path.join(__dirname, '../blok/ord.json'), 'utf8')), cast = d.cast || {}, words = b.map(x => x[0]).join(' ').split(/\s+/).length;
+    const one = (w, list, v, what) => { if (!list.includes(v)) err.push(`${w}: ukendt ${what} "${v}"`) }, N = /^-?\d*\.?\d+$/;
+    if (!(d.yt && d.yt.title && d.yt.description && d.yt.tags)) err.push('mangler yt.title, yt.description eller yt.tags');
+    else if (d.yt.title.length > 100) err.push('titlen er over 100 tegn');
+    if (words < 110 || words > 190) warn.push(`${words} ord (mål 120-175, så filmen bliver 45-58 s)`);
+    Object.entries(cast).forEach(([n, a]) => one('cast ' + n, O.figurer, a, 'figur'));
+    let run = 0, last = '', n = 0;
+    b.forEach((x, i) => { const w = 'beat ' + (i + 1), s = x[3] || {}, shots = s.shots || [];
+      if (!x[0] || !String(x[0]).trim()) err.push(w + ': ingen tale');
+      if (/—|–/.test(x[0])) warn.push(w + ': tankestreg i talen');
+      if (!shots.length) err.push(w + ': mangler "shots"');
+      if (String(x[0]).split(/\s+/).length > 12 && shots.length < 2) warn.push(w + ': over 12 ord og kun ét klip');
+      shots.forEach((k, j) => { const q = `${w}.${j + 1}`, [cam, tg] = String(k.cam || 'two').split(':'), who = k.who || {}; n++;
+        one(q, O.steder, k.at || s.at || 'street', 'sted'); one(q, O.kamera, cam, 'kamera'); [k.time, s.time].filter(Boolean).forEach(v => one(q, O.tid, v, 'tid')); if (k.weather) one(q, O.vejr, k.weather, 'vejr');
+        if (k.weather && ['kitchen', 'bakery', 'room'].includes(k.at || s.at)) err.push(q + ': vejr virker kun ude');
+        if (tg && !who[tg]) err.push(`${q}: kameraet ser på "${tg}", som ikke er i klippet`);
+        if (!Object.keys(who).length && !['goose', 'fly', 'back'].includes(cam)) err.push(q + ': ingen figurer i klippet');
+        Object.entries(who).forEach(([p, a]) => { one(q, O.figurer, cast[p] || p, 'figur');
+          String(a).split(/\s+/).filter(Boolean).forEach(v => { const [key, val] = v.split('='), L = (val || '').split('>');
+            if (val === undefined) return one(q, O.flag, key, 'ord'); if (O.tal.includes(key)) return L.length > 2 || L.some(z => !N.test(z)) ? err.push(`${q}: "${v}" skal være et tal eller fra>til`) : 0;
+            if (key === 'face') return L.forEach(z => one(q, O.ansigter, z, 'ansigt')); if (['arm', 'armL', 'armR'].includes(key)) return L.forEach(z => one(q, O.arme, z, 'arm')); if (['hold', 'holdL'].includes(key)) return one(q, O.ting, val, 'ting'); if (!['sign', 'signcol'].includes(key)) err.push(`${q}: ukendt ord "${key}"`) }) });
+        const look = cam + JSON.stringify(who); if (look === last) warn.push(q + ': samme billede som før'); last = look });
+      const say = String(x[0]).toLowerCase(), all = JSON.stringify(shots), miss = O.ting.filter(p => new RegExp(`\\b${p}s?\\b`).test(say) && !all.includes('=' + p)); if (miss.length) warn.push(`${w}: nævner ${miss.join(', ')}, men viser det ikke`) });
+    if (n < b.length * 1.3) warn.push(`${n} klip til ${b.length} sætninger (mål mindst ${Math.ceil(b.length * 1.3)})`);
+  }
 
   function toy(d, b, err, warn) {
     // listerne læses fra motoren selv, så de ikke kan komme ud af takt

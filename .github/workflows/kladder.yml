@@ -36,8 +36,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: main, path: site }
+      - name: Hvilken motor
+        id: st
+        run: echo "st=$(node -p 'require(process.argv[1]).st || ""' "$PWD/site/${{ matrix.k.file }}")" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.st.outputs.st == 'blok'
+        with: { python-version: '3.13' }
+      - uses: actions/cache@v4
+        if: steps.st.outputs.st == 'blok'
+        with: { path: ~/tse, key: tse-709befb }
+      - name: Installer til blokfilm
+        if: steps.st.outputs.st == 'blok'
+        run: sh site/blok/klar.sh ~/tse
       - name: Installer til 3D-figurfilm
-        if: matrix.k.kanal == 'kanal'
+        if: steps.st.outputs.st == 'toy'
         run: |
           cd site
           sh film/models.sh ~/models
@@ -65,7 +77,12 @@ jobs:
             if [ "$KANAL" = town ]; then
               node auto/tts.cjs "$FILE" ../tmp
               W=540 H=960 node auto/render3d.cjs ../tmp/tl.json ../tmp/voice.wav ../tmp/v.mp4
-            elif [ "$(node -p 'require(process.argv[1]).st' "$PWD/$FILE")" = toy ]; then
+            elif [ "${{ steps.st.outputs.st }}" = blok ]; then
+              # udkast: små billeder, 6 i sekundet, så én maskine kan nå det
+              node auto/tts.cjs "$FILE" ../tmp
+              TSE=~/tse W=360 SPP=10 FPS=6 python3 blok/film.py ../tmp/tl.json ../tmp/b | grep -E 'BILLED|FAERDIG|Error|error'
+              python3 blok/saml.py ../tmp/tl.json ../tmp/b ../tmp/v.mp4
+            elif [ "${{ steps.st.outputs.st }}" = toy ]; then
               mkdir -p ../tmp && MODELS=~/models python3 film/make.py "$FILE" ../tmp/v.mp4
             else
               mkdir -p ../tmp && node auto/render.cjs "$FILE" ../tmp/v.mp4
