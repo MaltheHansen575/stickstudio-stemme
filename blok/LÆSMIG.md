@@ -48,7 +48,7 @@ Forbillede: `kanal/queue/` eller `kanal/done/` `...graa-1.json`. Tjek med `node 
 Brug nye hovedpersoner i hver ny historie.
 
 ## Maskineriet
-`auto/tts.cjs` (stemme) → `blok/film.py` (billeder, delt på 12 maskiner på GitHub) → `blok/saml.py` (klip og tekst) → `auto/mix.cjs` → `auto/check.cjs`. `blok/ord.json` er alle tilladte ord. `blok/lib.py` former og ansigter, `blok/steder.py` stederne, `blok/rbx.py` figurerne.
+`auto/tts.cjs` (stemme) → `blok/film.py` (billeder, delt på 16 maskiner på GitHub) → `blok/saml.py` (klip og tekst) → `auto/mix.cjs` → `auto/check.cjs`. `blok/ord.json` er alle tilladte ord. `blok/lib.py` former og ansigter, `blok/steder.py` stederne, `blok/rbx.py` figurerne.
 Stillbilleder: `python3 blok/film.py tl.json ud --stills` (kræver `sh blok/klar.sh ~/tse` og `TSE=~/tse`).
 
 **Figurerne tilhører Roblox og deres skabere. Læg dem aldrig i dette repo**; `blok/klar.sh` henter dem fra Town Story Engine, hver gang der laves film. Roblox har skrevet, at man må bruge figurerne i videoer og tjene på dem gennem YouTubes reklamer (devforum.roblox.com/t/1843674). Sælg ikke ting med dem, og brug ikke Roblox' logo eller navn som kanalens eget.
