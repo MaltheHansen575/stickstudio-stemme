@@ -179,7 +179,8 @@ for n, (_, a, d, k) in enumerate(SH):
     if only and str(n) not in only: continue
     if STILL: jobs.append((n, d * .62, f'{OUT}/s{n:02d}.jpg'))
     else: jobs += [(n, f / FPS, f'{OUT}/{n:02d}_{f:03d}.jpg') for f in range(math.ceil((a + d) * FPS - 1e-6) - math.ceil(a * FPS - 1e-6))]
-m = len(jobs); jobs = jobs[m * (pi - 1) // pn:m * pi // pn]; t0 = time.time()
+jobs = jobs[pi - 1::pn]   # hver maskine får lidt fra alle klip, så de bliver færdige nogenlunde samtidig
+t0 = time.time()
 for i, (n, t, p) in enumerate(jobs):
     if os.path.exists(p) and not STILL: continue
     frame(n, t, p)
