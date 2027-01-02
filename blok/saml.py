@@ -7,7 +7,7 @@ tmp = tempfile.mkdtemp(); J = json.load(open(fr + '/klip.json')); run = lambda *
 parts = []; n0 = 0; t_end = 0
 for n, (a, d) in enumerate(J):
     f1 = round((a + d) * 30); k = f1 - n0; n0 = f1; p = f'{tmp}/{n:02d}.mp4'
-    run('-framerate', os.environ.get('FPS', '15'), '-i', f'{fr}/{n:02d}_%03d.jpg', '-vf', "minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=none,tpad=stop_mode=clone:stop_duration=1,scale=1080:1920:flags=lanczos,unsharp=5:5:.5,format=gbrp,split[a][b];[b]scale=270:-2,curves=all='0/0 .72/0 1/.75',gblur=14,scale=1080:1920[c];[a][c]blend=all_mode=screen:all_opacity=.35,eq=saturation=1.08:contrast=1.04,format=yuv420p", '-frames:v', str(k), '-c:v', 'libx264', '-crf', '15', '-preset', 'fast', p); parts.append(p)
+    run('-framerate', os.environ.get('FPS', '15'), '-i', f'{fr}/{n:02d}_%03d.jpg', '-vf', ('fps=30,' if n in (18, 21, 24, 28) else 'minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=none,') + "tpad=stop_mode=clone:stop_duration=1,scale=1080:1920:flags=lanczos,unsharp=5:5:.5,format=gbrp,split[a][b];[b]scale=270:-2,curves=all='0/0 .72/0 1/.75',gblur=14,scale=1080:1920[c];[a][c]blend=all_mode=screen:all_opacity=.35,eq=saturation=1.08:contrast=1.04,format=yuv420p", '-frames:v', str(k), '-c:v', 'libx264', '-crf', '15', '-preset', 'fast', p); parts.append(p)
 open(tmp + '/l.txt', 'w').write(''.join(f"file '{p}'\n" for p in parts))
 # ---------- tekst ----------
 bare = lambda w: re.sub(r"[^a-z0-9']", '', w.lower()); f = ImageFont.truetype(F, 90); fs = ImageFont.truetype(F, 40); evs = []
