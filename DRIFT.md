@@ -5,7 +5,7 @@ Den daglige opgave følger denne fil. Ret her, ikke i opgavens egen tekst, så a
 | Kanal | Mappe | Status | Format |
 |---|---|---|---|
 | In This Town (YouTube) | `town/` | kører | 9:16, 3D (`town3d/`), ny byregel hver gang |
-| Stickmind (YouTube) | `kanal/` | kører | 9:16 Shorts, 3D-figurfilm (`film/`, `"st": "toy"`): overdreven POV-komedie. Ingen stickman og ingen zombier (Malthe 28. dec 2026) |
+| Stickmind (YouTube) | `kanal/` | kører | 9:16 Shorts, kærlighedshistorier med blokfigurer (`blok/`, `"st": "blok"`), 1 om dagen kl. 20. Alt om stilen står i `blok/LÆSMIG.md` (Malthe 2. jan 2027: "det er det, vi kører fra nu af"). **Skriv aldrig mere `"st": "toy"`, stickman eller POV-komedie til Stickmind** |
 | Facebook (Stickmind689) | `kanal-fb/` | pause (Malthe 31. dec 2026: skriv ingen nye film) | Stickmind-film på 8-10 min, 16:9, 2 om dagen kl. 13 og 21 (færre og bedre, 27. dec 2026) |
 | Instagram (@inthistownredcap) | ingen, bruger `town/` | kører | Præcis de samme korte videoer som In This Town, på samme tid (Malthes valg 22. dec 2026). `instagram.yml` + `auto/upload-ig.cjs`. Skal ikke have egne manus |
 
@@ -14,7 +14,7 @@ Kun kanaler med status "kører" får nye manus.
 ## Den daglige runde (én runde for alle kanaler)
 Brug så lidt forbrug som muligt: ingen underagenter, og læs kun de filer, der er nævnt.
 
-1. **Hent** `origin/main`. Tæl manus i køen for hver kanal, der kører, og se tiderne i `config.json` (27. dec 2026, Malthe: skru ned for mængden og meget op for kvaliteten: In This Town 5 Shorts om dagen, også på Instagram; Stickmind 3 Shorts på YouTube og 2 film på Facebook). Ligger der manus i en `failed/`-mappe, så ret dem og læg dem tilbage i køen. `parked/` er sorteret fra: læg dem ikke tilbage.
+1. **Hent** `origin/main`. Tæl manus i køen for hver kanal, der kører, og se tiderne i `config.json` (27. dec 2026, Malthe: skru ned for mængden og meget op for kvaliteten: In This Town 5 Shorts om dagen, også på Instagram; Stickmind 1 Short om dagen fra 2. jan 2027). Ligger der manus i en `failed/`-mappe, så ret dem og læg dem tilbage i køen. `parked/` er sorteret fra: læg dem ikke tilbage.
 2. **Vælg vindere og skriv nye udkast** efter "Udkast og udvælgelse" herunder. Skriv desuden to film til `kanal-fb/queue`, når der ligger under 4 (højst to pr. runde; én er ikke nok, for der går to om dagen), efter `kanal-fb/LÆSMIG.md` (hver film committes og pushes, når den er færdig). Skriv ingen lange film til YouTube. Følg `LÆSMIG.md` og `laering.md` i kanalens mappe. **Skillene er faste trin, ikke et valg, og der springes ikke over for at spare forbrug** (Malthe 1. jan 2027: brug dem mere). Skriv pr. idé alle 3 åbninger og alle 5 titler, før A og B får de to bedste. Hent `yt-hook`, `yt-title`, `yt-seo`, `yt-script` og `yt-human` én gang pr. runde, før du skriver (reglerne står i `CLAUDE.md`). For hvert manus:
    - Del-test: vælg kun idéer, man ville sende til en ven med "det er dig". Næsten ingen deler vores videoer (1. jan: 12 delinger i alt i YouTubes tal, der er 2-3 dage bagud).
    - `yt-hook`: skriv 3 åbninger (resultat, problem, øjeblik), og brug den, der bedst passer til titlen.
@@ -31,12 +31,12 @@ Brug så lidt forbrug som muligt: ingen underagenter, og læs kun de filer, der 
 ## Udkast og udvælgelse
 Malthe (27. dec 2026): produktionen skal arbejde lige så meget som ved 18 videoer om dagen, men kun de bedste udgives. Derfor laves der dobbelt så mange udkast, som der er pladser til.
 
-1. **Udkast** lægges i `<kanal>/kladde/`, aldrig direkte i `queue/`: hver runde kl. 8.07 skriver 10 til In This Town og 6 til Stickmind, altid to forskellige bud på samme idé (`navn-A.json`, `navn-B.json`; anden åbning og anden vinkel). Ligger der allerede så mange i `kladde/`, skrives der ikke flere.
+1. **Udkast** lægges i `<kanal>/kladde/`, aldrig direkte i `queue/`: hver runde kl. 8.07 skriver 10 til In This Town, altid to forskellige bud på samme idé (`navn-A.json`, `navn-B.json`; anden åbning og anden vinkel). Til Stickmind skrives kun, når der er under 3 dage i `kanal/queue/` + `kanal/kladde/`: én ny historie i 2-3 dele efter `blok/LÆSMIG.md`, uden A og B (`<historie>-1.json`, `-2`, `-3`). Ligger der allerede så mange i `kladde/`, skrives der ikke flere.
 2. **GitHub laver hvert udkast til en video** (workflowet `Udkast`, gratis) og giver point med `auto/score.cjs`. Hent resultatet: `git fetch origin rapporter && git show origin/rapporter:town/<navn>.json` og `git show origin/rapporter:town/<navn>.jpg > /tmp/<navn>.jpg`. Rapportens `sha` skal passe til udkastet (`sha1sum`), ellers er den fra en gammel udgave.
 3. **Bedøm**: se billedarket og læs manus. Giv 1-10 efter "Kvalitet før antal" (idé, første billede, midte, slutning, detaljer). Point fra maskinen er kun tempo og billede, ikke historien.
 4. **Vinder** (ingen `fail`, mindst 80 point og mindst 8 af 10): `git mv` til `<kanal>/queue/2026-12-24-v<ÅÅÅÅMMDD>-<navn>.json`, så den kommer ud før det gamle lager. Højst én af A og B. Flerdelte serier flyttes samlet og beholder `-1`, `-2`, `-3`.
 5. **Forbedr** den bedste, der ikke klarede sig: ret det svageste, og sæt `"runde"` en op. GitHub laver den så igen. **Loft: `"runde": 3`** (to forbedringer). Består den stadig ikke, eller er den taberen i et par, så `git mv` til `<kanal>/parked/`.
-6. **Køen må aldrig løbe tom:** har en kanal under et døgn i `queue/` (5 town, 3 kanal), så flyt de bedste udkast uden `fail` over, uanset point. Findes ingen rapporter, så flyt de bedste, der består `auto/manus.cjs`, og skriv til Malthe, at workflowet fejler.
+6. **Køen må aldrig løbe tom:** har en kanal under et døgn i `queue/` (5 town, 1 kanal), så flyt de bedste udkast uden `fail` over, uanset point. Findes ingen rapporter, så flyt de bedste, der består `auto/manus.cjs`, og skriv til Malthe, at workflowet fejler.
 
 ## Forbedringsrunder (kl. 13.17 og 19.17)
 Malthe (29. dec 2026): tjekkene skal gøre de næste videoer bedre, ikke rapportere tal. Hver runde: find ud af, hvorfor konkrete videoer taber til de bedste, hent 1-2 greb fra nichen, og brug dem på videoerne i `kladde/` og `queue/`. Vinderne vælges stadig efter "Udkast og udvælgelse".
@@ -47,13 +47,13 @@ Malthe har givet længere tid pr. video, så hver video skal være meget bedre. 
 - **Første billede:** lav et stillbillede (`auto/render3d.cjs --stills=0.05`; Stickmind: se billedarket fra `Udkast`), og se på det. Kan man uden lyd se, hvad der er mærkeligt eller farligt? Ellers ret det.
 - **Midten:** sætning 2 og 3 handler allerede om problemet. Noget nyt sker hvert 10.-15. sekund, ingen fyld og ingen jokeliste.
 - **Slutningen:** svarer på det, første sætning lovede, og kan glide over i den første. Slut, når historien slutter: intet "Comment", "A or B" eller andet spørgsmål til seeren.
-- **Første sætning:** trækker seeren ind i scenen (Stickmind: en regel, der straks går galt, "Never give a goldfish to a man who..."). Ingen navne, folk ikke kender.
+- **Første sætning:** trækker seeren ind i scenen (Stickmind: "In this town, when somebody breaks your heart, you lose your color."). Ingen navne, folk ikke kender.
 - **Ingen ren forklaring:** hver sætning har sit eget billede, hvor noget bevæger sig. En sætning, der kun forklarer (fx en løs "Real trick"), slettes eller spilles ud som handling.
-- **Ét spor (Stickmind):** overdreven POV-komedie i 3D med den faste rollebesætning (Max, Bruno, Dee) og en hverdag, der løber helt af sporet. Formen står i `kanal/LÆSMIG.md`. Ingen zombier eller overlevelse.
+- **Ét spor (Stickmind):** kærlighedshistorier, hvor byen har en mærkelig regel om kærlighed, man kan se. Formen står i `blok/LÆSMIG.md`, og den vinder over alle ældre Stickmind-råd i denne fil.
 - **Hits:** går en video 3 gange over kanalens normale, så lav de næste 5 i samme form. Døm ikke en idé før 20-30 videoer, og slet eller genupload aldrig en video.
 - **Detaljer i billedet:** hvert beat har sit eget udsnit og mindst én ting, der kan ses (In This Town: 2-3 forskellige `shots` pr. beat, rekvisitter, publikum, vejr, tid på døgnet; Stickmind: hvert beat har sit eget udtryk, billede eller ting, og der klippes ca. hvert sekund). Lav stillbilleder af hele videoen (In This Town: `render3d.cjs`; Stickmind: `GitHub` laver filmen i `Udkast`, se billedarket), se dem, og ret det, der er tomt eller ens.
 - **In This Town:** følg "Familien og opskriften" øverst i `town/LÆSMIG.md`. Hver video starter højt oppe og flyver ned til figurerne (`drop`). Den vinder over de ældre råd. Skriv også de gamle manus i køen om til familien, før de laves.
-- **Forbillederne i køen:** `2026-12-24-a0*` (In This Town) og `2026-12-28-toy-goldfish.json` (Stickmind), også når de ligger i `done/`. Nye manus skal mindst være så gode.
+- **Forbillederne i køen:** `2026-12-24-a0*` (In This Town) og `2026-12-24-v20270102-graa-1.json` (Stickmind), også når de ligger i `done/`. Nye manus skal mindst være så gode.
 - **Anden gennemlæsning:** find det svageste sted, hvor du selv ville swipe, og skriv det om.
 
 ## Kommentarer (Malthe sagde ja til automatiske svar 25. dec 2026)
@@ -65,6 +65,7 @@ En del af den daglige runde, for hver kanal der kører. Følg `.claude/skills/yt
 Ændringer i videomotoren, workflows og `config.json` kræver Malthes ja.
 
 ## Fælles læring
+- 2. jan 2027: Stickmind har skiftet stil. Alt om Stickmind herunder før den dato gælder de gamle film; sammenlign kun blokfilm med hinanden.
 - 29. dec: en lille hverdagsfejl, alle kender (vinke tilbage til en, der ikke vinkede til dig), gav Stickmind 30 gange de normale visninger. Prøv den slags som idé på begge kanaler.
 - 31. dec: åbninger, hvor uheldet allerede er sket, får flere visninger end regler, hvor intet er sket endnu (begge kanaler).
 - Ideen og det genkendelige format betyder mest, ikke antal uploads eller tidspunkt.

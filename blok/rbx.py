@@ -22,7 +22,8 @@ class Rbx(Char):
             o.visible_shadow = True; m = o.data.materials[0]
             if m.name in seen: continue
             seen.add(m.name); N, L = m.node_tree.nodes, m.node_tree.links; p = next(n for n in N if n.type == 'BSDF_PRINCIPLED'); p.inputs['Roughness'].default_value = .36 if 'acc' in m.name else .5
-            hs = N.new('ShaderNodeMix'); hs.data_type = 'RGBA'; bw = N.new('ShaderNodeRGBToBW'); bc = p.inputs['Base Color']; L.new(bw.outputs[0], hs.inputs['B'])   # 0 = farver, 1 = grå
+            hs = N.new('ShaderNodeMix'); hs.data_type = 'RGBA'; bw = N.new('ShaderNodeRGBToBW'); bc = p.inputs['Base Color']; a = N.new('ShaderNodeMath'); a.operation = 'MULTIPLY_ADD'; a.inputs[1].default_value = -.6; a.inputs[2].default_value = 1; b = N.new('ShaderNodeMath'); b.operation = 'MULTIPLY'; L.new(bw.outputs[0], a.inputs[0]); L.new(bw.outputs[0], b.inputs[0]); L.new(a.outputs[0], b.inputs[1]); L.new(b.outputs[0], hs.inputs['B'])   # lys hud bliver grå, ikke hvid
+              # 0 = farver, 1 = grå
             if bc.links: q = bc.links[0].from_socket; L.new(q, hs.inputs['A']); L.new(q, bw.inputs[0])
             else: hs.inputs['A'].default_value = bc.default_value; bw.inputs[0].default_value = bc.default_value
             L.new(hs.outputs['Result'], bc); s.hsv.append(hs)

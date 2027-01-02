@@ -1,9 +1,11 @@
 # Automatisk YouTube
 
+**Stilen er skiftet 2. jan 2027: kærlighedshistorier med blokfigurer. Følg `blok/LÆSMIG.md`.** Afsnittet "Stilen (Malthe, 28. dec 2026)" og det om `"st":"toy"` herunder er historie og bruges ikke til nye manus.
+
 - `queue/` er køen: hvert manus (JSON) bliver til én video. De tages i alfabetisk rækkefølge.
 - `done/` er dem der er lagt op. `state.json` husker hvornår og hvilket video-id.
 - `stats.json`: tal fra YouTube (hentes hver nat). `laering.md`: hvad der virker, og hvad der prøves af.
-- `config.json`: `shortHours` = klokkeslæt (dansk tid, kl. 24 = 0) med en Short, `longHours` = klokkeslæt med en lang film (bruges ikke lige nu, `long/` er tom), `leadHours` = hvor mange timer før videoen må laves, `paused: true` = pause. Fra 27. dec 2026 (færre og bedre): 3 Shorts om dagen kl. 12, 20 og 22.
+- `config.json`: `shortHours` = klokkeslæt (dansk tid, kl. 24 = 0) med en Short, `longHours` = klokkeslæt med en lang film (bruges ikke lige nu, `long/` er tom), `leadHours` = hvor mange timer før videoen må laves, `paused: true` = pause. Fra 2. jan 2027: 1 Short om dagen kl. 20.
 - Selve arbejdet laves af GitHub Actions (`.github/workflows/youtube-auto.yml`). Videoen laves i forvejen, og YouTube gør den selv offentlig præcis til tiden.
 - `failed/`: manus, der ikke bestod tjekket. Find fejlen, ret dem, og læg dem tilbage i `queue/`.
 - Login til YouTube ligger som hemmeligheder i GitHub (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN), aldrig i filerne.

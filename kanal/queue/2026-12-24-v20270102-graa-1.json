@@ -34,7 +34,7 @@
       "cam": "close",
       "w": 0.45,
       "who": {
-       "kai": "gray=0>1 face=smile>sad>cry nod=0>10"
+       "ben": "gray=0>1 face=smile>sad>cry nod=0>10"
       }
      }
     ]
