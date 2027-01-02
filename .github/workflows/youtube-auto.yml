@@ -152,7 +152,7 @@ jobs:
         run: |
           cd site
           if [ "$ST" = blok ]; then
-            mkdir ../billeder && cp ../dele/billeder-*/* ../billeder/
+            mkdir ../billeder && for d in ../dele/billeder-*; do cp "$d"/* ../billeder/; done   # klip.json er ens i alle dele
             python3 blok/saml.py ../dele/stemme/tl.json ../billeder raw.mp4
             node auto/mix.cjs raw.mp4 "../${{ needs.find.outputs.file }}" ../video.mp4 stick
             exit 0
