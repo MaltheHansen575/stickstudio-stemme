@@ -4,20 +4,15 @@ import sys, os, json, math, time; sys.path.insert(0, os.path.dirname(os.path.abs
 from lib import *; import lib
 A = sys.argv; TL = json.load(open(A[1]))['tl']; OUT = A[2]; os.makedirs(OUT, exist_ok=True); STILL = '--stills' in A
 part = next((a[7:] for a in A if a.startswith('--part=')), '1/1'); pi, pn = map(int, part.split('/')); only = next((a[7:].split(',') for a in A if a.startswith('--only=')), None)
-W = int(os.environ.get('W', 540)); s = start(W, W * 16 // 9, int(os.environ.get('SPP', 14))); FPS = 15
+W = int(os.environ.get('W', 540)); s = start(W, W * 16 // 9, int(os.environ.get('SPP', 14))); FPS = int(os.environ.get('FPS', 15))
 ease = lambda x: 0 if x < 0 else 1 if x > 1 else x * x * (3 - 2 * x)
 SETS = {}
 def newset(n): SETS[n] = coll(n)
 
 # ---------- figurer ----------
-cast = coll('cast'); Char.trimc = '#dba43a'
-noah = Char(skin='#dd9f72', top='#2f7480', pants='#927a5c', hair='beanie', hairc='#4a2c1a', trim='#f0e2c4', extra=('zip',))
-ivy = Char(skin='#f2c19b', top='#ffc81f', pants='#4f82c4', fem=True, hair='bob', hairc='#b0441d', cloth='knit', extra=('overall',), freckle=True)
-mara = Char(skin='#cf9266', top='#c9384c', pants='#2f3552', fem=True, hair='long', hairc='#1f1614')
-baker = Char(skin='#8f5a38', top='#f4efe6', pants='#4b4f5c', hair='chef', hairc='#2b1a12', extra=('apron', 'beard'))
-wife = Char(skin='#75462c', top='#ee6a9c', pants='#5a4a8a', fem=True, hair='curls', hairc='#1c1210', cloth='knit')
-Char.trimc = '#d8433a'
-N = [Char(skin='#f0c09c', top='#7c56c8', pants='#3c4256', hair='cap', hairc='#6b3b1f', extra=('hoodie',)), Char(skin='#8f5a38', top='#37a35c', pants='#8a7358', hair='mess', hairc='#1c1210', trim='#f6d24a', extra=('stripe',)), Char(skin='#e6ac84', top='#ff8b3d', pants='#35507a', fem=True, hair='long', hairc='#d9a441', cloth='knit'), Char(skin='#f2c8a8', top='#3b82d8', pants='#5a4634', hair='short', hairc='#c9c4bd', extra=('glasses', 'zip'), trim='#f4f4f4'), Char(skin='#a86c44', top='#e8455a', pants='#3a3f52', fem=True, hair='curls', hairc='#3a1f14', extra=('scarf',), trim='#f4e3bd')]
+cast = coll('cast'); from rbx import Rbx
+noah, ivy, mara, baker, wife = Rbx('jax'), Rbx('mia', True, freckle=True), Rbx('nora', True), Rbx('lunchlady'), Rbx('mom', True)
+N = [Rbx('kai'), Rbx('pizza_guy'), Rbx('tess', True), Rbx('fogg'), Rbx('grandma', True)]
 ALL = [noah, ivy, mara, baker, wife] + N
 mg = mat('#f2f4f6', .3); mR = mug(noah.aR, (.0, -.72, -1.3), mg); mL = mug(ivy.aL, (.0, -.72, -1.3), mat('#ff7d92', .3))
 
@@ -96,9 +91,9 @@ def crowd(t, sp=1, skip=()):
 def duo(t, fn='smile', fi='smile', g=1): put(noah, -2.05, 0, 0, fn, g, True); put(ivy, 2.05, 0, 0, fi, 0, True); noah.breathe(t); ivy.breathe(t, 2)
 def s1(t, u): crowd(t); put(mara, 1.3, 18, 0, 'smile'); put(N[0], -1.4, 18, 0, 'smile')
 def s2(t, u): put(N[0], -.6, 0, .15, 'smile' if u < .25 else 'sad' if u < .7 else 'cry', ease((u - .25) * 2.2)); put(N[2], 3.4, 3 + t * 2.6, PI - .3, 'neutral'); N[2].walk(t); N[0].breathe(t); N[0].head.rotation_euler.x += .16 * ease(u * 2)
-def s3(t, u): put(baker, 0, .4, 0, 'sad', 1); baker.breathe(t); baker.head.rotation_euler.x = .1; baker.aL.rotation_euler.x = baker.aR.rotation_euler.x = -.75
-def s4(t, u): put(baker, -1.25, .6, PI / 2 - .55, 'shock' if u < .35 else 'love', 1 - ease((u - .2) * 2.5)); put(wife, 1.35 + 1.4 * (1 - ease(u * 3)), .6, -PI / 2 + .55, 'laugh'); [setattr(c.aL.rotation_euler, 'x', -1.3) or setattr(c.aR.rotation_euler, 'x', -1.3) for c in (baker, wife)]; baker.breathe(t); wife.breathe(t, 1)
-def s5(t, u): put(baker, 0, .4, 0, 'love'); baker.breathe(t * 2); baker.head.rotation_euler.y = math.sin(t * 5) * .08
+def s3(t, u): put(baker, 0, .4, 0, 'sad', 1, z=.5); baker.breathe(t); baker.head.rotation_euler.x = .1; baker.aL.rotation_euler.x = baker.aR.rotation_euler.x = -.75
+def s4(t, u): put(baker, -1.25, .6, PI / 2 - .55, 'shock' if u < .35 else 'love', 1 - ease((u - .2) * 2.5), z=.5); put(wife, 1.35 + 1.4 * (1 - ease(u * 3)), .6, -PI / 2 + .55, 'laugh', z=.5); [setattr(c.aL.rotation_euler, 'x', -1.3) or setattr(c.aR.rotation_euler, 'x', -1.3) for c in (baker, wife)]; baker.breathe(t); wife.breathe(t, 1)
+def s5(t, u): put(baker, 0, .4, 0, 'love', z=.3); baker.breathe(t * 2); baker.head.rotation_euler.y = math.sin(t * 5) * .08
 def s6(t, u): crowd(t, skip=(0, 1)); put(N[1], -2.2, 0, .2, 'laugh'); put(N[4], 2.2, .6, -.2, 'smile'); N[1].aL.rotation_euler = (0, 2.5 + math.sin(t * 9) * .3, 0); N[1].breathe(t); N[4].breathe(t, 1)
 def s7(t, u): put(noah, 0, 0, 0, 'sad', 1); noah.breathe(t)
 def s8(t, u): put(noah, 0, 0, 0, 'sad', 1, True, .55); noah.aL.rotation_euler.x = noah.aR.rotation_euler.x = -.9; noah.breathe(t); noah.head.rotation_euler.x += .14
@@ -128,8 +123,8 @@ def s27(t, u): duo(t, 'shock'); ivy.root.location.z = -50; noah.aR.rotation_eule
 def s28(t, u): duo(t, 'love' if u < .55 else 'laugh'); ivy.root.location.z = -50; finger(1); noah.breathe(t * 3); noah.aR.rotation_euler = (-2.3, .35, 0)
 def s29(t, u): duo(t, 'smile', 'sad'); finger(1); noah.root.location.z = -50; ivy.aL.rotation_euler = (-2.05, -.5, 0); ivyhand(ease(u * 1.8)); ivy.head.rotation_euler.x = .25; ivy.head.rotation_euler.z = -.15
 def s30(t, u): s29(t, 1); ivy.face('sad' if u < .5 else 'cry'); ivy.head.rotation_euler.x = .05
-def finger(k): noah.part_gray(noah.tR, 1 - k)
-def ivyhand(k): ivy.part_gray(ivy.hL, k); ivy.part_gray(ivy.tL, k)
+def finger(k): noah.hand('R', k)
+def ivyhand(k): ivy.hand('L', 1 - k)
 MUG = [False]
 def mug_on(): MUG[0] = True
 V3 = Vector
@@ -144,8 +139,8 @@ SH = [  # beat, andel, sted, (kamera, mål) start, slut, linse, blænde
  (10, 1, 'park', (0, -17, 5.6), (0, 0, 3.7), (0, -15.8, 5.4), (0, 0, 3.8), 42, 1.6, s16), (11, 1, 'park', (-.9, -8.9, 4.7), (0, -2.5, 4.7), (-.5, -8.2, 4.7), (0, -2.5, 4.8), 44, .5, s17), (12, .5, 'park', (1, -7.6, 4.9), (2.05, 0, 4.3), (1.3, -6.4, 4.9), (2.05, 0, 4.9), 44, .5, s18), (12, .5, 'park', (3, -6, 4.3), (2.05, 0, 3.7), (2.7, -5.6, 5.2), (2.05, 0, 5), 44, .6, s18),
  (13, .6, 'park', (0, -16, 5.4), (0, 0, 3.9), (0, -14.6, 5.3), (0, 0, 4), 44, 1.4, s19), (13, .4, 'park', (8.2, -9.4, 2.4), (5.6, -3.2, 1.7), (7.6, -8.4, 2.3), (5.6, -3.2, 1.9), 44, .6, s20), (14, 1, 'park', (-.9, -7.2, 4.9), (-2.05, 0, 4.7), (-1.2, -6, 4.9), (-2.05, 0, 4.9), 45, .5, s21),
  (15, .5, 'park', (0, -15.4, 5.2), (0, 0, 4), (0, -14.2, 5.2), (0, 0, 4.1), 44, 1.4, s22), (15, .5, 'park', (0, 12.5, 6.2), (2, -30, 5.8), (0, 15, 6.8), (2, -30, 5.8), 37, 4, s23), (16, 1, 'park', (-1.3, -6.8, 4.8), (-2.05, 0, 4.8), (-1.6, -5.9, 4.9), (-2.05, 0, 5), 45, .5, s24), (17, 1, 'park', (1.2, -6.8, 4.9), (2.05, 0, 4.8), (1.5, -5.6, 4.9), (2.05, 0, 5), 46, .45, s25),
- (18, 1, 'park', (-.3, -14, 5), (.5, 0, 4.1), (.3, -12.4, 5), (.8, 0, 4.2), 44, 1, s26), (19, 1, 'park', (-1, -9.6, 5.3), (-1.4, -1, 4.6), (-.6, -5.2, 5.5), (-.75, -1.3, 4.75), 46, .8, s27), (20, 1, 'park', (-1.6, -7.4, 4.9), (-1.9, 0, 4.7), (-1.6, -6.3, 4.9), (-1.9, 0, 4.8), 45, .6, s28),
- (21, .5, 'park', (1, -9.2, 5.3), (1.4, -1, 4.6), (.6, -5.4, 5.5), (.75, -1.3, 4.75), 46, .8, s29), (21, .5, 'park', (1.4, -7, 4.9), (2, 0, 4.7), (1.7, -5.6, 4.9), (2.05, 0, 4.9), 46, .5, s30)]
+ (18, 1, 'park', (-.3, -14, 5), (.5, 0, 4.1), (.3, -12.4, 5), (.8, 0, 4.2), 44, 1, s26), (19, 1, 'park', (-1, -9.6, 5.3), (-1.4, -1, 4.6), (-.95, -6.6, 5.4), (-1.1, -1.3, 4.65), 46, .8, s27), (20, 1, 'park', (-1.6, -7.4, 4.9), (-1.9, 0, 4.7), (-1.6, -6.3, 4.9), (-1.9, 0, 4.8), 45, .6, s28),
+ (21, .5, 'park', (1, -9.2, 5.3), (1.4, -1, 4.6), (.95, -6.6, 5.4), (1.1, -1.3, 4.65), 46, .8, s29), (21, .5, 'park', (1.4, -7, 4.9), (2, 0, 4.7), (1.7, -5.6, 4.9), (2.05, 0, 4.9), 46, .5, s30)]
 cur = {}; J = []
 for n, x in enumerate(SH):
     b = TL[x[0]]; st = b['start'] + cur.get(x[0], 0) * b['dur']; cur[x[0]] = cur.get(x[0], 0) + x[1]; J.append((st, x[1] * b['dur']))
@@ -155,7 +150,7 @@ def frame(n, t, path):
     for k, c in SETS.items(): c.hide_render = k != st
     s.world = WD[WORLD[st]]; MUG[0] = False
     for c in ALL: c.on = False
-    gs.location.z = 0; finger(0); ivyhand(0); fn(t, u)
+    gs.location.z = 0; fn(t, u)
     for c in ALL:
         if not c.on: c.root.location.z = -60
     for g in (mR, mL): g.scale = (1,) * 3 if MUG[0] else (.001,) * 3; g.rotation_euler.x = 1.35
@@ -170,5 +165,5 @@ jobs.sort(key=lambda j: (SH[j[0]][2], j[0])); m = len(jobs); jobs = jobs[m * (pi
 for i, (n, t, p) in enumerate(jobs):
     if os.path.exists(p) and not STILL: continue
     frame(n, t, p)
-    if i % 10 == 0 or STILL: print('BILLED', i, len(jobs), SH[n][2], round(time.time() - t0), flush=True)
+    if i % 20 == 0 or STILL: print('BILLED', i, len(jobs), SH[n][2], round(time.time() - t0), flush=True)
 print('FAERDIG', flush=True)

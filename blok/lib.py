@@ -11,7 +11,7 @@ def start(w=540, h=960, samples=14):
     global S
     bpy.ops.wm.read_factory_settings(use_empty=True); S = bpy.context.scene
     r = S.render; r.engine = 'CYCLES'; r.resolution_x, r.resolution_y = w, h; r.image_settings.file_format = 'JPEG'; r.image_settings.quality = 95; r.use_persistent_data = True
-    c = S.cycles; c.device = 'CPU'; c.samples = samples; c.use_adaptive_sampling = False; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.max_bounces = 4; c.diffuse_bounces = 2; c.glossy_bounces = 2; c.transparent_max_bounces = 6; c.caustics_reflective = c.caustics_refractive = False; c.sample_clamp_indirect = 3
+    c = S.cycles; c.device = 'CPU'; c.samples = samples; c.use_adaptive_sampling = False; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.denoising_quality = 'FAST'; c.denoising_prefilter = 'FAST'; c.max_bounces = 3; c.diffuse_bounces = 1; c.glossy_bounces = 1; c.transparent_max_bounces = 6; c.caustics_reflective = c.caustics_refractive = False; c.sample_clamp_indirect = 3
     S.view_settings.view_transform = 'Standard'; S.view_settings.look = 'None'
     return S
 
@@ -120,11 +120,12 @@ def face_img(kind, fem, skin, freckle=False):
         for x, y in P: d.ellipse(q(x - w / 2, y - w / 2, x + w / 2, y + w / 2), fill=c)
         d.line([(x * Z, y * Z) for x, y in P], fill=c, width=int(w * Z))
     bl = Image.new('RGBA', im.size, (0, 0, 0, 0)); bd = ImageDraw.Draw(bl); a = 190 if kind in ('love', 'laugh') else 120
-    for x in (190, 834): bd.ellipse(q(x - 82, 560, x + 82, 690), fill=(255, 92, 84, a))
+    rb = skin[1] not in '0123456789abcdef' or len(skin) != 7   # rigtigt Roblox-hoved: ansigtet er smallere
+    for x in ((262, 762) if rb else (190, 834)): bd.ellipse(q(x - (62 if rb else 82), 575, x + (62 if rb else 82), 675), fill=(255, 92, 84, a))
     im.alpha_composite(bl.filter(ImageFilter.GaussianBlur(26 * Z))); d = ImageDraw.Draw(im)
     if freckle:
         for s in (-1, 1):
-            for dx, dy in ((0, 0), (34, 18), (-30, 22), (6, 42), (58, 46)): x = 512 + s * (300 + dx * s); d.ellipse(q(x - 7, 590 + dy - 7, x + 7, 590 + dy + 7), fill=(150, 84, 50, 190))
+            for dx, dy in ((0, 0), (34, 18), (-30, 22), (6, 42), (58, 46)): x = 512 + s * (240 + dx * s); d.ellipse(q(x - 7, 590 + dy - 7, x + 7, 590 + dy + 7), fill=(150, 84, 50, 190))
     curve([(494, 590), (512, 606), (530, 590)], 9, (90, 45, 35, 120))
     ex, ey = 205, 450
     for s in (-1, 1):
