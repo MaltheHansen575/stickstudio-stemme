@@ -7,7 +7,8 @@ tmp = tempfile.mkdtemp(); K = json.load(open(fr + '/klip.json')); J, FPS = K['kl
 parts = []; n0 = 0
 for n, (a, d) in enumerate(J):
     need = math.ceil((a + d) * FPS - 1e-6) - math.ceil(a * FPS - 1e-6); have = len(glob.glob(f'{fr}/{n:02d}_*.jpg'))
-    if have != need: sys.exit(f'klip {n}: {have} billeder, skal være {need}')
+    if abs(have - need) > 1:   # tiderne i klip.json er afrundet, så ét billede fra eller til er i orden
+        sys.exit(f'klip {n}: {have} billeder, skal være {need}')
 for n, (a, d) in enumerate(J):
     f1 = round((a + d) * 30); k = f1 - n0; n0 = f1; p = f'{tmp}/{n:02d}.mp4'
     run('-framerate', str(FPS), '-i', f'{fr}/{n:02d}_%03d.jpg', '-vf', ('fps=30,' if FPS == 30 or TAL[n] else 'minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=none,') + "tpad=stop_mode=clone:stop_duration=1,scale=1080:1920:flags=lanczos,unsharp=5:5:.5,format=gbrp,split[a][b];[b]scale=270:-2,curves=all='0/0 .72/0 1/.75',gblur=14,scale=1080:1920[c];[a][c]blend=all_mode=screen:all_opacity=.35,eq=saturation=1.08:contrast=1.04,format=yuv420p", '-frames:v', str(k), '-c:v', 'libx264', '-crf', '15', '-preset', 'fast', p); parts.append(p)
