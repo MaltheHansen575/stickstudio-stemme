@@ -1,0 +1,471 @@
+{
+ "v": "am_michael",
+ "l": "en",
+ "st": "blok",
+ "rate": 1.08,
+ "speed": 1,
+ "music": "In This Town Lanterns",
+ "ti": "In This Town You Lose Your Color When Your Heart Breaks (Part 2)",
+ "cast": {
+  "noah": "jax",
+  "ivy": "mia",
+  "mara": "nora",
+  "baker": "lunchlady",
+  "wife": "mom"
+ },
+ "b": [
+  [
+   "In this town, a broken heart turns you gray. Then I met Ivy.",
+   "gray Ivy",
+   "",
+   {
+    "at": "park",
+    "who": "Previously",
+    "shots": [
+     {
+      "cam": "close",
+      "w": 0.5,
+      "who": {
+       "noah": "gray=1 face=sad"
+      }
+     },
+     {
+      "cam": "two",
+      "w": 0.5,
+      "who": {
+       "noah": "sit x=-2.05 gray=1 look=14",
+       "ivy": "sit x=2.05 talk armR=talk look=-20"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "My hand got its color back. And hers went gray.",
+   "color gray",
+   "",
+   {
+    "at": "park",
+    "who": "Previously",
+    "shots": [
+     {
+      "cam": "hand",
+      "w": 0.5,
+      "who": {
+       "noah": "sit x=-2.05 gray=1 handR=1 armR=see face=shock nod=14"
+      }
+     },
+     {
+      "cam": "close:ivy",
+      "w": 0.5,
+      "who": {
+       "ivy": "sit x=2.05 handL=0 armL=see face=sad"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "It's just paint.",
+   "paint",
+   "",
+   {
+    "at": "park",
+    "voice": "af_heart",
+    "who": "Ivy",
+    "shots": [
+     {
+      "cam": "two",
+      "who": {
+       "noah": "sit x=-2.05 gray=1 handR=1 look=24 face=shock",
+       "ivy": "sit x=2.05 handL=0 armL=down talk look=-16"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "It was not paint.",
+   "not",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "close:noah",
+      "who": {
+       "noah": "sit x=-2.05 gray=1 handR=1 face=think look=22",
+       "ivy": "sit x=2.05 handL=0"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "The next day my hoodie was blue again.",
+   "blue",
+   "",
+   {
+    "at": "street",
+    "shots": [
+     {
+      "cam": "low",
+      "who": {
+       "noah": "gray=1>0 face=shock>laugh arm=up"
+      },
+      "crowd": 1
+     }
+    ]
+   }
+  ],
+  [
+   "But Ivy's yellow sweater had started to fade.",
+   "yellow fade",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "wide:ivy",
+      "w": 0.55,
+      "who": {
+       "noah": "sit x=-2.05 face=smile look=20",
+       "ivy": "x=5>2.4 turn=-40 walk gray=.75 face=smile"
+      }
+     },
+     {
+      "cam": "close",
+      "w": 0.45,
+      "who": {
+       "ivy": "gray=.75 face=smile>sad nod=6"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "So I asked the only man I knew who had ever been gray.",
+   "gray",
+   "",
+   {
+    "at": "bakery",
+    "shots": [
+     {
+      "cam": "medium:baker",
+      "w": 0.5,
+      "who": {
+       "baker": "face=neutral>think arm=hold"
+      }
+     },
+     {
+      "cam": "close",
+      "w": 0.5,
+      "who": {
+       "noah": "face=sad talk"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Color doesn't come back, son. Somebody gives you theirs.",
+   "gives",
+   "",
+   {
+    "at": "bakery",
+    "voice": "bm_george",
+    "who": "Baker",
+    "shots": [
+     {
+      "cam": "close",
+      "w": 0.5,
+      "who": {
+       "baker": "face=sad talk"
+      }
+     },
+     {
+      "cam": "two",
+      "w": 0.5,
+      "who": {
+       "baker": "x=-1.6 turn=35 talk face=sad armR=talk",
+       "noah": "x=1.6 turn=-35 face=shock"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Then he nodded at his wife.",
+   "wife",
+   "",
+   {
+    "at": "bakery",
+    "shots": [
+     {
+      "cam": "two",
+      "who": {
+       "baker": "x=-2 turn=40 face=love nod=0>12",
+       "wife": "x=2 turn=-20 face=smile armR=wave handL=0"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "She waved. Four years later, her fingers were still gray.",
+   "fingers gray",
+   "",
+   {
+    "at": "bakery",
+    "shots": [
+     {
+      "cam": "hand",
+      "w": 0.55,
+      "who": {
+       "wife": "armR=see handR=0 face=smile"
+      }
+     },
+     {
+      "cam": "close",
+      "w": 0.45,
+      "who": {
+       "noah": "face=shock>cry"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "I have never run that fast in my life.",
+   "run",
+   "",
+   {
+    "at": "street",
+    "shots": [
+     {
+      "cam": "wide",
+      "w": 0.5,
+      "who": {
+       "noah": "run face=shock y=8>-4"
+      },
+      "crowd": 1,
+      "time": "dusk"
+     },
+     {
+      "cam": "close",
+      "w": 0.5,
+      "who": {
+       "noah": "run face=shock"
+      },
+      "time": "dusk"
+     }
+    ]
+   }
+  ],
+  [
+   "She was on our bench. Almost all of her was gone.",
+   "bench gone",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "back",
+      "w": 0.45,
+      "who": {
+       "ivy": "sit x=2.05 gray=1"
+      }
+     },
+     {
+      "cam": "close",
+      "w": 0.55,
+      "who": {
+       "ivy": "sit x=2.05 gray=1 face=sad"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Why would you do that?",
+   "why",
+   "",
+   {
+    "at": "park",
+    "who": "Noah",
+    "shots": [
+     {
+      "cam": "two",
+      "who": {
+       "noah": "x=-2 turn=50 talk arm=talk face=cry y=-2.2",
+       "ivy": "sit x=2.05 gray=1 face=sad look=-30"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Because you sat here every day, and nobody sat down.",
+   "nobody",
+   "",
+   {
+    "at": "park",
+    "voice": "af_heart",
+    "who": "Ivy",
+    "shots": [
+     {
+      "cam": "close:ivy",
+      "w": 0.6,
+      "who": {
+       "ivy": "sit x=2.05 gray=1 talk face=sad look=-10"
+      }
+     },
+     {
+      "cam": "wide:noah",
+      "w": 0.4,
+      "who": {
+       "noah": "sit x=-2.05 gray=1 face=sad"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "I told her to take it back. She said it doesn't work like that.",
+   "back",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "two",
+      "who": {
+       "noah": "kneel x=-1.9 turn=70 arm=reach face=cry",
+       "ivy": "sit x=2.05 gray=1 face=sad look=-28 tilt=6"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "So I did the only thing that could save the color she had left.",
+   "save",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "close:noah",
+      "w": 0.5,
+      "who": {
+       "noah": "x=-1.5 face=cry"
+      }
+     },
+     {
+      "cam": "hand",
+      "w": 0.5,
+      "who": {
+       "ivy": "sit x=2.05 gray=1 handL=1 armL=see face=sad"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "I stopped coming.",
+   "stopped",
+   "",
+   {
+    "at": "park",
+    "shots": [
+     {
+      "cam": "wide:ivy",
+      "who": {
+       "ivy": "sit x=2.05 gray=1 face=sad>cry look=-25"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Nine days. I counted them.",
+   "nine",
+   "",
+   {
+    "at": "room",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": {
+       "noah": "face=sad sign=7>8>9"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "On the tenth, somebody knocked. I ran to the door.",
+   "knocked door",
+   "",
+   {
+    "at": "room",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": {
+       "noah": "run x=-4>2 turn=60 face=shock>love"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "Noah? Wow. You look good.",
+   "good",
+   "",
+   {
+    "at": "street",
+    "voice": "af_bella",
+    "who": "Mara",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": {
+       "mara": "face=love talk hold=suitcase"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "It was Mara.",
+   "Mara",
+   "",
+   {
+    "at": "street",
+    "shots": [
+     {
+      "cam": "close",
+      "who": {
+       "noah": "face=shock"
+      }
+     }
+    ]
+   }
+  ]
+ ],
+ "yt": {
+  "title": "She Was Giving Me Her COLOR 💔 In This Town (Part 2)",
+  "description": "In this town, heartbreak turns you gray. Noah is getting his color back, and Ivy is losing hers. Then the baker tells him where color really comes from.\n\nPart 2 of 3. Part 1 is on the channel.\n#inthistown #lovestory #animation",
+  "tags": [
+   "in this town",
+   "love story",
+   "sad love story",
+   "animated story",
+   "animation",
+   "shorts",
+   "roblox story"
+  ],
+  "categoryId": "1"
+ }
+}
