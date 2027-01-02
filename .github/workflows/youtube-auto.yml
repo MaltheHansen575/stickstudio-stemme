@@ -94,7 +94,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { name: stemme, path: stemme }
       - name: Lav billederne
-        env: { W: 720, SPP: 16, FPS: 30 }
+        env: { W: 720, SPP: 12, FPS: 30 }
         run: TSE=~/tse python3 blok/film.py stemme/tl.json billeder --part=${{ matrix.del }}/12 | grep -E 'BILLED|FAERDIG|Error|error'
       - uses: actions/upload-artifact@v4
         with: { name: 'billeder-${{ matrix.del }}', path: billeder, retention-days: 1, compression-level: 0 }
